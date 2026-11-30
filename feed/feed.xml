@@ -6,11 +6,43 @@
   <subtitle>A sandbox project dedicated to ancient metallurgical &amp; open data methodologies.</subtitle>
   <link href="https://lod-am.net/feed/feed.xml" rel="self" />
   <link href="https://lod-am.net/" />
-  <updated>2026-11-23T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <id>https://lod-am.net/</id>
   <author>
     <name>Fabian Fricke</name>
   </author>
+  <entry>
+    <title>Goals Reached - Identifiers That Outlive My Server</title>
+    <link href="https://lod-am.net/blog/Goals_reached_Identifiers/" />
+    <updated>2026-11-30T00:00:00Z</updated>
+    <id>https://lod-am.net/blog/Goals_reached_Identifiers/</id>
+    <content type="html">&lt;p&gt;When I wrote my list of goals back in June, one thing was missing from it. Not because I forgot it, but because I didn’t dare write it down: &lt;strong&gt;persistent identifiers&lt;/strong&gt;. I knew that Linked Open Data stands or falls with its IRIs. And I knew that mine were sitting on a domain I pay for once a year, served by &lt;a href=&quot;https://lod-am.net/blog/The_infrastructure/&quot;&gt;two mini PCs under my desk&lt;/a&gt;. That’s not exactly &amp;quot;persistent&amp;quot;.&lt;/p&gt;
+&lt;p&gt;So I filed it under &amp;quot;problems for people with an institution behind them&amp;quot;. Turns out I was wrong.&lt;/p&gt;
+&lt;h3 id=&quot;the-problem&quot;&gt;The problem&lt;/h3&gt;
+&lt;p&gt;Every find, every analysis, every site in LOD-AM has its own IRI. Until today, those looked like &lt;code&gt;https://lod-am.net/id/find/…&lt;/code&gt;. Fine, as long as everything stays the way it is. But think a few years ahead:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;the domain lapses (one forgotten renewal is enough),&lt;/li&gt;
+&lt;li&gt;the homelab moves, or I move the site somewhere else,&lt;/li&gt;
+&lt;li&gt;or LOD-AM ends up in other hands one day.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In each of these cases, every IRI in the data would break. And not only in my data: in every dataset, every paper and every note that ever pointed to one of my records. An identifier you can’t rely on is just a link.&lt;/p&gt;
+&lt;p&gt;The usual answer is a PID system. DOIs are great, but minting one for every single record is not something a one-person project can just do. For a sandbox like mine, that felt out of reach.&lt;/p&gt;
+&lt;h3 id=&quot;the-simple-solution&quot;&gt;The simple solution&lt;/h3&gt;
+&lt;p&gt;Then I came across &lt;a href=&quot;https://w3id.org/&quot;&gt;w3id.org&lt;/a&gt;. It’s run by the W3C Permanent Identifier Community Group, and the idea is almost embarrassingly simple: w3id gives you a stable address, and behind it sits nothing but a &lt;strong&gt;redirect&lt;/strong&gt; to wherever your data actually lives. If the data moves, you change the redirect. The identifiers stay the same.&lt;/p&gt;
+&lt;p&gt;And how do you get one? You open a pull request on GitHub. Two small files: a redirect rule and a README naming who is responsible. No fees, no contract, no institution required. My request went in on 27 November, and a few days later it was merged. Since then, &lt;code&gt;https://w3id.org/lod-am/&lt;/code&gt; belongs to LOD-AM.&lt;/p&gt;
+&lt;h3 id=&quot;what-changed&quot;&gt;What changed&lt;/h3&gt;
+&lt;p&gt;All LOD-AM records now carry identifiers of the form&lt;/p&gt;
+&lt;pre class=&quot;language-text&quot; tabindex=&quot;0&quot;&gt;&lt;code class=&quot;language-text&quot;&gt;https://w3id.org/lod-am/id/&lt;kind&gt;/&lt;uuid&gt;&lt;/uuid&gt;&lt;/kind&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;w3id forwards each of them, path for path, to &lt;code&gt;https://lod-am.net/id/…&lt;/code&gt;, and from there it works as before: a browser gets the page, a machine that asks for Turtle or JSON-LD gets the data. Try it:&lt;/p&gt;
+&lt;pre class=&quot;language-bash&quot; tabindex=&quot;0&quot;&gt;&lt;code class=&quot;language-bash&quot;&gt;&lt;span class=&quot;token function&quot;&gt;curl&lt;/span&gt; &lt;span class=&quot;token parameter variable&quot;&gt;-L&lt;/span&gt; &lt;span class=&quot;token parameter variable&quot;&gt;-H&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&#39;Accept: text/turtle&#39;&lt;/span&gt; https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Two hops, and you have the analysis as Turtle. The old addresses under &lt;code&gt;lod-am.net/id/&lt;/code&gt; still work, because that’s where the pages are served. But they are no longer the &lt;em&gt;names&lt;/em&gt; of the records. The names are on w3id now.&lt;/p&gt;
+&lt;p&gt;I made this switch completely, not just as an alias next to the old IRIs. An alias would have been easier, but the data would still have named &lt;code&gt;lod-am.net&lt;/code&gt;, so nothing would really have been gained. And the timing was right: only one publication is released so far, so there was hardly anyone to break anything for. The new layers that are coming (more on those soon) will be born with their final identifiers.&lt;/p&gt;
+&lt;p&gt;Behind the scenes, this touched every part of the chain: the data model and its checks, the pipeline that converts my research database, the triplestore and the website. Every IRI in the released data changed, and nothing else did. The checks now even refuse the old form, so it can’t sneak back in.&lt;/p&gt;
+&lt;h3 id=&quot;a-goal-i-never-formulated&quot;&gt;A goal I never formulated&lt;/h3&gt;
+&lt;p&gt;So here it is, the goal I didn’t write down in June: &lt;strong&gt;identifiers that outlive my server.&lt;/strong&gt; Check. If &lt;code&gt;lod-am.net&lt;/code&gt; disappears one day, one redirect changes, and every link to a LOD-AM record keeps working.&lt;/p&gt;
+&lt;p&gt;As always, if you have thoughts, suggestions, or you know a good reason why I should have done this differently, you know where to find me: &lt;strong&gt;info@lod-am.net&lt;/strong&gt; or (if you have a GitHub account) in a &lt;strong&gt;comment&lt;/strong&gt; below.&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>Goals Reached - Query, Search and Cite the Data</title>
     <link href="https://lod-am.net/blog/Goals_reached_Website/" />
@@ -314,55 +346,6 @@ At first glance, it’s tempting to just say:&lt;/p&gt;
 &lt;p&gt;I’m also planning to produce &lt;strong&gt;PeriodO-aligned data&lt;/strong&gt;. Full transparency: I initially missed that PeriodO &lt;em&gt;does&lt;/em&gt; support hierarchical relationships between periods. Turns out I just picked unlucky test cases at first. Now that I see it, I’m excited to dive in.&lt;/p&gt;
 &lt;p&gt;And, because I’m all about efficiency, I’m working on some &lt;strong&gt;automation&lt;/strong&gt;—generating my own data from CSV files and pulling terms from Getty AAT into my triple store.&lt;/p&gt;
 &lt;p&gt;So, that’s where things stand. Still learning, still building, still figuring it out as I go. And as always, if you have thoughts, suggestions, or just want to geek out about data modeling, you know where to find me: &lt;strong&gt;info@lod-am.net&lt;/strong&gt; or (if you have a GitHub account) in a &lt;strong&gt;comment&lt;/strong&gt; below.&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Tackling Legacy Data practically</title>
-    <link href="https://lod-am.net/blog/The_first_example/" />
-    <updated>2026-07-09T00:00:00Z</updated>
-    <id>https://lod-am.net/blog/The_first_example/</id>
-    <content type="html">&lt;p&gt;So, I’ve got my ontologies sorted and my vocabularies in place. But none of that matters much if I don’t have &lt;strong&gt;real data&lt;/strong&gt; to work with. That’s where this 2002 paper comes in.&lt;/p&gt;
-&lt;p&gt;Curious for the paper itself?&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://doi.org/10.3406/paleo.2002.4745&quot; class=&quot;link-card link-card--literature&quot;&gt;&lt;img src=&quot;https://lod-am.net/img/literature-logo.svg&quot; alt=&quot;&quot; width=&quot;50&quot; height=&quot;50&quot; class=&quot;link-card__icon&quot;&gt;&lt;span class=&quot;link-card__title&quot;&gt;Chemical Composition and Lead Isotopy of Metal Objects from the &amp;quot;Royal&amp;quot; Tomb and Other Related Finds at Arslantepe, Eastern Anatolia&lt;/span&gt;&lt;span class=&quot;link-card__host&quot;&gt;doi.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id=&quot;why-this-paper&quot;&gt;Why This Paper?&lt;/h2&gt;
-&lt;p&gt;Here’s the thing: I needed a &lt;strong&gt;real-world example&lt;/strong&gt; that exposes the messy, complicated data issues we face in archaeometallurgy. And this paper by &lt;strong&gt;Hauptmann, Schmitt-Strecker, Begemann, and Palmieri&lt;/strong&gt; is &lt;em&gt;perfect&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;Arslantepe—a 30-meter-high tell in Eastern Anatolia—has a &lt;strong&gt;&amp;quot;Royal Tomb&amp;quot;&lt;/strong&gt; complex from the Early Bronze Age, packed with objects made from alloys that have been analyzed for both &lt;strong&gt;trace elements&lt;/strong&gt; and &lt;strong&gt;lead isotopes&lt;/strong&gt;. It’s a goldmine of data, but it’s also a &lt;strong&gt;minefield&lt;/strong&gt; of modelling challenges.&lt;/p&gt;
-&lt;h2 id=&quot;the-six-challenges-it-throws-at-us&quot;&gt;The Six Challenges It Throws At Us&lt;/h2&gt;
-&lt;p&gt;Working through this paper, I quickly realized it forces me to confront &lt;strong&gt;six critical modelling questions&lt;/strong&gt; that keep coming up in legacy archaeometallurgical literature:&lt;/p&gt;
-&lt;h3 id=&quot;1-the-unknowns-fragments-without-types&quot;&gt;&lt;strong&gt;1. The Unknowns: Fragments Without Types&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;So, there are metal fragments in the assemblage that can’t be assigned a definitive typology. They’re just... fragments. No clear morphology, no easy classification. This is a &lt;strong&gt;fundamental issue&lt;/strong&gt; in archaeology: how do you represent objects when you don’t have enough information to classify them? It’s not just about missing data—it’s about &lt;strong&gt;structural uncertainty&lt;/strong&gt; in your knowledge model. If we can’t handle unknowns gracefully, we can’t model real-world archaeology.&lt;/p&gt;
-&lt;h3 id=&quot;2-the-double-analysis-trace-elements-lead-isotopes&quot;&gt;&lt;strong&gt;2. The Double Analysis: Trace Elements + Lead Isotopes&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;The paper presents &lt;strong&gt;both&lt;/strong&gt; trace element compositions and &lt;strong&gt;lead isotope ratios&lt;/strong&gt; for the same artifacts. This isn’t just about storing two datasets—it’s about &lt;strong&gt;linking analytical methods&lt;/strong&gt; that tell different stories. Trace elements speak to alloy composition and technological choices; lead isotopes reveal provenance and trade networks. The challenge? Modelling these as &lt;strong&gt;complementary but distinct&lt;/strong&gt; lines of evidence that together tell a richer story about the object’s history.&lt;/p&gt;
-&lt;h3 id=&quot;3-the-chronology-puzzle-multiple-complexes-different-dates&quot;&gt;&lt;strong&gt;3. The Chronology Puzzle: Multiple Complexes, Different Dates&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Arslantepe’s &lt;strong&gt;Royal Tomb&lt;/strong&gt; and &lt;strong&gt;Palace hoard&lt;/strong&gt; belong to different archaeological complexes with distinct chronological attributions. This is where &lt;strong&gt;stratigraphic reality&lt;/strong&gt; meets data modelling: sites don’t have single dates, they have &lt;strong&gt;complex temporal layers&lt;/strong&gt;. The question is how to represent objects that belong to different phases, with different dating methods, and sometimes overlapping timeframes—without flattening the archaeological record into oversimplified categories.&lt;/p&gt;
-&lt;h3 id=&quot;4-the-fuzzy-data-0-1-0-5-not-detected&quot;&gt;&lt;strong&gt;4. The Fuzzy Data: &amp;quot;&amp;gt;0.1%&amp;quot;, &amp;quot;&amp;lt;0.5%&amp;quot;, &amp;quot;Not Detected&amp;quot;&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;The paper includes &lt;strong&gt;qualitative descriptors&lt;/strong&gt; like &amp;quot;&lt;code&gt;&amp;gt;0.1%&lt;/code&gt;&amp;quot;, &amp;quot;&lt;code&gt;&amp;gt;0.5%&lt;/code&gt;&amp;quot;, or &amp;quot;&lt;strong&gt;not detected&lt;/strong&gt;&amp;quot; rather than precise values. This is &lt;strong&gt;real analytical data&lt;/strong&gt;—not sloppy work, but the nature of detection limits and measurement uncertainty. The modelling challenge is preserving this &lt;strong&gt;nuance&lt;/strong&gt; while still making the data queryable. If we force everything into exact numbers, we lose the honesty of the original analysis. If we treat it as text, we lose the ability to reason computationally.&lt;/p&gt;
-&lt;h3 id=&quot;5-the-spearhead-problem-one-artifact-two-samples&quot;&gt;&lt;strong&gt;5. The Spearhead Problem: One Artifact, Two Samples&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Two samples were taken from &lt;strong&gt;different parts of the same spearhead&lt;/strong&gt;—one from the &lt;strong&gt;blade&lt;/strong&gt;, one from the &lt;strong&gt;socket&lt;/strong&gt;—yielding different results. This exposes a &lt;strong&gt;fundamental tension&lt;/strong&gt; in archaeometallurgical data: the &lt;strong&gt;artifact&lt;/strong&gt; (the conceptual whole) vs. the &lt;strong&gt;sample&lt;/strong&gt; (the physical fragment analyzed). How do we maintain the relationship between them? How do we track that sample A and sample B come from the same object, but represent different materials or manufacturing processes? Get this wrong, and you lose the very connections that make the data meaningful.&lt;/p&gt;
-&lt;h3 id=&quot;6-the-id-chaos-excavation-lab-and-publication-systems&quot;&gt;&lt;strong&gt;6. The ID Chaos: Excavation, Lab, and Publication Systems&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;The artifacts carry &lt;strong&gt;three different identifier schemes&lt;/strong&gt; from different contexts. This is the &lt;strong&gt;reality of legacy data integration&lt;/strong&gt;: every institution, every project, every publication creates its own system. The challenge isn’t just technical—it’s &lt;strong&gt;conceptual&lt;/strong&gt;. How do we reconcile that &amp;quot;Tomb 16/H/50&amp;quot; in the excavation log, &amp;quot;AR-23&amp;quot; in the lab notebook, and &amp;quot;Fig. 3, no. 12&amp;quot; in the paper all refer to the same physical object? Without solving this, we can’t link datasets, and without linking datasets, we can’t do meaningful cross-project research.&lt;/p&gt;
-&lt;h2 id=&quot;the-roadmap-from-paper-to-queryable-data&quot;&gt;The Roadmap: From Paper to Queryable Data&lt;/h2&gt;
-&lt;p&gt;So here’s my plan: over the next series of posts, I’ll tackle each challenge systematically.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Next Post:&lt;/strong&gt; &lt;em&gt;Modelling Unknowns: Fragments, Fuzzy Values, and Probabilistic Typing&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Deep dive into &lt;strong&gt;CIDOC-CRM + Getty AAT&lt;/strong&gt; for uncertain classifications&lt;/li&gt;
-&lt;li&gt;Implementing a &lt;strong&gt;lean apllication of CIDOC-CRM&lt;/strong&gt; for the given use-case.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Following Post:&lt;/strong&gt; &lt;em&gt;The Analytical Workflow: Linking Trace Elements and Lead Isotopes with AFO&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Step-by-step mapping of &lt;strong&gt;measurements (fuzzy or not)&lt;/strong&gt; based on &lt;strong&gt;AFO&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Later Post:&lt;/strong&gt; &lt;em&gt;Temporal Modelling: Arslantepe’s Stratigraphy in PeriodO&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;How I &lt;strong&gt;extended PeriodO&lt;/strong&gt; with local phases&lt;/li&gt;
-&lt;li&gt;Experimenting with a hierarchy for &lt;strong&gt;chronological phases&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Final Post:&lt;/strong&gt; &lt;em&gt;The Full Arslantepe Dataset: Querying the Triple Store&lt;/em&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Live SPARQL endpoint&lt;/strong&gt; demonstration&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Example queries&lt;/strong&gt; addressing all six challenges&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;As always, if you have thoughts, suggestions, or just want to nerd out about archaeometallurgical data modelling, write me an Email to &lt;strong&gt;info@lod-am.net&lt;/strong&gt; or (if you have a GitHub account) in a &lt;strong&gt;comment&lt;/strong&gt; below.&lt;/p&gt;
 </content>
   </entry>
 </feed>

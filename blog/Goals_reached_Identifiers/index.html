@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<script>(function(){var t;try{t=localStorage.getItem("lodam-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-bs-theme",t)})();</script>
+		<title>Goals Reached - Identifiers That Outlive My Server</title>
+		<meta name="description" content="A goal I never dared to write down. LOD-AM&#39;s records now have persistent identifiers on w3id.org, and it was simpler than I thought.">
+		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Linked Open Data for Ancient Metallurgy">
+		<link rel="canonical" href="https://lod-am.net/blog/Goals_reached_Identifiers/">
+
+		<!-- Mastodon verification -->
+		<link rel="me" href="https://archaeo.social/@FabianF">
+
+		<!-- OpenGraph / Social Media Meta Tags -->
+		<meta property="og:title" content="Goals Reached - Identifiers That Outlive My Server">
+		<meta property="og:description" content="A goal I never dared to write down. LOD-AM&#39;s records now have persistent identifiers on w3id.org, and it was simpler than I thought.">
+		<meta property="og:url" content="https://lod-am.net/blog/Goals_reached_Identifiers/">
+		<meta property="og:type" content="article">
+		<meta property="article:published_time" content="2026-11-30">
+		<meta property="og:image" content="https://lod-am.net/img/logo.png">
+		<meta property="og:image:alt" content="LOD-AM logo">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Goals Reached - Identifiers That Outlive My Server">
+		<meta name="twitter:description" content="A goal I never dared to write down. LOD-AM&#39;s records now have persistent identifiers on w3id.org, and it was simpler than I thought.">
+		<meta name="twitter:image" content="https://lod-am.net/img/logo.png">
+
+		<!-- Fediverse creator attribution for blog posts -->
+		
+		<meta name="fediverse:creator" content="@FabianF@archaeo.social">
+		
+
+		<!-- schema.org metadata (JSON-LD) -->
+		<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "@id": "https://lod-am.net/blog/Goals_reached_Identifiers/#post",
+ "headline": "Goals Reached - Identifiers That Outlive My Server",
+ "description": "A goal I never dared to write down. LOD-AM's records now have persistent identifiers on w3id.org, and it was simpler than I thought.",
+ "url": "https://lod-am.net/blog/Goals_reached_Identifiers/",
+ "mainEntityOfPage": "https://lod-am.net/blog/Goals_reached_Identifiers/",
+ "inLanguage": "en",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "keywords": [
+  "Linked Data",
+  "FAIR data",
+  "research data management"
+ ],
+ "image": "https://lod-am.net/img/logo.png",
+ "author": {
+  "@type": "Person",
+  "@id": "https://lod-am.net/about/#me",
+  "name": "Fabian Fricke",
+  "url": "https://lod-am.net/about/",
+  "sameAs": [
+   "https://orcid.org/0000-0003-3223-2079",
+   "https://archaeo.social/@FabianF"
+  ]
+ },
+ "isPartOf": [
+  {
+   "@type": "Blog",
+   "@id": "https://lod-am.net/blog/#blog",
+   "name": "Linked Open Data for Ancient Metallurgy (blog)",
+   "url": "https://lod-am.net/blog/"
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "name": "Goals Reached",
+   "url": "https://lod-am.net/blog/#goals-reached"
+  }
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "about": [
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://w3id.org/lod-am/id/topic_linked_data",
+   "name": "Linked Data",
+   "url": "https://lod-am.net/topics/linked-data/",
+   "inDefinedTermSet": "https://w3id.org/lod-am/id/topics",
+   "sameAs": [
+    "http://www.wikidata.org/entity/Q515701"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://w3id.org/lod-am/id/topic_fair_data",
+   "name": "FAIR data",
+   "url": "https://lod-am.net/topics/fair-data/",
+   "inDefinedTermSet": "https://w3id.org/lod-am/id/topics"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://w3id.org/lod-am/id/topic_research_data_management",
+   "name": "research data management",
+   "url": "https://lod-am.net/topics/research-data-management/",
+   "inDefinedTermSet": "https://w3id.org/lod-am/id/topics",
+   "sameAs": [
+    "http://www.wikidata.org/entity/Q30089794"
+   ]
+  }
+ ]
+}</script>
+
+		<!-- Favicon -->
+		<link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+		<link rel="icon" type="image/png" href="/img/logo.svg">
+
+		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
+		<link rel="stylesheet" href="/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/css/theme.css?v=f827c6b1a1">
+		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
+		<style>/**
+ * okaidia theme for JavaScript, CSS and HTML
+ * Loosely based on Monokai textmate theme by http://www.monokai.nl/
+ * @author ocodia
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+	color: #f8f8f2;
+	background: none;
+	text-shadow: 0 1px rgba(0, 0, 0, 0.3);
+	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+	font-size: 1em;
+	text-align: left;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	word-wrap: normal;
+	line-height: 1.5;
+
+	-moz-tab-size: 4;
+	-o-tab-size: 4;
+	tab-size: 4;
+
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+	padding: 1em;
+	margin: .5em 0;
+	overflow: auto;
+	border-radius: 0.3em;
+}
+
+:not(pre) > code[class*="language-"],
+pre[class*="language-"] {
+	background: #272822;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+	padding: .1em;
+	border-radius: .3em;
+	white-space: normal;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: #8292a2;
+}
+
+.token.punctuation {
+	color: #f8f8f2;
+}
+
+.token.namespace {
+	opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.constant,
+.token.symbol,
+.token.deleted {
+	color: #f92672;
+}
+
+.token.boolean,
+.token.number {
+	color: #ae81ff;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+	color: #a6e22e;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string,
+.token.variable {
+	color: #f8f8f2;
+}
+
+.token.atrule,
+.token.attr-value,
+.token.function,
+.token.class-name {
+	color: #e6db74;
+}
+
+.token.keyword {
+	color: #66d9ef;
+}
+
+.token.regex,
+.token.important {
+	color: #fd971f;
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+.token.italic {
+	font-style: italic;
+}
+
+.token.entity {
+	cursor: help;
+}
+/*
+ * New diff- syntax
+ */
+
+pre[class*="language-diff-"] {
+	--eleventy-code-padding: 1.25em;
+	padding-left: var(--eleventy-code-padding);
+	padding-right: var(--eleventy-code-padding);
+}
+.token.deleted {
+	background-color: hsl(0, 51%, 37%);
+	color: inherit;
+}
+.token.inserted {
+	background-color: hsl(126, 31%, 39%);
+	color: inherit;
+}
+
+/* Make the + and - characters unselectable for copy/paste */
+.token.prefix.unchanged,
+.token.prefix.inserted,
+.token.prefix.deleted {
+	-webkit-user-select: none;
+	user-select: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding-top: 2px;
+	padding-bottom: 2px;
+}
+.token.prefix.inserted,
+.token.prefix.deleted {
+	width: var(--eleventy-code-padding);
+	background-color: rgba(0,0,0,.2);
+}
+
+/* Optional: full-width background color */
+.token.inserted:not(.prefix),
+.token.deleted:not(.prefix) {
+	display: block;
+	margin-left: calc(-1 * var(--eleventy-code-padding));
+	margin-right: calc(-1 * var(--eleventy-code-padding));
+	text-decoration: none; /* override del, ins, mark defaults */
+	color: inherit; /* override del, ins, mark defaults */
+}</style>
+
+	</head>
+	<body class="d-flex flex-column min-vh-100">
+		<a href="#main" id="skip-link" class="visually-hidden-focusable">Skip to main content</a>
+
+		<!-- Bootstrap Navbar -->
+		<nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark">
+			<div class="container">
+				<a class="navbar-brand" href="/">
+					<img src="/img/logo.svg" alt="Linked Open Data for Ancient Metallurgy: home" width="75" height="75" class="d-inline-block align-top">
+				</a>
+				<button type="button" class="btn btn-sm theme-toggle ms-auto me-2 order-lg-last ms-lg-2 me-lg-0" id="theme-toggle" aria-label="Switch between light and dark mode" hidden="">
+					<span class="icon-sun"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-sun" viewBox="0 0 16 16">
+  <path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"></path>
+</svg></span><span class="icon-moon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-stars" viewBox="0 0 16 16">
+  <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"></path>
+  <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"></path>
+</svg></span>
+				</button>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav me-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="/">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/blog/">Blog</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/about/">About</a>
+						</li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="/data/" role="button" data-bs-toggle="dropdown" aria-expanded="false">Data</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="/data/">Overview</a></li>
+								<li><a class="dropdown-item" href="/data/model/">Data model</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/data/sites/">Sites</a></li>
+								<li><a class="dropdown-item" href="/data/finds/">Finds</a></li>
+								<li><a class="dropdown-item" href="/data/analyses/">Analyses</a></li>
+								<li><a class="dropdown-item" href="/data/types/">Types</a></li>
+								<li><a class="dropdown-item" href="/data/phases/">Phases</a></li>
+								<li><a class="dropdown-item" href="/data/cultures/">Cultures</a></li>
+								<li><a class="dropdown-item" href="/data/publications/">Publications</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/query/">SPARQL query</a></li>
+								<li><a class="dropdown-item" href="/query/examples/">Example queries</a></li>
+							</ul>
+						</li>
+					</ul>
+					<form class="site-search d-flex my-2 my-lg-0" role="search" action="/search/" method="get">
+						<input class="form-control form-control-sm" type="search" name="q" id="site-search-q" placeholder="Search" aria-label="Search posts and records" autocomplete="off">
+						<button class="btn btn-sm site-search__btn ms-1" type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"></path>
+</svg></button>
+					</form>
+				</div>
+			</div>
+		</nav>
+
+		<main id="main" class="flex-grow-1">
+			<div class="container py-4">
+				<heading-anchors>
+					
+
+
+
+<div class="reading-column">
+<article class="mb-5" data-pagefind-body="" data-pagefind-filter="kind:Blog post">
+  <header class="mb-4">
+    <h1 class="display-4" id="goals-reached-identifiers-that-outlive-my-server">Goals Reached - Identifiers That Outlive My Server</h1>
+    
+    <div class="mb-3">
+      <small>
+        Posted on <time datetime="2026-11-30">30 November 2026</time>
+        
+      </small>
+    </div>
+    
+    <div class="mb-3 d-flex flex-wrap gap-2 align-items-center">
+      
+      <a href="/topics/linked-data/" class="tag" data-pagefind-filter="topic" style="--tag-color: #CC8B32; --tag-color-light: #AB752A;">Linked Data</a><a href="/topics/fair-data/" class="tag" data-pagefind-filter="topic" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">FAIR data</a><a href="/topics/research-data-management/" class="tag" data-pagefind-filter="topic" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">research data management</a>
+    </div>
+    
+    
+    <details class="series-box" data-pagefind-ignore="">
+      <summary>Part 5 of 5 in <em>Goals Reached</em></summary>
+      <ol class="mb-0 mt-2">
+        <li><a href="/blog/Goals_reached_Milestone/">Goals Reached - Looking Back at Where I Started</a></li>
+        <li><a href="/blog/Goals_reached_Pipeline/">Goals Reached - From My Research Database to Linked Data</a></li>
+        <li><a href="/blog/Goals_reached_Triplestore/">Goals Reached - The Triplestore Goes Public</a></li>
+        <li><a href="/blog/Goals_reached_Website/">Goals Reached - Query, Search and Cite the Data</a></li>
+        <li><span aria-current="page">Goals Reached - Identifiers That Outlive My Server</span></li>
+      </ol>
+    </details>
+  </header>
+
+  <div class="content">
+    <p>When I wrote my list of goals back in June, one thing was missing from it. Not because I forgot it, but because I didn’t dare write it down: <strong>persistent identifiers</strong>. I knew that Linked Open Data stands or falls with its IRIs. And I knew that mine were sitting on a domain I pay for once a year, served by <a href="/blog/The_infrastructure/">two mini PCs under my desk</a>. That’s not exactly &quot;persistent&quot;.</p>
+<p>So I filed it under &quot;problems for people with an institution behind them&quot;. Turns out I was wrong.</p>
+<h3 id="the-problem">The problem</h3>
+<p>Every find, every analysis, every site in LOD-AM has its own IRI. Until today, those looked like <code>https://lod-am.net/id/find/…</code>. Fine, as long as everything stays the way it is. But think a few years ahead:</p>
+<ul>
+<li>the domain lapses (one forgotten renewal is enough),</li>
+<li>the homelab moves, or I move the site somewhere else,</li>
+<li>or LOD-AM ends up in other hands one day.</li>
+</ul>
+<p>In each of these cases, every IRI in the data would break. And not only in my data: in every dataset, every paper and every note that ever pointed to one of my records. An identifier you can’t rely on is just a link.</p>
+<p>The usual answer is a PID system. DOIs are great, but minting one for every single record is not something a one-person project can just do. For a sandbox like mine, that felt out of reach.</p>
+<h3 id="the-simple-solution">The simple solution</h3>
+<p>Then I came across <a href="https://w3id.org/">w3id.org</a>. It’s run by the W3C Permanent Identifier Community Group, and the idea is almost embarrassingly simple: w3id gives you a stable address, and behind it sits nothing but a <strong>redirect</strong> to wherever your data actually lives. If the data moves, you change the redirect. The identifiers stay the same.</p>
+<p>And how do you get one? You open a pull request on GitHub. Two small files: a redirect rule and a README naming who is responsible. No fees, no contract, no institution required. My request went in on 27 November, and a few days later it was merged. Since then, <code>https://w3id.org/lod-am/</code> belongs to LOD-AM.</p>
+<h3 id="what-changed">What changed</h3>
+<p>All LOD-AM records now carry identifiers of the form</p>
+<pre class="language-text" tabindex="0"><code class="language-text">https://w3id.org/lod-am/id/<kind>/<uuid></uuid></kind></code></pre>
+<p>w3id forwards each of them, path for path, to <code>https://lod-am.net/id/…</code>, and from there it works as before: a browser gets the page, a machine that asks for Turtle or JSON-LD gets the data. Try it:</p>
+<pre class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">curl</span> <span class="token parameter variable">-L</span> <span class="token parameter variable">-H</span> <span class="token string">'Accept: text/turtle'</span> https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8</code></pre>
+<p>Two hops, and you have the analysis as Turtle. The old addresses under <code>lod-am.net/id/</code> still work, because that’s where the pages are served. But they are no longer the <em>names</em> of the records. The names are on w3id now.</p>
+<p>I made this switch completely, not just as an alias next to the old IRIs. An alias would have been easier, but the data would still have named <code>lod-am.net</code>, so nothing would really have been gained. And the timing was right: only one publication is released so far, so there was hardly anyone to break anything for. The new layers that are coming (more on those soon) will be born with their final identifiers.</p>
+<p>Behind the scenes, this touched every part of the chain: the data model and its checks, the pipeline that converts my research database, the triplestore and the website. Every IRI in the released data changed, and nothing else did. The checks now even refuse the old form, so it can’t sneak back in.</p>
+<h3 id="a-goal-i-never-formulated">A goal I never formulated</h3>
+<p>So here it is, the goal I didn’t write down in June: <strong>identifiers that outlive my server.</strong> Check. If <code>lod-am.net</code> disappears one day, one redirect changes, and every link to a LOD-AM record keeps working.</p>
+<p>As always, if you have thoughts, suggestions, or you know a good reason why I should have done this differently, you know where to find me: <strong>info@lod-am.net</strong> or (if you have a GitHub account) in a <strong>comment</strong> below.</p>
+
+  </div>
+
+  
+  
+  
+  
+  <nav aria-label="Post navigation" class="mt-5" data-pagefind-ignore="">
+    <ul class="pagination flex-column flex-md-row justify-content-center">
+      
+      <li class="page-item">
+        <a class="page-link" href="/blog/Goals_reached_Website/">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"></path>
+</svg> Previous: Goals Reached - Query, Search and Cite the Data
+        </a>
+      </li>
+      
+      
+    </ul>
+  </nav>
+  
+  
+</article>
+
+
+<section class="comments mt-5 pt-4 border-top border-secondary" aria-labelledby="comments-heading">
+  <h2 id="comments-heading" class="h4">Comments</h2>
+  <div id="comments-consent">
+    <p class="mb-3">Comments are provided by <a href="https://giscus.app">giscus</a> and stored as GitHub Discussions. Loading them connects your browser to giscus.app and GitHub, Inc. in the <strong>USA</strong> and transfers your IP address and browser data there. The USA does not have a level of data protection equivalent to the EU's; US authorities may access the data. By clicking the button, you consent to this transfer (Art. 49(1)(a) GDPR). Details: <a href="/privacy/#comments">privacy policy, section 6</a>.</p>
+    <button type="button" class="btn btn-primary" id="load-comments"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-dots" viewBox="0 0 16 16">
+  <path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0m4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"></path>
+  <path d="m2.165 15.803.02-.004c1.83-.363 2.948-.842 3.468-1.105A9 9 0 0 0 8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6a10.4 10.4 0 0 1-.524 2.318l-.003.011a11 11 0 0 1-.244.637c-.079.186.074.394.273.362a22 22 0 0 0 .693-.125m.8-3.108a1 1 0 0 0-.287-.801C1.618 10.83 1 9.468 1 8c0-3.192 3.004-6 7-6s7 2.808 7 6-3.004 6-7 6a8 8 0 0 1-2.088-.272 1 1 0 0 0-.711.074c-.387.196-1.24.57-2.634.893a11 11 0 0 0 .398-2"></path>
+</svg> Load comments</button>
+  </div>
+  <div class="giscus"></div>
+</section>
+</div>
+
+
+
+				</heading-anchors>
+			</div>
+		</main>
+
+		<!-- Bootstrap Footer -->
+		<footer class="site-footer py-4 mt-auto text-center" data-bs-theme="dark">
+			<div class="container">
+				<nav aria-label="Footer" class="footer-links small mb-2">
+					<a href="/impressum/">Impressum</a>
+					<a href="/privacy/">Privacy Policy</a>
+					<a href="/feed/feed.xml">Feed (Atom)</a>
+					<a href="https://github.com/LOD-AM/website">GitHub</a>
+					<a rel="me" href="https://archaeo.social/@FabianF">Mastodon</a>
+				</nav>
+				<p class="mb-1 small">
+					<a href="https://github.com/LOD-AM/website">LOD-AM Website</a> &copy; 2026 by <a href="https://lod-am.net">Fabian Fricke</a> is licensed under
+					<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+					<img src="/img/cc/cc.svg" alt="" width="16" height="16" class="cc-icon">
+					<img src="/img/cc/by.svg" alt="" width="16" height="16" class="cc-icon">
+				</p>
+				<p class="mb-0 small">Built with <a href="https://www.11ty.dev/">Eleventy v3.1.6</a></p>
+			</div>
+		</footer>
+
+		<!-- Bootstrap JS Bundle with Popper -->
+		<script src="/js/bootstrap.bundle.min.js"></script>
+		<script src="/js/theme.js?v=f827c6b1a1"></script>
+		<script type="module" src="/dist/AixP7njmmE.js"></script>
+	</body>
+</html>
