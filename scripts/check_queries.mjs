@@ -48,7 +48,7 @@ for (const file of files) {
   if (!problems.length && rows.length < min) problems.push(`${rows.length} rows, expected at least ${min}`);
   console.log(`${problems.length ? "FAIL" : "ok  "} ${basename(file)}: ${rows.length} rows${problems.length ? "\n       " + problems.join("\n       ") : ""}`);
   if (show && rows.length) {
-    const cell = (b, v) => { const t = b.get(v); return t ? (t.termType === "Literal" ? t.value + (t.language ? `@${t.language}` : "") : `<${t.value.replace("https://lod-am.net/id/", ":")}>`) : ""; };
+    const cell = (b, v) => { const t = b.get(v); return t ? (t.termType === "Literal" ? t.value + (t.language ? `@${t.language}` : "") : `<${t.value.replace("https://w3id.org/lod-am/id/", ":")}>`) : ""; };
     for (const b of rows.slice(0, 6)) console.log("       " + vars.map((v) => cell(b, v)).join(" | "));
   }
   failed += problems.length ? 1 : 0;

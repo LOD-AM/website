@@ -84,9 +84,9 @@ if (existsSync("data/published")) {
   for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl"))) {
     if (!existsSync(join(SITE, "data", f))) errors.push(`released data not downloadable: /data/${f}`);
     // records, and the records behind helper nodes (<record>/<role>, e.g. a site's place)
-    const ids = new Set((readFileSync(join("data/published", f), "utf8").match(/https:\/\/lod-am\.net\/id\/[a-z]+\/[0-9a-f-]{36}/g) || []));
+    const ids = new Set((readFileSync(join("data/published", f), "utf8").match(/https:\/\/w3id\.org\/lod-am\/id\/[a-z]+\/[0-9a-f-]{36}/g) || []));
     for (const iri of ids) {
-      const [kind, uuid] = iri.slice("https://lod-am.net/id/".length).split("/");
+      const [kind, uuid] = iri.slice("https://w3id.org/lod-am/id/".length).split("/");
       if (!KINDS.includes(kind)) continue;
       records++;
       if (!existsSync(join(SITE, "id", kind, uuid, "index.html"))) errors.push(`no page for ${iri}`);
@@ -130,7 +130,7 @@ if (existsSync("data/published")) {
   if (m && !existsSync(join(SITE, m.overview.src))) errors.push(`map overview missing: ${m.overview.src}`);
   for (const f of existsSync("data/published") ? readdirSync("data/published").filter((f) => f.endsWith(".ttl")) : []) {
     const text = readFileSync(join("data/published", f), "utf8");
-    for (const g of text.matchAll(/<https:\/\/lod-am\.net\/id\/site\/([0-9a-f-]{36})\/geometry>[^.]*?asWKT\s+"POINT\s*\(\s*(-?[\d.]+)\s+(-?[\d.]+)\s*\)"/gs)) {
+    for (const g of text.matchAll(/<https:\/\/w3id\.org\/lod-am\/id\/site\/([0-9a-f-]{36})\/geometry>[^.]*?asWKT\s+"POINT\s*\(\s*(-?[\d.]+)\s+(-?[\d.]+)\s*\)"/gs)) {
       const [lon, lat] = [Number(g[2]), Number(g[3])];
       const e = m?.extent;
       if (!e || lon < e.west || lon > e.east || lat < e.south || lat > e.north)

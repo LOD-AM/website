@@ -67,9 +67,10 @@ port 8080. Its config is [`docs/nginx/lod-am.conf`](nginx/lod-am.conf), tested w
   (both readable from other sites' scripts, CORS `*`);
 - keeps redirects relative (`absolute_redirect off`). Without it, nginx behind the proxy redirects
   to `http://lod-am.net:8080/…`, which visitors can't reach;
-- does **content negotiation for record IRIs** (website#19). `https://lod-am.net/id/<kind>/<uuid>`
-  (no trailing slash) names a find, site, analysis …, not a page, so it answers `303 See Other`
-  with `Vary: Accept`:
+- does **content negotiation for record IRIs** (website#19). A record's IRI is
+  `https://w3id.org/lod-am/id/<kind>/<uuid>` (LOD-AM/planning#53); w3id forwards it unchanged (302) to
+  `https://lod-am.net/id/<kind>/<uuid>`. That address (no trailing slash) names a find, site, analysis …,
+  not a page, so nginx answers `303 See Other` with `Vary: Accept`:
 
   | Accept | Redirected to |
   |---|---|
@@ -91,6 +92,7 @@ scripts/check_conneg.sh
 By hand:
 ```bash
 curl -sI -H 'Accept: text/turtle' https://lod-am.net/id/find/8617989c-e99b-4e81-8b57-e707b8dc85c5   # 303, Location: ….ttl
+curl -sIL -H 'Accept: text/turtle' https://w3id.org/lod-am/id/find/8617989c-e99b-4e81-8b57-e707b8dc85c5   # 302, 303, 200 text/turtle
 ```
 Rollback: `sudo cp /etc/nginx/sites-available/lod-am.bak /etc/nginx/sites-available/lod-am && sudo nginx -t && sudo systemctl reload nginx`.
 

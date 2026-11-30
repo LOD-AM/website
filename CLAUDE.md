@@ -81,7 +81,7 @@ description: One sentence for lists and social previews.
 date: 2026-06-28
 topics: ["self_hosting", "triplestore"]   # names from data/vocab/topics.ttl (without "topic_")
 type: case-study                      # optional post type (_config/filters.js POST_TYPES)
-about: ["https://lod-am.net/id/site/<uuid>"]   # optional: LOD-AM records the post is about
+about: ["https://w3id.org/lod-am/id/site/<uuid>"]   # optional: LOD-AM records the post is about
 draft: true                           # optional; drafts are left out of builds
 updated: 2026-11-20                   # optional: date of the latest update note (website#17)
 ---
@@ -152,6 +152,10 @@ icon carries meaning). External fetches (link previews, Crossref) are cached in
   public endpoint `triple.lod-am.net` on "Run" only; `privacy.md` section 4 covers it (text approved by the owner on
   website#57). Its storage period relies on the capped Fuseki log (LOD-AM/triplestore#22).
 - Anything else that contacts another server: update `privacy.md` with the owner (it covers lod-am.net only).
+- **Base IRI on w3id.org** (planning#53, 2026-11-30): records are `https://w3id.org/lod-am/id/<kind>/<uuid>`; w3id
+  forwards to `lod-am.net/id/…`, where pages and nginx content negotiation stay. Code and data must switch in the
+  same merge (the old data with the new code, or the reverse, stops the build at the posts' `about:` IRIs).
+  Published posts keep their text (diary); only their `about:` front matter moved.
 
 ## LOD-AM project (shared block: keep identical in every repo)
 Source of truth: knowledge-graph `CLAUDE.md`. Edit it there first, then copy it unchanged; CI (`scripts/check_shared_block.sh`) fails on drift.
@@ -166,7 +170,7 @@ LOD-AM = Linked Open Data for Ancient Metallurgy, a one-person research project 
 - `LOD-AM/ontologies`, `vocabularies`, `converter`: **superseded** by knowledge-graph; don't edit.
 
 Rules for every repo:
-- Base IRI `https://lod-am.net/id/`; CIDOC CRM **7.1.3**. Don't restate modelling rules elsewhere; link to knowledge-graph `CONVENTIONS.md`.
+- Base IRI `https://w3id.org/lod-am/id/`; CIDOC CRM **7.1.3**. Don't restate modelling rules elsewhere; link to knowledge-graph `CONVENTIONS.md`.
 - Work on a branch and open a PR to `main`; never push to `main`. Create issues, PRs or comments only when asked.
 - Domain/modelling decisions belong to the owner: raise them as `LOD-AM/planning` issues (label `modelling`) instead of deciding silently.
 - Never commit secrets (passwords, SMTP credentials, `.env`, `shiro.ini`).

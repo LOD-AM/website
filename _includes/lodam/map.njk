@@ -1,7 +1,7 @@
 {#- Relief map of the whole LOD-AM area with the released sites (planning#18, docs/components.md).
     Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner). -#}
 {%- set m = lodam.maps %}
-{%- set mapId = "map-" + (currentIri | replace("https://lod-am.net/id/site/", "") if currentIri else "all") %}
+{%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
 <figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap">
   <div class="site-map__frame" style="aspect-ratio: {{ m.overview.width }} / {{ m.overview.height }}">
     <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="lazy" decoding="async"
