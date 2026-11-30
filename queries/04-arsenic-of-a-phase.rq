@@ -28,7 +28,7 @@ SELECT ?find ?findNumber ?context ?arsenic ?upperLimit ?notDetected ?unit ?publi
   ?result a afr:AFR_0002099 ; afx:AFX_0002816 obo:CHEBI_27563 .        # arsenic
   OPTIONAL { ?result qudt:numericValue ?arsenic }
   OPTIONAL { ?result afx:AFX_0000331/qudt:numericValue ?upperLimit }
-  OPTIONAL { ?result crm:P2_has_type <https://lod-am.net/id/not_detected> . BIND (true AS ?notDetected) }
+  OPTIONAL { ?result crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> . BIND (true AS ?notDetected) }
   OPTIONAL { ?result qudt:unit ?unit }
   OPTIONAL { ?analysis crm:P70i_is_documented_in/dcterms:identifier ?publication }
 }

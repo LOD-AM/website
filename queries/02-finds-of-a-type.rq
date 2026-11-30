@@ -9,7 +9,7 @@ PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos:       <http://www.w3.org/2004/02/skos/core#>
 
 SELECT ?find ?findNumber ?material ?feature ?phase WHERE {
-  ?type skos:inScheme <https://lod-am.net/id/typology> ; skos:prefLabel "awl"@en .
+  ?type skos:inScheme <https://w3id.org/lod-am/id/typology> ; skos:prefLabel "awl"@en .
   ?find a crm:E22_Human-Made_Object ; crm:P2_has_type ?type .
   OPTIONAL { ?find crm:P1_is_identified_by/crm:P190_has_symbolic_content ?findNumber }
   OPTIONAL { ?find crm:P45_consists_of ?material }

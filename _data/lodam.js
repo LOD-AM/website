@@ -15,7 +15,7 @@ import dataReleases from "./dataReleases.js";
 
 const aatLabels = JSON.parse(readFileSync("_data/aatLabels.json", "utf8"));
 
-const ID = "https://lod-am.net/id/";
+const ID = "https://w3id.org/lod-am/id/";
 const NS = {
 	rdf: "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
 	rdfs: "http://www.w3.org/2000/01/rdf-schema#",
