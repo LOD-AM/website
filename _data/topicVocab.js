@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 import { Parser } from "n3";
 
 const SKOS = "http://www.w3.org/2004/02/skos/core#";
-const ID = "https://lod-am.net/id/";
+const ID = "https://w3id.org/lod-am/id/";
 const WD = "http://www.wikidata.org/entity/";
 const quads = new Parser().parse(readFileSync("data/vocab/topics.ttl", "utf8"));
 const wdLabels = new Map(readFileSync("data/vocab/wikidata.tsv", "utf8").split("\n")

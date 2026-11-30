@@ -6,7 +6,7 @@ export default [
 	{
 		date: "2026-11-30",
 		publications: ["hauptmann2002chemical"],
-		changes: "Data release ddcad0360fe9. Updated: hauptmann2002chemical.",
+		changes: "Data release ddcad0360fe9. Updated: hauptmann2002chemical with w3IDs.",
 	},
 	{
 		date: "2026-11-25",
