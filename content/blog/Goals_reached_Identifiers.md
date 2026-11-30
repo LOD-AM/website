@@ -3,7 +3,7 @@ title: Goals Reached - Identifiers That Outlive My Server
 description: A goal I never dared to write down. LOD-AM's records now have persistent identifiers on w3id.org, and it was simpler than I thought.
 date: 2026-11-30
 topics: ["linked_data", "fair_data", "research_data_management"]
-draft: true
+draft: false
 ---
 
 When I wrote my list of goals back in June, one thing was missing from it. Not because I forgot it, but because I didn’t dare write it down: **persistent identifiers**. I knew that Linked Open Data stands or falls with its IRIs. And I knew that mine were sitting on a domain I pay for once a year, served by [two mini PCs under my desk](/blog/The_infrastructure/). That’s not exactly "persistent".
