@@ -37,6 +37,7 @@ export default [
 			"Goals_reached_Pipeline",
 			"Goals_reached_Triplestore",
 			"Goals_reached_Website",
+			"Goals_reached_Identifiers",
 		],
 	},
 ];
