@@ -49,7 +49,7 @@ async function runQuery(page) {
 }
 // Entity pages have uuid paths: take the first page of these kinds that exists in the build
 function addEntityPages(site) {
-  for (const kind of ["site", "find", "analysis", "period", "type"]) {
+  for (const kind of ["site", "find", "analysis", "period", "type", "run"]) {
     const dir = path.join(site, "id", kind);
     if (fs.existsSync(dir)) { const first = fs.readdirSync(dir).sort()[0]; if (first) KEY_PAGES[`entity-${kind}`] = `/id/${kind}/${first}/`; }
   }

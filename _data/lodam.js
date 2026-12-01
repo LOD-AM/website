@@ -39,6 +39,8 @@ const NS = {
 	chebi: "http://purl.obolibrary.org/obo/CHEBI_",
 	wd: "http://www.wikidata.org/entity/",
 	aat: "http://vocab.getty.edu/aat/",
+	prov: "http://www.w3.org/ns/prov#",
+	mardi: "https://portal.mardi4nfdi.de/entity/",
 };
 const P = (prefix, local) => NS[prefix] + local;
 const curie = (iri) => {
@@ -60,6 +62,7 @@ const KINDS = {
 	lab: { singular: "Laboratory", plural: "Laboratories", slug: "labs" },
 	person: { singular: "Person", plural: "Persons", slug: "persons" },
 	journal: { singular: "Journal", plural: "Journals", slug: "journals" },
+	run: { singular: "Analysis run", plural: "Analysis runs", slug: "runs" },
 };
 
 // Names of classes used as "what is this" (labels as in the ontologies)
@@ -95,7 +98,8 @@ function readTsv(file) {
 
 const quads = [], seenQuads = new Set();
 const datasets = [];
-for (const sub of ["published", "vocab"]) {
+// data/analyses/runs: the analysis runs live in the triplestore (LOD-AM/planning#52), with their archive links
+for (const sub of ["published", "vocab", "analyses/runs"]) {
 	const dir = join("data", sub);
 	if (!existsSync(dir)) continue;
 	for (const f of readdirSync(dir).filter((f) => f.endsWith(".ttl")).sort()) {
@@ -113,6 +117,8 @@ for (const sub of ["published", "vocab"]) {
 // ChEBI elements and Wikidata items verified in knowledge-graph (tools/*.tsv, copied)
 const elements = new Map(readTsv("data/vocab/chebi.tsv").map(([id, label, symbol], i) => [NS.chebi + id.replace(/^CHEBI_/, ""), { label, symbol, order: i }]));
 const wikidata = new Map(readTsv("data/vocab/wikidata.tsv").map(([id, label]) => [NS.wd + id, label]));
+// MaRDI items (methods and software of analysis runs) verified in knowledge-graph (tools/mardi.tsv, copied)
+const mardi = new Map(readTsv("data/vocab/mardi.tsv").map(([id, label]) => [NS.mardi + id, label]));
 
 const out = new Map(), inc = new Map();
 // Each value once per subject and predicate (same value and language). The keys of the values
@@ -192,6 +198,10 @@ function link(iri) {
 	if ((m = iri.match(/^http:\/\/vocab\.getty\.edu\/aat\/(\d+)$/))) return { href: iri, text: aatLabels[m[1]] ? `${aatLabels[m[1]]} (AAT)` : `AAT ${m[1]}`, short: aatLabels[m[1]], external: true };
 	if (elements.has(iri)) return { href: iri, text: `${elements.get(iri).label} (${elements.get(iri).symbol})`, external: true };
 	if (wikidata.has(iri)) return { href: iri, text: wikidata.get(iri), external: true };
+	if (mardi.has(iri)) return { href: iri, text: `${mardi.get(iri)} (MaRDI)`, short: mardi.get(iri), external: true };
+	// A file of LOD-AM/analyses at a commit or a run tag: its name and the commit (or tag)
+	if ((m = iri.match(/^https:\/\/github\.com\/LOD-AM\/analyses\/blob\/([^/]+)\/(.+)$/)))
+		return { href: iri, text: m[2].split("/").pop(), note: /^[0-9a-f]{40}$/.test(m[1]) ? `at commit ${m[1].slice(0, 7)}` : `at ${m[1]}`, external: true };
 	if (CLASS_LABELS[iri]) return { href: iri, text: CLASS_LABELS[iri], external: true };
 	if (UNIT_LABELS[iri]) return { href: iri, text: UNIT_LABELS[iri], external: true };
 	if ((m = iri.match(/^https:\/\/ror\.org\/(\w+)$/))) return { href: iri, text: `ROR ${m[1]}`, external: true };
@@ -309,6 +319,40 @@ const dedupe = (items) => items.filter(Boolean).filter((x, i, a) => !a.slice(0, 
 
 const FINDS_CAPTION = "Find number as in the source; the phase is that of the find's context (feature or site).";
 
+// --- Analysis runs (LOD-AM/planning#52) ---------------------------------------------------------
+// A run (PROV-O, knowledge-graph CONVENTIONS "Statistical analyses") used one input collection of
+// records from one data release and generated result files (LOD-AM/analyses at the run's tag; the
+// triplestore hands them over in data/analyses/results/). Results are shown as in the file: they are
+// what the run computed, never values of the records.
+const runsOf = (record) => subs(record, P("prov", "hadMember")).flatMap((input) => subs(input, P("prov", "used"))).filter((r) => kindOf(r) === "run");
+function csvRows(text) { // RFC 4180: quoted fields, "" inside quotes
+	const rows = []; let row = [], f = "", q = false;
+	for (let i = 0; i < text.length; i++) {
+		const c = text[i];
+		if (q) { if (c === '"' && text[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; }
+		else if (c === '"') q = true;
+		else if (c === ",") { row.push(f); f = ""; }
+		else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
+		else f += c;
+	}
+	if (f !== "" || row.length) { row.push(f); rows.push(row); }
+	return rows.filter((r) => r.some((x) => x !== ""));
+}
+// The result file of a run as handed over by the triplestore (null if it is not there)
+function resultFile(iri) {
+	const m = iri.match(/^https:\/\/github\.com\/LOD-AM\/analyses\/blob\/(run-[0-9a-f-]{36})\/(.+)$/);
+	const f = m && join("data", "analyses", "results", m[1], m[2]);
+	return f && existsSync(f) ? f : null;
+}
+// A result table, cells as in the file; a ChEBI or MaRDI IRI is shown by its name
+function resultTable(file) {
+	const [head, ...rows] = csvRows(readFileSync(file, "utf8"));
+	const name = (h) => h.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
+	const numeric = head.map((_, i) => i).filter((i) => rows.every((r) => r[i] === "" || /^-?\d+(\.\d+)?(e-?\d+)?$/i.test(r[i])) && rows.some((r) => r[i] !== ""));
+	const cellOf = (v) => (/^https?:\/\//.test(v) ? link(v) : { text: v === "" ? "–" : v });
+	return { head: head.map(name), numeric, rows: rows.map((r) => head.map((_, i) => cellOf(r[i] ?? ""))) };
+}
+
 // --- Views ------------------------------------------------------------------------------------
 function makeView(iri, kind) {
 	const used = new Set();                         // predicates shown (outgoing)
@@ -373,6 +417,37 @@ function makeView(iri, kind) {
 		summary = [[elementRows.length && "Chemical composition", ratioRows.length && "Lead isotope ratios"].filter(Boolean).join(", "),
 			ctx.map(shortContext).join("; "), short(get("Dated by its context to")), short(get("Carried out by"))];
 		if (ratioRows.length) sections.push({ heading: "Lead isotope ratios", caption: "Ratios as reported (dimensionless).", table: { head: ["Ratio", "Value"], numeric: [1], rows: ratioRows.map((r) => r.cells) } });
+		list("Used in analysis runs", runsOf(iri).map(link));
+	}
+
+	if (kind === "run") {
+		used.add(P("rdfs", "label"));
+		fact("What it computed", use(P("dcterms", "description")).map(lit));
+		const inputs = use(P("prov", "used")).map((o) => o.value);
+		const records = inputs.flatMap((x) => iris(x, P("prov", "hadMember")));
+		const releases = inputs.flatMap((x) => iris(x, P("prov", "wasDerivedFrom")));
+		const doi = (x) => x.replace(/^https:\/\/doi\.org\//, "doi:");
+		fact("Data release", releases.map((r) => ({ ...link(r), note: [doi(r), first(r, P("dcterms", "identifier")) ? "manifest sha256 " + first(r, P("dcterms", "identifier")).slice(0, 12) + "…" : ""].filter(Boolean).join(", ") })));
+		fact("Records used", records.length ? [{ text: `${records.length} records, listed below` }] : []);
+		const assoc = use(P("prov", "qualifiedAssociation")).map((o) => o.value);
+		const plans = assoc.flatMap((a) => iris(a, P("prov", "hadPlan")));
+		const agents = assoc.flatMap((a) => iris(a, P("prov", "agent")));
+		used.add(P("prov", "wasAssociatedWith"));   // shortcuts of the associations (same agents)
+		fact("Methods", plans.filter((x) => mardi.has(x) || x.startsWith(NS.mardi)).map(link));
+		fact("Software", agents.filter((x) => x.startsWith(NS.mardi)).map(link));
+		fact("Code", plans.filter((x) => x.startsWith("https://github.com/")).map(link));
+		fact("Query", inputs.flatMap((x) => iris(x, P("dcterms", "source"))).map(link));
+		fact("Run by", agents.filter((x) => !x.startsWith(NS.mardi)).map((a) => ({ href: a, text: labelOf(a) || a, note: a.includes("orcid.org") ? "ORCID iD" : undefined, external: true })));
+		fact("Ended", use(P("prov", "endedAtTime")).map((o) => ({ text: o.value.replace("T", " ").replace(/:\d\dZ$/, " UTC").replace(/Z$/, " UTC") })));
+		const results = use(P("prov", "generated")).map((o) => o.value);
+		fact("Result files", results.map(link));
+		fact("Archived at", [...new Set(results.flatMap((r) => iris(r, P("dcterms", "isPartOf"))))].map((a) => ({ ...link(a), text: doi(a), note: "Zenodo" })));
+		for (const r of results) {
+			const f = resultFile(r);
+			if (f) sections.push({ heading: `Result: ${r.split("/").pop()}`, computed: true, caption: "Computed by this run from the values of the records listed below, as its code does; not values reported for any record. Cells as in the result file.", table: resultTable(f) });
+		}
+		list("Records used", records.map(link));
+		summary = ["Statistical analysis run", short(get("Data release")), short(get("Ended"))];
 	}
 
 	if (kind === "site" || kind === "feature" || kind === "region") {
@@ -528,13 +603,21 @@ function jsonldOf(iri) {
 // "Cite this record": the LOD-AM release (version, DOI from _data/metadata.js, set at each
 // release) and the publication the values come from
 function citeOf(iri, kind) {
-	const rel = metadata.release || {};
+	// A run is cited by its own archive (the Zenodo version DOI of its release in LOD-AM/analyses,
+	// planning#54), with the data release it read; the other records by the website release
+	const runArchive = kind === "run" ? iris(iri, P("prov", "generated")).flatMap((r) => iris(r, P("dcterms", "isPartOf")))[0] : null;
+	const runRelease = kind === "run" ? iris(iri, P("prov", "used")).flatMap((x) => iris(x, P("prov", "wasDerivedFrom")))[0] : null;
+	const ended = kind === "run" ? first(iri, P("prov", "endedAtTime")) : null;
+	const rel = kind === "run"
+		? { doi: runArchive ? runArchive.replace("https://doi.org/", "") : undefined, date: ended }
+		: metadata.release || {};
 	const author = metadata.author.name.split(" ");
 	const family = author.pop(), given = author.join(" ");
 	const yearOf = (rel.date || new Date().toISOString()).slice(0, 4);
 	const label = labelOf(iri) || iri;
 	const pubs = iris(iri, P("crm", "P70i_is_documented_in")).filter(isPublication);
 	const source = pubs.map((p) => citation(p) + (first(p, P("prism", "doi")) ? ` (https://doi.org/${first(p, P("prism", "doi"))})` : ""));
+	if (runRelease) source.push(`${labelOf(runRelease) || "LOD-AM data release"} (${runRelease})`);
 	const project = "LOD-AM – Linked Open Data for Ancient Metallurgy";
 	const text = `${family}, ${given} (${yearOf}): ${label}. ${KINDS[kind].singular} in ${project}`
 		+ (rel.version ? `, version ${rel.version}` : "") + `. ${iri}`

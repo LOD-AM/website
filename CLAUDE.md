@@ -47,7 +47,11 @@ remote images). Network errors there are warnings, not build failures.
   `data/vocab/` (copied from knowledge-graph); see `data/README.md`. `_data/lodam.js`
   reads them (n3) and builds one view per record; pages: `content/id/entity.njk` (`/id/<kind>/<uuid>/`),
   `content/data/` (overview, lists, publications). Nothing on these pages may be computed from the data
-  (values as reported); `npm run check` fails if a record has no page. Page structure (header with
+  (values as reported). **The one exception** (rule wording proposed by Claude, the owner adjusts it; planning#52):
+  results of a documented analysis run appear only on that run's page (`/id/run/<uuid>/`), exactly as in its result
+  file, in a box marked "Computed by this analysis run, not reported data", next to the run's code, data release and
+  archive; a record's page only links to the runs that used it. Runs come from `data/analyses/` (the triplestore's
+  hand-over); `npm run check` fails if a record has no page. Page structure (header with
   summary line, key facts, technical details) and its includes in `_includes/lodam/`: `docs/components.md`.
   Site maps: one relief map of the whole database area (`public/img/maps/overview.webp`, from
   `scripts/map/build_maps.py`, offline; see `data/README.md`) on every site page, markers placed at build time; histograms on the publication analyses page from `_config/charts.js` (static SVG).
