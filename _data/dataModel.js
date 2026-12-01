@@ -2,10 +2,10 @@
 // vocabularies. It shows the main records and how they link, for orientation only: the rules
 // are in knowledge-graph CONVENTIONS.md, which the page links to and doesn't restate.
 // `npm run check` (scripts/check_build.mjs) fails if a property drawn here or a namespace
-// listed below no longer occurs in the released data (data/published/*.ttl), so the picture
-// can't drift silently from what is published.
+// listed below no longer occurs in the released data (data/published/*.ttl) or in the published
+// analysis runs (data/analyses/runs/*.ttl), so the picture can't drift silently from what is published.
 
-// Grid: 4 columns x 6 rows of boxes
+// Grid: 4 columns x 7 rows of boxes; rows 5–6 hold the analysis runs (planning#47, #52)
 const W = 224, H = 60, COL = 328, ROW = 120, PAD = 20;
 const x = (c) => PAD + c * COL;
 const y = (r) => PAD + r * ROW;
@@ -29,6 +29,13 @@ const nodes = [
 	{ id: "measurement", c: 3, r: 4, title: "Measurement", cls: "afr:… (value, unit)", kind: "helper" },
 	{ id: "lab", c: 2, r: 5, title: "Laboratory", cls: "crm:E74_Group", kind: "record", href: "/data/labs/" },
 	{ id: "element", c: 3, r: 5, title: "Element or nuclide", cls: "ChEBI · Wikidata", kind: "external" },
+	// Analysis runs: computed, not reported (knowledge-graph CONVENTIONS.md "Statistical analyses")
+	{ id: "release", c: 0, r: 5, title: "Data release", cls: "Zenodo version DOI", kind: "external" },
+	{ id: "input", c: 1, r: 5, title: "Records used", cls: "prov:Collection", kind: "helper" },
+	{ id: "mardi", c: 0, r: 6, title: "Method or software", cls: "MaRDI item", kind: "external" },
+	{ id: "run", c: 1, r: 6, title: "Analysis run", cls: "prov:Activity", kind: "record", href: "/data/runs/" },
+	{ id: "result", c: 2, r: 6, title: "Result file", cls: "prov:Entity", kind: "helper" },
+	{ id: "archive", c: 3, r: 6, title: "Run archive", cls: "Zenodo version DOI", kind: "external" },
 ];
 
 // props: the properties in the data (CURIEs, checked against data/published); label: the words
@@ -54,6 +61,14 @@ const edges = [
 	{ from: "measurement", to: "element", label: "quantifies", props: ["afx:AFX_0002816"] },
 	{ from: "analysis", to: "lab", label: "carried out by", props: ["crm:P14_carried_out_by"] },
 	{ from: "analysis", to: "pub", label: "documented in", props: ["crm:P70i_is_documented_in"] },
+	{ from: "run", to: "input", label: "used", props: ["prov:used"] },
+	{ from: "input", to: "analysis", label: "member", props: ["prov:hadMember"],
+		note: "the records the run actually used, of any kind; here analyses" },
+	{ from: "input", to: "release", label: "from", props: ["prov:wasDerivedFrom"] },
+	{ from: "run", to: "mardi", label: "with", props: ["prov:hadPlan", "prov:agent"],
+		note: "through the run's association (prov:qualifiedAssociation), next to the code and the person" },
+	{ from: "run", to: "result", label: "generated", props: ["prov:generated"] },
+	{ from: "result", to: "archive", label: "part of", props: ["dcterms:isPartOf"] },
 ];
 
 // Point where the line from a box's centre towards (tx, ty) leaves the box, plus a gap
@@ -69,7 +84,7 @@ const round = (v) => Math.round(v * 10) / 10;
 
 export default {
 	width: PAD * 2 + 3 * COL + W,
-	height: PAD * 2 + 5 * ROW + H,
+	height: PAD * 2 + Math.max(...nodes.map((n) => n.r)) * ROW + H,
 	nodes: nodes.map((n) => ({ ...n, x: x(n.c), y: y(n.r), w: W, h: H })),
 	edges: edges.map((e) => {
 		const a = byId[e.from], b = byId[e.to];
@@ -95,5 +110,7 @@ export default {
 		{ name: "ChEBI", usedFor: "chemical elements", ns: "http://purl.obolibrary.org/obo/CHEBI_", url: "https://www.ebi.ac.uk/chebi/" },
 		{ name: "Wikidata", usedFor: "lead isotopes (nuclides)", ns: "http://www.wikidata.org/entity/", url: "https://www.wikidata.org/" },
 		{ name: "ROR", usedFor: "laboratories", ns: "https://ror.org/" },
+		{ name: "PROV-O", version: "W3C Recommendation 2013-04-30", usedFor: "analysis runs: the records used, the code, who ran them, the results", ns: "http://www.w3.org/ns/prov#", url: "https://www.w3.org/TR/prov-o/" },
+		{ name: "MaRDI knowledge graph", usedFor: "statistical methods and software of analysis runs", ns: "https://portal.mardi4nfdi.de/entity/", url: "https://portal.mardi4nfdi.de/" },
 	],
 };

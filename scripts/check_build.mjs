@@ -154,11 +154,12 @@ if (existsSync("data/analyses/runs")) {
 }
 
 // Data model page (website#20): the diagram and the vocabulary list name only what the released
-// data use. A property drawn but no longer used (or renamed in CONVENTIONS.md) fails here.
+// data and the published analysis runs use. A property drawn but no longer used (or renamed in
+// CONVENTIONS.md) fails here.
 {
   const { default: model } = await import(new URL("../_data/dataModel.js", import.meta.url));
-  const files = existsSync("data/published") ? readdirSync("data/published").filter((f) => f.endsWith(".ttl")) : [];
-  const ttl = files.map((f) => readFileSync(join("data/published", f), "utf8")).join("\n");
+  const ttlIn = (dir) => existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".ttl")).map((f) => readFileSync(join(dir, f), "utf8")) : [];
+  const ttl = [...ttlIn("data/published"), ...ttlIn(join("data", "analyses", "runs"))].join("\n");
   if (ttl) {
     for (const e of model.edges) for (const p of e.props)
       if (!ttl.includes(p)) errors.push(`/data/model/: "${e.fromTitle} ${e.label} ${e.toTitle}" uses ${p}, which the released data don't contain`);
