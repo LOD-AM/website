@@ -99,6 +99,11 @@
 								{%- endif %}
 								{%- endfor %}
 								<li><a class="dropdown-item" href="/data/publications/">Publications</a></li>
+								{%- if lodam.byKind["run"].length %}
+								{#- Computed, not reported: a layer of its own below the records (planning#52) #}
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/data/{{ lodam.KINDS["run"].slug }}/">{{ lodam.KINDS["run"].plural }}</a></li>
+								{%- endif %}
 								<li><hr class="dropdown-divider"></li>
 								<li><a class="dropdown-item" href="/query/">SPARQL query</a></li>
 								<li><a class="dropdown-item" href="/query/examples/">Example queries</a></li>
