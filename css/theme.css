@@ -352,6 +352,22 @@ a:hover { text-decoration: underline; }
 .data-box { border-left-color: var(--lodam-ochre); }
 .series-box [aria-current="page"] { color: var(--lodam-chalk-white); font-weight: 700; }
 
+/* Results of an analysis run (planning#52): computed, not reported. A dashed ochre frame and a label
+   set them apart from the values of the records (solid ochre edge = data, see .data-box). */
+.computed-box {
+  padding: 0.75rem 1rem;
+  border: 2px dashed var(--lodam-ochre);
+  border-radius: 0.5rem;
+}
+.computed-label {
+  color: var(--lodam-ochre);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+
 /* Entity pages (/id/...; website#18): facts as a two-column list, results as tables.
    A slightly lighter surface for tables keeps dense numbers readable on the dark page. */
 .entity { max-width: 60rem; }
