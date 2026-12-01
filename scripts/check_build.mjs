@@ -5,7 +5,8 @@
 // - internal links and assets (href/src starting with "/") resolve
 // - every post page has parseable schema.org JSON-LD (BlogPosting), the home page WebSite
 // - every LOD-AM record in data/published/*.ttl (/id/<kind>/<uuid>) has its page, and the
-//   released files are downloadable under /data/
+//   released files are downloadable under /data/; so has every analysis run in data/analyses/runs/
+//   (/id/run/<uuid>, planning#52)
 // - the search index (Pagefind, planning#17) exists and holds every post and record page
 // - every property drawn in the data model diagram and every namespace in its vocabulary list
 //   occurs in the released data (website#20), so the picture can't drift from what is published
@@ -72,9 +73,24 @@ for (const file of htmlFiles(SITE)) {
 
 // Triples of a record in a released file: the record and its helper nodes (<record>/...)
 const parsed = new Map();
-function ownCount(file, iri) {
-  if (!parsed.has(file)) parsed.set(file, new Parser().parse(readFileSync(join("data/published", file), "utf8")));
-  return parsed.get(file).filter((q) => q.subject.value === iri || q.subject.value.startsWith(iri + "/")).length;
+function ownCount(path, iri) {
+  if (!parsed.has(path)) parsed.set(path, new Parser().parse(readFileSync(path, "utf8")));
+  return parsed.get(path).filter((q) => q.subject.value === iri || q.subject.value.startsWith(iri + "/")).length;
+}
+// A record's page and its Turtle and JSON-LD downloads (planning#13), which hold the record's own triples
+function checkRecordPage(path, iri) {
+  const [kind, uuid] = iri.slice("https://w3id.org/lod-am/id/".length).split("/");
+  records++;
+  if (!existsSync(join(SITE, "id", kind, uuid, "index.html"))) errors.push(`no page for ${iri}`);
+  const base = join(SITE, "id", kind, uuid);
+  if (!existsSync(base + ".ttl") || !existsSync(base + ".jsonld")) { errors.push(`no Turtle/JSON-LD download for ${iri}`); return; }
+  try {
+    const n = new Parser().parse(readFileSync(base + ".ttl", "utf8")).length;
+    const own = ownCount(path, iri);
+    if (n !== own) errors.push(`${iri}.ttl: ${n} triples, expected ${own}`);
+    const doc = JSON.parse(readFileSync(base + ".jsonld", "utf8"));
+    if (!doc["@graph"]?.some((x) => x["@id"] === iri)) errors.push(`${iri}.jsonld: record node missing`);
+  } catch (e) { errors.push(`${iri}: download does not parse (${e.message})`); }
 }
 
 // Entity pages (website#18)
@@ -86,21 +102,17 @@ if (existsSync("data/published")) {
     // records, and the records behind helper nodes (<record>/<role>, e.g. a site's place)
     const ids = new Set((readFileSync(join("data/published", f), "utf8").match(/https:\/\/w3id\.org\/lod-am\/id\/[a-z]+\/[0-9a-f-]{36}/g) || []));
     for (const iri of ids) {
-      const [kind, uuid] = iri.slice("https://w3id.org/lod-am/id/".length).split("/");
-      if (!KINDS.includes(kind)) continue;
-      records++;
-      if (!existsSync(join(SITE, "id", kind, uuid, "index.html"))) errors.push(`no page for ${iri}`);
-      // Per-record downloads (planning#13): exist, parse, and hold the record's own triples
-      const base = join(SITE, "id", kind, uuid);
-      if (!existsSync(base + ".ttl") || !existsSync(base + ".jsonld")) { errors.push(`no Turtle/JSON-LD download for ${iri}`); continue; }
-      try {
-        const n = new Parser().parse(readFileSync(base + ".ttl", "utf8")).length;
-        const own = ownCount(f, iri);
-        if (n !== own) errors.push(`${iri}.ttl: ${n} triples, expected ${own}`);
-        const doc = JSON.parse(readFileSync(base + ".jsonld", "utf8"));
-        if (!doc["@graph"]?.some((x) => x["@id"] === iri)) errors.push(`${iri}.jsonld: record node missing`);
-      } catch (e) { errors.push(`${iri}: download does not parse (${e.message})`); }
+      const kind = iri.slice("https://w3id.org/lod-am/id/".length).split("/")[0];
+      if (KINDS.includes(kind)) checkRecordPage(join("data/published", f), iri);
     }
+  }
+}
+// Analysis runs (planning#52): one page per run record in data/analyses/runs/ (not the archive links)
+if (existsSync("data/analyses/runs")) {
+  for (const f of readdirSync("data/analyses/runs").filter((f) => f.endsWith(".ttl") && !f.endsWith(".archive.ttl"))) {
+    const ids = new Set((readFileSync(join("data/analyses/runs", f), "utf8").match(/https:\/\/w3id\.org\/lod-am\/id\/run\/[0-9a-f-]{36}/g) || []));
+    if (!ids.size) errors.push(`data/analyses/runs/${f}: no run IRI`);
+    for (const iri of ids) checkRecordPage(join("data/analyses/runs", f), iri);
   }
 }
 

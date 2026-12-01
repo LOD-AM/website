@@ -28,8 +28,9 @@ eleventyComputed:
   {%- endif %}
 
   {% for s in record.sections %}{% if not s.tech %}
-  <section class="mt-4" aria-labelledby="s{{ loop.index }}">
+  <section class="mt-4{% if s.computed %} computed-box{% endif %}" aria-labelledby="s{{ loop.index }}">
     <h2 id="s{{ loop.index }}" class="h4">{{ s.heading }}{% if s.list or s.count %} <span class="text-body-secondary fs-6">({{ s.count or s.list.length }})</span>{% endif %}</h2>
+    {% if s.computed %}<p class="computed-label">Computed by this analysis run, not reported data</p>{% endif %}
     {% if s.caption %}<p class="small text-body-secondary">{{ s.caption }}</p>{% endif %}
     {% if s.list %}
     <ul class="entity-list">

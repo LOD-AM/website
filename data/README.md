@@ -20,7 +20,8 @@ Source of the entity pages `/id/<kind>/<uuid>/` and the Data pages (website#18).
   here. Shown on the run pages (`/id/run/<uuid>/`, planning#52).
 - `vocab/`: copied unchanged from `LOD-AM/knowledge-graph` (commit a151281 for `topics.ttl` and `wikidata.tsv`, otherwise a63f587):
   `data/vocab/*.ttl` (local concepts such as `:not_detected`; `topics.ttl` = the blog's topics) and `tools/chebi.tsv`,
-  `tools/wikidata.tsv` (verified element and nuclide ids). Copy again when they change there.
+  `tools/wikidata.tsv` (verified element and nuclide ids), `tools/mardi.tsv` (verified MaRDI methods and software of
+  analysis runs, knowledge-graph 17710f6; planning#52). Copy again when they change there.
 - AAT labels for the pages: `_data/aatLabels.json` (`node scripts/aat_labels.mjs` adds missing ones).
 
 ## Automatic updates (website#21)

@@ -47,6 +47,13 @@ where published (publication). Labels are plain English ("Found in (feature)"), 
 "not detected", what was not analysed). Phones scroll a wide table inside its own container
 (`.table-responsive`).
 
+## Results of an analysis run
+Only on run pages (`/id/run/<uuid>/`, planning#52): each result file of the run (`data/analyses/results/`) as a value
+table, cells exactly as in the file (a ChEBI or MaRDI IRI is shown by its name). The section has `computed: true`, so
+`entity.njk` puts it in a `.computed-box` (dashed ochre frame) with the label "Computed by this analysis run, not
+reported data" (`.computed-label`, ochre: AA in both modes). Solid ochre (`.data-box`) means data; the dash and the
+label mean interpretation. Record pages never show these values; analyses list "Used in analysis runs".
+
 ## Tables of finds and features
 `findsTable()` and `featuresTable()` in `_data/lodam.js`, rendered with `_includes/lodam/table.njk`
 (cells with several values via `_includes/lodam/cell.njk`). They are used on site, feature, type and
