@@ -13,6 +13,11 @@ Source of the entity pages `/id/<kind>/<uuid>/` and the Data pages (website#18).
   whole stays private.
 - `release-manifest.json`: the manifest of the release the files come from (pipeline and knowledge-graph
   commits, sha256 per file; no figures about the full database). Written by the automatic hand-over below.
+- `analyses/`: the analysis runs live in the triplestore (LOD-AM/planning#52): `runs/*.ttl` (run records of
+  [`LOD-AM/analyses`](https://github.com/LOD-AM/analyses), PROV-O, with their archive links), `results/run-<uuid>/…`
+  (the result files, fetched from each run's tag) and `manifest.json` (the commit and every file with its sha256).
+  Loaded by the triplestore's `scripts/update_analyses.sh` and handed over with the release (below); never edited
+  here. Shown on the run pages (`/id/run/<uuid>/`, planning#52).
 - `vocab/`: copied unchanged from `LOD-AM/knowledge-graph` (commit a151281 for `topics.ttl` and `wikidata.tsv`, otherwise a63f587):
   `data/vocab/*.ttl` (local concepts such as `:not_detected`; `topics.ttl` = the blog's topics) and `tools/chebi.tsv`,
   `tools/wikidata.tsv` (verified element and nuclide ids). Copy again when they change there.
@@ -21,7 +26,7 @@ Source of the entity pages `/id/<kind>/<uuid>/` and the Data pages (website#18).
 ## Automatic updates (website#21)
 When a release goes live in the triplestore, its `scripts/publish_website.sh` (LOD-AM/triplestore) pushes
 the release's files to the branch `data-release`: `published/*.ttl` exactly as released (a publication no
-longer released is removed) and `release-manifest.json`. The workflow `.github/workflows/data-release.yml`
+longer released is removed), `release-manifest.json` and the live analysis runs (`analyses/`). The workflow `.github/workflows/data-release.yml`
 then checks that the push changes nothing else and that every file matches the manifest
 (`scripts/data_release.mjs verify`), fetches missing AAT labels, adds an entry to `_data/dataReleases.js`,
 opens a pull request "Data release <id>" (or updates the open one) and starts `build.yml` on the branch.
