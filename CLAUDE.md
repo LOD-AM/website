@@ -65,7 +65,7 @@ remote images). Network errors there are warnings, not build failures.
 - **Data model, dump, VoID** (website#20, #19): `/data/model/` (diagram + vocabularies from `_data/dataModel.js`),
   `/data/lod-am.ttl` (all of `data/published` in one file) and `/data/void.ttl` (VoID: dump, endpoint, a subset per
   publication), both built by `dumpOf`/`voidOf` in `_data/lodam.js`. `npm run check` compares them with `data/published`
-  and fails if the diagram names a property the released data don't use.
+  and fails if the diagram names a property the released data and the published runs (`data/analyses/runs/`) don't use.
 - `_config/filters.js`: date/tag filters; `_config/shortcodes.js`: shortcodes + cached fetches;
   `eleventy.config.js`: plugins and build settings
 - `css/theme.css`: the only stylesheet besides Bootstrap (and the vendor sheets of YASGUI and Pagefind,
