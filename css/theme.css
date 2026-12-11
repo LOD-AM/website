@@ -477,6 +477,8 @@ a:hover { text-decoration: underline; }
   border-radius: 0.375rem;
   color: var(--lodam-text-soft);
 }
+/* The citation holds the record's IRI and a DOI, which are longer than a phone is wide */
+.entity-cite p { overflow-wrap: anywhere; }
 .entity-cite summary { cursor: pointer; font-weight: 600; color: var(--lodam-chalk-white); }
 .entity-bibtex { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.85rem; }
 .entity-bibtex code { color: var(--lodam-chalk-white); }
