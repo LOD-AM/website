@@ -116,7 +116,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=902d0c2a64">
+		<link rel="stylesheet" href="/css/theme.css?v=aba2fc9d16">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -192,6 +192,94 @@
   <p class="lead">LOD-AM publishes archaeometallurgical data on copper-base objects from Eurasia as Linked Open Data.
   The data are compiled from published sources and comprise the objects, their archaeological contexts and dating,
   and the chemical and lead isotope analyses reported for them.</p>
+</div><section class="my-4" aria-labelledby="browse">
+  <h2 class="h4 mb-3" id="browse">Browse</h2>
+  <h3 class="visually-hidden" id="main-records">Main records</h3>
+  <ul class="kind-grid list-unstyled mb-3">
+    <li><a class="kind-tile" href="/data/sites/">
+      <img class="kind-tile__icon" src="/img/site-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">1</span>
+      <span class="kind-tile__name">Sites</span>
+    </a></li>
+    <li><a class="kind-tile" href="/data/features/">
+      <img class="kind-tile__icon" src="/img/feature-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">7</span>
+      <span class="kind-tile__name">Features</span>
+    </a></li>
+    <li><a class="kind-tile" href="/data/finds/">
+      <img class="kind-tile__icon" src="/img/find-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">58</span>
+      <span class="kind-tile__name">Finds</span>
+    </a></li>
+    <li><a class="kind-tile" href="/data/analyses/">
+      <img class="kind-tile__icon" src="/img/analysis-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">78</span>
+      <span class="kind-tile__name">Analyses</span>
+    </a></li>
+    <li><a class="kind-tile" href="/data/runs/">
+      <img class="kind-tile__icon" src="/img/run-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">1</span>
+      <span class="kind-tile__name">Analysis runs</span>
+    </a></li>
+    
+    <li><a class="kind-tile" href="/data/publications/">
+      <img class="kind-tile__icon" src="/img/literature-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">3</span>
+      <span class="kind-tile__name">Publications</span>
+    </a></li>
+  </ul>
+  <h3 class="h6 text-body-secondary mb-2" id="vocabularies-people-and-sources">Vocabularies, people and sources</h3>
+  <ul class="kind-grid kind-grid--compact list-unstyled mb-3">
+    <li><a class="kind-tile kind-tile--compact" href="/data/types/">
+      <img class="kind-tile__icon" src="/img/type-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">30</span>
+      <span class="kind-tile__name">Types</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/phases/">
+      <img class="kind-tile__icon" src="/img/period-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">8</span>
+      <span class="kind-tile__name">Phases</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/cultures/">
+      <img class="kind-tile__icon" src="/img/culture-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">2</span>
+      <span class="kind-tile__name">Cultures</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/chronologies/">
+      <img class="kind-tile__icon" src="/img/chronology-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">2</span>
+      <span class="kind-tile__name">Chronology systems</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/regions/">
+      <img class="kind-tile__icon" src="/img/region-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">1</span>
+      <span class="kind-tile__name">Regions</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/labs/">
+      <img class="kind-tile__icon" src="/img/lab-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">1</span>
+      <span class="kind-tile__name">Laboratories</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/persons/">
+      <img class="kind-tile__icon" src="/img/person-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">15</span>
+      <span class="kind-tile__name">Persons</span>
+    </a></li>
+    <li><a class="kind-tile kind-tile--compact" href="/data/journals/">
+      <img class="kind-tile__icon" src="/img/journal-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">2</span>
+      <span class="kind-tile__name">Journals</span>
+    </a></li>
+  </ul>
+  <p class="d-flex flex-wrap gap-2 mb-0">
+    <a class="btn btn-outline-secondary btn-sm" href="/query/">Query editor</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/query/examples/">Example queries</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/data/model/">Data model</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/data/lod-am.ttl">Download all (Turtle)</a>
+  </p>
+</section>
+
+<div class="reading-column ms-0">
 
   <h2 class="h4 mt-5" id="scope-of-the-released-data">Scope of the released data</h2>
   <p>The data are released one publication at a time. A release comprises the finds and analyses reported in that
@@ -269,23 +357,6 @@
     <li><strong>2026-11-17</strong>: First release: the finds and analyses reported in Hauptmann et al. 2002 (Arslantepe), with the sites, contexts, phases, types, laboratories and persons they refer to.</li>
   </ul>
 
-  <h2 class="h4 mt-5" id="browse">Browse</h2>
-  <ul class="entity-list entity-list--columns">
-    <li><a href="/data/sites/">Sites</a> <span class="text-body-secondary small">(1)</span></li>
-    <li><a href="/data/features/">Features</a> <span class="text-body-secondary small">(7)</span></li>
-    <li><a href="/data/finds/">Finds</a> <span class="text-body-secondary small">(58)</span></li>
-    <li><a href="/data/analyses/">Analyses</a> <span class="text-body-secondary small">(78)</span></li>
-    <li><a href="/data/types/">Types</a> <span class="text-body-secondary small">(30)</span></li>
-    <li><a href="/data/phases/">Phases</a> <span class="text-body-secondary small">(8)</span></li>
-    <li><a href="/data/cultures/">Cultures</a> <span class="text-body-secondary small">(2)</span></li>
-    <li><a href="/data/chronologies/">Chronology systems</a> <span class="text-body-secondary small">(2)</span></li>
-    <li><a href="/data/regions/">Regions</a> <span class="text-body-secondary small">(1)</span></li>
-    <li><a href="/data/labs/">Laboratories</a> <span class="text-body-secondary small">(1)</span></li>
-    <li><a href="/data/persons/">Persons</a> <span class="text-body-secondary small">(15)</span></li>
-    <li><a href="/data/journals/">Journals</a> <span class="text-body-secondary small">(2)</span></li>
-    <li><a href="/data/runs/">Analysis runs</a> <span class="text-body-secondary small">(1)</span></li>
-    <li><a href="/data/publications/">Publications</a> <span class="text-body-secondary small">(3)</span></li>
-  </ul>
 </div>
 
 
@@ -315,7 +386,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=902d0c2a64"></script>
+		<script src="/js/theme.js?v=aba2fc9d16"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>
