@@ -1,21 +1,34 @@
 {#- Relief map of the whole LOD-AM area with the released sites (planning#18, docs/components.md).
-    Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner). -#}
-{%- set m = lodam.maps %}
+    Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner).
+    Optional `mapShortCaption`: one line with the sources link instead of the full caption, and
+    `mapEager`: load the image at once (both for the home page, where the map is in the first screen).
+    Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
+    markers keep their place in % of it. -#}
+{%- set m = lodam.maps %}{% set c = m.crop %}
 {%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
 <figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap">
-  <div class="site-map__frame" style="aspect-ratio: {{ m.overview.width }} / {{ m.overview.height }}">
-    <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="lazy" decoding="async"
+  <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
+    <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
+    <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
       alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; marked: {% for x in m.sites %}{{ x.label }}{% if not loop.last %}, {% endif %}{% endfor %}." eleventy:ignore>
     {%- for x in m.sites %}
     {%- set cur = currentIri and x.iri == currentIri %}
-    <a class="site-map__marker{% if cur %} site-map__marker--current{% endif %}" href="{{ x.path }}" style="left: {{ x.left | round(3) }}%; top: {{ x.top | round(3) }}%"{% if cur %} aria-current="page"{% endif %}>
+    <a class="site-map__marker{% if cur %} site-map__marker--current{% endif %}{% if x.flip %} site-map__marker--flip{% endif %}" href="{{ x.path }}" style="left: {{ x.left | round(3) }}%; top: {{ x.top | round(3) }}%"{% if cur %} aria-current="page"{% endif %}>
       <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">{{ x.label }}</span>
     </a>
     {%- endfor %}
+    </div>
   </div>
+  {%- if mapShortCaption %}
+  <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
+    Released sites on the area of the research database, {{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N
+    (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+  {%- else %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
     The area of the LOD-AM research database, {{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N,
     with the released sites{% if currentIri %}; this site is highlighted{% endif %}. North is up. Rivers, natural lakes and coastlines as today;
     modern reservoirs are left out. Relief: Copernicus DEM GLO-90; rivers: HydroRIVERS; lakes and sea: Natural Earth (<a href="/data/#map-sources">sources</a>).
   </figcaption>
+  {%- endif %}
 </figure>

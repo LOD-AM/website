@@ -7,49 +7,75 @@ numberOfLatestPostsToShow: 3
 ---
 {% set postsCount = collections.blog | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
+{%- set nFinds = lodam.byKind.find.length %}{% set nAnalyses = lodam.byKind.analysis.length %}{% set nPubs = lodam.releasedPublications.length %}
 
-	<div class="row justify-content-center mb-5">
-		<div class="col-lg-8">
-			<h1 class="display-4 mb-4">Welcome to Linked Open Data for Ancient Metallurgy</h1>
+	{#- Hero: who and what on the left, the area of the data on the right (the same map as on the
+	    site pages, markers link to the released sites). Phones: text first, then the map. -#}
+	<section class="home-hero row align-items-center g-4 g-xl-5 mb-5">
+		<div class="col-lg-6">
+			<h1 class="display-5 mb-4">Welcome to Linked Open Data for Ancient Metallurgy</h1>
 			{#- DRAFT by Claude in the owner's voice (planning#16): the owner reviews and rewrites. -#}
-			<p>Hi, I'm Fabian. LOD-AM (Linked Open Data for Ancient Metallurgy) is my side project on copper-based metallurgy in Eurasia. Archaeometallurgical data is scattered across decades of publications; I bring it together and publish it as Linked Open Data that anyone can browse, cite and reuse.</p>
+			<p class="lead">Hi, I'm Fabian. LOD-AM (Linked Open Data for Ancient Metallurgy) is my side project on copper-based metallurgy in Eurasia. Archaeometallurgical data is scattered across decades of publications; I bring it together and publish it as Linked Open Data that anyone can browse, cite and reuse.</p>
 			<p>What started as a sandbox for experiments now has a working data model, its own controlled vocabularies and a first dataset online: the finds and analyses from Arslantepe published by Hauptmann et al. (2002). More publications follow one by one. The blog is my research diary: how LOD-AM is built, including the detours and the Research Data Management (RDM) chaos along the way.</p>
-
-			{%- set nFinds = lodam.byKind.find.length %}{% set nAnalyses = lodam.byKind.analysis.length %}{% set nPubs = lodam.releasedPublications.length %}
-			{%- if nFinds %}
-			<aside class="series-box data-box mb-4" aria-labelledby="explore-heading">
-				<h2 id="explore-heading" class="h5 mb-2">Explore the data</h2>
-				<p class="mb-2">{{ nFinds }} finds and {{ nAnalyses }} analyses from {{ nPubs }} publication{% if nPubs != 1 %}s{% endif %}, with their sites, contexts and dating. Every record can be cited and downloaded.</p>
-				<ul class="mb-0">
-					<li><a href="/data/">Overview of the released data</a></li>
-					{%- for key in ["site", "find", "analysis"] %}{% if lodam.byKind[key].length %}
-					<li><a href="/data/{{ lodam.KINDS[key].slug }}/">{{ lodam.KINDS[key].plural }}</a></li>
-					{%- endif %}{% endfor %}
-					{%- for p in lodam.releasedPublications %}
-					<li><a href="{{ p.path }}analyses/">All analyses in {{ p.citation }}</a></li>
-					{%- endfor %}
-				</ul>
-			</aside>
-			{%- endif %}
-
-			{% set seriesId = "goals-reached" %}
-			{% include "start-here.njk" %}
-
-			{% set seriesId = "becoming-operational" %}
-			{% include "start-here.njk" %}
-
-			{% set seriesId = "building-lod-am" %}
-			{% include "start-here.njk" %}
-
-			<h2 class="mt-5 mb-4">Latest post{% if latestPostsCount != 1 %}s{% endif %}</h2>
-			
-			{% set postslist = collections.blog | head(-1 * numberOfLatestPostsToShow) %}
-			{% set headingLevel = 3 %}
-			{% include "bloglist.njk" %}
-			
-			{% set morePosts = postsCount - numberOfLatestPostsToShow %}
-			{% if morePosts > 0 %}
-			<p class="mt-4">{{ morePosts }} more post{% if morePosts != 1 %}s{% endif %} in the <a href="/blog/">blog archive</a>.</p>
-			{% endif %}
+			<div class="d-flex flex-wrap gap-2">
+				{%- if nFinds %}<a class="btn btn-primary btn-lg" href="/data/">Explore the data</a>{% endif %}
+				<a class="btn btn-outline-secondary btn-lg" href="/blog/">Read the blog</a>
+			</div>
 		</div>
-	</div>
+		{%- if lodam.maps %}
+		<div class="col-lg-6">
+			{% set mapShortCaption = true %}{% set mapEager = true %}
+			{% include "lodam/map.njk" %}
+		</div>
+		{%- endif %}
+	</section>
+
+	{%- if nFinds %}
+	<section class="mb-5" aria-labelledby="explore-heading">
+		<h2 id="explore-heading" class="h3 mb-2">Explore the data</h2>
+		<p class="mb-3">{{ nFinds }} finds and {{ nAnalyses }} analyses from {{ nPubs }} publication{% if nPubs != 1 %}s{% endif %}, with their sites, contexts and dating. Every record can be cited and downloaded.</p>
+		<ul class="kind-grid list-unstyled mb-3">
+			{%- for key in ["site", "find", "analysis"] %}{% if lodam.byKind[key].length %}
+			<li><a class="kind-tile" href="/data/{{ lodam.KINDS[key].slug }}/">
+				<img class="kind-tile__icon" src="/img/{{ key }}-logo.svg" alt="" width="48" height="48">
+				<span class="kind-tile__count">{{ lodam.byKind[key].length }}</span>
+				<span class="kind-tile__name">{{ lodam.KINDS[key].plural }}</span>
+			</a></li>
+			{%- endif %}{% endfor %}
+			<li><a class="kind-tile" href="/data/publications/">
+				<img class="kind-tile__icon" src="/img/literature-logo.svg" alt="" width="48" height="48">
+				<span class="kind-tile__count">{{ nPubs }}</span>
+				<span class="kind-tile__name">Publication{% if nPubs != 1 %}s{% endif %} released</span>
+			</a></li>
+		</ul>
+		<p class="small mb-0">
+			<a href="/data/">Overview of the released data</a>
+			{%- for p in lodam.releasedPublications %} · <a href="{{ p.path }}analyses/">All analyses in {{ p.citation }}</a>{% endfor %}
+			· <a href="/query/">Query with SPARQL</a>
+		</p>
+	</section>
+	{%- endif %}
+
+	<section class="mb-5" aria-labelledby="start-heading">
+		<h2 id="start-heading" class="h3 mb-3">Start here</h2>
+		{#- Every series of _data/series.js, in its order (reading order), left to right -#}
+		<div class="row g-3">
+			{%- for s in series %}
+			<div class="col-md-6 col-xl-4">
+				{% set seriesId = s.id %}{% set seriesNumber = loop.index %}
+				{% include "series-card.njk" %}
+			</div>
+			{%- endfor %}
+		</div>
+	</section>
+
+	<section aria-labelledby="latest-heading">
+		<h2 id="latest-heading" class="h3 mb-3">Latest post{% if latestPostsCount != 1 %}s{% endif %}</h2>
+		{% set postslist = collections.blog | head(-1 * numberOfLatestPostsToShow) %}
+		{% set headingLevel = 3 %}{% set cardGrid = true %}
+		{% include "bloglist.njk" %}
+		{% set morePosts = postsCount - numberOfLatestPostsToShow %}
+		{% if morePosts > 0 %}
+		<p class="mt-3">{{ morePosts }} more post{% if morePosts != 1 %}s{% endif %} in the <a href="/blog/">blog archive</a>.</p>
+		{% endif %}
+	</section>

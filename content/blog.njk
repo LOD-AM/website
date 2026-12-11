@@ -8,13 +8,19 @@ eleventyNavigation:
 			<h1 class="display-4 mb-4">Blog</h1>
 			<p class="lead mb-4">All {{ collections.blog | length }} posts · <a href="/feed/feed.xml">subscribe via Atom feed</a></p>
 			
-			{% set postslist = collections.blog %}
+			{% set postslist = collections.blog %}{% set featureFirst = true %}
 			{% include "bloglist.njk" %}
 		</div>
 		
 		<div class="col-lg-4">
-			{% set seriesId = "building-lod-am" %}
-			{% include "start-here.njk" %}
+			{#- Every series of _data/series.js, in its order (reading order). The card ids keep the
+			    anchors (/tags/concept/ redirects to /blog/#building-lod-am). -#}
+			<section class="mb-4" aria-labelledby="series-heading">
+				<h2 id="series-heading" class="h5 mb-3">Start here: the series</h2>
+				{%- for s in series %}
+				<div class="mb-3">{% set seriesId = s.id %}{% set seriesNumber = loop.index %}{% include "series-card.njk" %}</div>
+				{%- endfor %}
+			</section>
 			<div class="card mb-4">
 				<div class="card-header">
 					<h2 class="h5 mb-0">Topics</h2>

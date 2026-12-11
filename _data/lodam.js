@@ -823,7 +823,20 @@ if (siteMapData) {
 		return { ...x, inside: lon >= extent.west && lon <= extent.east && lat >= extent.south && lat <= extent.north,
 			left: (100 * (gx(lon) - canvas.originX)) / canvas.width, top: (100 * (gy(lat) - canvas.originY)) / canvas.height };
 	}).filter((x) => x.inside);
-	maps = { ...siteMapData, sites };
+	// The tiles reach beyond the extent (they are aligned to the tile grid); the pages show only the
+	// extent. crop = the extent in % of the image; markers keep their % of the whole image.
+	const crop = {
+		left: (100 * (gx(extent.west) - canvas.originX)) / canvas.width,
+		top: (100 * (gy(extent.north) - canvas.originY)) / canvas.height,
+		right: (100 * (gx(extent.east) - canvas.originX)) / canvas.width,
+		bottom: (100 * (gy(extent.south) - canvas.originY)) / canvas.height,
+	};
+	crop.width = crop.right - crop.left;
+	crop.height = crop.bottom - crop.top;
+	crop.ratio = (crop.width * canvas.width) / (crop.height * canvas.height);
+	// A label near the east edge goes left of its dot, so the frame doesn't cut it off
+	for (const x of sites) x.flip = (x.left - crop.left) / crop.width > 0.8;
+	maps = { ...siteMapData, sites, crop };
 	for (const r of byKind.site) if (sites.some((x) => x.iri === r.iri)) r.map = { current: r.iri };
 }
 

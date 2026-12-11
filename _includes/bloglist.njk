@@ -1,16 +1,29 @@
-{#- Post cards. Set `postslist`; optional `headingLevel` (default 2). -#}
+{#- Post cards. Set `postslist`; optional `headingLevel` (default 2), `cardGrid` (cards side by side,
+    home page) and `featureFirst` (the newest post as a larger card, blog page). A post in a series
+    shows "Series title · Part n of m" above its title. -#}
 {%- set hl = headingLevel or 2 %}
+{%- if cardGrid %}<div class="row g-3">{% endif %}
 {%- for post in postslist | reverse %}
-<div class="card mb-3">
+{%- set featured = featureFirst and loop.first %}
+{%- set sr = collections.blog | seriesOf(post.page.fileSlug) %}
+{%- if cardGrid %}<div class="col-md-6 col-xl-4">{% endif %}
+<article class="card post-card{% if featured %} post-card--featured{% endif %}{% if cardGrid %} h-100{% else %} mb-3{% endif %}">
   <div class="card-body">
-    <h{{ hl }} class="card-title h3">
+    {%- if featured or (sr and sr.index >= 0) %}
+    <p class="post-card__meta mb-1">
+      {%- if featured %}<span class="post-card__latest">Latest post</span>{% endif %}
+      {%- if featured and sr and sr.index >= 0 %} · {% endif %}
+      {%- if sr and sr.index >= 0 %}{{ sr.series.title }} · Part {{ sr.index + 1 }} of {{ sr.parts.length }}{% endif %}
+    </p>
+    {%- endif %}
+    <h{{ hl }} class="card-title {% if featured %}h2{% elif cardGrid %}h4{% else %}h3{% endif %}">
       <a href="{{ post.url }}" class="post-title-link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
     </h{{ hl }}>
-    <p class="card-text mb-0">
+    <p class="card-text small text-body-secondary mb-0">
       <time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("dd LLLL yyyy") }}</time>
     </p>
     {% if post.data.excerpt or post.data.description %}
-    <p class="card-text mt-2">{{ post.data.excerpt or post.data.description | truncate(200) }}</p>
+    <p class="card-text mt-2 mb-0">{{ post.data.excerpt or post.data.description | truncate(200) }}</p>
     {% endif %}
   </div>
   {%- set postTopics = post.data.topics | topicsOf(post.inputPath) %}
@@ -20,5 +33,7 @@
     {% for t in postTopics %}<a href="{{ t.path }}" class="tag" style="{{ t.name | getTagStyle }}">{{ t.label }}</a>{% endfor %}
   </div>
   {% endif %}
-</div>
+</article>
+{%- if cardGrid %}</div>{% endif %}
 {%- endfor %}
+{%- if cardGrid %}</div>{% endif %}
