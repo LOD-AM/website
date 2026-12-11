@@ -8,7 +8,7 @@ eleventyNavigation:
 			<h1 class="display-4 mb-4">Blog</h1>
 			<p class="lead mb-4">All {{ collections.blog | length }} posts · <a href="/feed/feed.xml">subscribe via Atom feed</a></p>
 			
-			{% set postslist = collections.blog %}
+			{% set postslist = collections.blog %}{% set featureFirst = true %}
 			{% include "bloglist.njk" %}
 		</div>
 		

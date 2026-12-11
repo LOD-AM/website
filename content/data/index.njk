@@ -13,6 +13,42 @@ eleventyNavigation:
   <p class="lead">LOD-AM publishes archaeometallurgical data on copper-base objects from Eurasia as Linked Open Data.
   The data are compiled from published sources and comprise the objects, their archaeological contexts and dating,
   and the chemical and lead isotope analyses reported for them.</p>
+</div>
+
+{#- Browse first (visitors come for the records); the notes on scope and values follow below. -#}
+<section class="my-4" aria-labelledby="browse">
+  <h2 class="h4 mb-3" id="browse">Browse</h2>
+  {#- The main records in one row, the vocabularies, people and sources they refer to in a compact
+      grid below. Groups by key; a kind without records is left out. -#}
+  {%- macro tile(href, key, count, name, compact) %}
+    <li><a class="kind-tile{% if compact %} kind-tile--compact{% endif %}" href="{{ href }}">
+      <img class="kind-tile__icon" src="/img/{{ key }}-logo.svg" alt="" width="48" height="48">
+      <span class="kind-tile__count">{{ count }}</span>
+      <span class="kind-tile__name">{{ name }}</span>
+    </a></li>
+  {%- endmacro %}
+  <h3 class="visually-hidden">Main records</h3>
+  <ul class="kind-grid list-unstyled mb-3">
+    {%- for key in ["site", "feature", "find", "analysis", "run"] %}{% set k = lodam.KINDS[key] %}
+    {%- if lodam.byKind[key].length %}{{ tile("/data/" + k.slug + "/", key, lodam.byKind[key].length, k.plural) }}{% endif %}
+    {%- endfor %}
+    {{ tile("/data/publications/", "literature", lodam.publications.length, "Publications") }}
+  </ul>
+  <h3 class="h6 text-body-secondary mb-2">Vocabularies, people and sources</h3>
+  <ul class="kind-grid kind-grid--compact list-unstyled mb-3">
+    {%- for key, k in lodam.KINDS %}
+    {%- if lodam.byKind[key].length and key not in ["site", "feature", "find", "analysis", "run"] %}{{ tile("/data/" + k.slug + "/", key, lodam.byKind[key].length, k.plural, true) }}{% endif %}
+    {%- endfor %}
+  </ul>
+  <p class="d-flex flex-wrap gap-2 mb-0">
+    <a class="btn btn-outline-secondary btn-sm" href="/query/">Query editor</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/query/examples/">Example queries</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/data/model/">Data model</a>
+    <a class="btn btn-outline-secondary btn-sm" href="/data/lod-am.ttl">Download all (Turtle)</a>
+  </p>
+</section>
+
+<div class="reading-column ms-0">
 
   <h2 class="h4 mt-5">Scope of the released data</h2>
   <p>The data are released one publication at a time. A release comprises the finds and analyses reported in that
@@ -103,13 +139,4 @@ eleventyNavigation:
     {%- endfor %}
   </ul>
 
-  <h2 class="h4 mt-5">Browse</h2>
-  <ul class="entity-list entity-list--columns">
-    {%- for key, k in lodam.KINDS %}
-    {%- if lodam.byKind[key].length %}
-    <li><a href="/data/{{ k.slug }}/">{{ k.plural }}</a> <span class="text-body-secondary small">({{ lodam.byKind[key].length }})</span></li>
-    {%- endif %}
-    {%- endfor %}
-    <li><a href="/data/publications/">Publications</a> <span class="text-body-secondary small">({{ lodam.publications.length }})</span></li>
-  </ul>
 </div>

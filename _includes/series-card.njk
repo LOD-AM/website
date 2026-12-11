@@ -1,0 +1,17 @@
+{#- Compact "Start here" card for a blog series on the home page. Set `seriesId`; optional
+    `seriesNumber` (its place among the series). Part titles drop the series name in front
+    ("Goals Reached - X" → "X"), since the card already names it. Same malachite edge as the
+    "Start here" box (start-here.njk): a way in, not an action. -#}
+{%- set sr = collections.blog | seriesById(seriesId) %}
+{%- if sr and sr.parts.length %}
+<article class="series-card h-100" id="{{ sr.series.id }}" aria-labelledby="{{ sr.series.id }}-heading">
+  <p class="series-card__label mb-1">{% if seriesNumber %}Series {{ seriesNumber }} · {% endif %}{{ sr.parts.length }} parts</p>
+  <h3 id="{{ sr.series.id }}-heading" class="h5 mb-2">{{ sr.series.title }}</h3>
+  <p class="small mb-3">{{ sr.series.intro }}</p>
+  <ol class="series-card__parts small mb-0">
+    {%- for p in sr.parts %}
+    <li><a href="{{ p.url }}">{{ p.data.title | replace(sr.series.title + " - ", "") }}</a></li>
+    {%- endfor %}
+  </ol>
+</article>
+{%- endif %}

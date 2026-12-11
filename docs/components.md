@@ -105,6 +105,16 @@ the whole area**, with all released sites; on a site page that site is highlight
 (`_includes/lodam/map.njk`, `currentIri`). Markers are placed at build time in percent of the image by
 `lodam.maps` in `_data/lodam.js`, so releasing sites needs no new image. They are HTML in fixed colours,
 because the map is the same in both modes. Full attributions are on `/data/#map-sources`.
+The image's tiles reach beyond the extent (they follow the tile grid); the frame shows only the extent
+(`lodam.maps.crop`), with the whole image on a larger canvas inside it, so the markers keep their
+percentages. A label in the eastern fifth sits left of its dot (`site-map__marker--flip`). The home page
+shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line caption that links to the sources).
+
+## Kind tiles (home page, `/data/`)
+A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).
+The home page shows sites, finds, analyses and released publications. `/data/` shows the main records
+(sites, features, finds, analyses, analysis runs, publications) in one row and the other kinds as
+compact tiles (`.kind-tile--compact`). The numbers are counts of the pages, not values from the data.
 
 ## Technical details
 `record.tech`, written with `techFact()`, plus sections marked `tech: true`. This holds what
