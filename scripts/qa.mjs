@@ -156,11 +156,13 @@ async function audit(browser, base) {
 }
 
 async function overflow(browser, base, site) {
-  const page = await newPage(browser, devices["iPhone SE"]);
+  // A phone 375 px wide (the iPhone SE profile is 320 px). With mobile emulation innerWidth grows
+  // to the width of the content, so it hides overflow: compare with the layout width (clientWidth).
+  const page = await newPage(browser, { ...devices["iPhone SE"], viewport: { width: 375, height: 667 }, screen: { width: 375, height: 667 } });
   let failed = 0;
   for (const u of allPages(site)) {
     await page.goto(base + encodeURI(u), { waitUntil: "load" });
-    const [w, vw] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
+    const [w, vw] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
     if (w > vw) { failed++; console.log(`FAIL overflow ${u}: ${w}px > ${vw}px`); }
   }
   console.log(`${failed ? "FAIL" : "ok  "} overflow: ${allPages(site).length} pages at 375 px`);
