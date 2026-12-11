@@ -58,11 +58,11 @@ numberOfLatestPostsToShow: 3
 
 	<section class="mb-5" aria-labelledby="start-heading">
 		<h2 id="start-heading" class="h3 mb-3">Start here</h2>
-		{#- Reading order, left to right: how it began, how it became operational, where it stands -#}
+		{#- Every series of _data/series.js, in its order (reading order), left to right -#}
 		<div class="row g-3">
-			{%- for id in ["building-lod-am", "becoming-operational", "goals-reached"] %}
+			{%- for s in series %}
 			<div class="col-md-6 col-xl-4">
-				{% set seriesId = id %}{% set seriesNumber = loop.index %}
+				{% set seriesId = s.id %}{% set seriesNumber = loop.index %}
 				{% include "series-card.njk" %}
 			</div>
 			{%- endfor %}

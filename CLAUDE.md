@@ -101,7 +101,8 @@ post type or `about` IRI stops the build. A new topic goes into knowledge-graph 
 Wikidata id), then copy the file here. Pages: `/topics/`, `/topics/<name>/`; the topic IRIs
 `/id/topic_<name>` and the old `/tags/...` pages redirect (`_data/tagRedirects.js`).
 Series: `_data/series.js` lists the posts of a series by file name (no front matter needed);
-posts get "Part n of m", Home and Blog a "Start here" box. Add new posts of the series there.
+posts get "Part n of m"; Home and Blog show a "Start here" card for every series (`_includes/series-card.njk`,
+in the order of `series.js`). Add new posts (and new series) there.
 Every post page carries schema.org `BlogPosting` JSON-LD (built in `_config/filters.js`,
 author profiles in `_data/metadata.js` → `sameAs`); `npm run check` verifies it.
 Shortcodes: `{% academicLink "https://doi.org/..." %}` (DOI card, title from Crossref),

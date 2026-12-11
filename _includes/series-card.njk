@@ -1,7 +1,7 @@
-{#- Compact "Start here" card for a blog series on the home page. Set `seriesId`; optional
-    `seriesNumber` (its place among the series). Part titles drop the series name in front
-    ("Goals Reached - X" → "X"), since the card already names it. Same malachite edge as the
-    "Start here" box (start-here.njk): a way in, not an action. -#}
+{#- "Start here" card for a blog series (website#15), on the home page and in the blog sidebar,
+    which list every series of _data/series.js. Set `seriesId`; optional `seriesNumber` (its place
+    among the series). Part titles drop the series name in front ("Goals Reached - X" → "X"),
+    since the card already names it. Malachite edge: a way in, not an action. -#}
 {%- set sr = collections.blog | seriesById(seriesId) %}
 {%- if sr and sr.parts.length %}
 <article class="series-card h-100" id="{{ sr.series.id }}" aria-labelledby="{{ sr.series.id }}-heading">
