@@ -22,6 +22,8 @@ eleventyComputed:
   </section>
   <h2 class="h5">All sites</h2>
   {%- endif %}
+  {%- set lt = lodam.listTables[kind] %}
+  {%- if not lt %}
   <ul class="entity-list">
     {%- for r in items %}
     <li><a href="{{ r.path }}">{{ r.label }}</a></li>
@@ -29,4 +31,19 @@ eleventyComputed:
     <li>None yet.</li>
     {%- endfor %}
   </ul>
+  {%- endif %}
 </div>
+{%- if lt %}
+{#- Finds and analyses (planning#63): a table that table-filter.js lets visitors narrow down.
+    Without JavaScript the whole table shows. Filtering only hides rows. -#}
+<section aria-labelledby="list-heading">
+  <h2 id="list-heading" class="h5">All {{ k.plural | lower }}</h2>
+  <p class="small text-body-secondary">
+    {%- if kind == "find" %}{{ lodam.findsCaption }}{% else %}Results: what the analysis reports (the values are on its page). Type, material,
+    site and phase are those of the sampled find; the laboratory is empty where the data name none.{% endif %}
+    <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  {%- set t = lt %}{% set tid = "list-heading" %}{% set tableNoun = [k.singular | lower, k.plural | lower] %}
+  {% include "lodam/table.njk" %}
+</section>
+<script src="/js/table-filter.js?v={{ assetVersion }}"></script>
+{%- endif %}

@@ -529,6 +529,47 @@ a:hover { text-decoration: underline; }
 .entity-table--wide { width: 100%; }
 .entity-table--wide td, .entity-table--wide th { vertical-align: top; }
 .entity-table--wide thead th, .entity-table--wide tbody th { white-space: nowrap; }
+/* List filters (public/js/table-filter.js, planning#63): search field and one dropdown per column.
+   Once rows can be hidden, the script marks every other *visible* row (.stripe), so the stripes stay even. */
+.table-filter-box > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--lodam-chalk-white);
+  margin-bottom: 0.5rem;
+}
+/* On wide screens the form is always open: the toggle is only for phones */
+@media (min-width: 768px) {
+  .table-filter-box > summary { display: none; }
+}
+.table-filter {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 0.5rem 0.75rem;
+  align-items: end;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--lodam-charcoal);
+  border: 1px solid rgba(var(--lodam-line-rgb), 0.12);
+  border-radius: 0.5rem;
+}
+.table-filter__field:has(.table-filter__search) { grid-column: span 2; }
+@media (max-width: 575.98px) { .table-filter__field:has(.table-filter__search) { grid-column: auto; } }
+.table-filter .form-label { color: var(--lodam-chalk-white); font-weight: 600; }
+.table-filter .form-control,
+.table-filter .form-select {
+  background-color: var(--lodam-deep-umber);
+  border-color: rgba(var(--lodam-line-rgb), 0.35);
+  color: var(--lodam-chalk-white);
+}
+.table-filter .form-control::placeholder { color: var(--lodam-text-secondary); opacity: 1; }
+.table-filter__reset { justify-self: start; }
+.table-filter__status { color: var(--lodam-text-soft); }
+/* List tables: a minimum column width, so cells wrap less and the table scrolls inside its box on phones */
+.entity-table--list td { min-width: 7.5rem; }
+.entity-table--list td.text-nowrap { min-width: 0; }
+.entity-table.js-striped tbody tr:nth-child(even) > * { background-color: var(--bs-table-bg); }
+.entity-table.js-striped tbody tr.stripe > * { background-color: var(--lodam-stripe); }
+.entity-table.js-striped tbody tr:hover > * { background-color: var(--lodam-row-hover); }
 /* Tables of values per analysis (planning#10): the analysis number stays visible while the
    table scrolls sideways on narrow screens */
 .entity-table--values td { white-space: nowrap; }
