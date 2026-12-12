@@ -115,7 +115,7 @@ export default function(eleventyConfig) {
 			datePublished: iso(page.date),
 			dateModified: iso(data.updated || page.date),
 			keywords: topicsOf(data.topics, page.inputPath).map((t) => t.label),
-			image: absolute("/img/logo.png"),
+			image: absolute(`/img/og/${encodeURIComponent(page.fileSlug)}.png`),   // the post's card (_config/postCards.js)
 			author: person,
 			isPartOf: s
 				? [blog, { "@type": "CreativeWorkSeries", name: s.title, url: absolute("/blog/#" + s.id) }]
