@@ -31,6 +31,7 @@ const NS = {
 	qudt: "http://qudt.org/schema/qudt#",
 	unit: "http://qudt.org/vocab/unit#",
 	dcterms: "http://purl.org/dc/terms/",
+	dc: "http://purl.org/dc/elements/1.1/",
 	fabio: "http://purl.org/spar/fabio/",
 	prism: "http://prismstandard.org/namespaces/basic/2.0/",
 	foaf: "http://xmlns.com/foaf/0.1/",
@@ -60,8 +61,6 @@ const KINDS = {
 	chronology: { singular: "Chronology system", plural: "Chronology systems", slug: "chronologies" },
 	region: { singular: "Region", plural: "Regions", slug: "regions" },
 	lab: { singular: "Laboratory", plural: "Laboratories", slug: "labs" },
-	person: { singular: "Person", plural: "Persons", slug: "persons" },
-	journal: { singular: "Journal", plural: "Journals", slug: "journals" },
 	run: { singular: "Analysis run", plural: "Analysis runs", slug: "runs" },
 };
 
@@ -172,26 +171,44 @@ const pathOf = (iri) => "/id/" + iri.slice(ID.length) + "/";
 const isDocument = (iri) => types(iri).includes(P("crm", "E31_Document")) && objs(iri, P("dcterms", "title")).length > 0;
 const isPublication = (iri) => isDocument(iri) && objs(iri, P("dcterms", "identifier")).length > 0;
 const pubKey = (iri) => first(iri, P("dcterms", "identifier")) || iri.split("/").pop();
+// A publication named by its stored uuid (pub/<uuid>, LOD-AM/planning#70) has its page where w3id
+// forwards its IRI, /id/pub/<uuid>/, with Turtle and JSON-LD beside it. Data released before named
+// publications by DOI or citation key; their page stays at /data/publications/<citation key>/.
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+const hasPubIri = (iri) => iri.startsWith(ID + "pub/") && UUID.test(iri.slice(ID.length + 4));
+const legacyPubPath = (iri) => `/data/publications/${pubKey(iri)}/`;
+const pubPath = (iri) => (hasPubIri(iri) ? pathOf(iri) : legacyPubPath(iri));
 
-// First author: the creator whose family name starts the citation key (dcterms:creator has
-// no order in RDF; the citation key is "<first author><year><word>")
+// "Family, Given; Family, Given; et al." (dc:creator, dc:contributor: one string in the order of
+// the publication, planning#70) → the names and whether the list ends with "et al."
+function splitNames(text) {
+	const names = (text || "").split(";").map((n) => n.trim()).filter(Boolean);
+	const etAl = names.at(-1) === "et al.";
+	if (etAl) names.pop();
+	return { names: names.map((n) => ({ name: n, family: n.split(",")[0].trim() })), etAl };
+}
+// The authors in the order of the publication. Older data had person records instead
+// (dcterms:creator → foaf:Person, no order in RDF): then the first author is the one whose family
+// name starts the citation key ("<first author><year><word>").
 function authorsOf(pub) {
+	const text = first(pub, P("dc", "creator"));
+	if (text) return splitNames(text);
 	const key = (pubKey(pub) || "").toLowerCase();
 	const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z]/g, "");
 	const people = iris(pub, P("dcterms", "creator")).map((a) => ({ iri: a, family: first(a, P("foaf", "familyName")) || labelOf(a), name: labelOf(a) }));
 	people.sort((a, b) => (key.startsWith(fold(b.family)) ? 1 : 0) - (key.startsWith(fold(a.family)) ? 1 : 0) || collator.compare(a.family, b.family));
-	return people;
+	return { names: people, etAl: false };
 }
 function citation(pub) {
-	const a = authorsOf(pub);
-	const who = a.length > 2 ? `${a[0].family} et al.` : a.map((x) => x.family).join(" and ");
+	const { names: a, etAl } = authorsOf(pub);
+	const who = a.length > 2 || (etAl && a.length) ? `${a[0].family} et al.` : a.map((x) => x.family).join(" and ");
 	return `${who || "Anonymous"} ${first(pub, P("fabio", "hasPublicationYear")) || "n.d."}`;
 }
 
 // A link (or text) for any IRI: own page, publication page, external IRI with a readable name
 function link(iri) {
 	if (kindOf(iri) && out.has(iri)) return { href: pathOf(iri), text: labelOf(iri) || iri.slice(ID.length) };
-	if (isPublication(iri)) return { href: `/data/publications/${pubKey(iri)}/`, text: `${citation(iri)}: ${first(iri, P("dcterms", "title"))}`, short: citation(iri) };
+	if (isPublication(iri)) return { href: pubPath(iri), text: `${citation(iri)}: ${first(iri, P("dcterms", "title"))}`, short: citation(iri) };
 	if (isDocument(iri)) return { text: first(iri, P("dcterms", "title")) };   // e.g. the book of a chapter
 	if (iri.startsWith(ID) && labelOf(iri)) return { text: labelOf(iri), title: curie(iri) };  // local concept (knowledge-graph vocab)
 	let m;
@@ -587,24 +604,11 @@ function makeView(iri, kind) {
 		fact("Same as", use(P("owl", "sameAs")).map(val));
 		list("Analyses", subs(iri, P("crm", "P14_carried_out_by")).map(link));
 	}
-	if (kind === "person") {
-		fact("Family name", use(P("foaf", "familyName")).map(lit));
-		fact("Given name", use(P("foaf", "givenName")).map(lit));
-		list("Publications", subs(iri, P("dcterms", "creator")).filter(isPublication).map(link));
-	}
-	if (kind === "journal") {
-		fact("Title", use(P("dcterms", "title")).map(lit));
-		list("Articles", subs(iri, P("dcterms", "isPartOf")).filter(isPublication).map(link));
-	}
 
 	fact("Note (from the source)", notes);
 	fact("Documented in", use(P("crm", "P70i_is_documented_in")).map(val));
 	if (kind === "find" || kind === "analysis") summary.push(short(get("Documented in")));
-	if (kind === "person") {
-		const pubs = sections.find((x) => x.heading === "Publications")?.list;
-		if (pubs) summary = [`author of ${short(pubs)}`];
-	}
-	// Other kinds (labs, journals, regions, cultures, chronology systems): no summary line;
+	// Other kinds (labs, regions, cultures, chronology systems): no summary line;
 	// their key facts are short enough
 	summary = dedupe(summary);
 
@@ -836,18 +840,31 @@ function objsOfAnalysis(a) {
 	return [...new Set(iris(a, P("afx", "AFX_0000399")).flatMap((s) => subs(s, P("crmsci", "O5_removed"))).flatMap((st) => iris(st, P("crmsci", "O3_sampled_from"))))];
 }
 
-// Publications (page /data/publications/<citation key>/)
+// Publications (page /id/pub/<uuid>/, or /data/publications/<citation key>/ in older data; pubPath)
 const publications = [...out.keys()].filter(isPublication).map((iri) => {
 	const docs = subs(iri, P("crm", "P70i_is_documented_in")).filter((x) => kindOf(x));
-	const journal = iris(iri, P("dcterms", "isPartOf"))[0];
+	// a journal by name (prism:publicationName, planning#70); a chapter's book is its helper node
+	// <pub>/book (dcterms:isPartOf); older data also linked journals that way
+	const journalName = first(iri, P("prism", "publicationName"));
+	const container = iris(iri, P("dcterms", "isPartOf"))[0];
+	const journal = journalName ? { text: journalName } : container ? link(container) : null;
+	const inBook = !journalName && !!container && types(container).includes(P("fabio", "Book"));
 	const pages = [first(iri, P("prism", "startingPage")), first(iri, P("prism", "endingPage"))].filter(Boolean).join("–") || first(iri, P("prism", "pageRange"));
+	const { names, etAl } = authorsOf(iri);
+	const editors = splitNames(first(iri, P("dc", "contributor")) || (inBook ? first(container, P("dc", "contributor")) : null));
+	const path = pubPath(iri);
 	return {
-		iri, key: pubKey(iri), path: `/data/publications/${pubKey(iri)}/`,
+		iri, key: pubKey(iri), path, legacyPath: legacyPubPath(iri),
+		files: hasPubIri(iri) ? { ttl: path.replace(/\/$/, ".ttl"), jsonld: path.replace(/\/$/, ".jsonld") } : null,
 		citation: citation(iri), title: first(iri, P("dcterms", "title")),
-		authors: authorsOf(iri).map((a) => link(a.iri)), year: first(iri, P("fabio", "hasPublicationYear")),
-		journal: journal ? link(journal) : null, inBook: journal ? types(journal).includes(P("fabio", "Book")) : false, volume: first(iri, P("prism", "volume")), pages,
+		authors: [...names.map((a) => (a.iri ? link(a.iri) : { text: a.name })), ...(etAl ? [{ text: "et al." }] : [])],
+		// "Family, Given" names are separated as in the data, by semicolons
+		nameSep: [...names, ...editors.names].some((a) => !a.iri && a.name.includes(",")) ? "; " : ", ",
+		editors: [...editors.names.map((a) => ({ text: a.name })), ...(editors.etAl ? [{ text: "et al." }] : [])],
+		year: first(iri, P("fabio", "hasPublicationYear")),
+		journal, inBook, volume: first(iri, P("prism", "volume")), pages,
 		doi: first(iri, P("prism", "doi")), classes: types(iri).map(link),
-		summary: [citation(iri), journal ? labelOf(journal) || link(journal).text : null, pages ? `pp. ${pages}` : null].filter(Boolean),
+		summary: [citation(iri), journal ? (container && !journalName && labelOf(container)) || journal.text : null, pages ? `pp. ${pages}` : null].filter(Boolean),
 		finds: sortLinks(docs.filter((x) => kindOf(x) === "find").map(link)),
 		findsTable: withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), FIND_FILTERS), findsCaption: FINDS_CAPTION,
 		analyses: sortLinks(docs.filter((x) => kindOf(x) === "analysis").map(link)),
@@ -923,6 +940,14 @@ if (siteMapData) {
 }
 
 const releasedPublications = publications.filter((p) => p.released);
+// Turtle and JSON-LD downloads: every record, and every publication with a pub/<uuid> IRI
+const downloads = [...records, ...publications.filter((p) => p.files)];
+// A publication whose page moved to /id/pub/<uuid>/ (planning#70): its old address, and that of its
+// analyses page, forward there (published posts link them; the site has no server-side redirects)
+const publicationRedirects = publications.filter((p) => p.path !== p.legacyPath).flatMap((p) => [
+	{ from: p.legacyPath, to: p.path, title: p.citation },
+	...(p.released ? [{ from: p.legacyPath + "analyses/", to: p.path + "analyses/", title: `Analyses in ${p.citation}` }] : []),
+]);
 
 // Full dump and VoID description (website#19). The dump /data/lod-am.ttl is the union of all
 // released files (data/published/*.ttl), each triple once; the vocabularies in data/vocab are not
@@ -1000,4 +1025,4 @@ const listTables = {
 	find: withFilters(findsTable(byKind.find.map((r) => r.iri)), FIND_FILTERS),
 	analysis: withFilters(analysesTable(byKind.analysis.map((r) => r.iri)), ANALYSIS_FILTERS),
 };
-export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, publications, releasedPublications, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };
+export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, publications, releasedPublications, downloads, publicationRedirects, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };

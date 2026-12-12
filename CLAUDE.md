@@ -166,6 +166,10 @@ icon carries meaning). External fetches (link previews, Crossref) are cached in
   forwards to `lod-am.net/id/…`, where pages and nginx content negotiation stay. Code and data must switch in the
   same merge (the old data with the new code, or the reverse, stops the build at the posts' `about:` IRIs).
   Published posts keep their text (diary); only their `about:` front matter moved.
+- **Stable IRIs** (planning#70, 2026-12-12): publications are `pub/<uuid>`; their page moved to `/id/pub/<uuid>/`
+  (with `.ttl`/`.jsonld`), the old `/data/publications/<key>/` addresses forward there. Authors and editors are one
+  string, the journal a name; no person or journal pages. The code reads the older data too (citation-key paths,
+  persons), so it can merge before the first release with `pub/<uuid>` IRIs (`docs/components.md`).
 
 ## LOD-AM project (shared block: keep identical in every repo)
 Source of truth: knowledge-graph `CLAUDE.md`. Edit it there first, then copy it unchanged; CI (`scripts/check_shared_block.sh`) fails on drift.

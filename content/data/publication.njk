@@ -15,7 +15,8 @@ eleventyComputed:
   {%- set entity = { kindLabel: "Publication", label: pub.title, summary: pub.summary, icon: "/img/literature-logo.svg" } %}
   {% include "lodam/header.njk" %}
   <dl class="entity-facts">
-    <dt>Authors</dt><dd>{% for v in pub.authors %}{% include "lodam/value.njk" %}{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+    <dt>Authors</dt><dd>{% for v in pub.authors %}{% include "lodam/value.njk" %}{% if not loop.last %}{{ pub.nameSep }}{% endif %}{% endfor %}</dd>
+    {% if pub.editors.length %}<dt>{{ "Editors of the book" if pub.inBook else "Editors" }}</dt><dd>{% for v in pub.editors %}{% include "lodam/value.njk" %}{% if not loop.last %}{{ pub.nameSep }}{% endif %}{% endfor %}</dd>{% endif %}
     {% if pub.year %}<dt>Year</dt><dd>{{ pub.year }}</dd>{% endif %}
     {% if pub.journal %}<dt>{{ "In" if pub.inBook else "Journal" }}</dt><dd>{% set v = pub.journal %}{% include "lodam/value.njk" %}{% if pub.volume %}, vol. {{ pub.volume }}{% endif %}</dd>{% endif %}
     {% if pub.pages %}<dt>Pages</dt><dd>{{ pub.pages }}</dd>{% endif %}
@@ -63,5 +64,11 @@ eleventyComputed:
     { label: "Class", values: pub.classes }
   ] } %}
   {% include "lodam/technical.njk" %}
+  {%- if pub.files %}
+  <p class="small mt-3 mb-0" data-pagefind-ignore>Data of this record:
+    <a href="{{ pub.files.ttl }}" type="text/turtle" download>Turtle</a> ·
+    <a href="{{ pub.files.jsonld }}" type="application/ld+json" download>JSON-LD</a>
+    <span class="text-body-secondary">(the publication's bibliographic data; licence CC BY 4.0)</span></p>
+  {%- endif %}
   </div>
 </div>
