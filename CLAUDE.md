@@ -57,7 +57,7 @@ remote images). Network errors there are warnings, not build failures.
   `public/img/maps/tiles/`, zoom 5–8, from `scripts/map/build_maps.py`, offline; see `data/README.md`) on every site
   page, markers placed at build time; with JavaScript a self-hosted Leaflet map (`public/js/site-map.js`, planning#64); histograms on the publication analyses page from `_config/charts.js` (static SVG).
   Chronology and phase pages draw the phases' reported start and end years on an axis (`timeline()`, owner's OK
-  2026-12-12, planning#68); nothing else is derived.
+  2026-12-12, planning#68).
 - **Query editor and search** (planning#22, #17): `/query/` is YASGUI (`@zazuko/yasgui`, self-hosted,
   `public/js/query.js`) fixed to the public read-only endpoint (`_data/metadata.js` `sparqlEndpoint`,
   triplestore); it sends nothing before "Run", stores nothing, and has the LOV autocompleters and
