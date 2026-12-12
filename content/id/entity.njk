@@ -9,7 +9,7 @@ eleventyComputed:
   title: "{{ record.label | safe }} · {{ record.kindLabel }} · LOD-AM"
   description: "{{ record.description | safe }}"
 ---
-<div class="entity" data-pagefind-body data-pagefind-filter="kind:{{ record.kindLabel }}">
+<div class="entity entity--sections" data-pagefind-body data-pagefind-filter="kind:{{ record.kindLabel }}">
   <nav aria-label="Breadcrumb" class="small mb-2" data-pagefind-ignore>
     <a href="/data/">Data</a> › <a href="/data/{{ lodam.KINDS[record.kind].slug }}/">{{ lodam.KINDS[record.kind].plural }}</a>
   </nav>
@@ -40,10 +40,11 @@ eleventyComputed:
   {%- endif %}
 
   {% for s in record.sections %}{% if not s.tech %}
-  <section class="mt-4{% if s.computed %} computed-box{% endif %}" aria-labelledby="s{{ loop.index }}">
+  <section class="mt-4{% if s.computed %} computed-box{% endif %}{% if s.wide %} entity-wide{% endif %}" aria-labelledby="s{{ loop.index }}">
     <h2 id="s{{ loop.index }}" class="h4">{{ s.heading }}{% if s.list or s.count %} <span class="text-body-secondary fs-6">({{ s.count or s.list.length }})</span>{% endif %}</h2>
     {% if s.computed %}<p class="computed-label">Computed by this analysis run, not reported data</p>{% endif %}
-    {% if s.caption %}<p class="small text-body-secondary">{{ s.caption }}</p>{% endif %}
+    {% if s.caption or (s.table and s.table.filters) %}<p class="small text-body-secondary reading-column ms-0">{{ s.caption }}
+    {%- if s.table and s.table.filters %} <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span>{% endif %}</p>{% endif %}
     {% if s.list %}
     <ul class="entity-list">
       {%- for v in s.list %}<li>{% include "lodam/value.njk" %}</li>{% endfor %}
@@ -59,6 +60,7 @@ eleventyComputed:
     </div>
     {% elif s.table %}
     {%- set t = s.table %}{% set tid = "s" + loop.index %}
+    {%- if t.filters %}{% set tableNoun = ["analysis", "analyses"] if t.head[0] == "Analysis" else ["find", "finds"] %}{% endif %}
     {% include "lodam/table.njk" %}
     {% endif %}
   </section>
@@ -77,5 +79,6 @@ eleventyComputed:
   {%- set tech = { iri: record.iri, facts: record.tech, sections: record.sections } %}
   {% include "lodam/technical.njk" %}
 
+  {%- if record.sections | selectattr("filtered") | length %}<script src="/js/table-filter.js?v={{ assetVersion }}"></script>{% endif %}
   <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
 </div>

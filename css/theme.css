@@ -488,6 +488,11 @@ a:hover { text-decoration: underline; }
 .entity { max-width: 60rem; }
 .entity--full { max-width: none; }
 .entity-narrow { max-width: 60rem; }
+/* Record pages: wide sections (finds tables, a run's result and records) use the page width, the rest
+   keeps the record width (planning#68) */
+.entity--sections { max-width: none; }
+.entity--sections > :not(.entity-wide) { max-width: 60rem; }
+.entity--sections > .entity-with-map { max-width: calc(60rem + var(--bs-gutter-x)); }
 /* Record header (docs/components.md): kind, title, summary line */
 .entity-kind {
   font-size: 0.8rem;
@@ -635,6 +640,8 @@ a:hover { text-decoration: underline; }
 .entity-table.js-striped tbody tr:hover > * { background-color: var(--lodam-row-hover); }
 /* Tables of values per analysis (planning#10): the analysis number stays visible while the
    table scrolls sideways on narrow screens */
+/* many value columns (a run's result, a publication's analyses): a smaller size, so they fit the width (planning#68) */
+.entity-table--values { font-size: 0.875rem; }
 .entity-table--values td { white-space: nowrap; }
 .entity-table--values tbody th { position: sticky; left: 0; z-index: 1; }
 .entity-table--values thead th:first-child { position: sticky; left: 0; z-index: 2; }
