@@ -443,7 +443,9 @@ function makeView(iri, kind) {
 		// Results (has output): element mass fractions and lead isotope ratios
 		used.add(P("afx", "AFX_0000395"));
 		const { elementRows, ratioRows } = resultsOf(iri);
-		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells) } });
+		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
+			// on wide screens the rows run on in two or three side-by-side tables (planning#66; layout only)
+			split: elementRows.length >= 12 ? 3 : elementRows.length >= 6 ? 2 : 1 } });
 		summary = [[elementRows.length && "Chemical composition", ratioRows.length && "Lead isotope ratios"].filter(Boolean).join(", "),
 			ctx.map(shortContext).join("; "), short(get("Dated by its context to")), short(get("Carried out by"))];
 		if (ratioRows.length) sections.push({ heading: "Lead isotope ratios", caption: "Ratios as reported (dimensionless).", table: { head: ["Ratio", "Value"], numeric: [1], rows: ratioRows.map((r) => r.cells) } });
