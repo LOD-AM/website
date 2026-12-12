@@ -286,7 +286,12 @@ function findsTable(finds, self) {
 			cell(c.features.map(link)),
 			cell(c.sites.map(link)),
 			cell(c.phases.map(link)),
-			cell(analysesOf(f).map((a) => ({ ...link(a), text: (labelOf(a) || "analysis").split(" of ")[0] }))),
+			// "Chemical analysis TR-8/116" in the row of TR-8/116: the number is the find's, so only the kind is shown
+			// (the full name stays in the title); planning#68
+			cell(analysesOf(f).map((a) => {
+				const name = (labelOf(a) || "analysis").split(" of ")[0], n = numberOf(f);
+				return { ...link(a), text: n && name.endsWith(" " + n) ? name.slice(0, -n.length - 1) : name, title: labelOf(a) || undefined };
+			})),
 		] };
 	}).sort((a, b) => collator.compare(a.sort, b.sort)).map((r) => r.cells);
 	const head = ["Find", "Type", "Material", "Feature", "Site", "Phase (by context)", "Analyses"];
@@ -347,6 +352,8 @@ function shortContext(c) {
 // Drop summary items that an earlier item already contains (a phase named in a feature's label)
 const dedupe = (items) => items.filter(Boolean).filter((x, i, a) => !a.slice(0, i).some((y) => y.includes(x)));
 
+const FIND_FILTERS = ["Type", "Material", "Feature", "Site", "Phase (by context)"];
+const ANALYSIS_FILTERS = ["Results", "Type", "Material", "Site", "Phase (by context)", "Laboratory"];
 const FINDS_CAPTION = "Find number as in the source; the phase is that of the find's context (feature or site).";
 
 // --- Analysis runs (LOD-AM/planning#52) ---------------------------------------------------------
@@ -394,7 +401,9 @@ function makeView(iri, kind) {
 	const techFact = (label, values) => { if (values.length) tech.push({ label, values }); };
 	const get = (label) => facts.find((f) => f.label === label)?.values;
 	const list = (heading, links) => { if (links.length) sections.push({ heading, list: sortLinks(links) }); };
-	const table = (heading, t, caption) => { if (t.rows.length) sections.push({ heading, caption, table: t, count: t.count }); };
+	const table = (heading, t, caption, wide) => { if (t.rows.length) sections.push({ heading, caption, table: t, count: t.count, wide, filtered: Boolean(t.filters && t.filters.length) }); };
+	// Finds of a site, feature or type: the full page width and the list filters (planning#68)
+	const findsSection = (heading, finds) => table(heading, withFilters(findsTable(finds, iri), FIND_FILTERS), FINDS_CAPTION, true);
 
 	// Names: every label with its language
 	const names = [...use(P("rdfs", "label")), ...use(P("skos", "prefLabel")), ...use(P("foaf", "name"))];
@@ -476,9 +485,12 @@ function makeView(iri, kind) {
 		fact("Archived at", [...new Set(results.flatMap((r) => iris(r, P("dcterms", "isPartOf"))))].map((a) => ({ ...link(a), text: doi(a), note: "Zenodo" })));
 		for (const r of results) {
 			const f = resultFile(r);
-			if (f) sections.push({ heading: `Result: ${r.split("/").pop()}`, computed: true, caption: "Computed by this run from the values of the records listed below, as its code does; not values reported for any record. Cells as in the result file.", table: resultTable(f) });
+			if (f) sections.push({ heading: `Result: ${r.split("/").pop()}`, computed: true, wide: true, caption: "Computed by this run from the values of the records listed below, as its code does; not values reported for any record. Cells as in the result file.", table: resultTable(f) });
 		}
-		list("Records used", records.map(link));
+		// the analyses it used as the analyses list's table (planning#68), anything else as a list
+		table("Records used", withFilters(analysesTable(records.filter((x) => kindOf(x) === "analysis")), ANALYSIS_FILTERS),
+			"Each analysis with what it reports, its find and the find's context; the values are on the analysis pages.", true);
+		list(records.some((x) => kindOf(x) === "analysis") ? "Other records used" : "Records used", records.filter((x) => kindOf(x) !== "analysis").map(link));
 		summary = ["Statistical analysis run", short(get("Data release")), short(get("Ended"))];
 	}
 
@@ -510,9 +522,31 @@ function makeView(iri, kind) {
 				...[iri, ...parts].flatMap((x) => subs(x, P("crmarchaeo", "AP21i_is_contained_in"))),
 				...places.flatMap((pl) => subs(pl, P("crm", "P53_has_former_or_current_location"))).filter((x) => kindOf(x) === "find"),
 			];
-			table("Finds", findsTable([...new Set(finds)], iri), FINDS_CAPTION);
+			findsSection("Finds", [...new Set(finds)]);
 		}
 	}
+
+	// Timeline (planning#68; owner, 2026-12-12): the phases of a chronology system as bars from their
+	// reported start to their reported end, on a year axis. Only the drawing uses the numbers; the dates
+	// shown are the reported ones, and a phase without dates is listed without a bar.
+	const timeline = (schemeIri, current) => {
+		const phases = subs(schemeIri, P("skos", "inScheme")).filter((x) => kindOf(x) === "period").map((ph) => {
+			const t = iris(ph, P("crm", "P4_has_time-span"))[0];
+			const b = t && first(t, P("crm", "P79_beginning_is_qualified_by")), e = t && first(t, P("crm", "P80_end_is_qualified_by"));
+			return { ...link(ph), start: b != null && b !== "" ? Number(b) : null, end: e != null && e !== "" ? Number(e) : null,
+				dates: b || e ? `${year(b)} – ${year(e)}` : "no dates given", current: ph === current };
+		});
+		const dated = phases.filter((x) => Number.isFinite(x.start) && Number.isFinite(x.end));
+		if (dated.length < 2 && !(dated.length && current)) return null;
+		const lo = Math.min(...dated.map((x) => x.start)), hi = Math.max(...dated.map((x) => x.end));
+		const step = [50, 100, 200, 250, 500, 1000].find((st) => (hi - lo) / st <= 6) || 1000;   // at most about 7 labels
+		const from = Math.floor(lo / step) * step, to = Math.ceil(hi / step) * step, pos = (y) => (100 * (y - from)) / (to - from || 1);
+		const ticks = [];
+		for (let y = from; y <= to; y += step) ticks.push({ at: pos(y), text: year(String(y)) });
+		const rows = phases.sort((a, b) => (a.start ?? Infinity) - (b.start ?? Infinity) || collator.compare(a.text, b.text))
+			.map((x) => (Number.isFinite(x.start) && Number.isFinite(x.end) ? { ...x, left: pos(x.start), width: Math.max(pos(x.end) - pos(x.start), 0.6) } : x));
+		return { scheme: link(schemeIri), rows, ticks };
+	};
 
 	if (kind === "period") {
 		const ts = use(P("crm", "P4_has_time-span")).map((o) => o.value)[0];
@@ -520,13 +554,19 @@ function makeView(iri, kind) {
 		fact("Chronology system", use(P("skos", "inScheme")).map(val));
 		fact("Part of (culture)", use(P("crm", "P9i_forms_part_of")).map(val));
 		list("Contexts dated to this phase", subs(iri, P("crm", "P8i_witnessed")).map(link));
+		for (const sch of iris(iri, P("skos", "inScheme"))) {
+			const tl = timeline(sch, iri);
+			if (tl) sections.push({ heading: `In the ${tl.scheme.text}`, timeline: tl, caption: "Each phase from its start to its end as given by the chronology system; this phase is highlighted." });
+		}
 		summary = [short(get("Time-span")), short(get("Part of (culture)")), short(get("Chronology system"))];
 	}
 	if (kind === "culture") list("Phases", use(P("crm", "P9_consists_of")).map(val));
 	if (kind === "chronology") {
 		// the publication the chronology comes from (dcterms:source; knowledge-graph CONVENTIONS "Local periods")
 		fact("Source", use(P("dcterms", "source")).map(val));
-		list("Phases in this system", subs(iri, P("skos", "inScheme")).filter((x) => kindOf(x)).map(link));
+		const tl = timeline(iri);
+		if (tl) sections.push({ heading: "Phases in this system", count: tl.rows.length, timeline: tl, caption: "Each phase from its start to its end as given by the chronology system." });
+		else list("Phases in this system", subs(iri, P("skos", "inScheme")).filter((x) => kindOf(x)).map(link));
 		summary = get("Source") ? [`after ${short(get("Source"))}`] : [];
 	}
 
@@ -539,7 +579,7 @@ function makeView(iri, kind) {
 		list("Narrower", subs(iri, P("skos", "broader")).map(link));
 		summary = [get("Broader") ? `narrower term of ${short(get("Broader"))}` : "", short(get("Scheme"))];
 		const ofType = subs(iri, P("crm", "P2_has_type")).filter((x) => kindOf(x));
-		table("Finds of this type", findsTable(ofType.filter((x) => kindOf(x) === "find"), iri), FINDS_CAPTION);
+		findsSection("Finds of this type", ofType.filter((x) => kindOf(x) === "find"));
 		list("Other records of this type", ofType.filter((x) => kindOf(x) !== "find").map(link));
 	}
 
@@ -809,7 +849,7 @@ const publications = [...out.keys()].filter(isPublication).map((iri) => {
 		doi: first(iri, P("prism", "doi")), classes: types(iri).map(link),
 		summary: [citation(iri), journal ? labelOf(journal) || link(journal).text : null, pages ? `pp. ${pages}` : null].filter(Boolean),
 		finds: sortLinks(docs.filter((x) => kindOf(x) === "find").map(link)),
-		findsTable: withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), ["Type", "Material", "Feature", "Site", "Phase (by context)"]), findsCaption: FINDS_CAPTION,
+		findsTable: withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), FIND_FILTERS), findsCaption: FINDS_CAPTION,
 		analyses: sortLinks(docs.filter((x) => kindOf(x) === "analysis").map(link)),
 		results: resultsTables(docs.filter((x) => kindOf(x) === "analysis")),
 		histograms: histogramsOf(docs.filter((x) => kindOf(x) === "analysis")),
@@ -957,7 +997,7 @@ const dump = { path: DUMP_PATH, voidPath: VOID_PATH, triples: dumpStore.size };
 
 // Filterable tables for the lists of finds and analyses (planning#63)
 const listTables = {
-	find: withFilters(findsTable(byKind.find.map((r) => r.iri)), ["Type", "Material", "Feature", "Site", "Phase (by context)"]),
-	analysis: withFilters(analysesTable(byKind.analysis.map((r) => r.iri)), ["Results", "Type", "Material", "Site", "Phase (by context)", "Laboratory"]),
+	find: withFilters(findsTable(byKind.find.map((r) => r.iri)), FIND_FILTERS),
+	analysis: withFilters(analysesTable(byKind.analysis.map((r) => r.iri)), ANALYSIS_FILTERS),
 };
 export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, publications, releasedPublications, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };

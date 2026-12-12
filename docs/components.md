@@ -60,6 +60,9 @@ table, cells exactly as in the file (a ChEBI or MaRDI IRI is shown by its name).
 `entity.njk` puts it in a `.computed-box` (dashed ochre frame) with the label "Computed by this analysis run, not
 reported data" (`.computed-label`, ochre: AA in both modes). Solid ochre (`.data-box`) means data; the dash and the
 label mean interpretation. Record pages never show these values; analyses list "Used in analysis runs".
+The result table and "Records used" take the full page width (`.entity-wide`, below). "Records used" is
+the analyses table with the list filters (what each analysis reports, its find and the find's context);
+other records the run used stay a list.
 
 ## Tables of finds and features
 `findsTable()` and `featuresTable()` in `_data/lodam.js`, rendered with `_includes/lodam/table.njk`
@@ -67,7 +70,13 @@ label mean interpretation. Record pages never show these values; analyses list "
 publication pages instead of long lists. There is one row per record, sorted by feature and find
 number, and the first cell is the row header. A column that only repeats the page's own record (the
 site on a site page) is left out. Values come from the data; the phase is the phase of the find's
-context. On record pages the tables don't sort or filter on the client: the page works without JavaScript.
+context. The finds tables on site, feature and type pages take the full page width and get the list
+filters below (`findsSection()`); the page works without JavaScript, and `table-filter.js` loads only on
+pages with a filtered table. In the Analyses column an analysis shows its kind ("Chemical analysis"); the
+full label is its tooltip, since the find is already the row.
+
+Record pages put each section in `.entity--sections`: text sections keep 60rem, a section with `wide: true`
+gets `.entity-wide` and the full container width (planning#68).
 
 ## List filters (`/data/finds/`, `/data/analyses/`)
 The lists of finds and analyses are tables (`lodam.listTables`: `findsTable()` and `analysesTable()`,
@@ -82,6 +91,15 @@ The analyses table's "Results" says whether an analysis has a composition or lea
 not the values; type, material, site and phase are those of the sampled find.
 The finds table on a publication page uses the same filters and the full page width (`.entity--full`
 with `.entity-narrow` around the rest, planning#66).
+
+## Timeline of a chronology (`timeline()`, planning#68)
+On a chronology system's page ("Phases in this system") and on each of its phases' pages ("In the …"),
+`_includes/lodam/timeline.njk` draws the phases as bars on a year axis: start and end exactly as reported
+(P4 → P79/P80), sorted by start, the page's own phase highlighted (`aria-current`). Nothing is computed
+beyond placing the reported years on the axis (owner, 2026-12-12); a phase without dates gets a row and
+"no dates given" but no bar. The axis and bars are `aria-hidden`; the dates are text in each row. Ticks
+fall every 50 to 1000 years (at most six intervals); phones hide every other tick label. Shown only when
+at least two phases of the system have dates.
 
 ## Analyses of a publication
 `/data/publications/<key>/analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
@@ -152,6 +170,13 @@ marks the section being read); narrower screens keep one column. `_config/postCa
 1200 × 630 card per published post at build time (`/img/og/<fileSlug>.png`: title, series part, date,
 palette and logo; sharp renders an SVG with DejaVu Sans), used for `og:image`, `twitter:image` and the
 JSON-LD `image`; `npm run check` fails if one is missing.
+
+## Topics, About and 404 (planning#68)
+`/topics/` shows one card per top-level topic (`.topic-group`, in CSS columns so short cards don't leave
+gaps) with its narrower topics as chips (`.tag`, the same colours as on posts) and their post counts.
+`/about/` uses the blog's `.reading-column`; the goals are `.about-goals` (a light list with malachite
+markers) and the disclaimer a small note below (`.about-disclaimer`); the text is the owner's. The 404 page
+has a search form (to `/search/`, like the navbar's), "Go Home", "Browse the data" and links to the lists.
 
 ## Kind tiles (home page, `/data/`)
 A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).
