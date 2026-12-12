@@ -105,7 +105,9 @@ Series: `_data/series.js` lists the posts of a series by file name (no front mat
 posts get "Part n of m"; Home and Blog show a "Start here" card for every series (`_includes/series-card.njk`,
 in the order of `series.js`). Add new posts (and new series) there.
 Every post page carries schema.org `BlogPosting` JSON-LD (built in `_config/filters.js`,
-author profiles in `_data/metadata.js` → `sameAs`); `npm run check` verifies it.
+author profiles in `_data/metadata.js` → `sameAs`); `npm run check` verifies it. Each post gets a preview
+card made at build time (`_config/postCards.js`, `/img/og/<fileSlug>.png`) and, from four sections on, an
+"On this page" list beside the text on wide screens (`docs/components.md`, planning#66).
 Shortcodes: `{% academicLink "https://doi.org/..." %}` (DOI card, title from Crossref),
 `{% linkPreview url %}`, `{% linkPreviewCard url, "title" %}`, `{% icon "house" %}`
 (Bootstrap Icons inlined from the npm package; add a label as 2nd argument if the
