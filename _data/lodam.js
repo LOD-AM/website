@@ -294,6 +294,32 @@ function findsTable(finds, self) {
 	const keep = head.map((_, i) => i === 0 || !rows.length || !rows.every((r) => !r[i].multi && r[i].text === selfLabel));
 	return { head: head.filter((_, i) => keep[i]), rows: rows.map((r) => r.filter((_, i) => keep[i])), count: rows.length };
 }
+// Table of analyses for /data/analyses/ (planning#63): one row per analysis with what was measured
+// (composition, lead isotope ratios: whether the record has such results, not the values), the sampled
+// find and the find's context, sorted like the finds.
+function analysesTable(analyses) {
+	const rows = analyses.map((a) => {
+		const samples = iris(a, P("afx", "AFX_0000399"));
+		const objects = [...new Set(samples.flatMap((s) => subs(s, P("crmsci", "O5_removed"))).flatMap((st) => iris(st, P("crmsci", "O3_sampled_from"))))];
+		const finds = [...new Set(objects.flatMap((o) => (kindOf(o) === "find" ? [o] : iris(o, P("crm", "P46i_forms_part_of")))))];
+		const ctx = finds.map(contextOf);
+		const { elementRows, ratioRows } = resultsOf(a);
+		const sort = [short(ctx.flatMap((c) => c.features).map(link)), ...finds.map((f) => numberOf(f) || labelOf(f) || f), numberOf(a) || ""].join(" ");
+		return { sort, cells: [
+			{ ...link(a), text: numberOf(a) || (labelOf(a) || link(a).text).split(" of ")[0], title: labelOf(a) || undefined },
+			cell([elementRows.length && { text: "chemical composition" }, ratioRows.length && { text: "lead isotope ratios" }].filter(Boolean)),
+			cell(finds.map((f) => ({ ...link(f), text: numberOf(f) || link(f).text, title: labelOf(f) || undefined }))),
+			cell([...new Set(finds.flatMap((f) => iris(f, P("crm", "P2_has_type"))))].map(link)),
+			cell([...new Set(finds.flatMap((f) => iris(f, P("crm", "P45_consists_of"))))].map((m) => ({ ...link(m), text: link(m).short || link(m).text }))),
+			cell([...new Set(ctx.flatMap((c) => c.sites))].map(link)),
+			cell([...new Set(ctx.flatMap((c) => c.phases))].map(link)),
+			cell(iris(a, P("crm", "P14_carried_out_by")).map(link)),
+		] };
+	}).sort((a, b) => collator.compare(a.sort, b.sort)).map((r) => r.cells);
+	return { head: ["Analysis", "Results", "Find", "Type", "Material", "Site", "Phase (by context)", "Laboratory"], rows, count: rows.length, nowrap: [2] };
+}
+// Columns a visitor can filter a list table by (public/js/table-filter.js), by heading
+const withFilters = (table, names) => ({ ...table, filters: names.map((n) => table.head.indexOf(n)).filter((i) => i > 0) });
 function featuresTable(features) {
 	const rows = features.map((f) => ({ sort: labelOf(f) || f, cells: [
 		link(f),
@@ -913,4 +939,9 @@ function voidOf() {
 }
 const dump = { path: DUMP_PATH, voidPath: VOID_PATH, triples: dumpStore.size };
 
-export default { ID, KINDS, records, byKind, publications, releasedPublications, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };
+// Filterable tables for the lists of finds and analyses (planning#63)
+const listTables = {
+	find: withFilters(findsTable(byKind.find.map((r) => r.iri)), ["Type", "Material", "Feature", "Site", "Phase (by context)"]),
+	analysis: withFilters(analysesTable(byKind.analysis.map((r) => r.iri)), ["Results", "Type", "Material", "Site", "Phase (by context)", "Laboratory"]),
+};
+export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, publications, releasedPublications, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };

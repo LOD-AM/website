@@ -3,17 +3,21 @@
     Optional `mapShortCaption`: one line with the sources link instead of the full caption, and
     `mapEager`: load the image at once (both for the home page, where the map is in the first screen).
     Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
-    markers keep their place in % of it. -#}
+    markers keep their place in % of it.
+    Zoomable map (planning#64): with JavaScript, public/js/site-map.js replaces the frame with a Leaflet
+    map of the self-hosted tiles (`m.tiles`), the same markers (data-lat/-lon) clustered; a site page
+    opens zoomed to its site (data-focus). Without JavaScript this static map stays. -#}
 {%- set m = lodam.maps %}{% set c = m.crop %}
 {%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
-<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap">
+{%- set focus = false %}{% for x in m.sites %}{% if currentIri and x.iri == currentIri %}{% set focus = x.lat + "," + x.lon %}{% endif %}{% endfor %}
+<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% endif %}{% endif %}>
   <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
     <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
     <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
       alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; marked: {% for x in m.sites %}{{ x.label }}{% if not loop.last %}, {% endif %}{% endfor %}." eleventy:ignore>
     {%- for x in m.sites %}
     {%- set cur = currentIri and x.iri == currentIri %}
-    <a class="site-map__marker{% if cur %} site-map__marker--current{% endif %}{% if x.flip %} site-map__marker--flip{% endif %}" href="{{ x.path }}" style="left: {{ x.left | round(3) }}%; top: {{ x.top | round(3) }}%"{% if cur %} aria-current="page"{% endif %}>
+    <a class="site-map__marker{% if cur %} site-map__marker--current{% endif %}{% if x.flip %} site-map__marker--flip{% endif %}" href="{{ x.path }}" data-lat="{{ x.lat }}" data-lon="{{ x.lon }}" style="left: {{ x.left | round(3) }}%; top: {{ x.top | round(3) }}%"{% if cur %} aria-current="page"{% endif %}>
       <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">{{ x.label }}</span>
     </a>
     {%- endfor %}
@@ -27,8 +31,15 @@
   {%- else %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
     The area of the LOD-AM research database, {{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N,
-    with the released sites{% if currentIri %}; this site is highlighted{% endif %}. North is up. Rivers, natural lakes and coastlines as today;
+    with the released sites{% if currentIri %}; this site is highlighted{% endif %}{% if m.tiles %}<span class="site-map__zoom-hint" hidden>; zoom with the buttons, by pinching, or with the mouse wheel after a click into the map</span>{% endif %}. North is up. Rivers, natural lakes and coastlines as today;
     modern reservoirs are left out. Relief: Copernicus DEM GLO-90; rivers: HydroRIVERS; lakes and sea: Natural Earth (<a href="/data/#map-sources">sources</a>).
   </figcaption>
   {%- endif %}
 </figure>
+{%- if m.tiles and not siteMapAssets %}{% set siteMapAssets = true %}
+<link rel="stylesheet" href="/css/leaflet.css?v={{ assetVersion }}">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v={{ assetVersion }}">
+<script src="/js/leaflet/leaflet.js?v={{ assetVersion }}" defer></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v={{ assetVersion }}" defer></script>
+<script src="/js/site-map.js?v={{ assetVersion }}" defer></script>
+{%- endif %}

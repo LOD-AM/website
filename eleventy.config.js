@@ -38,7 +38,12 @@ export default async function(eleventyConfig) {
     "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js": "/js/bootstrap.bundle.min.js",
     // SPARQL query editor (planning#22), self-hosted like Bootstrap; loaded only on /query/
     "node_modules/@zazuko/yasgui/build/yasgui.min.js": "/js/yasgui/yasgui.min.js",
-    "node_modules/@zazuko/yasgui/build/yasgui.min.css": "/css/yasgui.min.css"
+    "node_modules/@zazuko/yasgui/build/yasgui.min.css": "/css/yasgui.min.css",
+    // Zoomable site map (planning#64), self-hosted: the library, clustering and the tiles come from this site
+    "node_modules/leaflet/dist/leaflet.js": "/js/leaflet/leaflet.js",
+    "node_modules/leaflet/dist/leaflet.css": "/css/leaflet.css",
+    "node_modules/leaflet.markercluster/dist/leaflet.markercluster.js": "/js/leaflet/leaflet.markercluster.js",
+    "node_modules/leaflet.markercluster/dist/MarkerCluster.css": "/css/leaflet-markercluster.css"
   });
 
   eleventyConfig.addWatchTarget("css/**/*.css");

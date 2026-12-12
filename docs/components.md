@@ -60,7 +60,19 @@ label mean interpretation. Record pages never show these values; analyses list "
 publication pages instead of long lists. There is one row per record, sorted by feature and find
 number, and the first cell is the row header. A column that only repeats the page's own record (the
 site on a site page) is left out. Values come from the data; the phase is the phase of the find's
-context. The tables don't sort or filter on the client: the page works without JavaScript.
+context. On record pages the tables don't sort or filter on the client: the page works without JavaScript.
+
+## List filters (`/data/finds/`, `/data/analyses/`)
+The lists of finds and analyses are tables (`lodam.listTables`: `findsTable()` and `analysesTable()`,
+planning#63). `withFilters()` names the columns a visitor can filter by; `table.njk` marks them
+(`th[data-filter]`, `table[data-filterable]`) and `public/js/table-filter.js` adds a search field and one
+dropdown per marked column, built from the values in the column (a link or text each; an empty cell
+is "not given"). A column with a single value gets no dropdown, so "Site" appears once a second site is
+released. Filtering only hides rows (`hidden`); every other visible row is striped (`.stripe`). The
+filter is kept in the address (`?q=…&type=…`, keys from the column headings) and nothing is stored.
+On phones the form folds behind "Filters (n active)". Without JavaScript the whole table shows.
+The analyses table's "Results" says whether an analysis has a composition or lead isotope ratios,
+not the values; type, material, site and phase are those of the sampled find.
 
 ## Analyses of a publication
 `/data/publications/<key>/analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
@@ -109,6 +121,19 @@ The image's tiles reach beyond the extent (they follow the tile grid); the frame
 (`lodam.maps.crop`), with the whole image on a larger canvas inside it, so the markers keep their
 percentages. A label in the eastern fifth sits left of its dot (`site-map__marker--flip`). The home page
 shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line caption that links to the sources).
+
+**Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
+`public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`
+and `leaflet.markercluster`, copied by `eleventy.config.js`; no other host is contacted). The tiles are
+`public/img/maps/tiles/{z}/{x}/{y}.webp`, zoom 5–8 (8 ≈ 0.45 km per pixel), 3.2 MB in all, only those in
+view are loaded. `map.njk` passes the tiles, zoom range and extent as `data-` attributes and each marker's
+`data-lat`/`data-lon`; the static image stays as the fallback. The map opens on the whole area (site
+pages: zoomed to the site, owner 2026-12-12, with a "Whole area" button), the mouse wheel zooms only after
+a click into the map (the page scrolls otherwise). Nearby sites are clustered (a dark disc with the
+number; a click zooms in); labels are shown permanently up to 12 sites, otherwise on hover and keyboard
+focus. Each pin is a link, reachable with Tab. Controls and labels have fixed colours like the markers.
+Two fixes in `theme.css`: tiles get a transparent outline (otherwise sub-pixel seams show as a faint grid
+at fractional zoom), and the disabled zoom button a readable colour (AA audit).
 
 ## Kind tiles (home page, `/data/`)
 A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).
