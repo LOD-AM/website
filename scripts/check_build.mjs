@@ -4,6 +4,8 @@
 // - every non-draft post in content/blog/ has a page, drafts have none
 // - internal links and assets (href/src starting with "/") resolve
 // - every post page has parseable schema.org JSON-LD (BlogPosting), the home page WebSite
+// - code blocks hold no raw HTML tags (only the highlighter's spans): unescaped code loses its
+//   `<placeholders>` to the browser (planning#65)
 // - every LOD-AM record in data/published/*.ttl (/id/<kind>/<uuid>) has its page, and the
 //   released files are downloadable under /data/; so has every analysis run in data/analyses/runs/
 //   (/id/run/<uuid>, planning#52)
@@ -46,7 +48,15 @@ for (const f of readdirSync(postsDir).filter((f) => extname(f) === ".md")) {
   if (draft && existsSync(page)) errors.push(`draft is published: ${f}`);
   if (!draft && !existsSync(page)) errors.push(`post has no page: ${f}`);
   if (!draft && existsSync(page)) checkJsonLd(page, "BlogPosting");
+  if (!draft && existsSync(page)) checkCodeBlocks(page);
   if (!draft) posts++;
+}
+
+function checkCodeBlocks(file) {
+  for (const [, code] of readFileSync(file, "utf8").matchAll(/<pre[^>]*><code[^>]*>([\s\S]*?)<\/code><\/pre>/g)) {
+    const tag = code.match(/<(?!\/?span[\s>])\/?[a-zA-Z][^>]*>/);
+    if (tag) errors.push(`${file}: raw HTML ${tag[0]} in a code block (unescaped code)`);
+  }
 }
 
 function* htmlFiles(dir) {

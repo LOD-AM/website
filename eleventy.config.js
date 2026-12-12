@@ -62,6 +62,13 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPlugin(pluginSyntaxHighlight, {
     preAttributes: { tabindex: 0 }
   });
+  // The plugin passes ```text blocks through unescaped, so `<kind>` in one became an HTML tag
+  // (planning#65). Prism's own plain-text grammar escapes them; the code stays unhighlighted.
+  eleventyConfig.amendLibrary("md", (md) => {
+    const highlight = md.options.highlight;
+    if (!highlight) return;
+    md.set({ highlight: (str, lang, attrs) => highlight(str, lang && lang.replace(/^text(?=\/|$)/, "plaintext"), attrs) });
+  });
   eleventyConfig.addPlugin(pluginNavigation);
   // The navbar runs the navigation filter on every page. Given only the few pages with
   // eleventyNavigation front matter (the plugin ignores all others), it no longer grows with the
