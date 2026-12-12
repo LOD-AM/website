@@ -287,6 +287,51 @@ a:hover { text-decoration: underline; }
 
 /* Reading width: long texts (posts) at about 70 characters per line */
 .reading-column { max-width: 70ch; margin-inline: auto; }
+/* "On this page" beside long posts (planning#66): only where there is room for it beside the text */
+.post-toc { display: none; }
+@media (min-width: 1200px) {
+  .post-layout--toc {
+    display: grid;
+    grid-template-columns: minmax(0, 70ch) 14rem;
+    justify-content: center;
+    column-gap: 3rem;
+  }
+  .post-layout--toc > .reading-column { grid-column: 1; grid-row: 1; margin-inline: 0; }
+  .post-toc {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    position: sticky;
+    top: 1.5rem;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    margin-top: 6.5rem;
+    font-size: 0.9rem;
+  }
+}
+.post-toc__heading {
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lodam-sage);
+}
+.post-toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid rgba(var(--lodam-line-rgb), 0.15); }
+.post-toc li a {
+  display: block;
+  margin-left: -2px;
+  padding: 0.25rem 0 0.25rem 0.85rem;
+  border-left: 2px solid transparent;
+  color: var(--lodam-text-soft);
+  text-decoration: none;
+}
+.post-toc li a:hover { color: var(--bs-link-color); }
+.post-toc li a[aria-current="true"] { border-left-color: var(--bs-link-color); color: var(--bs-link-color); font-weight: 600; }
+.post-toc ol ol { border-left: 0; }
+.post-toc ol ol a { padding-left: 1.6rem; font-size: 0.85rem; }
+.post-toc__extra { margin-top: 0.4rem; }
 
 /* Post titles in lists: light text, terracotta only on hover, so the accent
    colour stays reserved for links and actions */
