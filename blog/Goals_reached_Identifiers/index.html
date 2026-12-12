@@ -18,14 +18,14 @@
 		<meta property="og:url" content="https://lod-am.net/blog/Goals_reached_Identifiers/">
 		<meta property="og:type" content="article">
 		<meta property="article:published_time" content="2026-11-30">
-		<meta property="og:image" content="https://lod-am.net/img/logo.png">
-		<meta property="og:image:alt" content="LOD-AM logo">
+		<meta property="og:image" content="https://lod-am.net/img/og/Goals_reached_Identifiers.png">
+		<meta property="og:image:alt" content="Preview card: Goals Reached - Identifiers That Outlive My Server">
 		<meta property="og:image:width" content="1200">
 		<meta property="og:image:height" content="630">
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Goals Reached - Identifiers That Outlive My Server">
 		<meta name="twitter:description" content="A goal I never dared to write down. LOD-AM&#39;s records now have persistent identifiers on w3id.org, and it was simpler than I thought.">
-		<meta name="twitter:image" content="https://lod-am.net/img/logo.png">
+		<meta name="twitter:image" content="https://lod-am.net/img/og/Goals_reached_Identifiers.png">
 
 		<!-- Fediverse creator attribution for blog posts -->
 		
@@ -49,7 +49,7 @@
   "FAIR data",
   "research data management"
  ],
- "image": "https://lod-am.net/img/logo.png",
+ "image": "https://lod-am.net/img/og/Goals_reached_Identifiers.png",
  "author": {
   "@type": "Person",
   "@id": "https://lod-am.net/about/#me",
@@ -111,7 +111,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=f1a0c934dd">
+		<link rel="stylesheet" href="/css/theme.css?v=a4f6243d77">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style>/**
  * okaidia theme for JavaScript, CSS and HTML
@@ -351,7 +351,21 @@ pre[class*="language-diff-"] {
 					
 
 
-
+<div class="post-layout post-layout--toc">
+<nav class="post-toc" aria-label="On this page" data-pagefind-ignore="">
+  <p class="post-toc__heading">On this page</p>
+  <ol>
+    <li><a href="#the-problem">The problem</a>
+    </li>
+    <li><a href="#the-simple-solution">The simple solution</a>
+    </li>
+    <li><a href="#what-changed">What changed</a>
+    </li>
+    <li><a href="#a-goal-i-never-formulated">A goal I never formulated</a>
+    </li>
+    <li class="post-toc__extra"><a href="#comments-heading">Comments</a></li>
+  </ol>
+</nav>
 <div class="reading-column">
 <article class="mb-5" data-pagefind-body="" data-pagefind-filter="kind:Blog post">
   <header class="mb-4">
@@ -399,7 +413,7 @@ pre[class*="language-diff-"] {
 <p>And how do you get one? You open a pull request on GitHub. Two small files: a redirect rule and a README naming who is responsible. No fees, no contract, no institution required. My request went in on 27 November, and a few days later it was merged. Since then, <code>https://w3id.org/lod-am/</code> belongs to LOD-AM.</p>
 <h3 id="what-changed">What changed</h3>
 <p>All LOD-AM records now carry identifiers of the form</p>
-<pre class="language-text" tabindex="0"><code class="language-text">https://w3id.org/lod-am/id/<kind>/<uuid></uuid></kind></code></pre>
+<pre class="language-plaintext" tabindex="0"><code class="language-plaintext">https://w3id.org/lod-am/id/&lt;kind>/&lt;uuid></code></pre>
 <p>w3id forwards each of them, path for path, to <code>https://lod-am.net/id/…</code>, and from there it works as before: a browser gets the page, a machine that asks for Turtle or JSON-LD gets the data. Try it:</p>
 <pre class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">curl</span> <span class="token parameter variable">-L</span> <span class="token parameter variable">-H</span> <span class="token string">'Accept: text/turtle'</span> https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8</code></pre>
 <p>Two hops, and you have the analysis as Turtle. The old addresses under <code>lod-am.net/id/</code> still work, because that’s where the pages are served. But they are no longer the <em>names</em> of the records. The names are on w3id now.</p>
@@ -446,6 +460,8 @@ pre[class*="language-diff-"] {
   <div class="giscus"></div>
 </section>
 </div>
+</div>
+<script src="/js/post-toc.js?v=a4f6243d77" defer=""></script>
 
 
 
@@ -475,7 +491,7 @@ pre[class*="language-diff-"] {
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=f1a0c934dd"></script>
+		<script src="/js/theme.js?v=a4f6243d77"></script>
 		<script type="module" src="/dist/AixP7njmmE.js"></script>
 	</body>
 </html>

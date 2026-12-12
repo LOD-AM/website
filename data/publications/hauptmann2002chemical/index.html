@@ -37,7 +37,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=f1a0c934dd">
+		<link rel="stylesheet" href="/css/theme.css?v=a4f6243d77">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -107,7 +107,8 @@
 		<main id="main" class="flex-grow-1">
 			<div class="container py-4">
 				<heading-anchors>
-					<div class="entity" data-pagefind-body="" data-pagefind-filter="kind:Publication">
+					<div class="entity entity--full" data-pagefind-body="" data-pagefind-filter="kind:Publication">
+  <div class="entity-narrow">
   <nav aria-label="Breadcrumb" class="small mb-2" data-pagefind-ignore=""><a href="/data/">Data</a> › <a href="/data/publications/">Publications</a></nav>
   <header class="entity-header mb-4 entity-header--icon">
   <img src="/img/literature-logo.svg" alt="" width="72" height="72" class="entity-icon">
@@ -126,13 +127,15 @@
     <dt>DOI</dt><dd><a href="https://doi.org/10.3406/paleo.2002.4745">10.3406/paleo.2002.4745</a></dd>
   </dl>
   
+  </div>
   
   <section class="mt-4" aria-labelledby="p-finds">
     <h2 id="p-finds" class="h4">Finds documented in it <span class="text-body-secondary fs-6">(58)</span></h2>
-    <p class="small text-body-secondary">Find number as in the source; the phase is that of the find&#39;s context (feature or site).</p>
+    <p class="small text-body-secondary reading-column ms-0">Find number as in the source; the phase is that of the find&#39;s context (feature or site).
+    <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
     <div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide" aria-labelledby="p-finds">
-    <thead><tr><th scope="col">Find</th><th scope="col">Type</th><th scope="col">Material</th><th scope="col">Feature</th><th scope="col">Site</th><th scope="col">Phase (by context)</th><th scope="col">Analyses</th></tr></thead>
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="p-finds" data-filterable="" data-noun="find" data-nouns="finds">
+    <thead><tr><th scope="col">Find</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Material</th><th scope="col" data-filter="">Feature</th><th scope="col" data-filter="">Site</th><th scope="col" data-filter="">Phase (by context)</th><th scope="col">Analyses</th></tr></thead>
     <tbody>
       <tr><th scope="row"><a href="/id/find/326e500d-26d8-4c4d-b210-464dfb44d55a/" title="Casting residue, sprue, slag (no. TR-8/116, Arslantepe)">TR-8/116</a></th><td><a href="/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050/">casting residue, sprue, slag</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/feature/4cfba3b0-27bd-4ee4-9ab5-f47bb4ff7293/">Arslantepe, unspecified context, Arslantepe VIA</a></td><td><a href="/id/site/fc9ee3ea-41b1-4c3d-a174-d553b81bd6d8/">Arslantepe</a></td><td><a href="/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e/">Arslantepe VIA</a></td><td><a href="/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/">Chemical analysis TR-8/116</a></td></tr>
       <tr><th scope="row"><a href="/id/find/452deab4-8ea1-47d1-8b9f-c505f4fe702c/" title="Casting residue, sprue, slag (no. TR-8/200, Arslantepe)">TR-8/200</a></th><td><a href="/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050/">casting residue, sprue, slag</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/feature/4cfba3b0-27bd-4ee4-9ab5-f47bb4ff7293/">Arslantepe, unspecified context, Arslantepe VIA</a></td><td><a href="/id/site/fc9ee3ea-41b1-4c3d-a174-d553b81bd6d8/">Arslantepe</a></td><td><a href="/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e/">Arslantepe VIA</a></td><td><a href="/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/">Chemical analysis TR-8/200</a></td></tr>
@@ -197,7 +200,9 @@
 </div>
 
   </section>
+  <script src="/js/table-filter.js?v=a4f6243d77"></script>
   
+  <div class="entity-narrow">
   
   <section class="mt-4" aria-labelledby="p-analyses">
     <h2 id="p-analyses" class="h4">Analyses documented in it <span class="text-body-secondary fs-6">(78)</span></h2>
@@ -220,6 +225,7 @@
   </dl>
 </section>
 
+  </div>
 </div>
 
 
@@ -249,7 +255,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=f1a0c934dd"></script>
+		<script src="/js/theme.js?v=a4f6243d77"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>
