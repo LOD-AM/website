@@ -240,6 +240,12 @@ def render(zoom):
     def inside(rings):
         xs = [c[0] for r in rings for c in r]; ys = [c[1] for r in rings for c in r]
         return not (max(xs) < west - 1 or min(xs) > east + 1 or max(ys) < south - 1 or min(ys) > north + 1)
+    # Rivers first, water on top: HydroRIVERS runs its centre lines through lakes (and into the sea),
+    # and a line across a lake must not show (owner, 2026-12-12)
+    draw = ImageDraw.Draw(img)
+    for upland, pts in sorted(rivers(lv["min_upland"])):
+        w = min(4.0, 0.6 + 0.8 * math.log10(upland / lv["min_upland"])) * SUPER
+        draw.line([px(p) for p in smooth(pts)], fill=WATER_LINE, width=max(1, round(w)), joint="curve")
     # Water as a mask: outer rings filled, holes (islands) cut out again, so islands keep their relief
     mask = Image.new("L", img.size, 0)
     md = ImageDraw.Draw(mask)
@@ -259,11 +265,7 @@ def render(zoom):
     m = np.array(mask); m[outside] = 0     # water only inside the database box
     img.paste(Image.new("RGB", img.size, WATER), (0, 0), Image.fromarray(m))
     del m, mask, md, outside
-    draw = ImageDraw.Draw(img)
     log(f"  {n_lakes} natural lake polygons, {n_res} reservoirs left out")
-    for upland, pts in sorted(rivers(lv["min_upland"])):
-        w = min(4.0, 0.6 + 0.8 * math.log10(upland / lv["min_upland"])) * SUPER
-        draw.line([px(p) for p in smooth(pts)], fill=WATER_LINE, width=max(1, round(w)), joint="curve")
     return img.resize((W, H), Image.LANCZOS), ox, oy
 
 
