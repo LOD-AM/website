@@ -807,7 +807,7 @@ const publications = [...out.keys()].filter(isPublication).map((iri) => {
 		doi: first(iri, P("prism", "doi")), classes: types(iri).map(link),
 		summary: [citation(iri), journal ? labelOf(journal) || link(journal).text : null, pages ? `pp. ${pages}` : null].filter(Boolean),
 		finds: sortLinks(docs.filter((x) => kindOf(x) === "find").map(link)),
-		findsTable: findsTable(docs.filter((x) => kindOf(x) === "find")), findsCaption: FINDS_CAPTION,
+		findsTable: withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), ["Type", "Material", "Feature", "Site", "Phase (by context)"]), findsCaption: FINDS_CAPTION,
 		analyses: sortLinks(docs.filter((x) => kindOf(x) === "analysis").map(link)),
 		results: resultsTables(docs.filter((x) => kindOf(x) === "analysis")),
 		histograms: histogramsOf(docs.filter((x) => kindOf(x) === "analysis")),
