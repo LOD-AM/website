@@ -40,18 +40,21 @@
 		map.on("click focus", () => map.scrollWheelZoom.enable());
 		map.on("blur mouseout", () => map.scrollWheelZoom.disable());
 
-		// The whole area fits the frame; zooming out further shows nothing new
+		// The whole area fits the frame; zooming out further shows nothing new. The fit is often a
+		// fractional zoom; the minimum is the whole zoom below it, because the clustering builds its
+		// levels from whole zooms (with a fractional minimum, markers went missing).
 		map.fitBounds(bounds);
 		const whole = map.getZoom();
-		map.setMinZoom(whole);
+		map.setMinZoom(Math.floor(whole));
 
 		const permanent = sites.length <= PERMANENT_LABELS_UP_TO;
 		const cluster = L.markerClusterGroup({
 			showCoverageOnHover: false,
-			maxClusterRadius: (z) => (z >= maxZoom ? 16 : 40),
+			maxClusterRadius: (z) => (z >= maxZoom ? 16 : 50),
 			iconCreateFunction: (c) => {
 				const n = c.getChildCount();
-				return L.divIcon({ className: "site-map__cluster", html: `<span>${n}</span>`, iconSize: [36, 36] });
+				const d = n < 10 ? 24 : n < 100 ? 30 : 36;     // a little larger for larger groups
+				return L.divIcon({ className: "site-map__cluster", html: `<span>${n}</span>`, iconSize: [d, d] });
 			},
 		});
 		// A cluster is a button (Leaflet: Enter = click = zoom in): give it a name for screen readers
@@ -70,6 +73,14 @@
 			});
 			const m = L.marker([s.lat, s.lon], { icon, keyboard: false, riseOnHover: true });
 			m.bindTooltip(s.label, { direction: "right", offset: [8, 0], permanent: permanent || s.current, className: "site-map__tip" });
+			// Keyboard: the name shows while the link has focus, as it does on hover
+			m.on("add", () => {
+				const a = m.getElement()?.querySelector("a");
+				if (!a || a.dataset.tip) return;
+				a.dataset.tip = "1";
+				a.addEventListener("focus", () => m.openTooltip());
+				a.addEventListener("blur", () => { if (!(permanent || s.current)) m.closeTooltip(); });
+			});
 			(s.current ? map : cluster).addLayer(m);   // the page's own site is never hidden in a cluster
 		}
 		map.addLayer(cluster);

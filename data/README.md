@@ -46,6 +46,7 @@ triple changes listed in the pull request; merging deploys the pages. Setup: tri
    `npm run check` fails without it. The pull request adds one; write its text. Record corrections there too.
 5. The site maps are cut from one map of the whole research-database area (`EXTENT` in
    `scripts/map/build_maps.py`, 21–62° E, 30–53° N), so new sites need no new map. Only if the database grows beyond that
-   box: widen `EXTENT`, `pip install -r scripts/map/requirements.txt`, `python3 scripts/map/build_maps.py` (~2–10 min;
+   box: widen `EXTENT`, `pip install -r scripts/map/requirements.txt`, `python3 scripts/map/build_maps.py` (~10–20 min;
+   it rewrites the overview image and all tiles in `public/img/maps/tiles/`;
    needs copernicus-dem-90m.s3.amazonaws.com, data.hydrosheds.org, raw.githubusercontent.com). `npm run check` fails for a
    released site outside the box.

@@ -122,6 +122,19 @@ The image's tiles reach beyond the extent (they follow the tile grid); the frame
 percentages. A label in the eastern fifth sits left of its dot (`site-map__marker--flip`). The home page
 shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line caption that links to the sources).
 
+**Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
+`public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`
+and `leaflet.markercluster`, copied by `eleventy.config.js`; no other host is contacted). The tiles are
+`public/img/maps/tiles/{z}/{x}/{y}.webp`, zoom 5–8 (8 ≈ 0.45 km per pixel), 3.2 MB in all, only those in
+view are loaded. `map.njk` passes the tiles, zoom range and extent as `data-` attributes and each marker's
+`data-lat`/`data-lon`; the static image stays as the fallback. The map opens on the whole area (site
+pages: zoomed to the site, owner 2026-12-12, with a "Whole area" button), the mouse wheel zooms only after
+a click into the map (the page scrolls otherwise). Nearby sites are clustered (a dark disc with the
+number; a click zooms in); labels are shown permanently up to 12 sites, otherwise on hover and keyboard
+focus. Each pin is a link, reachable with Tab. Controls and labels have fixed colours like the markers.
+Two fixes in `theme.css`: tiles get a transparent outline (otherwise sub-pixel seams show as a faint grid
+at fractional zoom), and the disabled zoom button a readable colour (AA audit).
+
 ## Kind tiles (home page, `/data/`)
 A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).
 The home page shows sites, finds, analyses and released publications. `/data/` shows the main records

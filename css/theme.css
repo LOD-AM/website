@@ -685,6 +685,8 @@ a:hover { text-decoration: underline; }
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 .site-map__live.leaflet-container { background: #E2DED2; font: inherit; font-size: 0.85rem; }
+/* closes the sub-pixel seams between scaled tiles at fractional zoom (a faint grid otherwise) */
+.site-map__live .leaflet-tile { outline: 1px solid transparent; }
 .site-map__pin a { display: block; width: 16px; height: 16px; border-radius: 50%; }
 .site-map__pin a:focus-visible { outline: 3px solid #2B2219; outline-offset: 2px; }
 .site-map__pin .site-map__dot { display: block; }
@@ -700,7 +702,8 @@ a:hover { text-decoration: underline; }
   font-weight: 600;
 }
 .leaflet-tooltip.site-map__tip::before { display: none; }
-.site-map__cluster {
+/* .leaflet-marker-icon doubles the class: leaflet.css comes later and sets display: block */
+.leaflet-marker-icon.site-map__cluster {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -708,7 +711,9 @@ a:hover { text-decoration: underline; }
   background: #2B2219;
   box-shadow: 0 0 0 3px rgba(245, 240, 230, 0.9);
   color: #F5F0E6;
+  font-size: 0.8rem;
   font-weight: 700;
+  line-height: 1;
 }
 .site-map__cluster:focus-visible { outline: 3px solid #A9472F; outline-offset: 3px; }
 .site-map__live .leaflet-bar a,
@@ -718,6 +723,8 @@ a:hover { text-decoration: underline; }
   border-color: rgba(43, 34, 25, 0.35);
 }
 .site-map__live .leaflet-bar a:hover, .site-map__whole:hover { background: #E2D8C7; color: #2B2219; }
+/* at the zoom limit: muted, but still readable (Leaflet's own grey fails the contrast check) */
+.site-map__live .leaflet-bar a.leaflet-disabled { background: #EAE3D6; color: #75685A; }
 .site-map__whole {
   padding: 0.2rem 0.6rem;
   border: 2px solid rgba(43, 34, 25, 0.35);
