@@ -489,6 +489,11 @@ a:hover { text-decoration: underline; }
   gap: 0.4rem 1.25rem;
   margin: 0;
 }
+/* Facts with a small map of the site beside them (features, finds, analyses; planning#66) */
+.entity-side-heading { margin-bottom: 0.5rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lodam-sage); }
+@media (max-width: 991.98px) {
+  .entity-with-map .site-map { max-width: 32rem; }
+}
 .entity-facts dt { font-weight: 600; color: var(--lodam-chalk-white); }
 .entity-facts dd { margin: 0; color: var(--lodam-text-soft); overflow-wrap: anywhere; }
 @media (max-width: 575.98px) {
