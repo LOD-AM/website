@@ -378,6 +378,13 @@ a:hover { text-decoration: underline; }
 }
 /* Topic hierarchy on /topics/ */
 .topic-tree { padding-left: 1.2rem; }
+/* Topics page (planning#68): one group per main topic, chips like the posts' */
+.topic-groups { columns: 19rem; column-gap: 1.25rem; }
+.topic-group { break-inside: avoid; margin-bottom: 1.25rem; padding: 1.1rem 1.25rem; border-radius: 0.5rem; background: var(--lodam-charcoal); }
+.topic-group__list { list-style: none; margin: 0; padding: 0; }
+.topic-group__list > li { padding: 0.45rem 0; border-top: 1px solid rgba(var(--lodam-line-rgb), 0.1); }
+.topic-group__below { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0 1rem; }
+.topic-group__below .tag { font-size: 0.8rem; font-weight: 500; }
 .topic-tree li { color: var(--lodam-text-soft); margin: 0.15rem 0; }
 .tag__count::before { content: "· "; }
 
