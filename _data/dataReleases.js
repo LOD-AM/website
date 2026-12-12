@@ -4,6 +4,11 @@
 // Versions and DOIs of the whole website release are in _data/metadata.js -> release.
 export default [
 	{
+		date: "2026-12-12",
+		publications: ["hauptmann2002chemical"],
+		changes: "Data release c9cf80c76430. Updated: hauptmann2002chemical.",
+	},
+	{
 		date: "2026-12-01",
 		publications: [],
 		changes: "Data release ddcad0360fe9. Analysis runs added: de9c9cbc.",
