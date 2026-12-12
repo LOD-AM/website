@@ -1,5 +1,5 @@
 # LOD-AM: all released data (hauptmann2002chemical) · https://lod-am.net/ · CC BY 4.0
-# 6230 triples. Description: https://lod-am.net/data/void.ttl
+# 6154 triples. Description: https://lod-am.net/data/void.ttl
 
 @prefix : <https://w3id.org/lod-am/id/>.
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
@@ -16,9 +16,9 @@
 @prefix qudt: <http://qudt.org/schema/qudt#>.
 @prefix unit: <http://qudt.org/vocab/unit#>.
 @prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix dc: <http://purl.org/dc/elements/1.1/>.
 @prefix fabio: <http://purl.org/spar/fabio/>.
 @prefix prism: <http://prismstandard.org/namespaces/basic/2.0/>.
-@prefix foaf: <http://xmlns.com/foaf/0.1/>.
 @prefix owl: <http://www.w3.org/2002/07/owl#>.
 @prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
 @prefix wd: <http://www.wikidata.org/entity/>.
@@ -29,7 +29,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/ag>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/as>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/au>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/bi>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/co>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/fe>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/ni>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/p>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/pb>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sb>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/se>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sn>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/te>, <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sample>;
     dcterms:identifier "TR-8/207";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.07;
@@ -88,22 +88,22 @@
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sample> a afm:AFM_0001099, crmsci:S13_Sample;
     rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/207, Arslantepe) (TR-8/207)"@de, "Sample from Casting residue, sprue, slag (no. TR-8/207, Arslantepe) (TR-8/207)"@en.
-<https://doi.org/10.3406/paleo.2002.4745> a crm:E31_Document, fabio:JournalArticle;
+<https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> a crm:E31_Document, fabio:JournalArticle;
     dcterms:identifier "hauptmann2002chemical";
-    dcterms:title "Chemical composition and lead isotopy of metal objects from the \"Royal\" Tomb and other related finds at Arslantepe, Eastern Anatolia";
-    dcterms:creator <https://w3id.org/lod-am/id/person/06526ecd-3514-e73d-8319-d69407da0f91>, <https://w3id.org/lod-am/id/person/0d004b44-2459-f7cb-3516-2585a6b0ac2e>, <https://w3id.org/lod-am/id/person/2583816f-634a-51d5-7b0e-ae4256575fa2>, <https://w3id.org/lod-am/id/person/8738a59c-1153-45a6-bb11-21fe6f82b5ac>;
+    dc:creator "Hauptmann, Andreas; Schmitt-Strecker, Sigrid; Begemann, Friedrich; Palmieri, Alberto M";
     dcterms:publisher "JSTOR";
+    dcterms:title "Chemical composition and lead isotopy of metal objects from the \"Royal\" Tomb and other related finds at Arslantepe, Eastern Anatolia";
     fabio:hasPublicationYear "2002"^^<http://www.w3.org/2001/XMLSchema#gYear>;
     prism:endingPage "69";
+    prism:publicationName "Paléorient";
     prism:startingPage "43";
-    dcterms:isPartOf <https://w3id.org/lod-am/id/journal/15f29ad9-015e-9ff8-d36f-95a83e016c8d>;
     prism:doi "10.3406/paleo.2002.4745".
 <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sampling> a crmsci:S2_Sample_Taking;
     crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/794dd9e6-6c26-492e-b53a-4cbcf7a3ef11>;
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/01de3d13-6299-473f-9cb1-aee0b7e8abe8/sample>.
 <https://w3id.org/lod-am/id/find/794dd9e6-6c26-492e-b53a-4cbcf7a3ef11> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/207, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/207, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/794dd9e6-6c26-492e-b53a-4cbcf7a3ef11/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -114,7 +114,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/ag>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/as>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/au>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/bi>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/co>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/fe>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/ni>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/p>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/pb>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/sb>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/se>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/sn>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/te>, <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/sample>;
     dcterms:identifier "ARSL 19";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.007;
@@ -178,7 +178,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/03a924e6-44ad-47e8-aa09-10ab3821cdaf/sample>.
 <https://w3id.org/lod-am/id/find/386ff65e-38b4-4e1c-ac38-963e244ab245> a crm:E22_Human-Made_Object;
     rdfs:label "Schaftlochaxt, einschneidig (Nr. ARSL 19, Arslantepe)"@de, "Single-bladed shaft-hole axe (no. ARSL 19, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a9bd30fe-194a-49f6-9494-18ac4fbb674a>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/386ff65e-38b4-4e1c-ac38-963e244ab245/old_identifier>;
     crm:P3_has_note "Axt";
@@ -189,7 +189,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/ag>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/as>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/au>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/bi>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/co>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/fe>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/ni>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/p>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/pb>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/sb>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/se>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/sn>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/te>, <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/sample>;
     dcterms:identifier "ARSL 28";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.31;
@@ -253,7 +253,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/059aa4a8-4e34-478d-a2ca-457a39a55326/sample>.
 <https://w3id.org/lod-am/id/find/8519e91a-5f32-48f1-b27c-7b10743c2557> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 28, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 28, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/8519e91a-5f32-48f1-b27c-7b10743c2557/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -264,7 +264,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/ag>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/as>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/au>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/bi>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/co>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/fe>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/ni>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/p>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/pb>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/sb>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/se>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/sn>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/te>, <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/sample>;
     dcterms:identifier "TR-8/8";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0034;
@@ -328,7 +328,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0a4d21ee-092d-449e-8d93-b7c3431ca348/sample>.
 <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615> a crm:E22_Human-Made_Object;
     rdfs:label "Schwert, unbestimmt (Nr. TR-8/8, Arslantepe)"@de, "Sword, unspecified (no. TR-8/8, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -338,7 +338,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/sample>;
     dcterms:identifier "ARSL 53";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -363,7 +363,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0ad0b513-bda9-46c0-b4a4-1e0de577d3b4/sample>.
 <https://w3id.org/lod-am/id/find/07126867-320f-45f2-8a0a-9c37b895c8c4> a crm:E22_Human-Made_Object;
     rdfs:label "Armring, unbestimmt (Nr. ARSL 53, Arslantepe)"@de, "Bracelet, unspecified (no. ARSL 53, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/8b8d073b-974e-48bb-b198-1590a2ccffc1>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/07126867-320f-45f2-8a0a-9c37b895c8c4/old_identifier>;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d>.
@@ -372,7 +372,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/sample>;
     dcterms:identifier "TR-8/9";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -393,7 +393,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0af8087b-d6d0-42f3-b5c4-e682fd1f38e4/sample>.
 <https://w3id.org/lod-am/id/find/89e70a5b-b125-4125-be33-6e423915c675> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/9, Arslantepe)"@de, "Spearhead, unspecified (no. TR-8/9, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/89e70a5b-b125-4125-be33-6e423915c675/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -403,7 +403,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/ag>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/as>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/au>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/bi>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/co>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/fe>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/ni>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/p>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/pb>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/sb>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/se>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/sn>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/te>, <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/sample>;
     dcterms:identifier "TR-8/31";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0008;
@@ -467,7 +467,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0f01d87e-d13e-4dd5-82ef-71bab4835c7f/sample>.
 <https://w3id.org/lod-am/id/find/3d0fee13-7129-4469-9cab-413bdfa7bbeb> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/31, Arslantepe)"@de, "Spearhead, unspecified (no. TR-8/31, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3d0fee13-7129-4469-9cab-413bdfa7bbeb/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -477,7 +477,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/ag>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/as>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/au>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/bi>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/co>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/fe>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/ni>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/p>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/pb>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/sb>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/se>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/sn>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/te>, <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/sample>;
     dcterms:identifier "TR-8/206";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.03;
@@ -541,7 +541,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/13f4e579-2605-4ac7-bd0d-1cc53acbbb49/sample>.
 <https://w3id.org/lod-am/id/find/d9e03dff-726a-4f0d-acca-c5be7344ee4c> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/206, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/206, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/d9e03dff-726a-4f0d-acca-c5be7344ee4c/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -552,7 +552,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/sample>;
     dcterms:identifier "ARSL 40";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -573,7 +573,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/18ffe50c-2e68-4a24-b8bd-7eb154500a8b/sample>.
 <https://w3id.org/lod-am/id/find/2146411b-904b-4a6d-850a-37ba56afc3dd> a crm:E22_Human-Made_Object;
     rdfs:label "Armring, unbestimmt (Nr. ARSL 40, Arslantepe)"@de, "Bracelet, unspecified (no. ARSL 40, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/8b8d073b-974e-48bb-b198-1590a2ccffc1>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/2146411b-904b-4a6d-850a-37ba56afc3dd/old_identifier>;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d>.
@@ -582,7 +582,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/ag>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/as>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/au>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/bi>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/co>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/fe>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/ni>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/p>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/pb>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/sb>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/se>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/sn>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/te>, <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/sample>;
     dcterms:identifier "ARSL 65";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -646,7 +646,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1f6dccd8-80be-474c-a8d6-7f684419cbf0/sample>.
 <https://w3id.org/lod-am/id/find/3c50f5be-4029-4911-af95-6bb65442d6df> a crm:E22_Human-Made_Object;
     rdfs:label "Flachdolch oder Dolch, unbestimmt (Nr. ARSL 65, Arslantepe)"@de, "Flat dagger or dagger, unspecified (no. ARSL 65, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3c50f5be-4029-4911-af95-6bb65442d6df/old_identifier>;
     crm:P3_has_note "Dolch";
@@ -657,7 +657,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/ag>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/as>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/au>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/bi>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/co>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/fe>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/ni>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/p>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/pb>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/sb>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/se>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/sn>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/te>, <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/sample>;
     dcterms:identifier "ARSL 32";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -721,7 +721,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/20c1801a-5046-4e61-ba56-a637e9f3807d/sample>.
 <https://w3id.org/lod-am/id/find/4f084b2e-4334-4b9a-8f3f-7ec73aef1be1> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 32, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 32, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/4f084b2e-4334-4b9a-8f3f-7ec73aef1be1/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -732,7 +732,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/ag>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/as>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/au>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/bi>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/co>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/fe>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/ni>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/p>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/pb>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/sb>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/se>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/sn>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/te>, <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/sample>;
     dcterms:identifier "ARSL 14";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.015;
@@ -796,7 +796,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/21078063-5607-4648-a917-2286ed7333bb/sample>.
 <https://w3id.org/lod-am/id/find/8617989c-e99b-4e81-8b57-e707b8dc85c5> a crm:E22_Human-Made_Object;
     rdfs:label "Pfriem (Nr. ARSL 14, Arslantepe)"@de, "Awl (no. ARSL 14, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/35d292b4-169a-4847-8ac5-428c9ca72ac5>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/8617989c-e99b-4e81-8b57-e707b8dc85c5/old_identifier>;
     crm:P3_has_note "Pfriem";
@@ -807,7 +807,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/ag>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/as>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/au>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/bi>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/co>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/fe>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/ni>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/p>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/pb>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/sb>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/se>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/sn>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/te>, <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/sample>;
     dcterms:identifier "ARSL 24";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.081;
@@ -871,7 +871,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/22a0edd5-47ac-44cf-98e7-7bf358b830e3/sample>.
 <https://w3id.org/lod-am/id/find/e251d69f-dead-42e7-bd65-8268b6d42849> a crm:E22_Human-Made_Object;
     rdfs:label "Flachmeißel, Keil (Nr. ARSL 24, Arslantepe)"@de, "Flat chisel, wedge (no. ARSL 24, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/abab9506-c910-482e-b645-c7877b86ab14>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e251d69f-dead-42e7-bd65-8268b6d42849/old_identifier>;
     crm:P3_has_note "Meissel";
@@ -882,7 +882,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/sample>;
     dcterms:identifier "TR-8/4";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -903,7 +903,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/267b046f-0dd4-425c-97c5-c8ad66d9da9a/sample>.
 <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007> a crm:E22_Human-Made_Object;
     rdfs:label "Schwert, unbestimmt (Nr. TR-8/4, Arslantepe)"@de, "Sword, unspecified (no. TR-8/4, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -913,7 +913,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/ag>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/as>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/au>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/bi>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/co>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/fe>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/ni>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/p>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/pb>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/sb>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/se>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/sn>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/te>, <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/sample>;
     dcterms:identifier "ARSL 34";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.113;
@@ -977,7 +977,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2c658f12-ea03-4ec1-9545-7297d846f04f/sample>.
 <https://w3id.org/lod-am/id/find/3ea27ec7-1e3c-4c54-9a4b-acee8c61e249> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 34, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 34, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3ea27ec7-1e3c-4c54-9a4b-acee8c61e249/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -988,7 +988,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/sample>;
     dcterms:identifier "ARSL 31B";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1009,7 +1009,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/324245c9-da2b-419f-aa22-f6ccdd865cf2/sample>.
 <https://w3id.org/lod-am/id/find/30871380-ff3b-494f-9984-70c2c3baf857> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 31B, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 31B, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/30871380-ff3b-494f-9984-70c2c3baf857/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -1020,7 +1020,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/ag>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/as>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/au>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/bi>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/co>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/fe>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/ni>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/p>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/pb>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/sb>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/se>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/sn>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/te>, <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/sample>;
     dcterms:identifier "ARSL 18";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -1084,7 +1084,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/32d5f0b3-e8e4-422b-92cc-4f06983a2b78/sample>.
 <https://w3id.org/lod-am/id/find/6ecabf90-1ecd-49f0-a366-379a356ae2c0> a crm:E22_Human-Made_Object;
     rdfs:label "Flachdolch oder Dolch, unbestimmt (Nr. ARSL 18, Arslantepe)"@de, "Flat dagger or dagger, unspecified (no. ARSL 18, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/6ecabf90-1ecd-49f0-a366-379a356ae2c0/old_identifier>;
     crm:P3_has_note "Dolch";
@@ -1095,7 +1095,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/sample>;
     dcterms:identifier "ARSL 21";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1116,7 +1116,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/36047110-6bf3-4ce3-9a8b-3bea6d860ee3/sample>.
 <https://w3id.org/lod-am/id/find/6ec60c33-6dc1-484f-b578-43f0aed89dde> a crm:E22_Human-Made_Object;
     rdfs:label "Schaftlochaxt, einschneidig (Nr. ARSL 21, Arslantepe)"@de, "Single-bladed shaft-hole axe (no. ARSL 21, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a9bd30fe-194a-49f6-9494-18ac4fbb674a>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/6ec60c33-6dc1-484f-b578-43f0aed89dde/old_identifier>;
     crm:P3_has_note "Axt";
@@ -1127,7 +1127,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/ag>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/as>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/au>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/bi>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/co>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/fe>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/ni>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/p>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/pb>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/sb>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/se>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/sn>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/te>, <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/sample>;
     dcterms:identifier "TR-8/9";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/3607d552-14c6-46a5-832e-b711a3171b21/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0031;
@@ -1194,7 +1194,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/373499d0-1deb-4efa-ad1d-7a836235017a/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/373499d0-1deb-4efa-ad1d-7a836235017a/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/373499d0-1deb-4efa-ad1d-7a836235017a/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/373499d0-1deb-4efa-ad1d-7a836235017a/sample>;
     dcterms:identifier "ARSL 19";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/373499d0-1deb-4efa-ad1d-7a836235017a/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1218,7 +1218,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/sample>;
     dcterms:identifier "ARSL 16";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1239,7 +1239,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/38c1eb32-da90-4583-a6c2-22a3b3eab1df/sample>.
 <https://w3id.org/lod-am/id/find/6b9acc5d-b501-4e6a-9bff-e63c8da5145a> a crm:E22_Human-Made_Object;
     rdfs:label "Flachdolch oder Dolch, unbestimmt (Nr. ARSL 16, Arslantepe)"@de, "Flat dagger or dagger, unspecified (no. ARSL 16, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/6b9acc5d-b501-4e6a-9bff-e63c8da5145a/old_identifier>;
     crm:P3_has_note "Messer";
@@ -1250,7 +1250,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/sample>;
     dcterms:identifier "ARSL 23";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1271,7 +1271,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/445d98ae-762d-4643-9a12-e6e63805e6cb/sample>.
 <https://w3id.org/lod-am/id/find/73dff4ab-d352-49de-ad79-5e6d231f6328> a crm:E22_Human-Made_Object;
     rdfs:label "Majkop-Gabel (Nr. ARSL 23, Arslantepe)"@de, "Maykop fork (no. ARSL 23, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a574e70a-4899-4cd0-9abc-2685cd8782ed>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/73dff4ab-d352-49de-ad79-5e6d231f6328/old_identifier>;
     crm:P3_has_note "vier Spiralen";
@@ -1281,7 +1281,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/ag>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/as>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/au>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/bi>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/co>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/fe>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/ni>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/p>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/pb>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/sb>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/se>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/sn>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/te>, <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/sample>;
     dcterms:identifier "TR-8/202";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.037;
@@ -1345,7 +1345,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/463dab0d-aeb8-4bed-a159-eb57ca6526d0/sample>.
 <https://w3id.org/lod-am/id/find/538473f9-b52f-41cc-b363-91e32045696d> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/202, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/202, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/538473f9-b52f-41cc-b363-91e32045696d/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -1356,7 +1356,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4b4b9455-2618-4610-9f6b-a6eb1d84f5c6/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/4b4b9455-2618-4610-9f6b-a6eb1d84f5c6/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/4b4b9455-2618-4610-9f6b-a6eb1d84f5c6/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4b4b9455-2618-4610-9f6b-a6eb1d84f5c6/sample>;
     dcterms:identifier "ARSL 28";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/4b4b9455-2618-4610-9f6b-a6eb1d84f5c6/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1380,7 +1380,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/ag>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/as>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/au>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/bi>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/co>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/fe>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/ni>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/p>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/pb>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/sb>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/se>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/sn>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/te>, <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/sample>;
     dcterms:identifier "ARSL 47";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.395;
@@ -1444,7 +1444,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/53054c18-2928-42c3-b289-0bf8ea7e3f34/sample>.
 <https://w3id.org/lod-am/id/find/d1bd0c5c-67c7-42f7-b388-331a1c85f26b> a crm:E22_Human-Made_Object;
     rdfs:label "Schale (Nr. ARSL 47, Arslantepe)"@de, "Bowl (no. ARSL 47, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/c772c3aa-6d20-4f22-8cc7-715bbadce301>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/d1bd0c5c-67c7-42f7-b388-331a1c85f26b/old_identifier>;
     crm:P3_has_note "Schale";
@@ -1455,7 +1455,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/ag>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/as>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/au>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/bi>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/co>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/fe>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/ni>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/p>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/pb>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/sb>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/se>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/sn>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/te>, <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/sample>;
     dcterms:identifier "ARSL 3";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -1519,7 +1519,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/582ac3de-325f-40d2-a202-2e67685e2b33/sample>.
 <https://w3id.org/lod-am/id/find/c7e94195-8fb6-4530-8790-18fc20649057> a crm:E22_Human-Made_Object;
     rdfs:label "Nadel, Sonderform, Form unbestimmt (Nr. ARSL 3, Arslantepe)"@de, "Pin, special or unspecified form (no. ARSL 3, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c7e94195-8fb6-4530-8790-18fc20649057/old_identifier>;
     crm:P3_has_note "Nadel";
@@ -1530,7 +1530,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/ag>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/as>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/au>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/bi>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/co>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/fe>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/ni>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/p>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/pb>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/sb>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/se>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/sn>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/te>, <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/sample>;
     dcterms:identifier "TR-8/28";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0035;
@@ -1594,7 +1594,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/593362f2-0a71-46f2-aed8-febe346669bd/sample>.
 <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> a crm:E22_Human-Made_Object;
     rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe)"@de, "Sword, unspecified (no. TR-8/28, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -1604,7 +1604,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/63ea8da2-0012-4465-be8f-082e732e2c25/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/63ea8da2-0012-4465-be8f-082e732e2c25/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/63ea8da2-0012-4465-be8f-082e732e2c25/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/63ea8da2-0012-4465-be8f-082e732e2c25/sample>;
     dcterms:identifier "ARSL 65";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/63ea8da2-0012-4465-be8f-082e732e2c25/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1628,7 +1628,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/sample>;
     dcterms:identifier "ARSL 20";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1649,7 +1649,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/646b2514-a0b3-4f5d-b1c2-006179290796/sample>.
 <https://w3id.org/lod-am/id/find/4e7e0f9d-8f79-4b99-986a-25777d0afbb1> a crm:E22_Human-Made_Object;
     rdfs:label "Schaftlochaxt, einschneidig (Nr. ARSL 20, Arslantepe)"@de, "Single-bladed shaft-hole axe (no. ARSL 20, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a9bd30fe-194a-49f6-9494-18ac4fbb674a>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/4e7e0f9d-8f79-4b99-986a-25777d0afbb1/old_identifier>;
     crm:P3_has_note "Axt";
@@ -1660,7 +1660,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/ag>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/as>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/au>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/bi>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/co>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/fe>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/ni>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/p>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/pb>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/sb>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/se>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/sn>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/te>, <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/sample>;
     dcterms:identifier "ARSL 13";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.23;
@@ -1724,7 +1724,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/64c24c93-aca3-4754-9d43-52375bc62db1/sample>.
 <https://w3id.org/lod-am/id/find/7f57d6c3-09f3-415d-a71a-4aae8197bd43> a crm:E22_Human-Made_Object;
     rdfs:label "Tüllenmeißel (Nr. ARSL 13, Arslantepe)"@de, "Socketed chisel (no. ARSL 13, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/f57ba98b-5d3f-4626-94dd-d7a1ab654627>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/7f57d6c3-09f3-415d-a71a-4aae8197bd43/old_identifier>;
     crm:P3_has_note "Tuellenmeissel";
@@ -1735,7 +1735,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/ag>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/as>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/au>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/bi>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/co>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/fe>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/ni>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/p>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/pb>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/sb>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/se>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/sn>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/te>, <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/sample>;
     dcterms:identifier "TR-8/211";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.002;
@@ -1799,7 +1799,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/64db9ce9-4b5a-45ec-bc3e-ea1edcb64645/sample>.
 <https://w3id.org/lod-am/id/find/7167119b-0418-4e16-adc7-d05d480606a2> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/211, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/211, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/7167119b-0418-4e16-adc7-d05d480606a2/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -1810,7 +1810,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/ag>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/as>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/au>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/bi>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/co>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/fe>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/ni>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/p>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/pb>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/sb>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/se>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/sn>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/te>, <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/sample>;
     dcterms:identifier "ARSL 35";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.016;
@@ -1874,7 +1874,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/667c6f40-57b7-46ec-85c2-c003b7ad3a4b/sample>.
 <https://w3id.org/lod-am/id/find/4be2d50c-70bf-4593-b5ee-e2a635137ba2> a crm:E22_Human-Made_Object;
     rdfs:label "Schwert, unbestimmt (Nr. ARSL 35, Arslantepe)"@de, "Sword, unspecified (no. ARSL 35, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/4be2d50c-70bf-4593-b5ee-e2a635137ba2/old_identifier>;
     crm:P3_has_note "Schwert";
@@ -1885,7 +1885,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6bd907f1-5182-4a61-a8d5-9cbaf9a104a2/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/6bd907f1-5182-4a61-a8d5-9cbaf9a104a2/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6bd907f1-5182-4a61-a8d5-9cbaf9a104a2/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6bd907f1-5182-4a61-a8d5-9cbaf9a104a2/sample>;
     dcterms:identifier "ARSL 14";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/6bd907f1-5182-4a61-a8d5-9cbaf9a104a2/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1909,7 +1909,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/sample>;
     dcterms:identifier "ARSL 31A";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -1930,7 +1930,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6bf46093-d970-404e-800e-af3b28b1af12/sample>.
 <https://w3id.org/lod-am/id/find/d22a482b-a2a2-4d44-b025-3c005e1e8d5f> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 31A, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 31A, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/d22a482b-a2a2-4d44-b025-3c005e1e8d5f/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -1941,7 +1941,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/ag>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/as>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/au>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/bi>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/co>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/fe>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/ni>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/p>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/pb>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/sb>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/se>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/sn>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/te>, <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/sample>;
     dcterms:identifier "ARSL 15";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -2005,7 +2005,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6e5b383b-432d-4ce6-9df5-e7406b25db13/sample>.
 <https://w3id.org/lod-am/id/find/d463ac30-f668-4260-8e26-ccb03ea7a982> a crm:E22_Human-Made_Object;
     rdfs:label "Schwert, unbestimmt (Nr. ARSL 15, Arslantepe)"@de, "Sword, unspecified (no. ARSL 15, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/d463ac30-f668-4260-8e26-ccb03ea7a982/old_identifier>;
     crm:P3_has_note "Schwert";
@@ -2016,7 +2016,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/sample>;
     dcterms:identifier "ARSL 17";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2037,7 +2037,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6ed3e529-7e81-40ed-be87-52d49ac48542/sample>.
 <https://w3id.org/lod-am/id/find/050ce3a1-85fb-4de5-a0a0-c728b167cc59> a crm:E22_Human-Made_Object;
     rdfs:label "Gefäß, unbestimmt (Nr. ARSL 17, Arslantepe)"@de, "Vessel, unspecified (no. ARSL 17, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/9acd3f63-ce57-44e2-ad29-0825bee76196>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/050ce3a1-85fb-4de5-a0a0-c728b167cc59/old_identifier>;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d>.
@@ -2046,7 +2046,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/sample>;
     dcterms:identifier "TR-8/18";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2067,7 +2067,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/70a5e5a8-15db-4f0d-8fa5-bbf33af51c94/sample>.
 <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/18, Arslantepe)"@de, "Spearhead, unspecified (no. TR-8/18, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -2077,7 +2077,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/73346c59-7fbd-43a6-a8d4-a6dcf8b1f2b5/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/73346c59-7fbd-43a6-a8d4-a6dcf8b1f2b5/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/73346c59-7fbd-43a6-a8d4-a6dcf8b1f2b5/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/73346c59-7fbd-43a6-a8d4-a6dcf8b1f2b5/sample>;
     dcterms:identifier "TR-8/28";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/73346c59-7fbd-43a6-a8d4-a6dcf8b1f2b5/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2101,7 +2101,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/ag>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/as>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/au>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/bi>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/co>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/fe>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/ni>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/p>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/pb>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/sb>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/se>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/sn>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/te>, <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/sample>;
     dcterms:identifier "TR-8/210";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.002;
@@ -2165,7 +2165,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/758a1d49-0eca-4696-a041-8e088d92480d/sample>.
 <https://w3id.org/lod-am/id/find/086c2bb1-7a77-41f9-892b-e0e19d4675ca> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/210, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/210, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/086c2bb1-7a77-41f9-892b-e0e19d4675ca/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -2176,7 +2176,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7a3f9cad-a60e-498b-8031-9de2f0845bdc/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/7a3f9cad-a60e-498b-8031-9de2f0845bdc/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/7a3f9cad-a60e-498b-8031-9de2f0845bdc/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7a3f9cad-a60e-498b-8031-9de2f0845bdc/sample>;
     dcterms:identifier "ARSL 15";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/7a3f9cad-a60e-498b-8031-9de2f0845bdc/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2200,7 +2200,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/sample>;
     dcterms:identifier "ARSL 63";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2221,7 +2221,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7c66fb2f-5ff1-49e3-9fbd-61e1a214b7cd/sample>.
 <https://w3id.org/lod-am/id/find/945fffcc-2fb1-4771-a7ce-9a75907c2436> a crm:E22_Human-Made_Object;
     rdfs:label "Ring, unbestimmt (Nr. ARSL 63, Arslantepe)"@de, "Ring, unspecified (no. ARSL 63, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/de245a9a-46f7-4cca-b6f6-d80927db6961>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/945fffcc-2fb1-4771-a7ce-9a75907c2436/old_identifier>;
     crm:P3_has_note "Spiralring";
@@ -2231,7 +2231,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/ag>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/as>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/au>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/bi>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/co>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/fe>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/ni>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/p>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/pb>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/sb>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/se>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/sn>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/te>, <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/sample>;
     dcterms:identifier "TR-8/204";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -2295,7 +2295,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7f47077c-d11b-4434-a6d5-aa7bd6527478/sample>.
 <https://w3id.org/lod-am/id/find/5f8210e6-4f71-4877-904d-606af3917318> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/204, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/204, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/5f8210e6-4f71-4877-904d-606af3917318/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -2306,7 +2306,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/ag>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/as>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/au>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/bi>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/co>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/fe>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/ni>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/p>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/pb>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/sb>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/se>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/sn>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/te>, <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/sample>;
     dcterms:identifier "TR-8/18";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/8a82c6de-5b63-4493-835b-090f81609161/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0013;
@@ -2373,7 +2373,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/ag>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/as>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/au>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/bi>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/co>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/fe>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/ni>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/p>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/pb>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/sb>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/se>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/sn>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/te>, <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/sample>;
     dcterms:identifier "ARSL 58";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.4;
@@ -2437,7 +2437,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8c130027-1522-4d19-991b-d3905690b8b1/sample>.
 <https://w3id.org/lod-am/id/find/a87dd84a-d19c-46b3-b221-386aad1bec78> a crm:E22_Human-Made_Object;
     rdfs:label "Becher (Nr. ARSL 58, Arslantepe)"@de, "Beaker (no. ARSL 58, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/54771f81-da93-4aca-abe0-15d2b917b767>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/a87dd84a-d19c-46b3-b221-386aad1bec78/old_identifier>;
     crm:P3_has_note "Becher";
@@ -2448,7 +2448,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/ag>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/as>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/au>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/bi>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/co>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/fe>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/ni>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/p>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/pb>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/sb>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/se>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/sn>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/te>, <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/sample>;
     dcterms:identifier "ARSL 6";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.469;
@@ -2512,7 +2512,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8c6b5935-1ff7-45a1-8e85-6c5629f6b2ce/sample>.
 <https://w3id.org/lod-am/id/find/c6951c76-eca7-4144-ad1b-9a9a118c9b8b> a crm:E22_Human-Made_Object;
     rdfs:label "Nadel, Sonderform, Form unbestimmt (Nr. ARSL 6, Arslantepe)"@de, "Pin, special or unspecified form (no. ARSL 6, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c6951c76-eca7-4144-ad1b-9a9a118c9b8b/old_identifier>;
     crm:P3_has_note "Nadel";
@@ -2523,7 +2523,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/ag>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/as>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/au>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/bi>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/co>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/fe>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/ni>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/p>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/pb>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/sb>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/se>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/sn>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/te>, <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/sample>;
     dcterms:identifier "TR-8/4";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/9064f3e1-3e18-48ba-a9f0-13be09d7ecb4/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -2590,7 +2590,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/ag>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/as>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/au>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/bi>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/co>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/fe>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/ni>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/p>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/pb>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/sb>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/se>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/sn>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/te>, <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/sample>;
     dcterms:identifier "TR-8/116";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.026;
@@ -2654,7 +2654,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/90b01161-b48e-49f1-9dfc-45f04baa4fc1/sample>.
 <https://w3id.org/lod-am/id/find/326e500d-26d8-4c4d-b210-464dfb44d55a> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/116, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/116, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/326e500d-26d8-4c4d-b210-464dfb44d55a/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -2665,7 +2665,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/ag>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/as>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/au>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/bi>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/co>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/fe>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/ni>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/p>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/pb>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/sb>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/se>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/sn>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/te>, <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/sample>;
     dcterms:identifier "TR-8/200";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.021;
@@ -2729,7 +2729,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/918dd4ef-2e36-4054-a770-f064d1b079c8/sample>.
 <https://w3id.org/lod-am/id/find/452deab4-8ea1-47d1-8b9f-c505f4fe702c> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/200, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/200, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/452deab4-8ea1-47d1-8b9f-c505f4fe702c/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -2740,7 +2740,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/ag>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/as>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/au>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/bi>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/co>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/fe>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/ni>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/p>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/pb>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/sb>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/se>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/sn>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/te>, <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/sample>;
     dcterms:identifier "ARSL 31B";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/91c18514-41f2-4466-b256-85a96077ea2e/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.002;
@@ -2807,7 +2807,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/sample>;
     dcterms:identifier "ARSL 29";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2828,7 +2828,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/91dd1767-55c9-4ab7-89a4-9c8ec961afe2/sample>.
 <https://w3id.org/lod-am/id/find/b759279f-093a-46c7-8d81-1191e4ce736f> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 29, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 29, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b759279f-093a-46c7-8d81-1191e4ce736f/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -2839,7 +2839,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/95f1920b-e408-4a83-9e17-020025b66c0a/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/95f1920b-e408-4a83-9e17-020025b66c0a/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/95f1920b-e408-4a83-9e17-020025b66c0a/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/95f1920b-e408-4a83-9e17-020025b66c0a/sample>;
     dcterms:identifier "ARSL 13";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/95f1920b-e408-4a83-9e17-020025b66c0a/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -2863,7 +2863,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/ag>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/as>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/au>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/bi>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/co>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/fe>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/ni>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/p>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/pb>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/sb>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/se>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/sn>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/te>, <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/sample>;
     dcterms:identifier "ARSL 26";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.043;
@@ -2927,7 +2927,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9fa29900-74b4-432a-a46c-ff27988d0449/sample>.
 <https://w3id.org/lod-am/id/find/8a233981-1517-4471-8d20-9873949802bd> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 26, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 26, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/8a233981-1517-4471-8d20-9873949802bd/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -2938,7 +2938,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/ag>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/as>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/au>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/bi>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/co>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/fe>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/ni>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/p>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/pb>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/sb>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/se>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/sn>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/te>, <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/sample>;
     dcterms:identifier "TR-8/21";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.0008;
@@ -3002,7 +3002,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9fe3ecbf-d19d-4ccf-8ddc-695d7e175d38/sample>.
 <https://w3id.org/lod-am/id/find/0a447a3a-1e9e-4115-b521-f8aee1e528a7> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/21, Arslantepe)"@de, "Spearhead, unspecified (no. TR-8/21, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/0a447a3a-1e9e-4115-b521-f8aee1e528a7/old_identifier>;
     crm:P45_consists_of aat:300241441;
@@ -3012,7 +3012,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a26247f3-3198-4434-88e4-7110cf75e9f9/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/a26247f3-3198-4434-88e4-7110cf75e9f9/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/a26247f3-3198-4434-88e4-7110cf75e9f9/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a26247f3-3198-4434-88e4-7110cf75e9f9/sample>;
     dcterms:identifier "ARSL 34";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/a26247f3-3198-4434-88e4-7110cf75e9f9/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -3036,7 +3036,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/ag>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/as>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/au>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/bi>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/co>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/fe>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/ni>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/p>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/pb>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/sb>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/se>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/sn>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/te>, <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/sample>;
     dcterms:identifier "ARSL 25";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.26;
@@ -3100,7 +3100,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a920794b-40b3-4c5e-b835-ebc454864f0d/sample>.
 <https://w3id.org/lod-am/id/find/846cb931-4676-4aa7-8bf1-13eaceac0b7b> a crm:E22_Human-Made_Object;
     rdfs:label "Flachmeißel, Keil (Nr. ARSL 25, Arslantepe)"@de, "Flat chisel, wedge (no. ARSL 25, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/abab9506-c910-482e-b645-c7877b86ab14>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/846cb931-4676-4aa7-8bf1-13eaceac0b7b/old_identifier>;
     crm:P3_has_note "Meissel";
@@ -3111,7 +3111,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ag>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/as>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/au>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/bi>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/co>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/fe>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ni>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/p>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/pb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/se>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sn>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/te>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sample>;
     dcterms:identifier "TR-8/205";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.01;
@@ -3175,7 +3175,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sample>.
 <https://w3id.org/lod-am/id/find/4ac34d32-6bfa-4bd1-8a4a-ec421ab335e1> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/205, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/205, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/4ac34d32-6bfa-4bd1-8a4a-ec421ab335e1/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -3186,7 +3186,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/ag>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/as>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/au>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/bi>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/co>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/fe>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/ni>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/p>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/pb>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/sb>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/se>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/sn>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/te>, <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/sample>;
     dcterms:identifier "ARSL 27";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -3250,7 +3250,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/aba832e5-b6f6-4f04-9da5-8ff7beccf611/sample>.
 <https://w3id.org/lod-am/id/find/c7f0df3e-fa13-4040-9cf5-c93ba8edb117> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 27, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 27, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c7f0df3e-fa13-4040-9cf5-c93ba8edb117/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -3261,7 +3261,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/ag>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/as>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/au>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/bi>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/co>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/fe>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/ni>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/p>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/pb>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/sb>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/se>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/sn>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/te>, <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/sample>;
     dcterms:identifier "TR-8/10";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.036;
@@ -3325,7 +3325,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ac884993-dea4-456d-bc32-acf092423084/sample>.
 <https://w3id.org/lod-am/id/find/036079bd-3f71-459e-b9ff-8a0d76189921> a crm:E22_Human-Made_Object;
     rdfs:label "Anhänger, unbestimmt (Nr. TR-8/10, Arslantepe)"@de, "Pendant, unspecified (no. TR-8/10, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/03c7bcb1-e358-4672-a3df-1c11cc31d0a8>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/036079bd-3f71-459e-b9ff-8a0d76189921/old_identifier>;
     crm:P3_has_note "vier Spiralen";
@@ -3336,7 +3336,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/adaa570f-e786-4b88-b905-5f5fe4fef47b/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/adaa570f-e786-4b88-b905-5f5fe4fef47b/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/adaa570f-e786-4b88-b905-5f5fe4fef47b/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/adaa570f-e786-4b88-b905-5f5fe4fef47b/sample>;
     dcterms:identifier "TR-8/31";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/adaa570f-e786-4b88-b905-5f5fe4fef47b/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -3360,7 +3360,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/ag>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/as>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/au>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/bi>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/co>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/fe>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/ni>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/p>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/pb>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/sb>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/se>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/sn>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/te>, <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/sample>;
     dcterms:identifier "ARSL 29";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/aee5c0e1-e564-4921-b3cd-ba4fc4b8ad29/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -3427,7 +3427,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/sample>;
     dcterms:identifier "ARSL 64";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -3448,7 +3448,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/af6ab4fd-22d7-4745-ad1f-09232d43306f/sample>.
 <https://w3id.org/lod-am/id/find/d35bbe82-a847-44ed-aece-9957ce1ebab7> a crm:E22_Human-Made_Object;
     rdfs:label "Armring, unbestimmt (Nr. ARSL 64, Arslantepe)"@de, "Bracelet, unspecified (no. ARSL 64, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/8b8d073b-974e-48bb-b198-1590a2ccffc1>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/d35bbe82-a847-44ed-aece-9957ce1ebab7/old_identifier>;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d>.
@@ -3457,7 +3457,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/ag>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/as>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/au>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/bi>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/co>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/fe>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/ni>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/p>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/pb>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/sb>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/se>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/sn>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/te>, <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/sample>;
     dcterms:identifier "ARSL 33";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.081;
@@ -3521,7 +3521,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b04f558b-1e56-48b2-9d5b-a69ccb983a4e/sample>.
 <https://w3id.org/lod-am/id/find/e8f3e3eb-a100-4450-a410-80b74e8a52e6> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 33, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 33, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e8f3e3eb-a100-4450-a410-80b74e8a52e6/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -3532,7 +3532,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/ag>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/as>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/au>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/bi>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/co>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/fe>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/ni>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/p>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/pb>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/sb>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/se>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/sn>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/te>, <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/sample>;
     dcterms:identifier "ARSL 16";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/b53e78e1-c79b-4502-96ed-115c4f54ac64/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.041;
@@ -3599,7 +3599,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/ag>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/as>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/au>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/bi>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/co>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/fe>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/ni>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/p>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/pb>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/sb>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/se>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/sn>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/te>, <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/sample>;
     dcterms:identifier "ARSL 5";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.352;
@@ -3663,7 +3663,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b69c92e2-9373-485d-9bfd-e0717c21f15a/sample>.
 <https://w3id.org/lod-am/id/find/2886e1d4-430e-494c-b479-40799115f84b> a crm:E22_Human-Made_Object;
     rdfs:label "Nadel, Sonderform, Form unbestimmt (Nr. ARSL 5, Arslantepe)"@de, "Pin, special or unspecified form (no. ARSL 5, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/2886e1d4-430e-494c-b479-40799115f84b/old_identifier>;
     crm:P3_has_note "Nadel";
@@ -3674,7 +3674,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/ag>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/as>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/au>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/bi>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/co>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/fe>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/ni>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/p>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/pb>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/sb>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/se>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/sn>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/te>, <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/sample>;
     dcterms:identifier "ARSL 31A";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/b8efcd0c-c3d6-4ffc-afd4-ec1576e87d17/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.002;
@@ -3741,7 +3741,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/ag>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/as>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/au>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/bi>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/co>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/fe>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/ni>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/p>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/pb>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/sb>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/se>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/sn>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/te>, <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/sample>;
     dcterms:identifier "TR-8/203";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.18;
@@ -3805,7 +3805,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bb8ac61b-1508-44c0-90c3-da80275f97e0/sample>.
 <https://w3id.org/lod-am/id/find/4f5d221f-a707-450b-8dab-d08160b8628a> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/203, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/203, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/4f5d221f-a707-450b-8dab-d08160b8628a/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -3816,7 +3816,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/sample>;
     dcterms:identifier "ARSL 12";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -3837,7 +3837,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c4d2ef3c-e1f2-4435-8144-ae198e8ea956/sample>.
 <https://w3id.org/lod-am/id/find/a4874ab7-97be-4315-b2da-aeeaadb38b15> a crm:E22_Human-Made_Object;
     rdfs:label "Schaftlochaxt, einschneidig (Nr. ARSL 12, Arslantepe)"@de, "Single-bladed shaft-hole axe (no. ARSL 12, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a9bd30fe-194a-49f6-9494-18ac4fbb674a>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/a4874ab7-97be-4315-b2da-aeeaadb38b15/old_identifier>;
     crm:P3_has_note "Axt";
@@ -3848,7 +3848,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/ag>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/as>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/au>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/bi>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/co>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/fe>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/ni>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/p>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/pb>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/sb>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/se>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/sn>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/te>, <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/sample>;
     dcterms:identifier "ARSL 21";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/cc2985cd-cb3c-46c1-9858-126ce3cb2d59/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.27;
@@ -3915,7 +3915,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/ag>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/as>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/au>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/bi>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/co>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/fe>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/ni>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/p>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/pb>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/sb>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/se>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/sn>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/te>, <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/sample>;
     dcterms:identifier "ARSL 22";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.411;
@@ -3979,7 +3979,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d21a044e-73bd-4fb8-bd6b-7daf8a3bc437/sample>.
 <https://w3id.org/lod-am/id/find/f1aea236-08ac-450d-8371-6cfd45b8b85e> a crm:E22_Human-Made_Object;
     rdfs:label "Pfriem (Nr. ARSL 22, Arslantepe)"@de, "Awl (no. ARSL 22, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/35d292b4-169a-4847-8ac5-428c9ca72ac5>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/f1aea236-08ac-450d-8371-6cfd45b8b85e/old_identifier>;
     crm:P3_has_note "Pfriem";
@@ -3990,7 +3990,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/ag>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/as>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/au>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/bi>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/co>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/fe>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/ni>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/p>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/pb>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/sb>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/se>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/sn>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/te>, <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/sample>;
     dcterms:identifier "ARSL 20";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/d7925926-8c7b-40e8-8561-3f86b26f76ba/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.18;
@@ -4057,7 +4057,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/ag>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/as>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/au>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/bi>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/co>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/fe>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/ni>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/p>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/pb>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/sb>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/se>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/sn>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/te>, <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/sample>;
     dcterms:identifier "TR-8/208";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.004;
@@ -4121,7 +4121,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dea90f1b-1443-4a76-96f5-c94cf0750d7c/sample>.
 <https://w3id.org/lod-am/id/find/20b00c14-a069-491c-a365-24f24f7830da> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/208, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/208, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/20b00c14-a069-491c-a365-24f24f7830da/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -4132,7 +4132,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e343cdfa-0ade-4b80-9a30-94dc9a1ae4d7/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/e343cdfa-0ade-4b80-9a30-94dc9a1ae4d7/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/e343cdfa-0ade-4b80-9a30-94dc9a1ae4d7/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e343cdfa-0ade-4b80-9a30-94dc9a1ae4d7/sample>;
     dcterms:identifier "ARSL 18";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/e343cdfa-0ade-4b80-9a30-94dc9a1ae4d7/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -4156,7 +4156,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/sample>;
     dcterms:identifier "ARSL 55";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -4177,7 +4177,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e63aae6f-26fc-43eb-8ed9-eff30f217c8c/sample>.
 <https://w3id.org/lod-am/id/find/5d15f780-60f5-4570-8e76-d2da8c844ac2> a crm:E22_Human-Made_Object;
     rdfs:label "Ring, unbestimmt (Nr. ARSL 55, Arslantepe)"@de, "Ring, unspecified (no. ARSL 55, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/de245a9a-46f7-4cca-b6f6-d80927db6961>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/5d15f780-60f5-4570-8e76-d2da8c844ac2/old_identifier>;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d>.
@@ -4186,7 +4186,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/ag>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/as>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/au>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/bi>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/co>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/fe>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/ni>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/p>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/pb>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/sb>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/se>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/sn>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/te>, <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/sample>;
     dcterms:identifier "ARSL 2";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.108;
@@ -4250,7 +4250,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/eb33ba0b-bf44-417b-a1e0-3406650e2a6e/sample>.
 <https://w3id.org/lod-am/id/find/3d0ebeb1-ab09-42ee-a975-f65638719cea> a crm:E22_Human-Made_Object;
     rdfs:label "Nadel, Sonderform, Form unbestimmt (Nr. ARSL 2, Arslantepe)"@de, "Pin, special or unspecified form (no. ARSL 2, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3d0ebeb1-ab09-42ee-a975-f65638719cea/old_identifier>;
     crm:P3_has_note "Nadel";
@@ -4261,7 +4261,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/pb208_pb206>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/sample>;
     dcterms:identifier "ARSL 46";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>.
 <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/pb204_pb206> a afr:AFR_0002368;
     afx:AFX_0002816 wd:Q18883429;
@@ -4282,7 +4282,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f05c2fb3-da4a-4cec-8901-72f31287dbc8/sample>.
 <https://w3id.org/lod-am/id/find/b480309f-8ed7-430c-9854-3cc5464c42a9> a crm:E22_Human-Made_Object;
     rdfs:label "Ring, unbestimmt (Nr. ARSL 46, Arslantepe)"@de, "Ring, unspecified (no. ARSL 46, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/de245a9a-46f7-4cca-b6f6-d80927db6961>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b480309f-8ed7-430c-9854-3cc5464c42a9/old_identifier>;
     crm:P3_has_note "Spiralring";
@@ -4292,7 +4292,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ag>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/as>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/au>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/bi>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/co>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/fe>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ni>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/p>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/pb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/se>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sn>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/te>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sample>;
     dcterms:identifier "TR-8/201";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.009;
@@ -4356,7 +4356,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sample>.
 <https://w3id.org/lod-am/id/find/e91cbfd1-17b1-4162-8af2-049ff228ec1b> a crm:E22_Human-Made_Object;
     rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/201, Arslantepe)"@de, "Casting residue, sprue, slag (no. TR-8/201, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e91cbfd1-17b1-4162-8af2-049ff228ec1b/old_identifier>;
     crm:P3_has_note "Fragment";
@@ -4367,7 +4367,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/ag>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/as>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/au>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/bi>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/co>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/fe>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/ni>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/p>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/pb>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/sb>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/se>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/sn>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/te>, <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/sample>;
     dcterms:identifier "ARSL 12";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/fad1e5eb-9989-41a4-9c3d-6f99be03bbf7/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -4434,7 +4434,7 @@
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/ag>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/as>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/au>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/bi>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/co>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/fe>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/ni>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/p>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/pb>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/sb>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/se>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/sn>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/te>, <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/sample>;
     dcterms:identifier "ARSL 30";
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>.
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/ag> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30512;
     qudt:numericValue 0.001;
@@ -4498,7 +4498,7 @@
     crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fd422b8a-f9f4-4487-a703-722dfc948f0d/sample>.
 <https://w3id.org/lod-am/id/find/546eb25e-31f3-4958-b3c0-772509509d86> a crm:E22_Human-Made_Object;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 30, Arslantepe)"@de, "Spearhead, unspecified (no. ARSL 30, Arslantepe)"@en;
-    crm:P70i_is_documented_in <https://doi.org/10.3406/paleo.2002.4745>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea>;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/546eb25e-31f3-4958-b3c0-772509509d86/old_identifier>;
     crm:P3_has_note "Lanze";
@@ -4800,10 +4800,6 @@
     skos:broader <https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983>;
     skos:closeMatch aat:300024663;
     skos:prefLabel "Pfriem"@de, "awl"@en.
-<https://w3id.org/lod-am/id/journal/15f29ad9-015e-9ff8-d36f-95a83e016c8d> a fabio:Journal;
-    dcterms:title "Paléorient".
-<https://w3id.org/lod-am/id/journal/ce0e8893-7bb9-0f79-012d-7362a4112b39> a fabio:Journal;
-    dcterms:title "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms".
 <https://w3id.org/lod-am/id/period/0445fe50-49b2-433d-949b-5062a371994f> a crm:E4_Period;
     rdfs:label "Tepe Gawra 8"@de, "Tepe Gawra 8"@en;
     crm:P4_has_time-span <https://w3id.org/lod-am/id/period/0445fe50-49b2-433d-949b-5062a371994f/time_span>;
@@ -4817,7 +4813,7 @@
     crm:P9_consists_of <https://w3id.org/lod-am/id/period/b67708d0-02a7-4428-9d68-664111a537aa>, <https://w3id.org/lod-am/id/period/0445fe50-49b2-433d-949b-5062a371994f>, <https://w3id.org/lod-am/id/period/2a0eaaff-18d3-4aef-9f59-3a3431d28319>, <https://w3id.org/lod-am/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e>.
 <https://w3id.org/lod-am/id/chronology/83070ad2-1af8-4fb0-8952-669a2fc670d4> a skos:ConceptScheme;
     skos:prefLabel "Tepe Gawra Stufen"@de, "Tepe Gawra periods"@en;
-    dcterms:source <https://w3id.org/lod-am/id/pub/rothman2002tepe>.
+    dcterms:source <https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4>.
 <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a> a crm:E4_Period;
     rdfs:label "Tepe Gawra 7"@de, "Tepe Gawra 7"@en;
     crm:P4_has_time-span <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a/time_span>;
@@ -4852,82 +4848,22 @@
 <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f/time_span> a crm:E52_Time-Span;
     crm:P79_beginning_is_qualified_by "-2750";
     crm:P80_end_is_qualified_by "-2500".
-<https://w3id.org/lod-am/id/person/06526ecd-3514-e73d-8319-d69407da0f91> a foaf:Person;
-    foaf:familyName "Palmieri";
-    foaf:givenName "Alberto M";
-    foaf:name "Alberto M Palmieri".
-<https://w3id.org/lod-am/id/person/0d004b44-2459-f7cb-3516-2585a6b0ac2e> a foaf:Person;
-    foaf:familyName "Begemann";
-    foaf:givenName "Friedrich";
-    foaf:name "Friedrich Begemann".
-<https://w3id.org/lod-am/id/person/2583816f-634a-51d5-7b0e-ae4256575fa2> a foaf:Person;
-    foaf:familyName "Hauptmann";
-    foaf:givenName "Andreas";
-    foaf:name "Andreas Hauptmann".
-<https://w3id.org/lod-am/id/person/299438b2-763d-bec6-db12-1b2a25a39871> a foaf:Person;
-    foaf:familyName "Passariello";
-    foaf:givenName "I";
-    foaf:name "I Passariello".
-<https://w3id.org/lod-am/id/person/2de71a12-b5f8-117f-0fe7-61f06b23a829> a foaf:Person;
-    foaf:familyName "Terrasi";
-    foaf:givenName "F";
-    foaf:name "F Terrasi".
-<https://w3id.org/lod-am/id/person/3892bdd3-278e-afc9-8ff7-fb614b518a28> a foaf:Person;
-    foaf:familyName "Peasnall";
-    foaf:givenName "Brian";
-    foaf:name "Brian Peasnall".
-<https://w3id.org/lod-am/id/person/47ab4d6f-cfca-5149-b920-c3d5294632cd> a foaf:Person;
-    foaf:familyName "Di Nocera";
-    foaf:givenName "Gian Maria";
-    foaf:name "Gian Maria Di Nocera".
-<https://w3id.org/lod-am/id/person/59b567ff-02b9-1d1f-c64c-a55145191726> a foaf:Person;
-    foaf:familyName "Rothman";
-    foaf:givenName "Mitchell S";
-    foaf:name "Mitchell S Rothman".
-<https://w3id.org/lod-am/id/person/75f91b3e-1ffd-3bbb-a664-8eca4ff0e502> a foaf:Person;
-    foaf:familyName "Sadori";
-    foaf:givenName "L";
-    foaf:name "L Sadori".
-<https://w3id.org/lod-am/id/person/8099af01-2278-5a19-78ac-f62d7efec879> a foaf:Person;
-    foaf:familyName "Frangipane";
-    foaf:givenName "M";
-    foaf:name "M Frangipane".
-<https://w3id.org/lod-am/id/person/8738a59c-1153-45a6-bb11-21fe6f82b5ac> a foaf:Person;
-    foaf:familyName "Schmitt-Strecker";
-    foaf:givenName "Sigrid";
-    foaf:name "Sigrid Schmitt-Strecker".
-<https://w3id.org/lod-am/id/person/97ac280c-e3a8-c242-8c5c-24fffc4ca7bf> a foaf:Person;
-    foaf:familyName "Vignola";
-    foaf:givenName "C";
-    foaf:name "C Vignola".
-<https://w3id.org/lod-am/id/person/be12caa5-cb65-fe01-dea0-2b296dd4d4eb> a foaf:Person;
-    foaf:familyName "Masi";
-    foaf:givenName "A";
-    foaf:name "A Masi".
-<https://w3id.org/lod-am/id/person/f42db64b-24d1-d71d-49f9-04c7004e579a> a foaf:Person;
-    foaf:familyName "Balossi Restelli";
-    foaf:givenName "F";
-    foaf:name "F Balossi Restelli".
-<https://w3id.org/lod-am/id/person/f6d4a1f5-1b85-18f0-2ad3-e6303a753384> a foaf:Person;
-    foaf:familyName "Marzaioli";
-    foaf:givenName "F";
-    foaf:name "F Marzaioli".
-<https://w3id.org/lod-am/id/pub/rothman2002tepe> a fabio:Book, crm:E31_Document;
+<https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4> a fabio:Book, crm:E31_Document;
     dcterms:identifier "rothman2002tepe";
-    dcterms:title "Tepe Gawra: the evolution of a small, prehistoric center in northern Iraq";
     prism:volume "112";
-    dcterms:creator <https://w3id.org/lod-am/id/person/3892bdd3-278e-afc9-8ff7-fb614b518a28>, <https://w3id.org/lod-am/id/person/59b567ff-02b9-1d1f-c64c-a55145191726>;
+    dc:creator "Rothman, Mitchell S; Peasnall, Brian";
     dcterms:publisher "UPenn Museum of Archaeology";
+    dcterms:title "Tepe Gawra: the evolution of a small, prehistoric center in northern Iraq";
     fabio:hasPublicationYear "2002"^^<http://www.w3.org/2001/XMLSchema#gYear>.
-<https://w3id.org/lod-am/id/pub/vignola2019changes> a crm:E31_Document, fabio:JournalArticle;
+<https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2> a crm:E31_Document, fabio:JournalArticle;
     dcterms:identifier "vignola2019changes";
+    dc:creator "Vignola, C; Marzaioli, F; Balossi Restelli, F; Di Nocera, Gian Maria; Frangipane, M; Masi, A; Passariello, I; Sadori, L; Terrasi, F";
     dcterms:title "Changes in the Near Eastern chronology between the 5th and the 3rd millennium BC: New AMS 14C dates from Arslantepe (Turkey)";
-    dcterms:creator <https://w3id.org/lod-am/id/person/299438b2-763d-bec6-db12-1b2a25a39871>, <https://w3id.org/lod-am/id/person/2de71a12-b5f8-117f-0fe7-61f06b23a829>, <https://w3id.org/lod-am/id/person/47ab4d6f-cfca-5149-b920-c3d5294632cd>, <https://w3id.org/lod-am/id/person/75f91b3e-1ffd-3bbb-a664-8eca4ff0e502>, <https://w3id.org/lod-am/id/person/8099af01-2278-5a19-78ac-f62d7efec879>, <https://w3id.org/lod-am/id/person/97ac280c-e3a8-c242-8c5c-24fffc4ca7bf>, <https://w3id.org/lod-am/id/person/be12caa5-cb65-fe01-dea0-2b296dd4d4eb>, <https://w3id.org/lod-am/id/person/f42db64b-24d1-d71d-49f9-04c7004e579a>, <https://w3id.org/lod-am/id/person/f6d4a1f5-1b85-18f0-2ad3-e6303a753384>;
     fabio:hasPublicationYear "2019"^^<http://www.w3.org/2001/XMLSchema#gYear>;
     prism:endingPage "282";
     prism:issueIdentifier "456";
-    prism:startingPage "276";
-    dcterms:isPartOf <https://w3id.org/lod-am/id/journal/ce0e8893-7bb9-0f79-012d-7362a4112b39>.
+    prism:publicationName "Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms";
+    prism:startingPage "276".
 <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470> a crm:E53_Place, geo:Feature;
     rdfs:label "Nordmesopotamien"@de, "Northern Mesopotamia"@en;
     geo:hasGeometry <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470/geometry>.
@@ -5016,7 +4952,7 @@
     skos:broadMatch aat:300037058.
 <https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> a skos:ConceptScheme;
     skos:prefLabel "Arslantepe Stufen"@de, "Arslantepe periods"@en;
-    dcterms:source <https://w3id.org/lod-am/id/pub/vignola2019changes>.
+    dcterms:source <https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2>.
 <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f> a crm:E4_Period;
     rdfs:label "Arslantepe VIB1"@de, "Arslantepe VIB1"@en;
     crm:P4_has_time-span <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f/time_span>;
