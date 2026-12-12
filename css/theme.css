@@ -385,6 +385,20 @@ a:hover { text-decoration: underline; }
 .topic-group__list > li { padding: 0.45rem 0; border-top: 1px solid rgba(var(--lodam-line-rgb), 0.1); }
 .topic-group__below { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0 1rem; }
 .topic-group__below .tag { font-size: 0.8rem; font-weight: 500; }
+/* About page: the blog's reading column; goals as a light list (planning#68). */
+.about h2:not(.h6) { margin-top: 2.5rem; margin-bottom: 1rem; }
+.about p { color: var(--lodam-text-soft); line-height: 1.7; }
+.about .lead { color: var(--bs-body-color); }
+.about-goals { list-style: none; padding: 0; margin: 0; }
+.about-goals li { position: relative; padding: 0.55rem 0 0.55rem 1.6rem; color: var(--lodam-text-soft); border-top: 1px solid rgba(var(--lodam-line-rgb), 0.1); }
+.about-goals li:first-child { border-top: 0; }
+.about-goals li::before { content: ""; position: absolute; left: 0.2rem; top: 1.05rem; width: 0.55rem; height: 0.55rem; background: var(--lodam-malachite); transform: rotate(45deg); }
+.about-disclaimer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(var(--lodam-line-rgb), 0.2); }
+.about-disclaimer p { color: var(--bs-secondary-color); font-size: 0.875rem; margin: 0; }
+/* 404: search and ways into the data next to "Go Home" (planning#68). */
+.not-found__search { max-width: 30rem; }
+.not-found__data { font-size: 0.9375rem; }
+.not-found__data .list-inline-item:not(:last-child)::after { content: "·"; margin-left: 0.5rem; color: var(--bs-secondary-color); }
 .topic-tree li { color: var(--lodam-text-soft); margin: 0.15rem 0; }
 .tag__count::before { content: "· "; }
 
