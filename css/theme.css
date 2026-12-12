@@ -675,6 +675,59 @@ a:hover { text-decoration: underline; }
   white-space: nowrap;
 }
 
+/* Zoomable map (public/js/site-map.js, planning#64): Leaflet on the self-hosted tiles. Like the static
+   map it looks the same in both modes, so its markers, labels, clusters and controls use fixed colours
+   that work on the relief: dark on cream (13:1). */
+.site-map__live {
+  border: 1px solid rgba(var(--lodam-line-rgb), 0.25);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.site-map__live.leaflet-container { background: #E2DED2; font: inherit; font-size: 0.85rem; }
+.site-map__pin a { display: block; width: 16px; height: 16px; border-radius: 50%; }
+.site-map__pin a:focus-visible { outline: 3px solid #2B2219; outline-offset: 2px; }
+.site-map__pin .site-map__dot { display: block; }
+.site-map__pin--current .site-map__dot { background: #A9472F; }
+.leaflet-tooltip.site-map__tip {
+  padding: 0.05rem 0.4rem;
+  border: none;
+  border-radius: 0.25rem;
+  background: rgba(245, 240, 230, 0.92);
+  box-shadow: none;
+  color: #2B2219;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.leaflet-tooltip.site-map__tip::before { display: none; }
+.site-map__cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #2B2219;
+  box-shadow: 0 0 0 3px rgba(245, 240, 230, 0.9);
+  color: #F5F0E6;
+  font-weight: 700;
+}
+.site-map__cluster:focus-visible { outline: 3px solid #A9472F; outline-offset: 3px; }
+.site-map__live .leaflet-bar a,
+.site-map__whole {
+  background: #F5F0E6;
+  color: #2B2219;
+  border-color: rgba(43, 34, 25, 0.35);
+}
+.site-map__live .leaflet-bar a:hover, .site-map__whole:hover { background: #E2D8C7; color: #2B2219; }
+.site-map__whole {
+  padding: 0.2rem 0.6rem;
+  border: 2px solid rgba(43, 34, 25, 0.35);
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+.site-map__live .leaflet-control-attribution { background: rgba(245, 240, 230, 0.9); color: #2B2219; }
+.site-map__live .leaflet-control-attribution a { color: #2B2219; text-decoration: underline; }
+.site-map__live .leaflet-control-scale-line { background: rgba(245, 240, 230, 0.9); border-color: #2B2219; color: #2B2219; }
+
 /* Data dropdown in the navbar */
 .site-nav .dropdown-menu {
   --bs-dropdown-bg: var(--lodam-charcoal);
