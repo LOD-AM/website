@@ -89,7 +89,7 @@
 
 		const focus = fig.dataset.focus && fig.dataset.focus.split(",").map(Number);
 		if (focus) {
-			map.setView(focus, Math.max(whole, FOCUS_ZOOM), { animate: false });
+			map.setView(focus, Math.max(whole, Number(fig.dataset.focusZoom) || FOCUS_ZOOM), { animate: false });
 			// Back to the whole area
 			const Whole = L.Control.extend({
 				options: { position: "topright" },

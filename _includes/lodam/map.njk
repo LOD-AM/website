@@ -1,5 +1,7 @@
 {#- Relief map of the whole LOD-AM area with the released sites (planning#18, docs/components.md).
     Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner).
+    Optional `mapSide` ({site, kind}): the small map beside the facts of a feature, find or analysis
+    (planning#66), with a one-line caption naming the site.
     Optional `mapShortCaption`: one line with the sources link instead of the full caption, and
     `mapEager`: load the image at once (both for the home page, where the map is in the first screen).
     Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
@@ -10,7 +12,7 @@
 {%- set m = lodam.maps %}{% set c = m.crop %}
 {%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
 {%- set focus = false %}{% for x in m.sites %}{% if currentIri and x.iri == currentIri %}{% set focus = x.lat + "," + x.lon %}{% endif %}{% endfor %}
-<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% endif %}{% endif %}>
+<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% if mapSide %} data-focus-zoom="6"{% endif %}{% endif %}{% endif %}>
   <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
     <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
     <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
@@ -23,7 +25,11 @@
     {%- endfor %}
     </div>
   </div>
-  {%- if mapShortCaption %}
+  {%- if mapSide %}
+  <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
+    The site of this {{ mapSide.kind }}, {{ mapSide.site }}, highlighted (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+  {%- elif mapShortCaption %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
     Released sites on the area of the research database, {{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N
     (<a href="/data/#map-sources">map sources</a>).

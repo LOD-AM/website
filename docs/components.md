@@ -40,12 +40,19 @@ where and when it is from, and where it was published. The modelling comes last.
 `makeView` and rendered with `_includes/lodam/value.njk`. They are ordered by what a researcher
 asks: what it is (type, material), where (feature, site), when (phase), by whom (lab),
 where published (publication). Labels are plain English ("Found in (feature)"), not property names.
+Features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
+`.entity-with-map`, facts in `col-lg-7`, the map in `col-lg-5`, one zoom level further out than on a site page
+(`data-focus-zoom`). The site comes from the same relations as the facts (feature → site, find → context → site,
+analysis → sampled find → site); on phones the map follows the facts.
 
 ## Value tables
 `sections[]` with `table: { head, rows, numeric }`. Numbers are right-aligned in monospace, and
 "not detected" is in italics. The caption states how to read the values (units, "< x",
 "not detected", what was not analysed). Phones scroll a wide table inside its own container
 (`.table-responsive`).
+A long value list can run on in consecutive side-by-side tables on wide screens (`table.split` = 2 or 3,
+`.entity-table-split`; the composition from 6 and 12 elements on, planning#66): the same head, the rows cut in
+order, read down then across. Layout only: values, order and table structure stay as they are.
 
 ## Results of an analysis run
 Only on run pages (`/id/run/<uuid>/`, planning#52): each result file of the run (`data/analyses/results/`) as a value
@@ -73,6 +80,8 @@ filter is kept in the address (`?q=…&type=…`, keys from the column headings)
 On phones the form folds behind "Filters (n active)". Without JavaScript the whole table shows.
 The analyses table's "Results" says whether an analysis has a composition or lead isotope ratios,
 not the values; type, material, site and phase are those of the sampled find.
+The finds table on a publication page uses the same filters and the full page width (`.entity--full`
+with `.entity-narrow` around the rest, planning#66).
 
 ## Analyses of a publication
 `/data/publications/<key>/analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
@@ -134,6 +143,15 @@ number; a click zooms in); labels are shown permanently up to 12 sites, otherwis
 focus. Each pin is a link, reachable with Tab. Controls and labels have fixed colours like the markers.
 Two fixes in `theme.css`: tiles get a transparent outline (otherwise sub-pixel seams show as a faint grid
 at fractional zoom), and the disabled zoom button a readable colour (AA audit).
+
+## Post pages: "On this page" and preview cards (planning#66)
+`postContents` (`_config/filters.js`) collects a post's top-level section headings and the level below,
+and gives them the ids the IdAttributePlugin would (so anchors don't change). Posts with four or more
+entries get `.post-toc` beside the text on screens of 1200 px and wider (sticky; `public/js/post-toc.js`
+marks the section being read); narrower screens keep one column. `_config/postCards.js` writes a
+1200 × 630 card per published post at build time (`/img/og/<fileSlug>.png`: title, series part, date,
+palette and logo; sharp renders an SVG with DejaVu Sans), used for `og:image`, `twitter:image` and the
+JSON-LD `image`; `npm run check` fails if one is missing.
 
 ## Kind tiles (home page, `/data/`)
 A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).

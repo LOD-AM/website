@@ -115,7 +115,7 @@ export default function(eleventyConfig) {
 			datePublished: iso(page.date),
 			dateModified: iso(data.updated || page.date),
 			keywords: topicsOf(data.topics, page.inputPath).map((t) => t.label),
-			image: absolute("/img/logo.png"),
+			image: absolute(`/img/og/${encodeURIComponent(page.fileSlug)}.png`),   // the post's card (_config/postCards.js)
 			author: person,
 			isPartOf: s
 				? [blog, { "@type": "CreativeWorkSeries", name: s.title, url: absolute("/blog/#" + s.id) }]
@@ -209,5 +209,35 @@ export default function(eleventyConfig) {
 		if (!type) return "";
 		if (!POST_TYPES[type]) throw new Error(`Unknown post type "${type}" in ${where}: one of ${Object.keys(POST_TYPES).join(", ")}`);
 		return POST_TYPES[type];
+	});
+
+	// "On this page" for posts (planning#66): the top-level section headings of a post's content,
+	// and the level below them, with the ids the IdAttributePlugin would give them (slugify of the text, numbered on repeats),
+	// set here so the list and the page can't disagree. Returns { html, items }.
+	const slugify = eleventyConfig.getFilter("slugify");
+	const decode = (s) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+	eleventyConfig.addFilter("postContents", (html) => {
+		const used = new Set(), found = [];
+		const out = String(html || "").replace(/<h([2-4])((?:\s[^>]*)?)>([\s\S]*?)<\/h\1>/g, (m, level, attrs, inner) => {
+			const label = inner.replace(/<[^>]+>/g, "").trim();
+			let id = (attrs.match(/\sid="([^"]+)"/) || [])[1];
+			if (!id) {
+				const base = slugify(decode(label));
+				id = base;
+				for (let n = 2; used.has(id); n++) id = `${base}-${n}`;  // as the plugin: a repeat gets -2
+				attrs += ` id="${id}"`;
+			}
+			used.add(id);
+			found.push({ id, label, level: Number(level) });
+			return `<h${level}${attrs}>${inner}</h${level}>`;
+		});
+		// the top level, each with the level below it as children
+		const top = Math.min(...found.map((h) => h.level)), items = [];
+		for (const h of found) {
+			if (h.level === top) items.push({ ...h, children: [] });
+			else if (h.level === top + 1 && items.length) items.at(-1).children.push(h);
+		}
+		const count = items.reduce((n, h) => n + 1 + h.children.length, 0);
+		return { html: out, items, count };
 	});
 }

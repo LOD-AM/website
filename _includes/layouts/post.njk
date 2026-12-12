@@ -5,6 +5,26 @@ layout: layouts/base.njk
 <style>{% include "node_modules/prismjs/themes/prism-okaidia.css" %}</style>
 <style>{% include "css/prism-diff.css" %}</style>
 
+{#- "On this page" (planning#66): posts with four or more sections get a list of them beside the text
+    on wide screens; postContents also gives the headings their ids. #}
+{%- set pc = content | postContents %}
+{%- set toc = pc.items if pc.count >= 4 else false %}
+<div class="post-layout{% if toc %} post-layout--toc{% endif %}">
+{%- if toc %}
+<nav class="post-toc" aria-label="On this page" data-pagefind-ignore>
+  <p class="post-toc__heading">On this page</p>
+  <ol>
+    {%- for h in toc %}
+    <li><a href="#{{ h.id }}">{{ h.label | safe }}</a>
+      {%- if h.children.length %}
+      <ol>{% for c in h.children %}<li><a href="#{{ c.id }}">{{ c.label | safe }}</a></li>{% endfor %}</ol>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+    <li class="post-toc__extra"><a href="#comments-heading">Comments</a></li>
+  </ol>
+</nav>
+{%- endif %}
 <div class="reading-column">
 <article class="mb-5" data-pagefind-body data-pagefind-filter="kind:Blog post">
   <header class="mb-4">
@@ -45,7 +65,7 @@ layout: layouts/base.njk
   </header>
 
   <div class="content">
-    {{ content | safe }}
+    {{ pc.html | safe }}
   </div>
 
   {% if collections.blog %}
@@ -86,6 +106,10 @@ layout: layouts/base.njk
   <div class="giscus"></div>
 </section>
 </div>
+</div>
+{%- if toc %}
+<script src="/js/post-toc.js?v={{ assetVersion }}" defer></script>
+{%- endif %}
 <script>
 document.getElementById("load-comments")?.addEventListener("click", () => {
   const s = document.createElement("script");

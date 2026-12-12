@@ -297,11 +297,15 @@ function findsTable(finds, self) {
 // Table of analyses for /data/analyses/ (planning#63): one row per analysis with what was measured
 // (composition, lead isotope ratios: whether the record has such results, not the values), the sampled
 // find and the find's context, sorted like the finds.
+// The finds an analysis sampled (a sample is removed from the find or from a part of it)
+function findsOfAnalysis(a) {
+	const samples = iris(a, P("afx", "AFX_0000399"));
+	const objects = [...new Set(samples.flatMap((s) => subs(s, P("crmsci", "O5_removed"))).flatMap((st) => iris(st, P("crmsci", "O3_sampled_from"))))];
+	return [...new Set(objects.flatMap((o) => (kindOf(o) === "find" ? [o] : iris(o, P("crm", "P46i_forms_part_of")))))];
+}
 function analysesTable(analyses) {
 	const rows = analyses.map((a) => {
-		const samples = iris(a, P("afx", "AFX_0000399"));
-		const objects = [...new Set(samples.flatMap((s) => subs(s, P("crmsci", "O5_removed"))).flatMap((st) => iris(st, P("crmsci", "O3_sampled_from"))))];
-		const finds = [...new Set(objects.flatMap((o) => (kindOf(o) === "find" ? [o] : iris(o, P("crm", "P46i_forms_part_of")))))];
+		const finds = findsOfAnalysis(a);
 		const ctx = finds.map(contextOf);
 		const { elementRows, ratioRows } = resultsOf(a);
 		const sort = [short(ctx.flatMap((c) => c.features).map(link)), ...finds.map((f) => numberOf(f) || labelOf(f) || f), numberOf(a) || ""].join(" ");
@@ -439,7 +443,9 @@ function makeView(iri, kind) {
 		// Results (has output): element mass fractions and lead isotope ratios
 		used.add(P("afx", "AFX_0000395"));
 		const { elementRows, ratioRows } = resultsOf(iri);
-		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells) } });
+		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
+			// on wide screens the rows run on in two or three side-by-side tables (planning#66; layout only)
+			split: elementRows.length >= 12 ? 3 : elementRows.length >= 6 ? 2 : 1 } });
 		summary = [[elementRows.length && "Chemical composition", ratioRows.length && "Lead isotope ratios"].filter(Boolean).join(", "),
 			ctx.map(shortContext).join("; "), short(get("Dated by its context to")), short(get("Carried out by"))];
 		if (ratioRows.length) sections.push({ heading: "Lead isotope ratios", caption: "Ratios as reported (dimensionless).", table: { head: ["Ratio", "Value"], numeric: [1], rows: ratioRows.map((r) => r.cells) } });
@@ -803,7 +809,7 @@ const publications = [...out.keys()].filter(isPublication).map((iri) => {
 		doi: first(iri, P("prism", "doi")), classes: types(iri).map(link),
 		summary: [citation(iri), journal ? labelOf(journal) || link(journal).text : null, pages ? `pp. ${pages}` : null].filter(Boolean),
 		finds: sortLinks(docs.filter((x) => kindOf(x) === "find").map(link)),
-		findsTable: findsTable(docs.filter((x) => kindOf(x) === "find")), findsCaption: FINDS_CAPTION,
+		findsTable: withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), ["Type", "Material", "Feature", "Site", "Phase (by context)"]), findsCaption: FINDS_CAPTION,
 		analyses: sortLinks(docs.filter((x) => kindOf(x) === "analysis").map(link)),
 		results: resultsTables(docs.filter((x) => kindOf(x) === "analysis")),
 		histograms: histogramsOf(docs.filter((x) => kindOf(x) === "analysis")),
@@ -864,6 +870,16 @@ if (siteMapData) {
 	for (const x of sites) x.flip = (x.left - crop.left) / crop.width > 0.8;
 	maps = { ...siteMapData, sites, crop };
 	for (const r of byKind.site) if (sites.some((x) => x.iri === r.iri)) r.map = { current: r.iri };
+	// Features, finds and analyses: a small map beside the key facts, zoomed to the site they belong
+	// to (planning#66), by the same relations as the facts; nothing new is placed
+	const onMap = new Map(sites.map((x) => [x.iri, x]));
+	const siteMap = (r, siteIris) => {
+		const x = siteIris.map((i) => onMap.get(i)).find(Boolean);
+		if (x) r.map = { current: x.iri, site: x.label, side: true };
+	};
+	for (const r of byKind.feature) siteMap(r, siteOfFeature(r.iri));
+	for (const r of byKind.find) siteMap(r, contextOf(r.iri).sites);
+	for (const r of byKind.analysis) siteMap(r, findsOfAnalysis(r.iri).flatMap((f) => contextOf(f).sites));
 }
 
 const releasedPublications = publications.filter((p) => p.released);

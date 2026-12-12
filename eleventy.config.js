@@ -1,6 +1,7 @@
 import { IdAttributePlugin, InputPathToUrlTransformPlugin, HtmlBasePlugin } from "@11ty/eleventy";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
+import { writePostCards } from "./_config/postCards.js";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
@@ -62,6 +63,13 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPlugin(pluginSyntaxHighlight, {
     preAttributes: { tabindex: 0 }
   });
+  // The plugin passes ```text blocks through unescaped, so `<kind>` in one became an HTML tag
+  // (planning#65). Prism's own plain-text grammar escapes them; the code stays unhighlighted.
+  eleventyConfig.amendLibrary("md", (md) => {
+    const highlight = md.options.highlight;
+    if (!highlight) return;
+    md.set({ highlight: (str, lang, attrs) => highlight(str, lang && lang.replace(/^text(?=\/|$)/, "plaintext"), attrs) });
+  });
   eleventyConfig.addPlugin(pluginNavigation);
   // The navbar runs the navigation filter on every page. Given only the few pages with
   // eleventyNavigation front matter (the plugin ignores all others), it no longer grows with the
@@ -94,6 +102,7 @@ export default async function(eleventyConfig) {
   // <output>/pagefind/. Only blog posts and record pages are indexed (data-pagefind-body);
   // the search runs in the visitor's browser against these files, with no other host.
   eleventyConfig.on("eleventy.after", async ({ directories }) => {
+    await writePostCards(directories.output);   // preview images of the posts (planning#66)
     const { index, errors } = await pagefind.createIndex({ forceLanguage: metadata.language });
     if (!index) throw new Error(`Pagefind: ${errors.join("; ")}`);
     const added = await index.addDirectory({ path: directories.output });

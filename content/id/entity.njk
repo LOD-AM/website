@@ -17,9 +17,21 @@ eleventyComputed:
   {% include "lodam/header.njk" %}
 
   {%- set facts = record.facts %}
+  {%- if record.map and record.map.side %}
+  {#- features, finds, analyses: the facts with a small map of their site beside them (planning#66) #}
+  <div class="row g-4 entity-with-map">
+    <div class="col-lg-7">{% include "lodam/facts.njk" %}</div>
+    <section class="col-lg-5" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Site on the map</h2>
+      {%- set currentIri = record.map.current %}{% set mapSide = { site: record.map.site, kind: record.kindLabel | lower } %}
+      {% include "lodam/map.njk" %}
+    </section>
+  </div>
+  {%- else %}
   {% include "lodam/facts.njk" %}
+  {%- endif %}
 
-  {%- if record.map %}
+  {%- if record.map and not record.map.side %}
   <section class="mt-4" aria-labelledby="map-heading">
     <h2 id="map-heading" class="h4">Map</h2>
     {%- set currentIri = record.iri %}
@@ -36,6 +48,15 @@ eleventyComputed:
     <ul class="entity-list">
       {%- for v in s.list %}<li>{% include "lodam/value.njk" %}</li>{% endfor %}
     </ul>
+    {% elif s.table and s.table.split > 1 %}
+    {#- one list of values in columns: the same table cut into consecutive parts, read down then across #}
+    {%- set tid = "s" + loop.index %}{% set whole = s.table %}
+    <div class="entity-table-split entity-table-split--{{ whole.split }}">
+      {%- for part in whole.rows | batch((whole.rows.length / whole.split) | round(0, "ceil")) %}
+      {%- set t = { head: whole.head, numeric: whole.numeric, rows: part } %}
+      {% include "lodam/table.njk" %}
+      {%- endfor %}
+    </div>
     {% elif s.table %}
     {%- set t = s.table %}{% set tid = "s" + loop.index %}
     {% include "lodam/table.njk" %}
