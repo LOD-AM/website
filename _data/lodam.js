@@ -526,19 +526,47 @@ function makeView(iri, kind) {
 		}
 	}
 
+	// Timeline (planning#68; owner, 2026-12-12): the phases of a chronology system as bars from their
+	// reported start to their reported end, on a year axis. Only the drawing uses the numbers; the dates
+	// shown are the reported ones, and a phase without dates is listed without a bar.
+	const timeline = (schemeIri, current) => {
+		const phases = subs(schemeIri, P("skos", "inScheme")).filter((x) => kindOf(x) === "period").map((ph) => {
+			const t = iris(ph, P("crm", "P4_has_time-span"))[0];
+			const b = t && first(t, P("crm", "P79_beginning_is_qualified_by")), e = t && first(t, P("crm", "P80_end_is_qualified_by"));
+			return { ...link(ph), start: b != null && b !== "" ? Number(b) : null, end: e != null && e !== "" ? Number(e) : null,
+				dates: b || e ? `${year(b)} – ${year(e)}` : "no dates given", current: ph === current };
+		});
+		const dated = phases.filter((x) => Number.isFinite(x.start) && Number.isFinite(x.end));
+		if (dated.length < 2 && !(dated.length && current)) return null;
+		const lo = Math.min(...dated.map((x) => x.start)), hi = Math.max(...dated.map((x) => x.end));
+		const step = [50, 100, 200, 250, 500, 1000].find((st) => (hi - lo) / st <= 6) || 1000;   // at most about 7 labels
+		const from = Math.floor(lo / step) * step, to = Math.ceil(hi / step) * step, pos = (y) => (100 * (y - from)) / (to - from || 1);
+		const ticks = [];
+		for (let y = from; y <= to; y += step) ticks.push({ at: pos(y), text: year(String(y)) });
+		const rows = phases.sort((a, b) => (a.start ?? Infinity) - (b.start ?? Infinity) || collator.compare(a.text, b.text))
+			.map((x) => (Number.isFinite(x.start) && Number.isFinite(x.end) ? { ...x, left: pos(x.start), width: Math.max(pos(x.end) - pos(x.start), 0.6) } : x));
+		return { scheme: link(schemeIri), rows, ticks };
+	};
+
 	if (kind === "period") {
 		const ts = use(P("crm", "P4_has_time-span")).map((o) => o.value)[0];
 		if (ts) fact("Time-span", [{ text: `${year(first(ts, P("crm", "P79_beginning_is_qualified_by")))} – ${year(first(ts, P("crm", "P80_end_is_qualified_by")))}`, note: "as given by the chronology system" }]);
 		fact("Chronology system", use(P("skos", "inScheme")).map(val));
 		fact("Part of (culture)", use(P("crm", "P9i_forms_part_of")).map(val));
 		list("Contexts dated to this phase", subs(iri, P("crm", "P8i_witnessed")).map(link));
+		for (const sch of iris(iri, P("skos", "inScheme"))) {
+			const tl = timeline(sch, iri);
+			if (tl) sections.push({ heading: `In the ${tl.scheme.text}`, timeline: tl, caption: "Each phase from its start to its end as given by the chronology system; this phase is highlighted." });
+		}
 		summary = [short(get("Time-span")), short(get("Part of (culture)")), short(get("Chronology system"))];
 	}
 	if (kind === "culture") list("Phases", use(P("crm", "P9_consists_of")).map(val));
 	if (kind === "chronology") {
 		// the publication the chronology comes from (dcterms:source; knowledge-graph CONVENTIONS "Local periods")
 		fact("Source", use(P("dcterms", "source")).map(val));
-		list("Phases in this system", subs(iri, P("skos", "inScheme")).filter((x) => kindOf(x)).map(link));
+		const tl = timeline(iri);
+		if (tl) sections.push({ heading: "Phases in this system", count: tl.rows.length, timeline: tl, caption: "Each phase from its start to its end as given by the chronology system." });
+		else list("Phases in this system", subs(iri, P("skos", "inScheme")).filter((x) => kindOf(x)).map(link));
 		summary = get("Source") ? [`after ${short(get("Source"))}`] : [];
 	}
 

@@ -49,6 +49,9 @@ eleventyComputed:
     <ul class="entity-list">
       {%- for v in s.list %}<li>{% include "lodam/value.njk" %}</li>{% endfor %}
     </ul>
+    {% elif s.timeline %}
+    {%- set tl = s.timeline %}
+    {% include "lodam/timeline.njk" %}
     {% elif s.table and s.table.split > 1 %}
     {#- one list of values in columns: the same table cut into consecutive parts, read down then across #}
     {%- set tid = "s" + loop.index %}{% set whole = s.table %}

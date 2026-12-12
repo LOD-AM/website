@@ -1,0 +1,21 @@
+{#- Phases of a chronology system on a year axis (planning#68; docs/components.md). Set `tl` =
+    {rows: [{href, text, dates, current?, left?, width?}], ticks: [{at, text}]}. The dates are the reported
+    ones, in the text of each row; the bars only draw them (aria-hidden). -#}
+<div class="timeline">
+  <div class="timeline__row timeline__row--axis" aria-hidden="true">
+    <span></span>
+    <span class="timeline__track">{% for t in tl.ticks %}<span class="timeline__tick" style="left: {{ t.at | round(3) }}%"><span>{{ t.text }}</span></span>{% endfor %}</span>
+  </div>
+  <ol class="timeline__rows">
+    {%- for r in tl.rows %}
+    <li class="timeline__row{% if r.current %} timeline__row--current{% endif %}">
+      <span class="timeline__label">{% if r.current %}<strong aria-current="page">{{ r.text }}</strong>{% else %}<a href="{{ r.href }}">{{ r.text }}</a>{% endif %}
+        <span class="timeline__dates">{{ r.dates }}</span></span>
+      <span class="timeline__track" aria-hidden="true">
+        {%- for t in tl.ticks %}<span class="timeline__grid" style="left: {{ t.at | round(3) }}%"></span>{% endfor %}
+        {%- if r.left is defined %}<span class="timeline__bar" style="left: {{ r.left | round(3) }}%; width: {{ r.width | round(3) }}%"></span>{% endif %}
+      </span>
+    </li>
+    {%- endfor %}
+  </ol>
+</div>
