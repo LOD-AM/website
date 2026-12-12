@@ -1,0 +1,13 @@
+---
+# Old addresses of publication pages (/data/publications/<citation key>/) → /id/pub/<uuid>/ (planning#70)
+pagination:
+  data: lodam.publicationRedirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}"
+layout: layouts/redirect.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  target: "{{ r.to }}"
+  redirectTitle: "{{ r.title | safe }}"
+---

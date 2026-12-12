@@ -7,7 +7,8 @@ Source of the entity pages `/id/<kind>/<uuid>/` and the Data pages (website#18).
   (`scripts/export_publication.py`; only that publication's finds and
   analyses and what they point to; checked with knowledge-graph's term check and SHACL). It also
   carries the bibliographic records of the publications its chronology systems cite (`dcterms:source`);
-  those get a publication page marked "cited as a source", without data.
+  those get a publication page marked "cited as a source", without data. A publication's page is
+  `/id/pub/<uuid>/` (LOD-AM/planning#70; `docs/components.md`).
   Served for download at `/data/<citation-key>.ttl`. Licence: CC BY 4.0.
   Never put anything else from the pipeline's output here (only `out/release/published/`): the database as a
   whole stays private.

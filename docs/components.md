@@ -1,7 +1,8 @@
 # Components of the data pages
 
 The record pages (`/id/<kind>/<uuid>/`, `content/id/entity.njk`) and publication pages
-(`/data/publications/<key>/`, `content/data/publication.njk`) are built from a few
+(`/id/pub/<uuid>/`, `content/data/publication.njk`; in data released before LOD-AM/planning#70, whose
+publications had no uuid, `/data/publications/<citation key>/`) are built from a few
 components. New kinds of pages use them too, so every record looks the same.
 The data comes from `_data/lodam.js`. Nothing on these pages is calculated from the
 data: values appear exactly as reported.
@@ -102,7 +103,7 @@ fall every 50 to 1000 years (at most six intervals); phones hide every other tic
 at least two phases of the system have dates.
 
 ## Analyses of a publication
-`/data/publications/<key>/analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
+`<publication page>analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
 `_data/lodam.js`) has one table for chemical composition and one for lead isotope ratios. There is one
 row per analysis, and the columns are the elements or ratios that occur. The values come from the same
 function as the analysis pages (`resultsOf()`), and an empty cell means not analysed. In these dense
@@ -198,3 +199,14 @@ Text colours meet WCAG AA on the page background in dark and light mode (see the
 `--lodam-charcoal` = surface, `--lodam-stripe`, `rgba(var(--lodam-line-rgb), a)` for lines) rather
 than fixed colours, so a component works in both modes. Numbers in tables use `.entity-num`
 (tabular figures), and in wide tables only the first column's links use the accent colour.
+
+## Publication addresses (planning#70)
+A publication's IRI is `https://w3id.org/lod-am/id/pub/<uuid>` (the uuid stored in the research database),
+so its page is at `/id/pub/<uuid>/`, where w3id forwards the IRI, with `/id/pub/<uuid>.ttl` and `.jsonld`
+beside it (`downloads` in `_data/lodam.js`; content negotiation in `docs/nginx/lod-am.conf` covers `pub`
+like any other kind). Its old address `/data/publications/<citation key>/` (and `…/analyses/`) forwards there
+(`publicationRedirects`, `content/data/publication-redirects.njk`): published posts link the old addresses.
+Authors and editors are one string each (`dc:creator`, `dc:contributor`, "Family, Given; …", in the
+publication's order, perhaps ending with "et al."), shown as given; the citation ("Hauptmann et al. 2002")
+takes the family names from it. The journal is its name (`prism:publicationName`). There are no person or
+journal pages.

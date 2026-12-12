@@ -13,9 +13,10 @@
 		{%- if page.url == "/data/" %}
 		<link rel="alternate" type="text/turtle" href="/data/void.ttl" title="VoID description of the dataset">
 		{%- endif %}
-		{%- if record and record.files %}
-		<link rel="alternate" type="text/turtle" href="{{ record.files.ttl }}">
-		<link rel="alternate" type="application/ld+json" href="{{ record.files.jsonld }}">
+		{%- set altFiles = record.files if (record and record.files) else (pub.files if (pub and pub.files and page.url == pub.path) else false) %}
+		{%- if altFiles %}
+		<link rel="alternate" type="text/turtle" href="{{ altFiles.ttl }}">
+		<link rel="alternate" type="application/ld+json" href="{{ altFiles.jsonld }}">
 		{%- endif %}
 
 		<!-- Mastodon verification -->

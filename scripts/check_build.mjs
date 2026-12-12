@@ -114,7 +114,7 @@ function checkRecordPage(path, iri) {
 
 // Entity pages (website#18)
 let records = 0;
-const KINDS = ["site", "feature", "find", "analysis", "type", "period", "culture", "chronology", "region", "lab", "person", "journal"];
+const KINDS = ["site", "feature", "find", "analysis", "type", "period", "culture", "chronology", "region", "lab", "pub"];   // pub: publications by stored uuid (planning#70)
 if (existsSync("data/published")) {
   for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl"))) {
     if (!existsSync(join(SITE, "data", f))) errors.push(`released data not downloadable: /data/${f}`);

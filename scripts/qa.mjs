@@ -53,8 +53,14 @@ function addEntityPages(site) {
     const dir = path.join(site, "id", kind);
     if (fs.existsSync(dir)) { const first = fs.readdirSync(dir).sort()[0]; if (first) KEY_PAGES[`entity-${kind}`] = `/id/${kind}/${first}/`; }
   }
-  const pubs = path.join(site, "data", "publications");
-  if (fs.existsSync(pubs)) { const first = fs.readdirSync(pubs).filter((f) => !f.includes(".")).sort()[0]; if (first) { KEY_PAGES.publication = `/data/publications/${first}/`; KEY_PAGES["publication-analyses"] = `/data/publications/${first}/analyses/`; } }
+  // publications: /id/pub/<uuid>/ (planning#70); older data: /data/publications/<citation key>/
+  const released = (dir, f) => fs.existsSync(path.join(dir, f, "analyses", "index.html"));
+  for (const [dir, url] of [[path.join(site, "id", "pub"), "/id/pub/"], [path.join(site, "data", "publications"), "/data/publications/"]]) {
+    if (KEY_PAGES.publication || !fs.existsSync(dir)) continue;
+    const all = fs.readdirSync(dir).filter((f) => !f.includes(".")).sort();
+    const first = all.find((f) => released(dir, f) && !fs.readFileSync(path.join(dir, f, "index.html"), "utf8").includes('http-equiv="refresh"'));
+    if (first) { KEY_PAGES.publication = `${url}${first}/`; KEY_PAGES["publication-analyses"] = `${url}${first}/analyses/`; }
+  }
 }
 const GISCUS_EXPECTED = { repo: "lod-am/website", category: "Comments", mapping: "title" };
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml",
