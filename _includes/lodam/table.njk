@@ -1,10 +1,13 @@
-{#- Value table (docs/components.md). Set `t` = {head, rows, numeric?} and `tid` = id of its heading. -#}
+{#- Value table (docs/components.md). Set `t` = {head, rows, numeric?, filters?} and `tid` = id of its heading.
+    `filters`: indices of the columns a visitor can filter by (public/js/table-filter.js adds the form);
+    optional `tableNoun` = [singular, plural] for its "n of m shown" line. `nowrap`: indices of columns
+    whose values must not break (find numbers such as "TR-8/116"). -#}
 <div class="table-responsive">
-  <table class="table table-sm entity-table{% if t.head.length > 3 %} entity-table--wide{% endif %}{% if t.numeric and t.head.length > 3 %} entity-table--values{% endif %}" aria-labelledby="{{ tid }}">
-    <thead><tr>{% for h in t.head %}<th scope="col"{% if loop.index0 in (t.numeric or []) %} class="text-end"{% endif %}>{% if h.text %}{% set v = h %}{% include "lodam/value.njk" %}{% else %}{{ h }}{% endif %}</th>{% endfor %}</tr></thead>
+  <table class="table table-sm entity-table{% if t.head.length > 3 %} entity-table--wide{% endif %}{% if t.filters %} entity-table--list{% endif %}{% if t.numeric and t.head.length > 3 %} entity-table--values{% endif %}" aria-labelledby="{{ tid }}"{% if t.filters %} data-filterable{% if tableNoun %} data-noun="{{ tableNoun[0] }}" data-nouns="{{ tableNoun[1] }}"{% endif %}{% endif %}>
+    <thead><tr>{% for h in t.head %}<th scope="col"{% if loop.index0 in (t.numeric or []) %} class="text-end"{% endif %}{% if loop.index0 in (t.filters or []) %} data-filter{% endif %}>{% if h.text %}{% set v = h %}{% include "lodam/value.njk" %}{% else %}{{ h }}{% endif %}</th>{% endfor %}</tr></thead>
     <tbody>
       {%- for row in t.rows %}
-      <tr>{% for cellv in row %}{% if loop.first and (not t.numeric or t.head.length > 3) %}<th scope="row">{% include "lodam/cell.njk" %}</th>{% else %}<td{% if loop.index0 in (t.numeric or []) %} class="text-end entity-num"{% endif %}>{% include "lodam/cell.njk" %}</td>{% endif %}{% endfor %}</tr>
+      <tr>{% for cellv in row %}{% if loop.first and (not t.numeric or t.head.length > 3) %}<th scope="row">{% include "lodam/cell.njk" %}</th>{% else %}<td{% if loop.index0 in (t.numeric or []) %} class="text-end entity-num"{% elif loop.index0 in (t.nowrap or []) %} class="text-nowrap"{% endif %}>{% include "lodam/cell.njk" %}</td>{% endif %}{% endfor %}</tr>
       {%- endfor %}
     </tbody>
   </table>

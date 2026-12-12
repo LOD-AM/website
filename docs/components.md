@@ -60,7 +60,19 @@ label mean interpretation. Record pages never show these values; analyses list "
 publication pages instead of long lists. There is one row per record, sorted by feature and find
 number, and the first cell is the row header. A column that only repeats the page's own record (the
 site on a site page) is left out. Values come from the data; the phase is the phase of the find's
-context. The tables don't sort or filter on the client: the page works without JavaScript.
+context. On record pages the tables don't sort or filter on the client: the page works without JavaScript.
+
+## List filters (`/data/finds/`, `/data/analyses/`)
+The lists of finds and analyses are tables (`lodam.listTables`: `findsTable()` and `analysesTable()`,
+planning#63). `withFilters()` names the columns a visitor can filter by; `table.njk` marks them
+(`th[data-filter]`, `table[data-filterable]`) and `public/js/table-filter.js` adds a search field and one
+dropdown per marked column, built from the values in the column (a link or text each; an empty cell
+is "not given"). A column with a single value gets no dropdown, so "Site" appears once a second site is
+released. Filtering only hides rows (`hidden`); every other visible row is striped (`.stripe`). The
+filter is kept in the address (`?q=…&type=…`, keys from the column headings) and nothing is stored.
+On phones the form folds behind "Filters (n active)". Without JavaScript the whole table shows.
+The analyses table's "Results" says whether an analysis has a composition or lead isotope ratios,
+not the values; type, material, site and phase are those of the sampled find.
 
 ## Analyses of a publication
 `/data/publications/<key>/analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
