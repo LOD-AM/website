@@ -37,7 +37,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=a4f6243d77">
+		<link rel="stylesheet" href="/css/theme.css?v=6557f47c0b">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -108,71 +108,90 @@
 			<div class="container py-4">
 				<heading-anchors>
 					
-<div class="reading-column ms-0">
-  <h1 class="mb-3" id="topics">Topics</h1>
-  <p class="lead">Posts on this site are filed under a small controlled vocabulary for the field LOD-AM works in. Each topic is linked to <a href="https://www.wikidata.org/">Wikidata</a>.</p>
-  
-<ul class="topic-tree">
-  <li><a href="/topics/archaeology/">archaeology</a>
-<ul class="topic-tree">
-  <li><a href="/topics/anatolia/">Anatolia</a></li>
-  <li><a href="/topics/archaeometry/">archaeometry</a>
-<ul class="topic-tree">
-  <li><a href="/topics/archaeometallurgy/">archaeometallurgy</a> <span class="text-body-secondary small">(1)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/arsenical-copper/">arsenical copper</a></li>
-  <li><a href="/topics/chemical-analysis/">chemical analysis</a> <span class="text-body-secondary small">(3)</span></li>
-  <li><a href="/topics/history-of-metallurgy/">history of metallurgy</a></li>
-  <li><a href="/topics/lead-isotope-analysis/">lead isotope analysis</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/metallurgy/">metallurgy</a></li>
-  <li><a href="/topics/provenance/">raw material provenance</a></li>
-</ul></li>
-</ul></li>
-  <li><a href="/topics/caucasus/">Caucasus</a></li>
-  <li><a href="/topics/dating/">dating and chronology</a> <span class="text-body-secondary small">(3)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/bronze-age/">Bronze Age</a>
-<ul class="topic-tree">
-  <li><a href="/topics/early-bronze-age/">Early Bronze Age</a></li>
-</ul></li>
-  <li><a href="/topics/chalcolithic/">Chalcolithic</a></li>
-</ul></li>
-  <li><a href="/topics/digital-archaeology/">digital archaeology</a></li>
-  <li><a href="/topics/typology/">typology</a> <span class="text-body-secondary small">(1)</span></li>
-</ul></li>
-  <li><a href="/topics/digital-humanities/">digital humanities</a> <span class="text-body-secondary small">(1)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/digital-archaeology/">digital archaeology</a></li>
-</ul></li>
-  <li><a href="/topics/linked-data/">Linked Data</a> <span class="text-body-secondary small">(5)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/controlled-vocabularies/">controlled vocabularies</a> <span class="text-body-secondary small">(2)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/gazetteers/">gazetteers</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/skos/">SKOS</a></li>
-</ul></li>
-  <li><a href="/topics/knowledge-graphs/">knowledge graphs</a></li>
-  <li><a href="/topics/ontologies/">ontologies</a> <span class="text-body-secondary small">(2)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/cidoc-crm/">CIDOC CRM</a> <span class="text-body-secondary small">(1)</span></li>
-</ul></li>
-  <li><a href="/topics/rdf/">RDF</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/semantic-web/">Semantic Web</a></li>
-  <li><a href="/topics/sparql/">SPARQL</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/triplestore/">triplestore</a> <span class="text-body-secondary small">(2)</span></li>
-</ul></li>
-  <li><a href="/topics/research-data-management/">research data management</a> <span class="text-body-secondary small">(5)</span>
-<ul class="topic-tree">
-  <li><a href="/topics/data-cleaning/">data cleaning</a></li>
-  <li><a href="/topics/data-modelling/">data modelling</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/fair-data/">FAIR data</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/legacy-data/">legacy data</a> <span class="text-body-secondary small">(2)</span></li>
-  <li><a href="/topics/open-data/">open data</a> <span class="text-body-secondary small">(2)</span></li>
-</ul></li>
-  <li><a href="/topics/self-hosting/">self-hosting</a> <span class="text-body-secondary small">(2)</span></li>
-</ul>
-  <p class="small text-body-secondary mt-4">Vocabulary: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/data/vocab/topics.ttl">topics.ttl</a> (SKOS) in the LOD-AM knowledge graph. The number in brackets is the number of posts.</p>
+<h1 class="mb-3" id="topics">Topics</h1>
+<p class="lead reading-column ms-0">Posts on this site are filed under a small controlled vocabulary for the field LOD-AM works in. Each topic is linked to <a href="https://www.wikidata.org/">Wikidata</a>.</p>
+<div class="topic-groups">
+  <section class="topic-group" aria-labelledby="tg-archaeology">
+    <h2 id="tg-archaeology" class="h5 mb-3">
+<a href="/topics/archaeology/" class="tag tag--lg" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">archaeology</a></h2>
+    <ul class="topic-group__list">
+      <li>
+<a href="/topics/anatolia/" class="tag" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">Anatolia</a></li>
+      <li>
+<a href="/topics/archaeometry/" class="tag" style="--tag-color: #A8B885; --tag-color-light: #798460;">archaeometry</a><span class="topic-group__below">
+<a href="/topics/archaeometallurgy/" class="tag" style="--tag-color: #D9731F; --tag-color-light: #C3671C;">archaeometallurgy <span class="tag__count">1<span class="visually-hidden"> post</span></span></a>
+<a href="/topics/arsenical-copper/" class="tag" style="--tag-color: #E6B85C; --tag-color-light: #9C7D3F;">arsenical copper</a>
+<a href="/topics/chemical-analysis/" class="tag" style="--tag-color: #E07A5D; --tag-color-light: #C16950;">chemical analysis <span class="tag__count">3<span class="visually-hidden"> posts</span></span></a>
+<a href="/topics/history-of-metallurgy/" class="tag" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">history of metallurgy</a>
+<a href="/topics/lead-isotope-analysis/" class="tag" style="--tag-color: #D9731F; --tag-color-light: #C3671C;">lead isotope analysis <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a>
+<a href="/topics/metallurgy/" class="tag" style="--tag-color: #CC8B32; --tag-color-light: #AB752A;">metallurgy</a>
+<a href="/topics/provenance/" class="tag" style="--tag-color: #E07A5D; --tag-color-light: #C16950;">raw material provenance</a></span></li>
+      <li>
+<a href="/topics/caucasus/" class="tag" style="--tag-color: #A8B885; --tag-color-light: #798460;">Caucasus</a></li>
+      <li>
+<a href="/topics/dating/" class="tag" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">dating and chronology <span class="tag__count">3<span class="visually-hidden"> posts</span></span></a><span class="topic-group__below">
+<a href="/topics/bronze-age/" class="tag" style="--tag-color: #A8B885; --tag-color-light: #798460;">Bronze Age</a>
+<a href="/topics/early-bronze-age/" class="tag" style="--tag-color: #CC8B32; --tag-color-light: #AB752A;">Early Bronze Age</a>
+<a href="/topics/chalcolithic/" class="tag" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">Chalcolithic</a></span></li>
+      <li>
+<a href="/topics/digital-archaeology/" class="tag" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">digital archaeology</a></li>
+      <li>
+<a href="/topics/typology/" class="tag" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">typology <span class="tag__count">1<span class="visually-hidden"> post</span></span></a></li>
+    </ul>
+  </section>
+  <section class="topic-group" aria-labelledby="tg-digital_humanities">
+    <h2 id="tg-digital_humanities" class="h5 mb-3">
+<a href="/topics/digital-humanities/" class="tag tag--lg" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">digital humanities <span class="tag__count">1<span class="visually-hidden"> post</span></span></a></h2>
+    <ul class="topic-group__list">
+      <li>
+<a href="/topics/digital-archaeology/" class="tag" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">digital archaeology</a></li>
+    </ul>
+  </section>
+  <section class="topic-group" aria-labelledby="tg-linked_data">
+    <h2 id="tg-linked_data" class="h5 mb-3">
+<a href="/topics/linked-data/" class="tag tag--lg" style="--tag-color: #CC8B32; --tag-color-light: #AB752A;">Linked Data <span class="tag__count">5<span class="visually-hidden"> posts</span></span></a></h2>
+    <ul class="topic-group__list">
+      <li>
+<a href="/topics/controlled-vocabularies/" class="tag" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">controlled vocabularies <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a><span class="topic-group__below">
+<a href="/topics/gazetteers/" class="tag" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">gazetteers <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a>
+<a href="/topics/skos/" class="tag" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">SKOS</a></span></li>
+      <li>
+<a href="/topics/knowledge-graphs/" class="tag" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">knowledge graphs</a></li>
+      <li>
+<a href="/topics/ontologies/" class="tag" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">ontologies <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a><span class="topic-group__below">
+<a href="/topics/cidoc-crm/" class="tag" style="--tag-color: #F09B86; --tag-color-light: #AD7060;">CIDOC CRM <span class="tag__count">1<span class="visually-hidden"> post</span></span></a></span></li>
+      <li>
+<a href="/topics/rdf/" class="tag" style="--tag-color: #A8B885; --tag-color-light: #798460;">RDF <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+      <li>
+<a href="/topics/semantic-web/" class="tag" style="--tag-color: #E07A5D; --tag-color-light: #C16950;">Semantic Web</a></li>
+      <li>
+<a href="/topics/sparql/" class="tag" style="--tag-color: #E07A5D; --tag-color-light: #C16950;">SPARQL <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+      <li>
+<a href="/topics/triplestore/" class="tag" style="--tag-color: #D9731F; --tag-color-light: #C3671C;">triplestore <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+    </ul>
+  </section>
+  <section class="topic-group" aria-labelledby="tg-research_data_management">
+    <h2 id="tg-research_data_management" class="h5 mb-3">
+<a href="/topics/research-data-management/" class="tag tag--lg" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">research data management <span class="tag__count">5<span class="visually-hidden"> posts</span></span></a></h2>
+    <ul class="topic-group__list">
+      <li>
+<a href="/topics/data-cleaning/" class="tag" style="--tag-color: #F7A852; --tag-color-light: #AD7639;">data cleaning</a></li>
+      <li>
+<a href="/topics/data-modelling/" class="tag" style="--tag-color: #F28C28; --tag-color-light: #BD6D1F;">data modelling <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+      <li>
+<a href="/topics/fair-data/" class="tag" style="--tag-color: #5FB389; --tag-color-light: #4C8F6E;">FAIR data <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+      <li>
+<a href="/topics/legacy-data/" class="tag" style="--tag-color: #E6B85C; --tag-color-light: #9C7D3F;">legacy data <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+      <li>
+<a href="/topics/open-data/" class="tag" style="--tag-color: #D9731F; --tag-color-light: #C3671C;">open data <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></li>
+    </ul>
+  </section>
+  <section class="topic-group" aria-labelledby="tg-self_hosting">
+    <h2 id="tg-self_hosting" class="h5 mb-3">
+<a href="/topics/self-hosting/" class="tag tag--lg" style="--tag-color: #8A9B68; --tag-color-light: #79885C;">self-hosting <span class="tag__count">2<span class="visually-hidden"> posts</span></span></a></h2>
+  </section>
 </div>
+<p class="small text-body-secondary mt-4">Vocabulary: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/data/vocab/topics.ttl">topics.ttl</a> (SKOS) in the LOD-AM knowledge graph. The number on a topic is the number of posts filed under it.</p>
 
 
 				</heading-anchors>
@@ -201,7 +220,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=a4f6243d77"></script>
+		<script src="/js/theme.js?v=6557f47c0b"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>

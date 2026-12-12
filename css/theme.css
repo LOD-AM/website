@@ -378,6 +378,27 @@ a:hover { text-decoration: underline; }
 }
 /* Topic hierarchy on /topics/ */
 .topic-tree { padding-left: 1.2rem; }
+/* Topics page (planning#68): one group per main topic, chips like the posts' */
+.topic-groups { columns: 19rem; column-gap: 1.25rem; }
+.topic-group { break-inside: avoid; margin-bottom: 1.25rem; padding: 1.1rem 1.25rem; border-radius: 0.5rem; background: var(--lodam-charcoal); }
+.topic-group__list { list-style: none; margin: 0; padding: 0; }
+.topic-group__list > li { padding: 0.45rem 0; border-top: 1px solid rgba(var(--lodam-line-rgb), 0.1); }
+.topic-group__below { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0 1rem; }
+.topic-group__below .tag { font-size: 0.8rem; font-weight: 500; }
+/* About page: the blog's reading column; goals as a light list (planning#68). */
+.about h2:not(.h6) { margin-top: 2.5rem; margin-bottom: 1rem; }
+.about p { color: var(--lodam-text-soft); line-height: 1.7; }
+.about .lead { color: var(--bs-body-color); }
+.about-goals { list-style: none; padding: 0; margin: 0; }
+.about-goals li { position: relative; padding: 0.55rem 0 0.55rem 1.6rem; color: var(--lodam-text-soft); border-top: 1px solid rgba(var(--lodam-line-rgb), 0.1); }
+.about-goals li:first-child { border-top: 0; }
+.about-goals li::before { content: ""; position: absolute; left: 0.2rem; top: 1.05rem; width: 0.55rem; height: 0.55rem; background: var(--lodam-malachite); transform: rotate(45deg); }
+.about-disclaimer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(var(--lodam-line-rgb), 0.2); }
+.about-disclaimer p { color: var(--bs-secondary-color); font-size: 0.875rem; margin: 0; }
+/* 404: search and ways into the data next to "Go Home" (planning#68). */
+.not-found__search { max-width: 30rem; }
+.not-found__data { font-size: 0.9375rem; }
+.not-found__data .list-inline-item:not(:last-child)::after { content: "·"; margin-left: 0.5rem; color: var(--bs-secondary-color); }
 .topic-tree li { color: var(--lodam-text-soft); margin: 0.15rem 0; }
 .tag__count::before { content: "· "; }
 
@@ -488,6 +509,11 @@ a:hover { text-decoration: underline; }
 .entity { max-width: 60rem; }
 .entity--full { max-width: none; }
 .entity-narrow { max-width: 60rem; }
+/* Record pages: wide sections (finds tables, a run's result and records) use the page width, the rest
+   keeps the record width (planning#68) */
+.entity--sections { max-width: none; }
+.entity--sections > :not(.entity-wide) { max-width: 60rem; }
+.entity--sections > .entity-with-map { max-width: calc(60rem + var(--bs-gutter-x)); }
 /* Record header (docs/components.md): kind, title, summary line */
 .entity-kind {
   font-size: 0.8rem;
@@ -557,6 +583,30 @@ a:hover { text-decoration: underline; }
   width: auto;
   min-width: 18rem;
 }
+/* Timeline of a chronology system's phases (planning#68): label and reported dates, then the bar.
+   Bars: ochre, the current phase in the link colour (both 3:1 or more on the page in either mode). */
+.timeline { margin-top: 0.5rem; }
+.timeline__rows { list-style: none; margin: 0; padding: 0; }
+.timeline__row { display: grid; grid-template-columns: minmax(10rem, 17rem) 1fr; gap: 0 1rem; align-items: center; padding: 0.3rem 0; }
+.timeline__rows .timeline__row + .timeline__row { border-top: 1px solid rgba(var(--lodam-line-rgb), 0.08); }
+.timeline__label { line-height: 1.3; }
+.timeline__dates { display: block; font-size: 0.85rem; color: var(--lodam-text-secondary); }
+.timeline__track { position: relative; display: block; height: 1rem; }
+.timeline__grid { position: absolute; top: -0.3rem; bottom: -0.3rem; border-left: 1px dashed rgba(var(--lodam-line-rgb), 0.15); }
+.timeline__bar { position: absolute; top: 0.15rem; height: 0.7rem; min-width: 4px; border-radius: 0.35rem; background: var(--lodam-ochre); }
+.timeline__row--current .timeline__bar { top: 0; height: 1rem; background: var(--bs-link-color); }
+.timeline__row--current .timeline__label strong { color: var(--lodam-chalk-white); }
+.timeline__row--axis { padding-bottom: 0.2rem; font-size: 0.8rem; color: var(--lodam-text-secondary); }
+.timeline__row--axis .timeline__track { height: 1.2rem; }
+.timeline__tick { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.timeline__tick:first-child { transform: none; }
+.timeline__tick:last-child { transform: translateX(-100%); }
+@media (max-width: 575.98px) {
+  .timeline__row { grid-template-columns: 1fr; gap: 0.25rem; }
+  .timeline__row--axis > span:first-child { display: none; }
+  .timeline__tick:nth-child(even) > span { visibility: hidden; }   /* every other year label: no room for all */
+}
+
 /* A long value list (composition) in consecutive side-by-side tables on wide screens (planning#66) */
 .entity-table-split { display: grid; gap: 0 1.5rem; align-items: start; }
 .entity-table-split .entity-table { width: 100%; min-width: 0; }
@@ -635,6 +685,8 @@ a:hover { text-decoration: underline; }
 .entity-table.js-striped tbody tr:hover > * { background-color: var(--lodam-row-hover); }
 /* Tables of values per analysis (planning#10): the analysis number stays visible while the
    table scrolls sideways on narrow screens */
+/* many value columns (a run's result, a publication's analyses): a smaller size, so they fit the width (planning#68) */
+.entity-table--values { font-size: 0.875rem; }
 .entity-table--values td { white-space: nowrap; }
 .entity-table--values tbody th { position: sticky; left: 0; z-index: 1; }
 .entity-table--values thead th:first-child { position: sticky; left: 0; z-index: 2; }
