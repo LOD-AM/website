@@ -730,6 +730,32 @@ for (const s of out.keys()) {
 records.sort((a, b) => collator.compare(a.label, b.label));
 const byKind = Object.fromEntries(Object.keys(KINDS).map((k) => [k, records.filter((r) => r.kind === k)]));
 
+// The typology as released (page /data/types/): the concepts of :typology as a tree along skos:broader
+// (classes, groups, types; ingest's find_class, type_group, type), English labels, with the number of
+// released finds of each concept and, for a concept with narrower ones, of all finds below it (counts of
+// records, as on the list pages). Only concepts in the released data. Types of sites and features
+// (no scheme) are listed apart, with the number of sites and features of each.
+const TYPOLOGY = ID + "typology";
+const inTypology = (t) => [P("skos", "inScheme"), P("skos", "topConceptOf")].some((p) => iris(t, p).includes(TYPOLOGY));
+const byLabel = (a, b) => collator.compare(a.text, b.text);
+function typeNode(t, seen) {
+	seen.add(t);
+	const kids = subs(t, P("skos", "broader")).filter((c) => kindOf(c) === "type" && out.has(c) && !seen.has(c)).map((c) => typeNode(c, seen));
+	const own = subs(t, P("crm", "P2_has_type")).filter((x) => kindOf(x) === "find");
+	const below = new Set([...own, ...kids.flatMap((k) => k.finds)]);
+	return { node: { ...link(t), own: own.length, total: below.size, children: kids.map((k) => k.node).sort(byLabel) }, finds: [...below] };
+}
+const typologyTypes = byKind.type.map((r) => r.iri).filter(inTypology);
+const typology = {
+	roots: typologyTypes.filter((t) => !iris(t, P("skos", "broader")).some((b) => typologyTypes.includes(b)))
+		.map((t) => typeNode(t, new Set()).node).sort(byLabel),
+	count: typologyTypes.length,
+	contextTypes: byKind.type.map((r) => r.iri).filter((t) => !inTypology(t)).map((t) => {
+		const used = subs(t, P("crm", "P2_has_type"));
+		return { ...link(t), sites: used.filter((x) => kindOf(x) === "site").length, features: used.filter((x) => kindOf(x) === "feature").length };
+	}).sort(byLabel),
+};
+
 // All analyses of a publication as published (planning#10): one row per analysis, one column
 // per element or ratio that occurs; an empty cell = not analysed. Values exactly as on the
 // analysis pages, nothing computed.
@@ -1025,4 +1051,4 @@ const listTables = {
 	find: withFilters(findsTable(byKind.find.map((r) => r.iri)), FIND_FILTERS),
 	analysis: withFilters(analysesTable(byKind.analysis.map((r) => r.iri)), ANALYSIS_FILTERS),
 };
-export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, publications, releasedPublications, downloads, publicationRedirects, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };
+export default { ID, KINDS, listTables, findsCaption: FINDS_CAPTION, records, byKind, typology, publications, releasedPublications, downloads, publicationRedirects, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };
