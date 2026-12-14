@@ -210,3 +210,9 @@ Authors and editors are one string each (`dc:creator`, `dc:contributor`, "Family
 publication's order, perhaps ending with "et al."), shown as given; the citation ("Hauptmann et al. 2002")
 takes the family names from it. The journal is its name (`prism:publicationName`). There are no person or
 journal pages.
+
+## Typology tree
+`/data/types/` (`content/data/kinds.njk`, `typology` in `_data/lodam.js`) shows the released concepts of `:typology`
+as nested lists along `skos:broader` (classes, groups, types; English labels), each with the number of released finds of
+the type, and for a class or group of all finds below it. Types of sites and features (no scheme) are listed apart with
+their numbers of sites and features. Only concepts in the released data (owner, 2026-12-13).
