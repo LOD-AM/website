@@ -222,6 +222,8 @@ function link(iri) {
 	if (CLASS_LABELS[iri]) return { href: iri, text: CLASS_LABELS[iri], external: true };
 	if (UNIT_LABELS[iri]) return { href: iri, text: UNIT_LABELS[iri], external: true };
 	if ((m = iri.match(/^https:\/\/ror\.org\/(\w+)$/))) return { href: iri, text: `ROR ${m[1]}`, external: true };
+	// a PeriodO period (ARK) a phase matches (knowledge-graph CONVENTIONS "Local periods"; planning#74)
+	if ((m = iri.match(/^http:\/\/n2t\.net\/ark:\/99152\/(p0[a-z0-9]{9})$/))) return { href: iri, text: `PeriodO ${m[1]}`, external: true };
 	return { href: iri, text: labelOf(iri) || curie(iri), external: !iri.startsWith(ID) };
 }
 const lit = (o) => ({ text: o.value, lang: o.language || undefined });
@@ -570,6 +572,10 @@ function makeView(iri, kind) {
 		if (ts) fact("Time-span", [{ text: `${year(first(ts, P("crm", "P79_beginning_is_qualified_by")))} – ${year(first(ts, P("crm", "P80_end_is_qualified_by")))}`, note: "as given by the chronology system" }]);
 		fact("Chronology system", use(P("skos", "inScheme")).map(val));
 		fact("Part of (culture)", use(P("crm", "P9i_forms_part_of")).map(val));
+		// the PeriodO periods the phase is or is dated by, and the remark on how its dates were derived
+		// (ingest rounds 30, 31; owner, 2026-12-19, planning#74): LOD-AM's own note, not the source's
+		fact("Close match (PeriodO)", use(P("skos", "closeMatch")).map(val));
+		fact("Note on the dating", notes.splice(0));
 		list("Contexts dated to this phase", subs(iri, P("crm", "P8i_witnessed")).map(link));
 		for (const sch of iris(iri, P("skos", "inScheme"))) {
 			const tl = timeline(sch, iri);

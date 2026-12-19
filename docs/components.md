@@ -102,6 +102,10 @@ beyond placing the reported years on the axis (owner, 2026-12-12); a phase witho
 fall every 50 to 1000 years (at most six intervals); phones hide every other tick label. Shown only when
 at least two phases of the system have dates.
 
+A phase's key facts also show its PeriodO matches ("Close match (PeriodO)", `skos:closeMatch` → the ARK, shown as
+"PeriodO <id>") and its remark as "Note on the dating" (`crm:P3_has_note` on the phase: LOD-AM's note on how the dates
+were derived, e.g. a calculated intermediate phase; planning#74), not as "Note (from the source)" like other records.
+
 ## Analyses of a publication
 `<publication page>analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
 `_data/lodam.js`) has one table for chemical composition and one for lead isotope ratios. There is one
