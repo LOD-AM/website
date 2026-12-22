@@ -40,7 +40,9 @@ where and when it is from, and where it was published. The modelling comes last.
 `record.facts`: `[{ label, values: [{ text, href?, lang?, note? }] }]`, written with `fact()` in
 `makeView` and rendered with `_includes/lodam/value.njk`. They are ordered by what a researcher
 asks: what it is (type, material), where (feature, site), when (phase), by whom (lab),
-where published (publication). Labels are plain English ("Found in (feature)"), not property names.
+where published (publication). "Name in the publication" (planning#108), right after the assigned type, is what the source
+calls the object, exactly as printed (`:object_name_as_reported`); a find without a recorded name has no such line.
+It is a name, not a number: find numbers come only from `E42_Identifier` (`numberOf()`). Labels are plain English ("Found in (feature)"), not property names.
 Features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
 `.entity-with-map`, facts in `col-lg-7`, the map in `col-lg-5`, one zoom level further out than on a site page
 (`data-focus-zoom`). The site comes from the same relations as the facts (feature → site, find → context → site,

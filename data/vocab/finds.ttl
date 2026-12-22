@@ -23,3 +23,10 @@
     skos:inScheme :identifier_type ;
     skos:prefLabel "drawing number"@en, "Abbildungsnummer"@de ;
     skos:definition "The number of the find's drawing or figure in the source publication."@en .
+
+# --- Name of the object in the source (LOD-AM/planning#108) ---------------------
+# In the same scheme as :name_as_reported (site-names-and-locations.ttl)
+:object_name_as_reported a crm:E55_Type, skos:Concept ;
+    skos:inScheme :appellation_type ;
+    skos:prefLabel "object name as reported"@en, "Objektbezeichnung wie publiziert"@de ;
+    skos:definition "What the source publication calls the object, as printed and in its language. It is independent of the type LOD-AM assigns."@en .
