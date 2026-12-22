@@ -170,6 +170,8 @@ icon carries meaning). External fetches (link previews, Crossref) are cached in
   (with `.ttl`/`.jsonld`), the old `/data/publications/<key>/` addresses forward there. Authors and editors are one
   string, the journal a name; no person or journal pages. The code reads the older data too (citation-key paths,
   persons), so it can merge before the first release with `pub/<uuid>` IRIs (`docs/components.md`).
+- **Name in the publication** (planning#108, 2026-12-22): find pages show the object name as reported once a release carries it
+  (`docs/components.md`, "Key facts"). The one released publication (hauptmann2002chemical) has none recorded yet.
 
 ## LOD-AM project (shared block: keep identical in every repo)
 Source of truth: knowledge-graph `CLAUDE.md`. Edit it there first, then copy it unchanged; CI (`scripts/check_shared_block.sh`) fails on drift.

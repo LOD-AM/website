@@ -290,7 +290,8 @@ function featuresBelow(x, seen = new Set()) {
 		.flatMap((f) => [f, ...featuresBelow(f, seen)]);
 }
 const cell = (links) => (links.length === 1 ? links[0] : links.length ? { multi: links } : { text: "" });
-const numberOf = (find) => iris(find, P("crm", "P1_is_identified_by")).map((i) => first(i, P("crm", "P190_has_symbolic_content"))).filter(Boolean)[0];
+// Only identifiers (E42) are numbers; the object name as reported is an appellation (E41) on the same property
+const numberOf = (find) => iris(find, P("crm", "P1_is_identified_by")).filter((i) => iris(i, P("rdf", "type")).includes(P("crm", "E42_Identifier"))).map((i) => first(i, P("crm", "P190_has_symbolic_content"))).filter(Boolean)[0];
 // Table of finds (website: planning#9): one row per find, values as in the data, sorted by
 // feature and find number. A column that only repeats the page's own record (the type on a
 // type page, the site on a site page) is left out.
@@ -431,7 +432,11 @@ function makeView(iri, kind) {
 
 	// Types and identifiers, the same for every kind
 	fact("Type", use(P("crm", "P2_has_type")).map(val));
-	const ids = use(P("crm", "P1_is_identified_by")).map((o) => {
+	// What the publication calls the object, exactly as printed (planning#108): a key fact beside the assigned type
+	const isObjectName = (o) => iris(o.value, P("crm", "P2_has_type")).includes(ID + "object_name_as_reported");
+	const identifiedBy = use(P("crm", "P1_is_identified_by"));
+	fact("Name in the publication", identifiedBy.filter(isObjectName).map((o) => ({ text: first(o.value, P("crm", "P190_has_symbolic_content")) })));
+	const ids = identifiedBy.filter((o) => !isObjectName(o)).map((o) => {
 		const content = first(o.value, P("crm", "P190_has_symbolic_content"));
 		const t = iris(o.value, P("crm", "P2_has_type")).map((x) => link(x).text).join(", ");
 		const isUrl = /^https?:\/\//.test(content || "");

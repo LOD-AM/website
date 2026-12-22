@@ -26,7 +26,7 @@ SELECT ?find ?findNumber ?context ?isotope ?reference ?ratio WHERE {
     BIND ("(site, no feature)" AS ?context)
   }
   ?find a crm:E22_Human-Made_Object .
-  OPTIONAL { ?find crm:P1_is_identified_by/crm:P190_has_symbolic_content ?findNumber }
+  OPTIONAL { ?find crm:P1_is_identified_by ?number . ?number a crm:E42_Identifier ; crm:P190_has_symbolic_content ?findNumber }
   # find -> sampling -> sample -> analysis -> its results
   ?sampling crmsci:O3_sampled_from ?find ; crmsci:O5_removed ?sample .
   ?analysis afx:AFX_0000399 ?sample ; afx:AFX_0000395 ?result .

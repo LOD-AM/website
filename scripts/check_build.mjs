@@ -96,6 +96,7 @@ function ownCount(path, iri) {
   if (!parsed.has(path)) parsed.set(path, new Parser().parse(readFileSync(path, "utf8")));
   return parsed.get(path).filter((q) => q.subject.value === iri || q.subject.value.startsWith(iri + "/")).length;
 }
+const ownQuadsHave = (path, subject) => parsed.get(path).some((q) => q.subject.value === subject);
 // A record's page and its Turtle and JSON-LD downloads (planning#13), which hold the record's own triples
 function checkRecordPage(path, iri) {
   const [kind, uuid] = iri.slice("https://w3id.org/lod-am/id/".length).split("/");
@@ -107,6 +108,9 @@ function checkRecordPage(path, iri) {
     const n = new Parser().parse(readFileSync(base + ".ttl", "utf8")).length;
     const own = ownCount(path, iri);
     if (n !== own) errors.push(`${iri}.ttl: ${n} triples, expected ${own}`);
+    // The object name as reported (planning#108) is a key fact of the find's page
+    if (kind === "find" && ownQuadsHave(path, iri + "/object_name_as_reported") && !readFileSync(join(base, "index.html"), "utf8").includes("<dt>Name in the publication</dt>"))
+      errors.push(`${iri}: object name as reported not on the page`);
     const doc = JSON.parse(readFileSync(base + ".jsonld", "utf8"));
     if (!doc["@graph"]?.some((x) => x["@id"] === iri)) errors.push(`${iri}.jsonld: record node missing`);
   } catch (e) { errors.push(`${iri}: download does not parse (${e.message})`); }
