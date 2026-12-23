@@ -1,32 +1,28 @@
 #!/usr/bin/env python3
 """Base map for the site pages (LOD-AM/planning#18).
 
-One relief map at a fixed, small scale for the whole area of the LOD-AM research database
-(owner, 2026-11-19: "load all tiles for the whole database and fix the map to this scale"), in
-Web Mercator. The owner chose the overview scale: every site page and /data/sites/ show the whole
-area in one image (overview.webp), with the site marked. It is rendered at zoom 7 (about 0.9 km per
-pixel at 40° N) and scaled down, so rivers and coasts stay smooth. No borders, settlements, roads
-or reservoirs.
-- Relief: Copernicus DEM GLO-90 (read at 30" from the files' overviews; hillshade + earthy tint)
+One relief map of the whole area of the LOD-AM research database, in Web Mercator. No borders,
+settlements, roads or reservoirs.
+- Relief: Copernicus DEM GLO-90 (read at 15" from the files' overviews; hillshade + earthy tint)
 - Rivers: HydroRIVERS v1.0 (HydroSHEDS), line width by upstream area
 - Natural lakes and sea: Natural Earth 10m (public domain); reservoirs are left out (owner).
 
-The area is the bounding box of all sites in the research database, rounded out to whole
-degrees (EXTENT below). Only this box is used here, no site coordinates from the private
-database. Markers are placed by the website build (_data/lodam.js), so the tiles don't change
-when sites are released.
+The area is the bounding box of all sites in the research database with a margin (EXTENT below).
+Only this box is used here, no site coordinates from the private database. Markers are placed by the
+website build (_data/lodam.js), so the tiles don't change when sites are released.
 
     pip install -r scripts/map/requirements.txt
-    python3 scripts/map/build_maps.py        # downloads into .cache/maps/, ~10 minutes
+    python3 scripts/map/build_maps.py        # downloads into .cache/maps/ (~1.3 GB), then ~10 minutes
 Needs: copernicus-dem-90m.s3.amazonaws.com, data.hydrosheds.org, raw.githubusercontent.com.
 Writes public/img/maps/overview.webp, the tiles public/img/maps/tiles/{z}/{x}/{y}.webp and _data/siteMaps.json.
 
-Zoomable map (owner, 2026-12-12, planning#64): standard Web Mercator tiles for zoom 5 (the whole area
-in about 930 px) to 8 (about 0.45 km per pixel), served from the site itself. Zoom 8 and 7 are drawn
-separately (the DEM read at 15" and 30", more rivers at 8); 6 and 5 are scaled down from 7. The overview
-image (the map without JavaScript) is zoom 7 scaled down, as before.
+Zoomable map (owner, 2026-12-12, planning#64): standard Web Mercator tiles, served from the site itself,
+from zoom 5 (the whole area in about 2300 px) to 8 (about 0.45 km per pixel). Zoom 8, 7 and 5 are drawn
+separately (LEVELS: the smaller the scale, the fewer rivers); 6 is scaled down from 7. The
+overview image is the canvas of zoom 5: the map without JavaScript, and the zoomable map further out than zoom 5. The maps are drawn in blocks, because
+zoom 8 in one piece doesn't fit in memory.
 """
-import io, json, math, os, sys, urllib.error, urllib.request, zipfile
+import hashlib, io, json, math, multiprocessing, os, sys, time, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -42,20 +38,24 @@ OUT_DIR = ROOT / "public" / "img" / "maps"
 OUT_JSON = ROOT / "_data" / "siteMaps.json"
 TILE_DIR = OUT_DIR / "tiles"
 
-# Bounding box of all sites in the research database (ingest dump of 2026-11-17: 504 sites,
-# 21.0–61.4° E, 30.7–52.8° N), rounded out to whole degrees: west, south, east, north.
+# Bounding box of all sites in the research database (ingest export of 2026-12-23: 21.0–109.8° E,
+# 27.3–63.9° N) with a margin of 3–6 degrees: room for new sites, and a site
+# page opens zoomed to its site without a blank strip at the edge. West, south, east, north.
 # Widen it when the database grows beyond it; npm run check fails for a released site outside.
-EXTENT = (21, 30, 62, 53)
-ZOOM, TILE = 7, 256                  # zoom of the overview image and of siteMaps.json "canvas"
-# Per drawn zoom: DEM sampling (120 px/degree = 30", ~0.9 km), vertical exaggeration of the hillshade,
-# rivers with a smaller catchment left out
-LEVELS = {7: {"px_per_deg": 120, "exaggeration": 3.0, "min_upland": 2000},
+EXTENT = (15, 23, 116, 67)
+ZOOM, TILE = 5, 256                  # zoom of the overview image and of siteMaps.json "canvas"
+DEM_PPD = 240                        # DEM as downloaded: 240 px per degree = 15"
+# Per drawn zoom: DEM sampling (a divisor of DEM_PPD), vertical exaggeration of the hillshade,
+# rivers with a smaller catchment (km²) left out
+LEVELS = {5: {"px_per_deg": 60, "exaggeration": 4.5, "min_upland": 12000},
+          7: {"px_per_deg": 120, "exaggeration": 3.0, "min_upland": 2000},
           8: {"px_per_deg": 240, "exaggeration": 2.0, "min_upland": 1000}}
-MIN_ZOOM, MAX_ZOOM = 5, 8            # tiles for 5–6 are scaled down from 7
+SCALED = {6: 7}                # tiles scaled down from a drawn zoom
+MIN_ZOOM, MAX_ZOOM = 5, 8
 MIN_UPLAND_KM2 = LEVELS[ZOOM]["min_upland"]
-HYDRO_REGIONS = ["eu", "as"]
-SUPER = 2                            # draw vectors at 2x, then scale down
-OVERVIEW_WIDTH = 2048                # sharp up to ~1000 CSS px on 2x screens
+HYDRO_REGIONS = ["eu", "as", "si", "af"]
+SUPER = 2                            # draw at 2x, then scale down
+BLOCK, MARGIN = 8, 16                # drawn in blocks of 8 x 8 tiles, with a margin (px) so that no seam shows
 
 SOURCES = [
     # Licences (owner, 2026-11-19): COP-DEM-GLO-90-F, free of charge, worldwide, non-exclusive, no time limit.
@@ -102,45 +102,65 @@ def tile_range(zoom):
 
 
 # --- Relief ----------------------------------------------------------------------------------
-def dem_cell(lat, lon, ppd):
-    """One 1x1 degree GLO-90 tile at ppd px per degree, read from the file's overviews over HTTP; None for sea."""
+def dem_tiles():
+    """Names of all GLO-90 tiles; a cell that is not listed is open sea."""
+    return set(fetch("https://copernicus-dem-90m.s3.amazonaws.com/tileList.txt", CACHE / "dem_tileList.txt").read_text().split())
+
+
+def dem_cell(lat, lon, ppd, tiles):
+    """One 1x1 degree GLO-90 tile at ppd px per degree, read from the file's overviews over HTTP; None for sea.
+    A tile that is listed but can't be read stops the script: it must not turn into sea."""
+    ns, ew = ("N" if lat >= 0 else "S"), ("E" if lon >= 0 else "W")
+    name = f"Copernicus_DSM_COG_30_{ns}{abs(lat):02d}_00_{ew}{abs(lon):03d}_00_DEM"
+    if name not in tiles:
+        return None
     cache = CACHE / f"dem{3600 // ppd}" / f"{lat}_{lon}.npy"
     if cache.exists():
         a = np.load(cache)
-        return None if a.size == 0 else a
-    ns, ew = ("N" if lat >= 0 else "S"), ("E" if lon >= 0 else "W")
-    name = f"Copernicus_DSM_COG_30_{ns}{abs(lat):02d}_00_{ew}{abs(lon):03d}_00_DEM"
-    try:
-        with rasterio.open(f"/vsicurl/https://copernicus-dem-90m.s3.amazonaws.com/{name}/{name}.tif") as ds:
-            a = ds.read(1, out_shape=(ppd, ppd), resampling=Resampling.average).astype("float32")
-    except rasterio.errors.RasterioIOError:
-        a = np.zeros(0, "float32")    # no tile: open sea
+        if a.shape == (ppd, ppd): return a
+    for attempt in range(4):
+        try:
+            with rasterio.open(f"/vsicurl/https://copernicus-dem-90m.s3.amazonaws.com/{name}/{name}.tif") as ds:
+                a = ds.read(1, out_shape=(ppd, ppd), resampling=Resampling.average).astype("float32")
+            break
+        except rasterio.errors.RasterioIOError:
+            if attempt == 3: raise
+            time.sleep(2 ** attempt)
     cache.parent.mkdir(parents=True, exist_ok=True)
     np.save(cache, a)
-    return None if a.size == 0 else a
+    return a
 
 
-def dem_mosaic(ppd):
+def dem_mosaic():
+    """The whole box at DEM_PPD (float32, lat/lon grid, north up)."""
     west, south, east, north = EXTENT
+    ppd = DEM_PPD
     m = np.zeros(((north - south) * ppd, (east - west) * ppd), "float32")
     cells = [(lat, lon) for lat in range(south, north) for lon in range(west, east)]
     os.environ.setdefault("GDAL_DISABLE_READDIR_ON_OPEN", "EMPTY_DIR")
     if Path("/root/.ccr/ca-bundle.crt").exists():
         os.environ.setdefault("CURL_CA_BUNDLE", "/root/.ccr/ca-bundle.crt")
-    with ThreadPoolExecutor(8) as ex:
-        for i, ((lat, lon), a) in enumerate(zip(cells, ex.map(lambda c: dem_cell(*c, ppd), cells))):
+    tiles = dem_tiles()
+    with ThreadPoolExecutor(16) as ex:
+        for i, ((lat, lon), a) in enumerate(zip(cells, ex.map(lambda c: dem_cell(*c, ppd, tiles), cells))):
             if a is not None:
                 r0, c0 = (north - lat - 1) * ppd, (lon - west) * ppd
                 m[r0:r0 + ppd, c0:c0 + ppd] = a
-            if (i + 1) % 100 == 0:
+            if (i + 1) % 500 == 0:
                 log(f"  DEM {i + 1}/{len(cells)}")
     m[m < -1000] = 0
     return m
 
 
-def relief_rgb(z, ppd, exaggeration):
-    """Hillshade with a weaker second light, multiplied with the elevation tint (lat/lon grid)."""
-    north = EXTENT[3]
+def coarser(m, ppd):
+    """The mosaic averaged to ppd px per degree."""
+    f = DEM_PPD // ppd
+    return m if f == 1 else m.reshape(m.shape[0] // f, f, m.shape[1] // f, f).mean(axis=(1, 3))
+
+
+def relief_rgb(z, ppd, exaggeration, north):
+    """Hillshade with a weaker second light, multiplied with the elevation tint (lat/lon grid
+    whose upper edge is at latitude north)."""
     lats = north - (np.arange(z.shape[0]) + 0.5) / ppd
     dx = (1 / ppd) * 111320 * np.cos(np.radians(lats))[:, None]
     dy = (1 / ppd) * 110574
@@ -170,21 +190,51 @@ def polygons(geom):
     elif geom["type"] == "MultiPolygon": yield from geom["coordinates"]
 
 
-def rivers(min_upland):
+def unit(pts):
+    """lon/lat pairs as Web Mercator coordinates in 0..1 (n x 2)."""
+    a = np.asarray([p[:2] for p in pts], float)
+    lat = np.radians(np.clip(a[:, 1], -85, 85))
+    return np.column_stack([(a[:, 0] + 180) / 360, (1 - np.log(np.tan(np.pi / 4 + lat / 2)) / np.pi) / 2])
+
+
+def box_of(a):
+    return (*a.min(axis=0), *a.max(axis=0))
+
+
+def rivers():
+    """(upstream area, line, its box) of all rivers in the area, for the smallest limit of LEVELS."""
     west, south, east, north = EXTENT
+    least = min(lv["min_upland"] for lv in LEVELS.values())
     out = []
     for region in HYDRO_REGIONS:
         z = fetch(f"https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_{region}_shp.zip", CACHE / f"HydroRIVERS_v10_{region}_shp.zip")
         with zipfile.ZipFile(z) as zf:
             names = {Path(n).suffix: n for n in zf.namelist() if Path(n).stem == f"HydroRIVERS_v10_{region}"}
-            r = shapefile.Reader(shp=io.BytesIO(zf.read(names[".shp"])), dbf=io.BytesIO(zf.read(names[".dbf"])))
-            up = [f[0] for f in r.fields[1:]].index("UPLAND_SKM")
-            for sr in r.iterShapeRecords():
-                bx = sr.shape.bbox
+            r = shapefile.Reader(**{k: io.BytesIO(zf.read(names["." + k])) for k in ("shp", "shx", "dbf")})
+            large = [(i, rec[0]) for i, rec in enumerate(r.iterRecords(fields=["UPLAND_SKM"])) if rec[0] >= least]
+            for i, up in large:
+                sh = r.shape(i); bx = sh.bbox
                 if bx[2] < west or bx[0] > east or bx[3] < south or bx[1] > north: continue
-                if sr.record[up] >= min_upland:
-                    out.append((sr.record[up], sr.shape.points))
-    log(f"  {len(out)} river segments")
+                line = unit(smooth(sh.points))
+                out.append((up, line, box_of(line)))
+        log(f"  rivers {region}: {len(out)} segments so far")
+    return sorted(out, key=lambda x: x[0])
+
+
+def water():
+    """Sea and natural lakes: (rings, box) per polygon, the first ring outside, the others islands."""
+    west, south, east, north = EXTENT
+    out, n_res = [], 0
+    for layer in ("ocean", "lakes"):
+        for f in natural_earth(layer)["features"]:
+            if f["properties"].get("featurecla") == "Reservoir":
+                n_res += 1; continue       # owner, 2026-11-19: no modern reservoirs
+            for rings in polygons(f["geometry"]):
+                a = np.asarray([c[:2] for c in rings[0]], float)
+                if a[:, 0].max() < west - 1 or a[:, 0].min() > east + 1 or a[:, 1].max() < south - 1 or a[:, 1].min() > north + 1: continue
+                rings = [unit(r) for r in rings]
+                out.append((rings, box_of(rings[0])))
+    log(f"  {len(out)} sea and lake polygons, {n_res} reservoirs left out")
     return out
 
 
@@ -200,73 +250,72 @@ def smooth(pts, passes=2):
 
 
 # --- Build -----------------------------------------------------------------------------------
-def render(zoom):
-    """The map of the database box at one zoom, on a canvas aligned to that zoom's tile grid.
-    Returns the image (1x) and the canvas origin in global pixels."""
+DATA = {}                            # dem, rivers, water: read once, shared with the drawing processes (fork)
+
+
+def draw_block(job):
+    """One block of tiles (tile range x0..x1, y0..y1) of a zoom, as a 1x RGB array."""
+    zoom, x0, x1, y0, y1 = job
     west, south, east, north = EXTENT
-    lv = LEVELS[zoom]
-    ppd = lv["px_per_deg"]
-    tx0, tx1, ty0, ty1 = tile_range(zoom)
-    ox, oy = tx0 * TILE, ty0 * TILE
-    W, H = (tx1 - tx0) * TILE, (ty1 - ty0) * TILE
+    lv = LEVELS[zoom]; ppd = lv["px_per_deg"]; dem = DATA["dem"]
     WORLD = world(zoom)
-    log(f"zoom {zoom}: {tx1 - tx0} x {ty1 - ty0} tiles ({W} x {H} px), DEM at {3600 // ppd}\"")
-
-    rgb_ll = relief_rgb(dem_mosaic(ppd), ppd, lv["exaggeration"])
-    # resample the lat/lon grid into the Mercator canvas (bilinear), at SUPER x, in strips of rows
-    # (zoom 8 at 2x is 16384 x 12288 px: the float arrays of one go would not fit in memory)
-    cols = (np.arange(W * SUPER) + 0.5) / SUPER + ox
-    lon = cols / WORLD * 360 - 180
-    ci = np.clip((lon - west) * ppd - 0.5, 0, rgb_ll.shape[1] - 1.001)
-    c0 = ci.astype(int); fc = (ci - c0)[None, :, None]
-    src = rgb_ll.astype("float32")
-    canvas = np.empty((H * SUPER, W * SUPER, 3), "uint8")
-    lat_all = np.degrees(2 * np.arctan(np.exp((1 - 2 * ((np.arange(H * SUPER) + 0.5) / SUPER + oy) / WORLD) * np.pi)) - np.pi / 2)
-    for a in range(0, H * SUPER, 1024):
-        lat = lat_all[a:a + 1024]
-        ri = np.clip((north - lat) * ppd - 0.5, 0, rgb_ll.shape[0] - 1.001)
-        r0 = ri.astype(int); fr = (ri - r0)[:, None, None]
-        top = src[r0][:, c0] * (1 - fc) + src[r0][:, c0 + 1] * fc
-        bot = src[r0 + 1][:, c0] * (1 - fc) + src[r0 + 1][:, c0 + 1] * fc
-        canvas[a:a + len(lat)] = (top * (1 - fr) + bot * fr).astype("uint8")
-    del src, rgb_ll
-    # outside the database box: plain background, no smeared edge pixels
-    outside = ((lon < west) | (lon > east))[None, :] | ((lat_all < south) | (lat_all > north))[:, None]
-    canvas[outside] = OUTSIDE
+    ox, oy = x0 * TILE - MARGIN, y0 * TILE - MARGIN
+    W, H = (x1 - x0) * TILE + 2 * MARGIN, (y1 - y0) * TILE + 2 * MARGIN
+    lon = ((np.arange(W * SUPER) + 0.5) / SUPER + ox) / WORLD * 360 - 180
+    lat = np.degrees(2 * np.arctan(np.exp((1 - 2 * ((np.arange(H * SUPER) + 0.5) / SUPER + oy) / WORLD) * np.pi)) - np.pi / 2)
+    # relief: the part of the lat/lon grid under the block, resampled into Mercator (bilinear)
+    ci = np.clip((lon - west) * ppd - 0.5, 0, dem.shape[1] - 1.001)
+    ri = np.clip((north - lat) * ppd - 0.5, 0, dem.shape[0] - 1.001)
+    ca, cb = max(0, int(ci[0]) - 2), min(dem.shape[1], int(ci[-1]) + 4)
+    ra, rb = max(0, int(ri[0]) - 2), min(dem.shape[0], int(ri[-1]) + 4)
+    src = relief_rgb(dem[ra:rb, ca:cb], ppd, lv["exaggeration"], north - ra / ppd).astype("float32")
+    ci -= ca; ri -= ra
+    c0 = ci.astype(int); fc = (ci - c0).astype("float32")[None, :, None]
+    r0 = ri.astype(int); fr = (ri - r0).astype("float32")[:, None, None]
+    top = src[r0][:, c0] * (1 - fc) + src[r0][:, c0 + 1] * fc
+    bot = src[r0 + 1][:, c0] * (1 - fc) + src[r0 + 1][:, c0 + 1] * fc
+    canvas = (top * (1 - fr) + bot * fr).astype("uint8")
+    del src, top, bot
     img = Image.fromarray(canvas)
-    del canvas
 
-    px = lambda p: ((lon2px(p[0], zoom) - ox) * SUPER, (lat2py(max(-85, min(85, p[1])), zoom) - oy) * SUPER)
-    def inside(rings):
-        xs = [c[0] for r in rings for c in r]; ys = [c[1] for r in rings for c in r]
-        return not (max(xs) < west - 1 or min(xs) > east + 1 or max(ys) < south - 1 or min(ys) > north + 1)
+    box = (ox / WORLD, oy / WORLD, (ox + W) / WORLD, (oy + H) / WORLD)
+    here = lambda b: b[0] <= box[2] and b[2] >= box[0] and b[1] <= box[3] and b[3] >= box[1]
+    px = lambda a: ((a * WORLD - (ox, oy)) * SUPER).ravel().tolist()
     # Rivers first, water on top: HydroRIVERS runs its centre lines through lakes (and into the sea),
     # and a line across a lake must not show (owner, 2026-12-12)
     draw = ImageDraw.Draw(img)
-    for upland, pts in sorted(rivers(lv["min_upland"])):
+    for upland, line, b in DATA["rivers"]:
+        if upland < lv["min_upland"] or not here(b): continue
         w = min(4.0, 0.6 + 0.8 * math.log10(upland / lv["min_upland"])) * SUPER
-        draw.line([px(p) for p in smooth(pts)], fill=WATER_LINE, width=max(1, round(w)), joint="curve")
+        draw.line(px(line), fill=WATER_LINE, width=max(1, round(w)), joint="curve")
     # Water as a mask: outer rings filled, holes (islands) cut out again, so islands keep their relief
     mask = Image.new("L", img.size, 0)
     md = ImageDraw.Draw(mask)
-    def fill(rings):
-        md.polygon([px(c) for c in rings[0]], fill=255)
-        for hole in rings[1:]:
-            md.polygon([px(c) for c in hole], fill=0)
-    for f in natural_earth("ocean")["features"]:
-        for rings in polygons(f["geometry"]):
-            if inside(rings): fill(rings)
-    n_lakes = n_res = 0
-    for f in natural_earth("lakes")["features"]:
-        if f["properties"].get("featurecla") == "Reservoir":
-            n_res += 1; continue           # owner, 2026-11-19: no modern reservoirs
-        for rings in polygons(f["geometry"]):
-            if inside(rings): fill(rings); n_lakes += 1
-    m = np.array(mask); m[outside] = 0     # water only inside the database box
-    img.paste(Image.new("RGB", img.size, WATER), (0, 0), Image.fromarray(m))
-    del m, mask, md, outside
-    log(f"  {n_lakes} natural lake polygons, {n_res} reservoirs left out")
-    return img.resize((W, H), Image.LANCZOS), ox, oy
+    for rings, b in DATA["water"]:
+        if not here(b): continue
+        for i, ring in enumerate(rings):
+            md.polygon(px(ring), fill=0 if i else 255)
+    img.paste(Image.new("RGB", img.size, WATER), (0, 0), mask)
+    # outside the database box: plain background
+    out = np.array(img)
+    out[((lon < west) | (lon > east))[None, :] | ((lat < south) | (lat > north))[:, None]] = OUTSIDE
+    img = Image.fromarray(out).resize((W, H), Image.LANCZOS)
+    return job, np.asarray(img.crop((MARGIN, MARGIN, W - MARGIN, H - MARGIN)))
+
+
+def render(zoom, dem):
+    """The map of the database box at one zoom, on a canvas aligned to that zoom's tile grid.
+    Returns the image and the canvas origin in global pixels."""
+    tx0, tx1, ty0, ty1 = tile_range(zoom)
+    W, H = (tx1 - tx0) * TILE, (ty1 - ty0) * TILE
+    log(f"zoom {zoom}: {tx1 - tx0} x {ty1 - ty0} tiles ({W} x {H} px), DEM at {3600 // LEVELS[zoom]['px_per_deg']}\"")
+    DATA["dem"] = coarser(dem, LEVELS[zoom]["px_per_deg"])
+    jobs = [(zoom, x, min(x + BLOCK, tx1), y, min(y + BLOCK, ty1)) for y in range(ty0, ty1, BLOCK) for x in range(tx0, tx1, BLOCK)]
+    img = Image.new("RGB", (W, H), OUTSIDE)
+    with multiprocessing.get_context("fork").Pool(min(4, os.cpu_count() or 1)) as pool:
+        for (_, x0, _, y0, _), a in pool.imap_unordered(draw_block, jobs):
+            img.paste(Image.fromarray(a), ((x0 - tx0) * TILE, (y0 - ty0) * TILE))
+    return img, tx0 * TILE, ty0 * TILE
 
 
 def write_tiles(img, zoom, ox, oy):
@@ -275,43 +324,52 @@ def write_tiles(img, zoom, ox, oy):
     # place the canvas on this zoom's own tile grid (a scaled-down canvas need not start on it)
     grid = Image.new("RGB", ((tx1 - tx0) * TILE, (ty1 - ty0) * TILE), OUTSIDE)
     grid.paste(img, (round(ox - tx0 * TILE), round(oy - ty0 * TILE)))
-    n = size = 0
-    for x in range(tx0, tx1):
-        for y in range(ty0, ty1):
-            out = TILE_DIR / str(zoom) / str(x) / f"{y}.webp"
-            out.parent.mkdir(parents=True, exist_ok=True)
-            grid.crop(((x - tx0) * TILE, (y - ty0) * TILE, (x - tx0 + 1) * TILE, (y - ty0 + 1) * TILE)).save(out, "WEBP", quality=78, method=6)
-            n += 1; size += out.stat().st_size
-    log(f"  zoom {zoom}: {n} tiles, {size // 1024} KB")
-    return n, size
+    def save(xy):
+        x, y = xy
+        out = TILE_DIR / str(zoom) / str(x) / f"{y}.webp"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        grid.crop(((x - tx0) * TILE, (y - ty0) * TILE, (x - tx0 + 1) * TILE, (y - ty0 + 1) * TILE)).save(out, "WEBP", quality=78, method=6)
+        return out.stat().st_size
+    with ThreadPoolExecutor(4) as ex:
+        sizes = list(ex.map(save, [(x, y) for x in range(tx0, tx1) for y in range(ty0, ty1)]))
+    log(f"  zoom {zoom}: {len(sizes)} tiles, {sum(sizes) // 1024} KB")
+    return len(sizes), sum(sizes)
+
+
+def version():
+    """Changes with any tile: the pages add it to the addresses, so browsers don't mix old and new tiles."""
+    h = hashlib.sha256()
+    for f in sorted(TILE_DIR.rglob("*.webp")):
+        h.update(f"{f.relative_to(TILE_DIR)}".encode() + f.read_bytes())
+    return h.hexdigest()[:12]
 
 
 def main():
+    dem = dem_mosaic()
+    DATA["rivers"], DATA["water"] = rivers(), water()
     if TILE_DIR.exists():                  # tiles of an older extent must not stay behind
         for f in sorted(TILE_DIR.rglob("*"), reverse=True):
             f.unlink() if f.is_file() else f.rmdir()
     total = [0, 0]
-    def add(r): total[0] += r[0]; total[1] += r[1]
-    img8, ox8, oy8 = render(8)
-    add(write_tiles(img8, 8, ox8, oy8))
-    del img8
-    img, ox, oy = render(ZOOM)
-    W, H = img.size
-    add(write_tiles(img, ZOOM, ox, oy))
-    for z in range(ZOOM - 1, MIN_ZOOM - 1, -1):
-        f = 2 ** (ZOOM - z)
-        add(write_tiles(img.resize((round(W / f), round(H / f)), Image.LANCZOS), z, ox / f, oy / f))
+    for zoom in LEVELS:
+        img, ox, oy = render(zoom, dem)
+        done = [write_tiles(img, zoom, ox, oy)]
+        for z in [z for z, source in SCALED.items() if source == zoom]:
+            f = 2 ** (zoom - z)
+            done.append(write_tiles(img.resize((round(img.width / f), round(img.height / f)), Image.LANCZOS), z, ox / f, oy / f))
+        for n, size in done:
+            total[0] += n; total[1] += size
+        if zoom == ZOOM:
+            W, H, ox0, oy0 = img.width, img.height, ox, oy
+            img.save(OUT_DIR / "overview.webp", "WEBP", quality=80, method=6)
+            log(f"  overview {W} x {H} px, {(OUT_DIR / 'overview.webp').stat().st_size // 1024} KB")
     log(f"tiles: {total[0]}, {total[1] / 2**20:.1f} MB")
 
-    oh = round(H * OVERVIEW_WIDTH / W)
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    img.resize((OVERVIEW_WIDTH, oh), Image.LANCZOS).save(OUT_DIR / "overview.webp", "WEBP", quality=80, method=6)
-    log(f"  overview {OVERVIEW_WIDTH} x {oh} px, {(OUT_DIR / 'overview.webp').stat().st_size // 1024} KB")
     OUT_JSON.write_text(json.dumps({
         "zoom": ZOOM, "tileSize": TILE, "extent": dict(zip(["west", "south", "east", "north"], EXTENT)),
-        "canvas": {"originX": ox, "originY": oy, "width": W, "height": H},
-        "overview": {"src": "/img/maps/overview.webp", "width": OVERVIEW_WIDTH, "height": oh},
-        "tiles": {"url": "/img/maps/tiles/{z}/{x}/{y}.webp", "minZoom": MIN_ZOOM, "maxZoom": MAX_ZOOM},
+        "canvas": {"originX": ox0, "originY": oy0, "width": W, "height": H},
+        "overview": {"src": "/img/maps/overview.webp", "width": W, "height": H},
+        "tiles": {"url": "/img/maps/tiles/{z}/{x}/{y}.webp", "minZoom": MIN_ZOOM, "maxZoom": MAX_ZOOM, "version": version()},
         "minUplandKm2": MIN_UPLAND_KM2, "sources": SOURCES,
     }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     log(f"wrote {OUT_JSON.relative_to(ROOT)}")
