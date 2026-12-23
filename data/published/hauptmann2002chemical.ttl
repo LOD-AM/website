@@ -5729,6 +5729,11 @@
     qudt:numericValue 0.001 ;
     qudt:unit unit:PERCENT .
 
+<https://w3id.org/lod-am/id/chronology/c3a14de2-c9ad-4ffa-a5b6-73d4fab96cf4> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/2c5c6902-794a-4239-9829-4315091425a6> ;
+    skos:prefLabel "Hacınebi, nach Özbal et al. 1999"@de,
+        "Hacınebi, after Özbal et al. 1999"@en .
+
 <https://w3id.org/lod-am/id/feature/6880a16a-b65f-4bcf-9278-c622c27b7ab4> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Arslantepe, unbestimmter Kontext, Arslantepe VII"@de,
@@ -5818,14 +5823,17 @@
     crm:P190_has_symbolic_content "TR-8/21" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
-<https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615> a crm:E22_Human-Made_Object ;
-    rdfs:label "Schwert, unbestimmt (Nr. TR-8/8, Arslantepe)"@de,
-        "Sword, unspecified (no. TR-8/8, Arslantepe)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/old_identifier> ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
-    crm:P45_consists_of aat:300241441 ;
-    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
-    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
+<https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/blade> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/8, Arslantepe), Klinge"@de,
+        "Sword, unspecified (no. TR-8/8, Arslantepe), blade"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615> .
+
+<https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/handle> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/8, Arslantepe), Griff"@de,
+        "Sword, unspecified (no. TR-8/8, Arslantepe), handle"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/cb0ed546-743d-4193-b9c9-11f4661b7153> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615> .
 
 <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "TR-8/8" ;
@@ -6104,6 +6112,24 @@
     crm:P190_has_symbolic_content "ARSL 13" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
+<https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/blade> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe), Klinge"@de,
+        "Sword, unspecified (no. TR-8/28, Arslantepe), blade"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> .
+
+<https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/handle> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe), Griff"@de,
+        "Sword, unspecified (no. TR-8/28, Arslantepe), handle"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/cb0ed546-743d-4193-b9c9-11f4661b7153> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> .
+
+<https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/inlay> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe), Einlage"@de,
+        "Sword, unspecified (no. TR-8/28, Arslantepe), inlay"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/c67602f4-c453-4b1d-b848-cb5d336779be> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> .
+
 <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "TR-8/28" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
@@ -6148,9 +6174,21 @@
     crm:P190_has_symbolic_content "ARSL 26" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
+<https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/blade> a crm:E22_Human-Made_Object ;
+    rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/18, Arslantepe), Klinge"@de,
+        "Spearhead, unspecified (no. TR-8/18, Arslantepe), blade"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89> .
+
 <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "TR-8/18" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/tang> a crm:E22_Human-Made_Object ;
+    rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/18, Arslantepe), Griffangel"@de,
+        "Spearhead, unspecified (no. TR-8/18, Arslantepe), tang"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/3fdc5d3d-5de0-47bd-911e-70786c3ce612> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89> .
 
 <https://w3id.org/lod-am/id/find/945fffcc-2fb1-4771-a7ce-9a75907c2436> a crm:E22_Human-Made_Object ;
     rdfs:label "Ring, unbestimmt (Nr. ARSL 63, Arslantepe)"@de,
@@ -6199,6 +6237,18 @@
 <https://w3id.org/lod-am/id/find/b759279f-093a-46c7-8d81-1191e4ce736f/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "ARSL 29" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/blade> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/4, Arslantepe), Klinge"@de,
+        "Sword, unspecified (no. TR-8/4, Arslantepe), blade"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007> .
+
+<https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/handle> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/4, Arslantepe), Griff"@de,
+        "Sword, unspecified (no. TR-8/4, Arslantepe), handle"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/cb0ed546-743d-4193-b9c9-11f4661b7153> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007> .
 
 <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "TR-8/4" ;
@@ -6361,6 +6411,18 @@
     crm:P79_beginning_is_qualified_by "-3750" ;
     crm:P80_end_is_qualified_by "-3600" .
 
+<https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad> a crm:E4_Period ;
+    rdfs:label "Tell al-Raqa'i, 3. Jt. v. Chr."@de,
+        "Tell al-Raqa'i, 3rd millennium BC"@en ;
+    crm:P3_has_note "radiocarbon dates of Early Jezirah I and II at the site, 2848–2461 BC (68 %; Wencel, Towards an Absolute Chronology of Early Mesopotamia, thesis, University of Oxford)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/047e1234-cf5d-49bf-97ff-e34d60cd7ed4> .
+
+<https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2850" ;
+    crm:P80_end_is_qualified_by "-2450" .
+
 <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a> a crm:E4_Period ;
     rdfs:label "Tepe Gawra 7"@de,
         "Tepe Gawra 7"@en ;
@@ -6391,17 +6453,114 @@
     crm:P79_beginning_is_qualified_by "-3000" ;
     crm:P80_end_is_qualified_by "-2900" .
 
+<https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822> a crm:E4_Period ;
+    rdfs:label "Frühdynastisch IIIa (Tell Beydar)"@de,
+        "Early Dynastic IIIa (Tell Beydar)"@en ;
+    crm:P3_has_note "2600–2300 BC for the whole of ED III in De Ryck et al. 2003; border of IIIa and IIIb after Wencel, Towards an Absolute Chronology of Early Mesopotamia (thesis, University of Oxford)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> .
+
+<https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2600" ;
+    crm:P80_end_is_qualified_by "-2500" .
+
+<https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce> a crm:E4_Period ;
+    rdfs:label "Arslantepe VIB"@de,
+        "Arslantepe VIB"@en ;
+    crm:P3_has_note "VI B1 or VI B2: Caneva & Palmieri 1983 do not distinguish them; years of the stored phases VIB1 and VIB2" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> .
+
+<https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3000" ;
+    crm:P80_end_is_qualified_by "-2750" .
+
 <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2900" ;
     crm:P80_end_is_qualified_by "-2750" .
+
+<https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit IV (Selenkahiye)"@de,
+        "Early Bronze Age IV (Selenkahiye)"@en ;
+    crm:P3_has_note "2400–1900 BC as printed" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/047e1234-cf5d-49bf-97ff-e34d60cd7ed4> .
+
+<https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2400" ;
+    crm:P80_end_is_qualified_by "-1900" .
+
+<https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60> a crm:E4_Period ;
+    rdfs:label "Frühdynastisch III (Tell Beydar)"@de,
+        "Early Dynastic III (Tell Beydar)"@en ;
+    crm:P3_has_note "2600–2300 BC in De Ryck et al. 2003; end of the phase after Wencel, Towards an Absolute Chronology of Early Mesopotamia (thesis, University of Oxford)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> .
+
+<https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2600" ;
+    crm:P80_end_is_qualified_by "-2335" .
 
 <https://w3id.org/lod-am/id/period/b67708d0-02a7-4428-9d68-664111a537aa/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-3900" ;
     crm:P80_end_is_qualified_by "-3350" .
 
+<https://w3id.org/lod-am/id/period/c5580407-1dad-4c66-8360-957aff81ac8b> a crm:E4_Period ;
+    rdfs:label "Hacınebi, Spätchalkolithikum"@de,
+        "Hacınebi, Late Chalcolithic"@en ;
+    crm:P3_has_note "phases A (4100–3800), B1 (3800–3700) and B2 (3700–3200 BC); the paper does not give the phase of the metal objects" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/c5580407-1dad-4c66-8360-957aff81ac8b/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/44259120-5d4e-4525-b354-c325cfbc2d87> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/c3a14de2-c9ad-4ffa-a5b6-73d4fab96cf4> .
+
+<https://w3id.org/lod-am/id/period/c5580407-1dad-4c66-8360-957aff81ac8b/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4100" ;
+    crm:P80_end_is_qualified_by "-3200" .
+
 <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2750" ;
     crm:P80_end_is_qualified_by "-2500" .
+
+<https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062> a crm:E4_Period ;
+    rdfs:label "Frühdynastisch II (Tell Beydar)"@de,
+        "Early Dynastic II (Tell Beydar)"@en ;
+    crm:P3_has_note "2700–2600 BC in De Ryck et al. 2003; the radiocarbon dates of the Early Dynastic at Tell Beydar go back to 2700 BC (Wencel, Towards an Absolute Chronology of Early Mesopotamia (thesis, University of Oxford))" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> .
+
+<https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2700" ;
+    crm:P80_end_is_qualified_by "-2600" .
+
+<https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854> a crm:E4_Period ;
+    rdfs:label "Frühdynastisch IIIb (Tell Beydar)"@de,
+        "Early Dynastic IIIb (Tell Beydar)"@en ;
+    crm:P3_has_note "2600–2300 BC for the whole of ED III in De Ryck et al. 2003; years of IIIb after Wencel, Towards an Absolute Chronology of Early Mesopotamia (thesis, University of Oxford)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> .
+
+<https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2500" ;
+    crm:P80_end_is_qualified_by "-2335" .
+
+<https://w3id.org/lod-am/id/pub/2c5c6902-794a-4239-9829-4315091425a6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.3406/paleo.1999.988" ;
+    prism:endingPage "65" ;
+    prism:issueIdentifier "1" ;
+    prism:publicationName "Paléorient" ;
+    prism:startingPage "57" ;
+    prism:volume "25" ;
+    dc:creator "Özbal, Hadi; Adriaens, Annemie Mieke; Earl, Bryan" ;
+    dcterms:identifier "ozbal1999hacinebi" ;
+    dcterms:title "Hacinebi metal production and exchange" ;
+    fabio:hasPublicationYear "1999"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4> a fabio:Book,
         crm:E31_Document ;
@@ -6411,6 +6570,30 @@
     dcterms:publisher "UPenn Museum of Archaeology" ;
     dcterms:title "Tepe Gawra: the evolution of a small, prehistoric center in northern Iraq" ;
     fabio:hasPublicationYear "2002"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "577" ;
+    prism:issueIdentifier "5" ;
+    prism:publicationName "Journal of Archaeological Science" ;
+    prism:startingPage "541" ;
+    prism:volume "18" ;
+    dc:creator "Yener, K. A.; Sayre, E. V.; Joel, E. C.; Özbal, H.; Barnes, I. L.; Brill, R. H." ;
+    dcterms:identifier "yener1991stable" ;
+    dcterms:title "Stable lead isotope studies of Central Taurus ore sources and related artifacts from eastern Mediterranean Chalcolithic and Bronze Age sites" ;
+    fabio:hasPublicationYear "1991"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/649dc856-19d3-4973-8fb9-28720f5d3d20> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "590" ;
+    prism:issueIdentifier "4" ;
+    prism:publicationName "Archaeometry" ;
+    prism:startingPage "579" ;
+    prism:volume "45" ;
+    dc:creator "De Ryck, I.; Adriaens, A.; Adams, F." ;
+    dcterms:identifier "deryck2003microanalytical" ;
+    dcterms:title "Microanalytical metal technology study of ancient Near Eastern bronzes from Tell Beydar" ;
+    fabio:hasPublicationYear "2003"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -6430,7 +6613,7 @@
     geo:hasGeometry <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470/geometry> .
 
 <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470/geometry> a geo:Geometry ;
-    geo:asWKT "MULTIPOLYGON(((35.98125374074211 35.17919686074494,35.88282213264448 35.157477077704414,35.78095513228666 35.15112019487525,35.679134761379785 35.16034533527838,35.580843114583736 35.18483931105057,35.48944923464257 35.22376648490359,35.40809865699278 35.27579564600277,35.33960857866343 35.33914324921299,34.20316610786041 36.58271269439267,34.147058963841225 36.6564526196697,34.10917133087703 36.73727945622223,34.09094098883488 36.822260985018886,34.093101042782365 36.908303313014144,34.11564348407517 36.992262620561625,34.157809206700634 37.071060344057166,34.21810633763443 37.141797554531685,34.2943576236319 37.201864087863356,34.3837762522416 37.249037970788784,34.483067955011755 37.28157090314505,34.588555671124524 37.29825601847255,34.79040218225981 37.31405302722745,36.32432820188198 37.49384382397498,37.9963600526855 38.69803199676096,38.08793318176583 38.749986236278254,38.191173259623255 38.786675725749994,38.30199066463504 38.80664393866577,38.415980339812265 38.80909879788985,38.528606237696216 38.79394560332355,38.63539205606543 38.76179055624526,38.73210857819976 38.713914768329616,41.27036561659676 37.10407699436648,43.276928716665985 36.96330746325106,43.38175713896232 36.946867515343776,43.48118952168423 36.91503644381862,43.57163983290942 36.86897011810543,43.64986429249205 36.810336451113706,43.71308018650383 36.74125196940078,43.75906448787558 36.664202259706336,43.78622889446129 36.581949737599835,43.793669272673 36.497432556395594,43.78118882399306 36.41365863408613,43.749295469210416 36.33359874405627,43.69917490497901 36.26008242559112,43.63264150303474 36.19570016219578,41.2906979659749 34.236441685014526,41.21336425629047 34.180660666961344,41.12439658999919 34.13825566764488,41.027004677791105 34.11075104798626,40.924688736063096 34.09913546933247,40.82111927457241 34.10382788986496,40.720011942782826 34.12466294434048,40.625000805197836 34.160896153444625,40.539513465280265 34.21122888618595,40.46665153378807 34.273852463991176,40.40908002272922 34.346510245043994,40.368929307812884 34.42657596283657,39.63781886175549 36.352955151376385,38.26512686442214 36.2620706513468,36.07288090720986 35.21553547198119,35.98125374074211 35.17919686074494)))"^^geo:wktLiteral .
+    geo:asWKT "MULTIPOLYGON(((35.70011545711419 35.15844443998423,35.679134761379785 35.16034533527838,35.63906762119107 35.170329943259155,35.6085326965723 35.176274837800754,35.59591550778992 35.18108331706679,35.580843114583736 35.18483931105057,35.53648608235999 35.203732194316814,35.50627660419468 35.21524519074583,35.4987382503169 35.219810036962976,35.48944923464257 35.22376648490359,35.44040096520919 35.25513614920974,35.41537725495512 35.27028924376383,35.41221478744349 35.27316310397895,35.40809865699278 35.27579564600277,35.33960857866343 35.33914324921299,34.20316610786041 36.58271269439267,34.147058963841225 36.6564526196697,34.10917133087703 36.73727945622223,34.09094098883488 36.822260985018886,34.09094098902424 36.8222609925616,34.09094098883488 36.822260993444296,34.093101042782365 36.90830332139534,34.115643484075164 36.99226262889974,34.157809206700634 37.071060352354856,34.218106337634424 37.141797562793144,34.29435762363189 37.20186409609408,34.383776252241596 37.24903797899537,34.48306795501174 37.28157091133501,34.58855567112452 37.298256026653966,34.79040218225979 37.31405303540081,36.32432820188199 37.49384383205661,37.996360052685496 38.69803200423583,37.99636115453904 38.69803262190027,38.08793318176583 38.749986236278254,38.09096072369107 38.75106216502508,38.09350578947642 38.75248884885704,38.126230728714326 38.763596429865096,38.191173259623255 38.786675725749994,38.1976816071072 38.78784846633416,38.20342656139802 38.78979843313804,38.24300782832429 38.79601580824073,38.30199066463504 38.80664393866577,38.312047858358895 38.80686052841167,38.321260958791974 38.80830771051824,38.361876257649044 38.80793362301807,38.415980339812265 38.80909879788985,38.4292528841075 38.80731305011892,38.44177999742949 38.80719766905221,38.480168258177606 38.80046266682169,38.528606237696216 38.79394560332355,38.544370217108195 38.789198797915546,38.55963169888079 38.786521257652545,38.59359289241639 38.77437700354223,38.63539205606543 38.76179055624526,38.6525701488372 38.75328720326908,38.66959213741784 38.74720027482914,38.69768257456912 38.73095603503598,38.73210857819976 38.713914768329616,41.27036561659676 37.10407699436648,43.27691717706977 36.96330827280624,43.276928716665985 36.96330747160404,43.379249599705794 36.94745515859807,43.38048791140563 36.947066564747146,43.38175713896232 36.946867515343776,43.4132913267668 36.9367725446711,43.47651991280497 36.91693082005521,43.47878325624816 36.9158067563175,43.48118952168423 36.91503644381862,43.5147354720397 36.89795149790189,43.56539956175365 36.87278975489614,43.56835886076094 36.87064111657521,43.57163983290942 36.86897011810543,43.60191192518448 36.84627946882426,43.64285298060392 36.81655367215513,43.64608394283924 36.81317003748602,43.64986429249205 36.810336451113706,43.67455424742873 36.7833544275739,43.70625515476252 36.75015555947068,43.70926449555491 36.74542188640826,43.71308018650383 36.74125196940078,43.73094214258501 36.71132309172786,43.75348047662443 36.67587044210304,43.75573640842722 36.66977867486731,43.75906448787558 36.664202259706336,43.76947446829714 36.63268133757423,43.78297148444081 36.596234898624886,43.783936909520094 36.588889758227516,43.78622889446129 36.581949737599835,43.78902752403737 36.550159380137465,43.79378566533293 36.51395852250872,43.81287225759201 35.453377902005265,43.80447388765997 35.36790360713887,43.77620904667503 35.28569615972246,43.7291669337278 35.20974925405137,43.6651055081068 35.14282020553471,43.586382393292986 35.08733268898354,43.49586726544078 35.04529211319781,41.13649779002609 34.14294792785473,41.13024950979285 34.141045367208726,41.12439658999919 34.13825566764488,41.07876959995154 34.12537006986807,41.0385667675229 34.11312856917006,41.03270016302628 34.11235951989746,41.027004677791105 34.11075104798626,40.977931825071245 34.105179974985255,40.93514191317806 34.099570673960294,40.92992432724939 34.099729848079285,40.924688736063096 34.09913546933247,40.873735044088924 34.101444027733606,40.8300414566193 34.10277699826557,40.825661994051494 34.10362207291998,40.82111927457241 34.10382788986496,40.76993802138126 34.11437474318893,40.727144941464196 34.122632228362576,40.72370777712877 34.12390134863256,40.720011942782826 34.12466294434048,40.670268164770135 34.14363310674646,40.630257115754766 34.15840657358518,40.62777956419916 34.1598364528821,40.625000805197836 34.160896153444625,40.57826441373115 34.18841333087996,40.542973511934214 34.2087809110156,40.54138901072346 34.21012461358105,40.539513465280265 34.21122888618595,40.49706185363783 34.24771531675679,40.46855157363893 34.271892853584276,40.46771750696222 34.27293627836937,40.46665153378807 34.273852463991176,40.42883100475122 34.32158363636309,40.4097912822737 34.34540249747944,40.409501273681514 34.345978607800205,40.40908002272922 34.346510245043994,40.368929307812884 34.42657596283657,39.69213591118003 36.20983692052825,38.277084277729784 35.688880910326915,38.18115492204928 35.66107981103074,35.94004473297132 35.16812117170372,35.914036696179245 35.16436484029189,35.88282213264448 35.157477077704414,35.85381355539261 35.15566683370014,35.82996283800153 35.15222208315449,35.80747342167276 35.15277503557798,35.78095513228666 35.15112019487525,35.746010708847486 35.15428623335715,35.717926691742804 35.15497674150962,35.70011545711419 35.15844443998423)))"^^geo:wktLiteral .
 
 <https://w3id.org/lod-am/id/site/fc9ee3ea-41b1-4c3d-a174-d553b81bd6d8/geometry> a geo:Geometry ;
     geo:asWKT "POINT (38.3819 38.3611)"^^geo:wktLiteral .
@@ -6469,6 +6652,11 @@
     skos:closeMatch aat:300005907 ;
     skos:prefLabel "Grab"@de,
         "grave"@en .
+
+<https://w3id.org/lod-am/id/type/3fdc5d3d-5de0-47bd-911e-70786c3ce612> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Griffangel"@de,
+        "tang"@en .
 
 <https://w3id.org/lod-am/id/type/4343f447-9ceb-4727-8bf7-ba1b16d5001a> a crm:E55_Type,
         skos:Concept ;
@@ -6532,6 +6720,11 @@
     skos:prefLabel "Äxte und Beile"@de,
         "axes and adzes"@en ;
     skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/c67602f4-c453-4b1d-b848-cb5d336779be> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Einlage"@de,
+        "inlay"@en .
 
 <https://w3id.org/lod-am/id/type/c772c3aa-6d20-4f22-8cc7-715bbadce301> a crm:E55_Type,
         skos:Concept ;
@@ -6947,6 +7140,11 @@
     rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. ARSL 30, Arslantepe) (ARSL 30)"@de,
         "Sample from Spearhead, unspecified (no. ARSL 30, Arslantepe) (ARSL 30)"@en .
 
+<https://w3id.org/lod-am/id/chronology/047e1234-cf5d-49bf-97ff-e34d60cd7ed4> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042> ;
+    skos:prefLabel "Anatolien, Syrien und Mesopotamien, nach Yener et al. 1991"@de,
+        "Anatolia, Syria and Mesopotamia, after Yener et al. 1991"@en .
+
 <https://w3id.org/lod-am/id/find/30871380-ff3b-494f-9984-70c2c3baf857> a crm:E22_Human-Made_Object ;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 31B, Arslantepe)"@de,
         "Spearhead, unspecified (no. ARSL 31B, Arslantepe)"@en ;
@@ -7046,15 +7244,6 @@
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d> .
 
-<https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> a crm:E22_Human-Made_Object ;
-    rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe)"@de,
-        "Sword, unspecified (no. TR-8/28, Arslantepe)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/old_identifier> ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
-    crm:P45_consists_of aat:300241441 ;
-    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
-    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
-
 <https://w3id.org/lod-am/id/find/8519e91a-5f32-48f1-b27c-7b10743c2557> a crm:E22_Human-Made_Object ;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 28, Arslantepe)"@de,
         "Spearhead, unspecified (no. ARSL 28, Arslantepe)"@en ;
@@ -7084,15 +7273,6 @@
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
 
-<https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89> a crm:E22_Human-Made_Object ;
-    rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/18, Arslantepe)"@de,
-        "Spearhead, unspecified (no. TR-8/18, Arslantepe)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/old_identifier> ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea> ;
-    crm:P45_consists_of aat:300241441 ;
-    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
-    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
-
 <https://w3id.org/lod-am/id/find/a4874ab7-97be-4315-b2da-aeeaadb38b15> a crm:E22_Human-Made_Object ;
     rdfs:label "Schaftlochaxt, einschneidig (Nr. ARSL 12, Arslantepe)"@de,
         "Single-bladed shaft-hole axe (no. ARSL 12, Arslantepe)"@en ;
@@ -7112,15 +7292,6 @@
     crm:P45_consists_of aat:300241441 ;
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
     crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/230027af-11bd-4fce-ac4d-39cd542cf78d> .
-
-<https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007> a crm:E22_Human-Made_Object ;
-    rdfs:label "Schwert, unbestimmt (Nr. TR-8/4, Arslantepe)"@de,
-        "Sword, unspecified (no. TR-8/4, Arslantepe)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/old_identifier> ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
-    crm:P45_consists_of aat:300241441 ;
-    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
-    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
 
 <https://w3id.org/lod-am/id/find/d22a482b-a2a2-4d44-b025-3c005e1e8d5f> a crm:E22_Human-Made_Object ;
     rdfs:label "Lanzenspitze, unbestimmt (Nr. ARSL 31A, Arslantepe)"@de,
@@ -7200,6 +7371,17 @@
     crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/fc9ee3ea-41b1-4c3d-a174-d553b81bd6d8> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f> .
 
+<https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/8, Arslantepe)"@de,
+        "Sword, unspecified (no. TR-8/8, Arslantepe)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/blade>,
+        <https://w3id.org/lod-am/id/find/1857ac0e-7e16-4004-a300-8f16bbdcb615/handle> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
+
 <https://w3id.org/lod-am/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e> a crm:E4_Period ;
     rdfs:label "Arslantepe VIA"@de,
         "Arslantepe VIA"@en ;
@@ -7246,6 +7428,11 @@
         "vessels"@en ;
     skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
 
+<https://w3id.org/lod-am/id/type/cb0ed546-743d-4193-b9c9-11f4661b7153> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Griff"@de,
+        "handle"@en .
+
 <https://w3id.org/lod-am/id/type/de245a9a-46f7-4cca-b6f6-d80927db6961> a crm:E55_Type,
         skos:Concept ;
     skos:broader <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> ;
@@ -7254,21 +7441,32 @@
     skos:prefLabel "Ring, unbestimmt"@de,
         "ring, unspecified"@en .
 
-<https://w3id.org/lod-am/id/culture/44259120-5d4e-4525-b354-c325cfbc2d87> a crm:E4_Period ;
-    rdfs:label "Nordmesopotamisches Spätchalkolithikum"@de,
-        "Northern Mesopotamian Late Chalcolithic"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/0445fe50-49b2-433d-949b-5062a371994f>,
-        <https://w3id.org/lod-am/id/period/2a0eaaff-18d3-4aef-9f59-3a3431d28319>,
-        <https://w3id.org/lod-am/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e>,
-        <https://w3id.org/lod-am/id/period/b67708d0-02a7-4428-9d68-664111a537aa> .
+<https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/649dc856-19d3-4973-8fb9-28720f5d3d20> ;
+    skos:prefLabel "Tell Beydar, nach De Ryck et al. 2003"@de,
+        "Tell Beydar, after De Ryck et al. 2003"@en .
 
-<https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> a crm:E4_Period ;
-    rdfs:label "Nordmesopotamische Frühbronzezeit"@de,
-        "Northern Mesopotamian Early Bronze Age"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a>,
-        <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f>,
-        <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43>,
-        <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f> .
+<https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89> a crm:E22_Human-Made_Object ;
+    rdfs:label "Lanzenspitze, unbestimmt (Nr. TR-8/18, Arslantepe)"@de,
+        "Spearhead, unspecified (no. TR-8/18, Arslantepe)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/blade>,
+        <https://w3id.org/lod-am/id/find/92131cbc-ddfc-4407-94ac-8cac4f613a89/tang> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
+
+<https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/4, Arslantepe)"@de,
+        "Sword, unspecified (no. TR-8/4, Arslantepe)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/blade>,
+        <https://w3id.org/lod-am/id/find/b824e657-6bcd-4b21-b220-a9da9858f007/handle> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
 
 <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df> a crm:E55_Type,
         skos:Concept ;
@@ -7286,10 +7484,31 @@
     skos:prefLabel "Schaftlochaxt, einschneidig"@de,
         "single-bladed shaft-hole axe"@en .
 
-<https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> a skos:ConceptScheme ;
-    dcterms:source <https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2> ;
-    skos:prefLabel "Arslantepe Stufen"@de,
-        "Arslantepe periods"@en .
+<https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Klinge"@de,
+        "blade"@en .
+
+<https://w3id.org/lod-am/id/culture/44259120-5d4e-4525-b354-c325cfbc2d87> a crm:E4_Period ;
+    rdfs:label "Nordmesopotamisches Spätchalkolithikum"@de,
+        "Northern Mesopotamian Late Chalcolithic"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/0445fe50-49b2-433d-949b-5062a371994f>,
+        <https://w3id.org/lod-am/id/period/2a0eaaff-18d3-4aef-9f59-3a3431d28319>,
+        <https://w3id.org/lod-am/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e>,
+        <https://w3id.org/lod-am/id/period/b67708d0-02a7-4428-9d68-664111a537aa>,
+        <https://w3id.org/lod-am/id/period/c5580407-1dad-4c66-8360-957aff81ac8b> .
+
+<https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf> a crm:E22_Human-Made_Object ;
+    rdfs:label "Schwert, unbestimmt (Nr. TR-8/28, Arslantepe)"@de,
+        "Sword, unspecified (no. TR-8/28, Arslantepe)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/20fba788-5ca7-4cd7-80dc-7f43234a2fa7> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/blade>,
+        <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/handle>,
+        <https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/inlay> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/252b75ad-286f-4a5d-9b39-b340730e0869> .
 
 <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> a crm:E55_Type,
         skos:Concept ;
@@ -7312,6 +7531,11 @@
         "elements of dress and jewellery"@en ;
     skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
 
+<https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2> ;
+    skos:prefLabel "Arslantepe Stufen"@de,
+        "Arslantepe periods"@en .
+
 <https://w3id.org/lod-am/id/feature/4cfba3b0-27bd-4ee4-9ab5-f47bb4ff7293> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Arslantepe, unbestimmter Kontext, Arslantepe VIA"@de,
@@ -7333,6 +7557,21 @@
     crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> ;
     crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/fc9ee3ea-41b1-4c3d-a174-d553b81bd6d8> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/55526f31-ccc5-4c09-806f-c528a2d6f49e> .
+
+<https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> a crm:E4_Period ;
+    rdfs:label "Nordmesopotamische Frühbronzezeit"@de,
+        "Northern Mesopotamian Early Bronze Age"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad>,
+        <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a>,
+        <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f>,
+        <https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822>,
+        <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce>,
+        <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43>,
+        <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d>,
+        <https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60>,
+        <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f>,
+        <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062>,
+        <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854> .
 
 <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> a crm:E55_Type,
         skos:Concept ;
