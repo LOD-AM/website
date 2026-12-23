@@ -7,11 +7,20 @@ PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX prism:   <http://prismstandard.org/namespaces/basic/2.0/>
 PREFIX afp:     <http://purl.allotrope.org/ontologies/process#>
 
-SELECT ?publication ?citationKey ?doi (COUNT(DISTINCT ?find) AS ?finds) (COUNT(DISTINCT ?analysis) AS ?analyses) WHERE {
+# Finds and analyses are counted separately (one subquery each): matched together, every find of a
+# publication would be paired with every analysis, a million rows for a large publication.
+SELECT ?publication ?citationKey ?doi (COALESCE(?nFinds, 0) AS ?finds) (COALESCE(?nAnalyses, 0) AS ?analyses) WHERE {
   ?publication a crm:E31_Document ; dcterms:identifier ?citationKey .
   OPTIONAL { ?publication prism:doi ?doi }
-  OPTIONAL { ?find crm:P70i_is_documented_in ?publication ; a crm:E22_Human-Made_Object }
-  OPTIONAL { ?analysis crm:P70i_is_documented_in ?publication ; a crm:E7_Activity }
+  OPTIONAL {
+    SELECT ?publication (COUNT(DISTINCT ?find) AS ?nFinds) WHERE {
+      ?find crm:P70i_is_documented_in ?publication ; a crm:E22_Human-Made_Object
+    } GROUP BY ?publication
+  }
+  OPTIONAL {
+    SELECT ?publication (COUNT(DISTINCT ?analysis) AS ?nAnalyses) WHERE {
+      ?analysis crm:P70i_is_documented_in ?publication ; a crm:E7_Activity
+    } GROUP BY ?publication
+  }
 }
-GROUP BY ?publication ?citationKey ?doi
 ORDER BY ?citationKey
