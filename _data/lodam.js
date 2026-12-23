@@ -8,6 +8,7 @@
 // them. Every triple of a record that no section shows ends up under "Other statements",
 // so nothing is silently dropped.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { Parser, Writer, Store, DataFactory } from "n3";
 import metadata from "./metadata.js";
@@ -962,7 +963,16 @@ if (siteMapData) {
 	crop.ratio = (crop.width * canvas.width) / (crop.height * canvas.height);
 	// A label near the east edge goes left of its dot, so the frame doesn't cut it off
 	for (const x of sites) x.flip = (x.left - crop.left) / crop.width > 0.8;
-	maps = { ...siteMapData, sites, crop };
+	// The markers are one shared pair of files (content/data/map-sites.11ty.js), not part of every page:
+	// each record page has a map, and with a thousand sites the markers alone were 150 KB per page.
+	// markers.json for the zoomable map, markers.svg (dots on the canvas of the image) for the static one.
+	const json = JSON.stringify(sites.map((x) => [Number(x.lat), Number(x.lon), x.label, x.path]));
+	const dots = sites.map((x) => `M${(x.left * canvas.width / 100).toFixed(1)} ${(x.top * canvas.height / 100).toFixed(1)}h.01`).join("");
+	const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${canvas.width} ${canvas.height}" fill="none" stroke-linecap="round">` +
+		`<path stroke="#F5F0E6" stroke-width="16" d="${dots}"/><path stroke="#2B2219" stroke-width="11" d="${dots}"/></svg>\n`;
+	const version = createHash("sha256").update(json + svg).digest("hex").slice(0, 12);   // a new release, a new address
+	maps = { ...siteMapData, sites, crop, byIri: Object.fromEntries(sites.map((x) => [x.iri, x])),
+		markers: { json, svg, jsonPath: "/img/maps/markers.json", svgPath: "/img/maps/markers.svg", version } };
 	for (const r of byKind.site) if (sites.some((x) => x.iri === r.iri)) r.map = { current: r.iri };
 	// Features, finds and analyses: a small map beside the key facts, zoomed to the site they belong
 	// to (planning#66), by the same relations as the facts; nothing new is placed

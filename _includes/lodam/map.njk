@@ -7,22 +7,25 @@
     Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
     markers keep their place in % of it.
     Zoomable map (planning#64): with JavaScript, public/js/site-map.js replaces the frame with a Leaflet
-    map of the self-hosted tiles (`m.tiles`), the same markers (data-lat/-lon) clustered; a site page
-    opens zoomed to its site (data-focus). Without JavaScript this static map stays. -#}
+    map of the self-hosted tiles (`m.tiles`) with the released sites, clustered; a site page
+    opens zoomed to its site (data-focus). Without JavaScript this static map stays.
+    The released sites come from two files shared by all pages (`m.markers`: JSON for the zoomable map,
+    SVG dots for the static one); only the site of the page is a marker in the HTML. -#}
 {%- set m = lodam.maps %}{% set c = m.crop %}
 {%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
-{%- set focus = false %}{% for x in m.sites %}{% if currentIri and x.iri == currentIri %}{% set focus = x.lat + "," + x.lon %}{% endif %}{% endfor %}
-<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% if mapSide %} data-focus-zoom="6"{% endif %}{% endif %}{% endif %}>
+{%- set cur = m.byIri[currentIri] if currentIri else false %}
+{%- set focus = (cur.lat + "," + cur.lon) if cur else false %}
+<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}?v={{ m.tiles.version }}" data-sites="{{ m.markers.jsonPath }}?v={{ m.markers.version }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-canvas="{{ m.zoom }},{{ m.canvas.originX }},{{ m.canvas.originY }},{{ m.canvas.width }},{{ m.canvas.height }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% if mapSide %} data-focus-zoom="6"{% endif %}{% endif %}{% endif %}>
   <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
     <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
-    <img src="{{ m.overview.src }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
-      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; marked: {% for x in m.sites %}{{ x.label }}{% if not loop.last %}, {% endif %}{% endfor %}." eleventy:ignore>
-    {%- for x in m.sites %}
-    {%- set cur = currentIri and x.iri == currentIri %}
-    <a class="site-map__marker{% if cur %} site-map__marker--current{% endif %}{% if x.flip %} site-map__marker--flip{% endif %}" href="{{ x.path }}" data-lat="{{ x.lat }}" data-lon="{{ x.lon }}" style="left: {{ x.left | round(3) }}%; top: {{ x.top | round(3) }}%"{% if cur %} aria-current="page"{% endif %}>
-      <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">{{ x.label }}</span>
+    <img src="{{ m.overview.src }}?v={{ m.tiles.version }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
+      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; {% if m.sites.length == 1 %}the one released site is{% else %}the {{ m.sites.length }} released sites are{% endif %} marked{% if cur %}, {{ cur.label }} highlighted{% endif %}." eleventy:ignore>
+    <img class="site-map__sites" src="{{ m.markers.svgPath }}?v={{ m.markers.version }}" alt="" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async" eleventy:ignore>
+    {%- if cur %}
+    <a class="site-map__marker site-map__marker--current{% if cur.flip %} site-map__marker--flip{% endif %}" href="{{ cur.path }}" data-lat="{{ cur.lat }}" data-lon="{{ cur.lon }}" style="left: {{ cur.left | round(3) }}%; top: {{ cur.top | round(3) }}%" aria-current="page">
+      <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">{{ cur.label }}</span>
     </a>
-    {%- endfor %}
+    {%- endif %}
     </div>
   </div>
   {%- if mapSide %}
