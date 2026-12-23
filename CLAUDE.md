@@ -55,7 +55,7 @@ remote images). Network errors there are warnings, not build failures.
   summary line, key facts, technical details) and its includes in `_includes/lodam/`: `docs/components.md`.
   Site maps: one relief map of the whole database area (`public/img/maps/overview.webp` and zoomable tiles
   `public/img/maps/tiles/`, zoom 5–8, from `scripts/map/build_maps.py`, offline; see `data/README.md`) on every site
-  page, markers placed at build time; with JavaScript a self-hosted Leaflet map (`public/js/site-map.js`, planning#64); histograms on the publication analyses page from `_config/charts.js` (static SVG).
+  page, markers placed at build time in two files shared by all pages (`/img/maps/markers.json`, `.svg`; never all sites in a page's HTML); with JavaScript a self-hosted Leaflet map (`public/js/site-map.js`, planning#64); histograms on the publication analyses page from `_config/charts.js` (static SVG).
   Chronology and phase pages draw the phases' reported start and end years on an axis (`timeline()`, owner's OK
   2026-12-12, planning#68).
 - **Query editor and search** (planning#22, #17): `/query/` is YASGUI (`@zazuko/yasgui`, self-hosted,

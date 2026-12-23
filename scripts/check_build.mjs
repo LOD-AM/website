@@ -163,6 +163,10 @@ if (existsSync("data/analyses/runs")) {
 {
   const m = existsSync("_data/siteMaps.json") ? JSON.parse(readFileSync("_data/siteMaps.json", "utf8")) : null;
   if (m && !existsSync(join(SITE, m.overview.src))) errors.push(`map overview missing: ${m.overview.src}`);
+  // the markers of all pages come from one file (content/data/map-sites.11ty.js)
+  const markersFile = join(SITE, "img/maps/markers.json");
+  const onMap = new Set(existsSync(markersFile) ? JSON.parse(readFileSync(markersFile, "utf8")).map((x) => x[3]) : []);
+  if (m && !existsSync(join(SITE, "img/maps/markers.svg"))) errors.push("map markers missing: /img/maps/markers.svg");
   for (const f of existsSync("data/published") ? readdirSync("data/published").filter((f) => f.endsWith(".ttl")) : []) {
     const text = readFileSync(join("data/published", f), "utf8");
     for (const g of text.matchAll(/<https:\/\/w3id\.org\/lod-am\/id\/site\/([0-9a-f-]{36})\/geometry>[^.]*?asWKT\s+"POINT\s*\(\s*(-?[\d.]+)\s+(-?[\d.]+)\s*\)"/gs)) {
@@ -170,6 +174,7 @@ if (existsSync("data/analyses/runs")) {
       const e = m?.extent;
       if (!e || lon < e.west || lon > e.east || lat < e.south || lat > e.north)
         errors.push(`site ${g[1]} (${lat} N, ${lon} E) is outside the map area: widen EXTENT in scripts/map/build_maps.py`);
+      if (!onMap.has(`/id/site/${g[1]}/`)) errors.push(`site ${g[1]} is missing in /img/maps/markers.json`);
       const page = join(SITE, "id", "site", g[1], "index.html");
       if (existsSync(page) && !readFileSync(page, "utf8").includes('site-map__marker site-map__marker--current')) errors.push(`site page ${g[1]} shows no map`);
     }

@@ -143,14 +143,17 @@ Ratios are plotted as reported and never converted. Each point links to its anal
 
 ## Site maps
 One relief map of the whole area of the research database, `public/img/maps/overview.webp`
-(2048 px wide), made offline by `scripts/map/build_maps.py`. It is rendered in Web Mercator at zoom 7
-(about 0.9 km per pixel) and scaled down. It combines a Copernicus GLO-90 hillshade with an earthy tint,
+(2304 px wide), made offline by `scripts/map/build_maps.py`. It is drawn in Web Mercator at zoom 5
+(about 3.4 km per pixel at 45° N). The area is 15–116° E, 23–67° N (2026-12-23, before that 21–62° E, 30–53° N). It combines a Copernicus GLO-90 hillshade with an earthy tint,
 HydroRIVERS rivers and Natural Earth natural lakes and sea. There are no borders, places, roads or
 modern reservoirs. The owner chose this scale (2026-11-19): **every site page and `/data/sites/` show
 the whole area**, with all released sites; on a site page that site is highlighted
 (`_includes/lodam/map.njk`, `currentIri`). Markers are placed at build time in percent of the image by
 `lodam.maps` in `_data/lodam.js`, so releasing sites needs no new image. They are HTML in fixed colours,
-because the map is the same in both modes. Full attributions are on `/data/#map-sources`.
+because the map is the same in both modes. All released sites come from two files shared by every page
+(`content/data/map-sites.11ty.js`): `/img/maps/markers.json` for the zoomable map and `/img/maps/markers.svg`, the dots over
+the static one. Only the site of the page is a marker in the HTML: every record page has a map, and with a thousand
+sites the markers alone were 150 KB per page and the build ran out of memory. Full attributions are on `/data/#map-sources`.
 The image's tiles reach beyond the extent (they follow the tile grid); the frame shows only the extent
 (`lodam.maps.crop`), with the whole image on a larger canvas inside it, so the markers keep their
 percentages. A label in the eastern fifth sits left of its dot (`site-map__marker--flip`). The home page
@@ -159,9 +162,9 @@ shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line captio
 **Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
 `public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`
 and `leaflet.markercluster`, copied by `eleventy.config.js`; no other host is contacted). The tiles are
-`public/img/maps/tiles/{z}/{x}/{y}.webp`, zoom 5–8 (8 ≈ 0.45 km per pixel), 3.2 MB in all, only those in
-view are loaded. `map.njk` passes the tiles, zoom range and extent as `data-` attributes and each marker's
-`data-lat`/`data-lon`; the static image stays as the fallback. The map opens on the whole area (site
+`public/img/maps/tiles/{z}/{x}/{y}.webp`, zoom 5–8 (8 ≈ 0.45 km per pixel), 17 MB in all, only those in
+view are loaded. `map.njk` passes the tiles, zoom range and extent as `data-` attributes; the static image stays as the fallback and is what the zoomable map shows
+further out than zoom 5 (the whole area; tiles scaled down leave light lines). The map opens on the whole area (site
 pages: zoomed to the site, owner 2026-12-12, with a "Whole area" button), the mouse wheel zooms only after
 a click into the map (the page scrolls otherwise). Nearby sites are clustered (a dark disc with the
 number; a click zooms in); labels are shown permanently up to 12 sites, otherwise on hover and keyboard
