@@ -3,6 +3,7 @@ pagination:
   data: lodam.releasedPublications
   size: 1
   alias: pub
+  addAllPagesToCollections: true
 permalink: "{{ pub.path }}analyses/"
 eleventyComputed:
   title: "Analyses in {{ pub.citation | safe }} · LOD-AM"

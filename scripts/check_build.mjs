@@ -11,6 +11,8 @@
 //   released files are downloadable under /data/; so has every analysis run in data/analyses/runs/
 //   (/id/run/<uuid>, planning#52)
 // - the search index (Pagefind, planning#17) exists and holds every post and record page
+// - the sitemap lists every page under /id/ (a paginated template without `addAllPagesToCollections`
+//   puts only its first page there)
 // - every property drawn in the data model diagram and every namespace in its vocabulary list
 //   occurs in the released data (website#20), so the picture can't drift from what is published
 // - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
@@ -327,6 +329,17 @@ let indexed = 0;
       for (const e of readdirSync(join(SITE, "id", kind))) if (existsSync(join(SITE, "id", kind, e, "index.html"))) pages.add(`${kind}/${e}`);
     if (indexed < posts + pages.size) errors.push(`search index holds ${indexed} pages, expected at least ${posts} posts + ${pages.size} records`);
   }
+}
+
+// Sitemap: every record and publication page, and the publications' analyses pages
+if (existsSync(join(SITE, "sitemap.xml")) && existsSync(join(SITE, "id"))) {
+  const listed = new Set([...readFileSync(join(SITE, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]*)<\/loc>/g)].map(([, url]) => new URL(url).pathname));
+  const missing = [];
+  for (const kind of readdirSync(join(SITE, "id")))
+    for (const e of readdirSync(join(SITE, "id", kind)))
+      for (const path of [`${kind}/${e}`, `${kind}/${e}/analyses`])
+        if (existsSync(join(SITE, "id", path, "index.html")) && !listed.has(`/id/${path}/`)) missing.push(`/id/${path}/`);
+  if (missing.length) errors.push(`sitemap.xml: ${missing.length} pages under /id/ missing, e.g. ${missing[0]}`);
 }
 
 if (errors.length) {
