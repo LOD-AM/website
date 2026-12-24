@@ -47,9 +47,10 @@ where published (publication). "Name in the publication" (planning#108), right a
 calls the object, exactly as printed (`:object_name_as_reported`); a find without a recorded name has no such line.
 It is a name, not a number: find numbers come only from `E42_Identifier` (`numberOf()`). Labels are plain English ("Found in (feature)"), not property names.
 Features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
-`.entity-with-map` over the full page width, facts in `col-lg-7`, the map in `col-lg-5`, one zoom level further out than on a site page
+`.entity-with-map` over the full page width, a grid with the facts in 7 and the map in 5 of 12 parts, one zoom level further out than on a site page
 (`data-focus-zoom`). The site comes from the same relations as the facts (feature → site, find → context → site,
-analysis → sampled find → site); on phones the map follows the facts.
+analysis → sampled find → site); on phones the order is facts, results (`section.results`:
+composition and lead isotope ratios), map. The HTML has the same order; only the grid puts the map beside the facts on wide screens.
 
 ## Value tables
 `sections[]` with `table: { head, rows, numeric }`. Numbers are right-aligned in monospace, and

@@ -722,6 +722,8 @@ function makeView(iri, kind) {
 
 	const label = labelOf(iri) || iri.slice(ID.length);
 	const description = `${KINDS[kind].singular}: ${title}${summary.length ? ". " + summary.join(" · ") : ""}`;
+	// Results of a find or an analysis: on phones they come before the map (content/id/entity.njk)
+	if (kind === "find" || kind === "analysis") for (const s of sections) if (["Composition", "Lead isotope ratios"].includes(s.heading)) s.results = true;
 	return { iri, kind, kindLabel: KINDS[kind].singular, path: pathOf(iri), label, title, summary, description, facts, tech, sections };
 }
 
