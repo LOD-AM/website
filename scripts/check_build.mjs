@@ -163,6 +163,31 @@ if (existsSync("data/analyses/runs")) {
   }
 }
 
+// Long list tables: the page has the first rows, all rows are in /data/rows/<hash>.json (table-filter.js).
+// The four lists of records are complete, and every link in a file leads to a page or file.
+{
+  const rowsOf = (html) => html.match(/data-rows="([^"]+)"/)?.[1];
+  const listed = { sites: "site", features: "feature", finds: "find", analyses: "analysis" };
+  for (const [slug, kind] of Object.entries(listed)) {
+    const page = join(SITE, "data", slug, "index.html"), dir = join(SITE, "id", kind);
+    if (!existsSync(page) || !existsSync(dir)) continue;
+    const html = readFileSync(page, "utf8"), file = rowsOf(html);
+    if (file && !existsSync(join(SITE, file))) { errors.push(`/data/${slug}/: ${file} missing`); continue; }
+    const hrefs = new Set(file ? JSON.parse(readFileSync(join(SITE, file), "utf8")).values.map((v) => v[1]) : [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]));
+    const missing = readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !hrefs.has(`/id/${kind}/${d.name}/`));
+    if (missing.length) errors.push(`/data/${slug}/: ${missing.length} records not in the list, e.g. ${missing[0].name}`);
+  }
+  const rowsDir = join(SITE, "data", "rows");
+  for (const f of existsSync(rowsDir) ? readdirSync(rowsDir) : []) {
+    const { values, rows } = JSON.parse(readFileSync(join(rowsDir, f), "utf8"));
+    if (rows.some((r) => r.some((c) => c.some((i) => !values[i])))) errors.push(`/data/rows/${f}: a row names a value that is not in the file`);
+    for (const href of new Set(values.map((v) => v[1]).filter((h) => h?.startsWith("/")))) {
+      const p = join(SITE, decodeURIComponent(href));
+      if (!existsSync(href.endsWith("/") ? join(p, "index.html") : p)) errors.push(`/data/rows/${f}: broken link ${href}`);
+    }
+  }
+}
+
 // Data page (planning#15): every released file is in the data changelog, and the
 // schema.org Dataset is valid JSON naming every download
 {

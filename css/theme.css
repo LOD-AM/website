@@ -689,7 +689,12 @@ a:hover { text-decoration: underline; }
 .table-filter__status { color: var(--lodam-text-soft); }
 /* List tables: a minimum column width, so cells wrap less and the table scrolls inside its box on phones */
 .entity-table--list td { min-width: 7.5rem; }
-.entity-table--list td.text-nowrap { min-width: 0; }
+.entity-table--list td.entity-num { min-width: 5rem; }
+.entity-table--list th.text-end + th:not(.text-end), .entity-table--list td.entity-num + td:not(.entity-num) { padding-left: 1.25rem; }
+/* The first column wraps: finds without a number show their whole name, which made the column 600 px wide */
+.entity-table--list tbody th { white-space: normal; min-width: 8.5rem; max-width: 18rem; }
+.table-pager { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.75rem; }
+.table-pager[hidden] { display: none; }
 .entity-table.js-striped tbody tr:nth-child(even) > * { background-color: var(--bs-table-bg); }
 .entity-table.js-striped tbody tr.stripe > * { background-color: var(--lodam-stripe); }
 .entity-table.js-striped tbody tr:hover > * { background-color: var(--lodam-row-hover); }

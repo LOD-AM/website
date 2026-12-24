@@ -23,7 +23,7 @@ eleventyNavigation:
   {%- macro tile(href, key, count, name, compact) %}
     <li><a class="kind-tile{% if compact %} kind-tile--compact{% endif %}" href="{{ href }}">
       <img class="kind-tile__icon" src="/img/{{ key }}-logo.svg" alt="" width="48" height="48">
-      <span class="kind-tile__count">{{ count }}</span>
+      <span class="kind-tile__count">{{ count | count }}</span>
       <span class="kind-tile__name">{{ name }}</span>
     </a></li>
   {%- endmacro %}
@@ -55,7 +55,7 @@ eleventyNavigation:
   publication, together with the sites, contexts, phases, typological classes, laboratories and bibliographic records
   to which they refer. The underlying research database contains further sites and publications, which will be released
   successively. The present selection is therefore neither complete nor representative, and it should not be used
-  for quantitative comparisons beyond the publications listed below.</p>
+  for quantitative comparisons beyond the released publications.</p>
 
   <h2 class="h4 mt-5">Presentation of values</h2>
   <ul class="entity-list">
@@ -73,31 +73,10 @@ eleventyNavigation:
   has a persistent IRI under <code>https://w3id.org/lod-am/id/</code> and can be downloaded in Turtle and JSON-LD from its page.</p>
 
   <h2 class="h4 mt-5" id="released">Released data</h2>
-  <div class="table-responsive">
-    <table class="table table-sm entity-table entity-table--wide" aria-labelledby="released">
-      <thead><tr><th scope="col">Publication</th><th scope="col">Released</th><th scope="col" class="text-end">Finds</th><th scope="col" class="text-end">Analyses</th><th scope="col">Download</th></tr></thead>
-      <tbody>
-        {%- for d in lodam.datasets %}
-        <tr>
-          <th scope="row">{% if d.publication %}<a href="{{ d.publication.path }}">{{ d.publication.citation }}</a>{% else %}{{ d.key }}{% endif %}</th>
-          <td>{{ d.released or "–" }}</td>
-          <td class="text-end entity-num">{{ d.finds }}</td>
-          <td class="text-end entity-num">{% if d.publication and d.analyses %}<a href="{{ d.publication.path }}analyses/">{{ d.analyses }}</a>{% else %}{{ d.analyses }}{% endif %}</td>
-          <td><a href="{{ d.file }}" download>{{ d.key }}.ttl</a> <span class="text-body-secondary small">(Turtle, {{ d.triples }} triples)</span></td>
-        </tr>
-        {%- endfor %}
-        {%- if lodam.datasets.length > 1 %}
-        <tr>
-          <th scope="row">All released data</th>
-          <td>–</td><td></td><td></td>
-          <td><a href="{{ lodam.dump.path }}" download>lod-am.ttl</a> <span class="text-body-secondary small">(Turtle, {{ lodam.dump.triples }} triples)</span></td>
-        </tr>
-        {%- endif %}
-      </tbody>
-    </table>
-  </div>
-  <p class="small text-body-secondary">All released data in one file: <a href="{{ lodam.dump.path }}" download>lod-am.ttl</a>
-  (Turtle, {{ lodam.dump.triples }} triples). The dataset, its downloads and its SPARQL endpoint are described in
+  <p>The data of {{ lodam.datasets.length | count }} publications are released. The <a href="/data/publications/">list of publications</a> gives the numbers
+  of finds and analyses, the date of release and a Turtle file for each.</p>
+  <p>All released data in one file: <a href="{{ lodam.dump.path }}" download>lod-am.ttl</a>
+  (Turtle, {{ lodam.dump.triples | count }} triples). The dataset, its downloads and its SPARQL endpoint are described in
   <a href="{{ lodam.dump.voidPath }}">VoID</a>, the W3C vocabulary for describing linked datasets.</p>
 
   <h2 class="h4 mt-5" id="sparql">SPARQL endpoint</h2>

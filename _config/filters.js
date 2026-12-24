@@ -54,6 +54,9 @@ export default function(eleventyConfig) {
 	});
 
 	// Return the keys used in an object
+	// Numbers of records with a thousands separator: 6869 → "6,869" (never for values from the data)
+	eleventyConfig.addFilter("count", (n) => Number(n).toLocaleString("en"));
+
 	eleventyConfig.addFilter("getKeys", target => {
 		return Object.keys(target);
 	});
