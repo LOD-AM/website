@@ -37,7 +37,7 @@ eleventyComputed:
     <h2 id="p-finds" class="h4">Finds documented in it <span class="text-body-secondary fs-6">({{ pub.findsTable.count }})</span></h2>
     <p class="small text-body-secondary reading-column ms-0">{{ pub.findsCaption }}
     <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    {%- set t = pub.findsTable %}{% set tid = "p-finds" %}{% set tableNoun = ["find", "finds"] %}
+    {%- set t = pub.findsTable %}{% set tid = "p-finds" %}
     {% include "lodam/table.njk" %}
   </section>
   <script src="/js/table-filter.js?v={{ assetVersion }}"></script>

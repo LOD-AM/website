@@ -63,7 +63,6 @@ eleventyComputed:
     </div>
     {% elif s.table %}
     {%- set t = s.table %}{% set tid = "s" + loop.index %}
-    {%- if t.filters %}{% set tableNoun = ["analysis", "analyses"] if t.head[0] == "Analysis" else ["find", "finds"] %}{% endif %}
     {% include "lodam/table.njk" %}
     {% endif %}
   </section>

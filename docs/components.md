@@ -70,30 +70,42 @@ other records the run used stay a list.
 ## Tables of finds and features
 `findsTable()` and `featuresTable()` in `_data/lodam.js`, rendered with `_includes/lodam/table.njk`
 (cells with several values via `_includes/lodam/cell.njk`). They are used on site, feature, type and
-publication pages instead of long lists. There is one row per record, sorted by feature and find
+publication pages instead of long lists. There is one row per record, sorted by site, feature and find
 number, and the first cell is the row header. A column that only repeats the page's own record (the
 site on a site page) is left out. Values come from the data; the phase is the phase of the find's
 context. The finds tables on site, feature and type pages take the full page width and get the list
-filters below (`findsSection()`); the page works without JavaScript, and `table-filter.js` loads only on
+filters below (`findsSection()`); `table-filter.js` loads only on
 pages with a filtered table. In the Analyses column an analysis shows its kind ("Chemical analysis"); the
 full label is its tooltip, since the find is already the row.
 
 Record pages put each section in `.entity--sections`: text sections keep 60rem, a section with `wide: true`
 gets `.entity-wide` and the full container width (planning#68).
 
-## List filters (`/data/finds/`, `/data/analyses/`)
-The lists of finds and analyses are tables (`lodam.listTables`: `findsTable()` and `analysesTable()`,
-planning#63). `withFilters()` names the columns a visitor can filter by; `table.njk` marks them
-(`th[data-filter]`, `table[data-filterable]`) and `public/js/table-filter.js` adds a search field and one
-dropdown per marked column, built from the values in the column (a link or text each; an empty cell
-is "not given"). A column with a single value gets no dropdown, so "Site" appears once a second site is
-released. Filtering only hides rows (`hidden`); every other visible row is striped (`.stripe`). The
-filter is kept in the address (`?q=…&type=…`, keys from the column headings) and nothing is stored.
-On phones the form folds behind "Filters (n active)". Without JavaScript the whole table shows.
-The analyses table's "Results" says whether an analysis has a composition or lead isotope ratios,
-not the values; type, material, site and phase are those of the sampled find.
-The finds table on a publication page uses the same filters and the full page width (`.entity--full`
-with `.entity-narrow` around the rest, planning#66).
+## List tables: filters and pages (`/data/sites/`, `/data/features/`, `/data/finds/`, `/data/analyses/`, `/data/publications/`)
+The lists of records are tables (`lodam.listTables`: `sitesTable()`, `featuresTable()`, `findsTable()`,
+`analysesTable()`; `lodam.publicationsTable`; planning#63), sorted by site. The same tables stand on record pages:
+finds on site, feature, type and publication pages, analyses on laboratory and run pages, sites on region pages,
+features and sites on phase and type pages. A table of features from several sites has a Site column (many
+features share a name: 59 are called "kurgan 1").
+
+`withFilters()` names the columns a visitor can filter by; `table.njk` marks them (`th[data-filter]`,
+`table[data-filterable]`) and `public/js/table-filter.js` adds a search field, one field per marked column and pages of
+100 rows. A column with up to 30 values gets a dropdown, one with more a text field with suggestions (one of the
+column's values filters by exactly that, any other text by the values containing it). An empty cell is "not given"; a
+column with a single value gets no field, and a table of up to 10 rows no form at all. Filters and page are kept in the
+address (`?q=…&type=…&page=2`, keys from the column headings); nothing is stored. On phones the form folds behind
+"Filters (n active)".
+
+**Long tables** (`paged()`, more than 200 rows) have only their first 100 rows in the page. All rows are in
+`/data/rows/<hash>.json` (`content/data/table-rows.11ty.js`), which the script fetches from the site itself. Without
+JavaScript the first rows show, with a note. `npm run check` fails if a record is missing from its list or a link in
+such a file leads nowhere.
+
+Numbers of features, finds and analyses in these tables are counts of released records (like on the kind tiles), not
+values from the data; `t.counts` right-aligns them, and the filter `count` writes them with a thousands separator.
+The analyses table's "Results" says whether an analysis has a composition or lead isotope ratios, not the values;
+type, material, site and phase are those of the sampled find. The finds table on a publication page uses the full page
+width (`.entity--full` with `.entity-narrow` around the rest, planning#66).
 
 ## Timeline of a chronology (`timeline()`, planning#68)
 On a chronology system's page ("Phases in this system") and on each of its phases' pages ("In the …"),
@@ -111,7 +123,7 @@ were derived, e.g. a calculated intermediate phase; planning#74), not as "Note (
 ## Analyses of a publication
 `<publication page>analyses/` (`content/data/publication-analyses.njk`, `resultsTables()` in
 `_data/lodam.js`) has one table for chemical composition and one for lead isotope ratios. There is one
-row per analysis, and the columns are the elements or ratios that occur. The values come from the same
+row per analysis (without an analysis number it is called by its kind, "Chemical analysis"), and the columns are the elements or ratios that occur. The values come from the same
 function as the analysis pages (`resultsOf()`), and an empty cell means not analysed. In these dense
 tables only, "not detected" is written "n.d." (explained in the caption, full term as a tooltip). The
 analysis number stays visible while the table scrolls sideways.

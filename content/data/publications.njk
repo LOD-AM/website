@@ -6,13 +6,17 @@ description: "Publications whose data is released on LOD-AM, and publications ci
 <div class="reading-column ms-0">
   <nav aria-label="Breadcrumb" class="small mb-2"><a href="/data/">Data</a></nav>
   <h1 class="mb-3 d-flex align-items-center gap-3"><img src="/img/literature-logo.svg" alt="" width="56" height="56" class="entity-icon entity-icon--list" eleventy:ignore>Publications</h1>
-  <h2 class="h4 mt-4">Released data</h2>
-  <p>The data on this site comes from these publications, released one by one.</p>
-  <ul class="entity-list">
-    {%- for p in lodam.releasedPublications %}
-    <li><a href="{{ p.path }}">{{ p.citation }}: {{ p.title }}</a> <span class="text-body-secondary small">({{ p.finds.length }} finds, {{ p.analyses.length }} analyses)</span></li>
-    {%- endfor %}
-  </ul>
+</div>
+<section class="mt-4" aria-labelledby="released">
+  <h2 id="released" class="h4">Released data</h2>
+  <p class="small text-body-secondary">The data on this site comes from these {{ lodam.publicationsTable.count | count }} publications, released one by one. Finds and Analyses:
+    the numbers of released records; the analyses link to all values of the publication.
+    <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  {%- set t = lodam.publicationsTable %}{% set tid = "released" %}
+  {% include "lodam/table.njk" %}
+</section>
+<script src="/js/table-filter.js?v={{ assetVersion }}"></script>
+<div class="reading-column ms-0">
   {%- set cited = [] %}{% for p in lodam.publications %}{% if not p.released %}{% set cited = (cited.push(p), cited) %}{% endif %}{% endfor %}
   {%- if cited.length %}
   <h2 class="h4 mt-5">Cited as sources</h2>

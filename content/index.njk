@@ -33,12 +33,12 @@ numberOfLatestPostsToShow: 3
 	{%- if nFinds %}
 	<section class="mb-5" aria-labelledby="explore-heading">
 		<h2 id="explore-heading" class="h3 mb-2">Explore the data</h2>
-		<p class="mb-3">{{ nFinds }} finds and {{ nAnalyses }} analyses from {{ nPubs }} publication{% if nPubs != 1 %}s{% endif %}, with their sites, contexts and dating. Every record can be cited and downloaded.</p>
+		<p class="mb-3">{{ nFinds | count }} finds and {{ nAnalyses | count }} analyses from {{ nPubs }} publication{% if nPubs != 1 %}s{% endif %}, with their sites, contexts and dating. Every record can be cited and downloaded.</p>
 		<ul class="kind-grid list-unstyled mb-3">
 			{%- for key in ["site", "find", "analysis"] %}{% if lodam.byKind[key].length %}
 			<li><a class="kind-tile" href="/data/{{ lodam.KINDS[key].slug }}/">
 				<img class="kind-tile__icon" src="/img/{{ key }}-logo.svg" alt="" width="48" height="48">
-				<span class="kind-tile__count">{{ lodam.byKind[key].length }}</span>
+				<span class="kind-tile__count">{{ lodam.byKind[key].length | count }}</span>
 				<span class="kind-tile__name">{{ lodam.KINDS[key].plural }}</span>
 			</a></li>
 			{%- endif %}{% endfor %}
