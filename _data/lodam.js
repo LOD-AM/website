@@ -391,6 +391,47 @@ function sitesTable(sites, self) {
 	const head = ["Site", "Type", "Region", "Features", "Finds"];
 	return { head: keep.map((i) => head[i]), rows: rows.map((r) => keep.map((i) => r[i])), count: rows.length, noun: ["site", "sites"], counts: [keep.length - 2, keep.length - 1] };
 }
+// Phases and cultures: the records dated to some phases. Features and sites witnessed a phase themselves; a find
+// is dated by its context, as on its page (contextOf), its analyses with it. `sites`: every site with such a
+// context, directly or through a feature; the map and the list of the page both use it.
+let findsByPhase = null;
+function datedTo(phases) {
+	if (!findsByPhase) {
+		findsByPhase = new Map();
+		for (const f of subs(P("crm", "E22_Human-Made_Object"), P("rdf", "type"))) if (kindOf(f) === "find") {
+			const c = contextOf(f);
+			for (const ph of c.phases) { if (!findsByPhase.has(ph)) findsByPhase.set(ph, []); findsByPhase.get(ph).push({ iri: f, sites: c.sites, analyses: analysesOf(f) }); }
+		}
+	}
+	const sites = new Map(), all = { features: new Set(), finds: new Set(), analyses: new Set() };
+	const at = (s, ph) => {
+		if (!sites.has(s)) sites.set(s, { features: new Set(), finds: new Set(), analyses: new Set(), phases: new Set() });
+		sites.get(s).phases.add(ph);
+		return sites.get(s);
+	};
+	for (const ph of phases) {
+		for (const x of subs(ph, P("crm", "P8i_witnessed"))) {
+			if (kindOf(x) === "site") at(x, ph);
+			if (kindOf(x) === "feature") { all.features.add(x); for (const s of new Set(siteOfFeature(x))) at(s, ph).features.add(x); }
+		}
+		for (const f of findsByPhase.get(ph) || []) for (const n of [all, ...f.sites.map((s) => at(s, ph))]) {
+			n.finds.add(f.iri);
+			for (const a of f.analyses) n.analyses.add(a);
+		}
+	}
+	return { sites, ...all };
+}
+// The sites of a phase or culture with the numbers of their records dated to it (counts of released records,
+// not values from the data); `withPhase`: with the phases of each site (a culture has several)
+function datedSitesTable({ sites }, withPhase) {
+	const base = sitesTable([...sites.keys()]);
+	const rows = base.rows.map((r) => {
+		const n = sites.get(ID + r[0].href.replace(/^\/id\//, "").replace(/\/$/, ""));
+		return [...r.slice(0, 3), ...(withPhase ? [cell(sortLinks([...n.phases].map(link)))] : []), ...[n.features, n.finds, n.analyses].map((x) => ({ text: String(x.size) }))];
+	});
+	const head = ["Site", "Type", "Region", ...(withPhase ? ["Phase"] : []), "Features", "Finds", "Analyses"];
+	return { head, rows, count: rows.length, noun: base.noun, counts: [head.length - 3, head.length - 2, head.length - 1] };
+}
 // A long table keeps its first rows in the page; all of them go into one file that table-filter.js reads
 // (content/data/table-rows.11ty.js). With 7,000 finds the page was over 5 MB of HTML. The file holds every distinct value
 // once ([text, href?, title?]) and per row and cell the numbers of its values; its name is the hash of its content.
@@ -433,7 +474,7 @@ const dedupe = (items) => items.filter(Boolean).filter((x, i, a) => !a.slice(0, 
 
 const FIND_FILTERS = ["Type", "Material", "Feature", "Site", "Phase (by context)"];
 const ANALYSIS_FILTERS = ["Results", "Type", "Material", "Site", "Phase (by context)", "Laboratory"];
-const SITE_FILTERS = ["Type", "Region"];
+const SITE_FILTERS = ["Type", "Region", "Phase"];
 const FEATURE_FILTERS = ["Site", "Type", "Phase"];
 const ANALYSES_CAPTION = "Results: what the analysis reports (the values are on its page). Type, material, site and phase are those of the sampled find; the laboratory is empty where the data name none.";
 const FINDS_CAPTION = "Find number as in the source; the phase is that of the find's context (feature or site).";
@@ -491,6 +532,15 @@ function makeView(iri, kind) {
 	const contexts = (iriList, what) => {
 		table(`Features ${what}`, withFilters(featuresTable(iriList.filter((x) => kindOf(x) === "feature"), true), FEATURE_FILTERS), null, true);
 		table(`Sites ${what}`, withFilters(sitesTable(iriList.filter((x) => kindOf(x) === "site")), SITE_FILTERS), null, true);
+	};
+
+	// Phases and cultures: how many records are dated to them, and their sites with these numbers
+	const datedRecords = (phases, what) => {
+		const d = datedTo(phases), n = (x, one, many) => (x ? [`${x.toLocaleString("en")} ${x === 1 ? one : many}`] : []);
+		const total = [...n(d.sites.size, "site", "sites"), ...n(d.features.size, "feature", "features"), ...n(d.finds.size, "find", "finds"), ...n(d.analyses.size, "analysis", "analyses")];
+		fact("Released records", total.length ? [{ text: total.join(", ") }] : []);
+		table(kind === "culture" ? "Sites of this culture" : "Sites dated to this phase", withFilters(datedSitesTable(d, kind === "culture"), SITE_FILTERS),
+			`Features, finds and analyses: the numbers of released records dated to ${what}, finds and analyses by their context. A site can have more records of other ${kind === "culture" ? "cultures" : "phases"}.`, true);
 	};
 
 	// Results of one analysis: composition and lead isotope ratios, a row per value
@@ -669,14 +719,18 @@ function makeView(iri, kind) {
 		// (ingest rounds 30, 31; owner, 2026-12-19, planning#74): LOD-AM's own note, not the source's
 		fact("Close match (PeriodO)", use(P("skos", "closeMatch")).map(val));
 		fact("Note on the dating", notes.splice(0));
-		contexts(subs(iri, P("crm", "P8i_witnessed")), "dated to this phase");
+		datedRecords([iri], "this phase");
+		table("Features dated to this phase", withFilters(featuresTable(subs(iri, P("crm", "P8i_witnessed")).filter((x) => kindOf(x) === "feature"), true), FEATURE_FILTERS), null, true);
 		for (const sch of iris(iri, P("skos", "inScheme"))) {
 			const tl = timeline(sch, iri);
 			if (tl) sections.push({ heading: `In the ${tl.scheme.text}`, timeline: tl, caption: "Each phase from its start to its end as given by the chronology system; this phase is highlighted." });
 		}
 		summary = [short(get("Time-span")), short(get("Part of (culture)")), short(get("Chronology system"))];
 	}
-	if (kind === "culture") fact("Phases", sortLinks(use(P("crm", "P9_consists_of")).map(val)));   // beside the map of their sites
+	if (kind === "culture") {
+		fact("Phases", sortLinks(use(P("crm", "P9_consists_of")).map(val)));   // beside the map of their sites
+		datedRecords(iris(iri, P("crm", "P9_consists_of")), "a phase of this culture");
+	}
 	if (kind === "chronology") {
 		// the publication the chronology comes from (dcterms:source; knowledge-graph CONVENTIONS "Local periods")
 		fact("Source", use(P("dcterms", "source")).map(val));
@@ -1075,9 +1129,7 @@ if (siteMapData) {
 	};
 	for (const r of byKind.feature) siteMap(r, siteOfFeature(r.iri));
 	for (const r of byKind.find) siteMap(r, contextOf(r.iri).sites);
-	// Phases and cultures: the sites dated to the phase, directly or through one of their features, by the
-	// same relation as the page's lists (P8i_witnessed); a culture: the sites of its phases
-	const sitesOfPhase = (ph) => subs(ph, P("crm", "P8i_witnessed")).flatMap((x) => (kindOf(x) === "site" ? [x] : siteOfFeature(x)));
+	// Phases and cultures: the same sites as in the page's list (datedTo); a culture: those of its phases
 	const sitesMap = (r, siteIris) => {
 		const all = [...new Set(siteIris)], shown = all.map((i) => onMap.get(i)).filter(Boolean);
 		if (!shown.length) return;
@@ -1085,8 +1137,8 @@ if (siteMapData) {
 		r.map = { side: true, sites: shown.map((x) => x.path.split("/").at(-2)).join(" "), count: shown.length, missing: all.length - shown.length,
 			dots, box: `0 0 ${canvas.width} ${canvas.height}` };
 	};
-	for (const r of byKind.period) sitesMap(r, sitesOfPhase(r.iri));
-	for (const r of byKind.culture) sitesMap(r, iris(r.iri, P("crm", "P9_consists_of")).flatMap(sitesOfPhase));
+	for (const r of byKind.period) sitesMap(r, datedTo([r.iri]).sites.keys());
+	for (const r of byKind.culture) sitesMap(r, datedTo(iris(r.iri, P("crm", "P9_consists_of"))).sites.keys());
 	for (const r of byKind.analysis) siteMap(r, findsOfAnalysis(r.iri).flatMap((f) => contextOf(f).sites));
 }
 

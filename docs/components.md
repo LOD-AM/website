@@ -185,7 +185,9 @@ shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line captio
 
 Phases and cultures show the sites dated to them beside their facts (`sitesMap()`, `record.map.sites`): sites that
 witnessed the phase themselves or through one of their features, for a culture those of all its phases. Only these
-sites are on the map (`data-only`), which opens zoomed to them.
+sites are on the map (`data-only`), which opens zoomed to them. The page lists the same sites below it with the numbers
+of their features, finds and analyses dated to the phase or culture (`datedTo()`, `datedSitesTable()`), finds and analyses by
+their context; not the totals of the site. "Released records" among the key facts gives the numbers for the whole phase.
 
 **Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
 `public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`

@@ -241,7 +241,7 @@ if (existsSync("data/analyses/runs")) {
   }
 }
 
-// Phase and culture pages: the map shows exactly the sites dated to the phase (or to a phase of the culture),
+// Phase and culture pages: the map and the list show exactly the sites dated to the phase (or to a phase of the culture),
 // directly or through a feature, read here from the released data on its own.
 if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
   const C = "http://www.cidoc-crm.org/cidoc-crm/", kindOf = (i) => i.match(/\/id\/([a-z]+)\//)?.[1];
@@ -261,7 +261,10 @@ if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
   for (const [iri, sites] of want) {
     const page = join(SITE, new URL(iri).pathname.replace("/lod-am/", "/"), "index.html");
     if (!sites.size || !existsSync(page)) continue;
-    const shown = new Set((readFileSync(page, "utf8").match(/data-only="([^"]*)"/)?.[1] || "").split(" ").filter(Boolean));
+    const html = readFileSync(page, "utf8");
+    const listed = Number(html.match(/Sites (?:dated to this phase|of this culture) <span[^>]*>\(([\d,]+)\)/)?.[1].replaceAll(",", ""));
+    if (listed !== sites.size) errors.push(`${iri}: lists ${listed} sites, the data has ${sites.size}`);
+    const shown = new Set((html.match(/data-only="([^"]*)"/)?.[1] || "").split(" ").filter(Boolean));
     const ids = [...sites].map((x) => x.split("/").at(-1));
     if (ids.length !== shown.size || ids.some((x) => !shown.has(x))) errors.push(`${iri}: map shows ${shown.size} sites, the data has ${ids.length}`);
   }
