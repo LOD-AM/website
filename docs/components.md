@@ -251,6 +251,15 @@ publication's order, perhaps ending with "et al."), shown as given; the citation
 takes the family names from it. The journal is its name (`prism:publicationName`). There are no person or
 journal pages.
 
+## English titles of publications
+Titles in Cyrillic or Georgian script are shown as published, with an English title in square brackets behind them in lists,
+links and the analyses page, and as the fact "English title" on the publication's page. The English titles are not in the
+released data: `_data/englishTitles.json` holds them by the publication's uuid, with its citation key and where the title
+comes from: `publisher` (the publisher's own title, registered with the DOI, read from OpenAlex; titles in capitals set in
+sentence case) or `translation` (translated for LOD-AM; the page says so). The downloads and the SPARQL endpoint have only the
+title as published. `npm run check` warns, without failing, about a publication in these scripts without an English
+title, so a data release is never held up; add the line when it does.
+
 ## Typology tree
 `/data/types/` (`content/data/kinds.njk`, `typology` in `_data/lodam.js`) shows the released concepts of `:typology`
 as nested lists along `skos:broader` (classes, groups, types; English labels), each with the number of released finds of
