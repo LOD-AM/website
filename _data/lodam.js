@@ -173,10 +173,17 @@ const pathOf = (iri) => "/id/" + iri.slice(ID.length) + "/";
 // (<pub>/book, a helper node of the chapter's record) has no citation key and no page of its own.
 const isDocument = (iri) => types(iri).includes(P("crm", "E31_Document")) && objs(iri, P("dcterms", "title")).length > 0;
 const isPublication = (iri) => isDocument(iri) && objs(iri, P("dcterms", "identifier")).length > 0;
-// English titles of publications with a Cyrillic or Georgian title (englishTitles.json, by the publication's
-// uuid; docs/components.md). Not part of the data: in square brackets after the title as published, the
-// usual form in citations.
-const englishTitle = (iri) => englishTitles[iri.split("/").pop()] || null;
+// English titles of publications with a Cyrillic or Georgian title, in square brackets after the title as
+// published, the usual form in citations. From the data (knowledge-graph CONVENTIONS.md, "Literature"): the
+// publisher's own is dcterms:alternative, a translation made for LOD-AM rdfs:label. A title that is not in the
+// data yet comes from englishTitles.json (by the publication's uuid; docs/components.md).
+function englishTitle(iri) {
+	const en = (p) => objs(iri, p).find((l) => l.language === "en")?.value;
+	const own = en(P("dcterms", "alternative")), ours = en(P("rdfs", "label"));
+	if (own) return { title: own, from: "publisher" };
+	if (ours) return { title: ours, from: "translation" };
+	return englishTitles[iri.split("/").pop()] || null;
+}
 const pubTitle = (iri) => first(iri, P("dcterms", "title")) + (englishTitle(iri) ? ` [${englishTitle(iri).title}]` : "");
 const pubKey = (iri) => first(iri, P("dcterms", "identifier")) || iri.split("/").pop();
 // A publication named by its stored uuid (pub/<uuid>, LOD-AM/planning#70) has its page where w3id
