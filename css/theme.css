@@ -695,6 +695,8 @@ a:hover { text-decoration: underline; }
 .entity-table--list tbody th { white-space: normal; min-width: 8.5rem; max-width: 18rem; }
 .table-pager { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.75rem; }
 .table-pager[hidden] { display: none; }
+/* first or last page: the button stays readable (AA), without its frame */
+.table-pager .btn:disabled { color: var(--lodam-text-secondary); border-color: transparent; opacity: 1; }
 .entity-table.js-striped tbody tr:nth-child(even) > * { background-color: var(--bs-table-bg); }
 .entity-table.js-striped tbody tr.stripe > * { background-color: var(--lodam-stripe); }
 .entity-table.js-striped tbody tr:hover > * { background-color: var(--lodam-row-hover); }
