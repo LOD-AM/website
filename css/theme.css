@@ -513,7 +513,9 @@ a:hover { text-decoration: underline; }
    keeps the record width (planning#68) */
 .entity--sections { max-width: none; }
 .entity--sections > :not(.entity-wide) { max-width: 60rem; }
-.entity--sections > .entity-with-map { max-width: calc(60rem + var(--bs-gutter-x)); }
+/* facts and map side by side use the page width, and the header line above them runs as far */
+.entity--sections > .entity-with-map { max-width: calc(100% + var(--bs-gutter-x)); }
+.entity--sections > .entity-header:has(+ .entity-with-map) { max-width: none; }
 /* Record header (docs/components.md): kind, title, summary line */
 .entity-kind {
   font-size: 0.8rem;
