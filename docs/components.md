@@ -50,7 +50,7 @@ analysis → sampled find → site); on phones the map follows the facts.
 
 ## Value tables
 `sections[]` with `table: { head, rows, numeric }`. Numbers are right-aligned in monospace, and
-"not detected" is in italics. The caption states how to read the values (units, "< x",
+"not detected" is in italics. The caption states how to read the values (units, "< x", "≤ x",
 "not detected", what was not analysed). Phones scroll a wide table inside its own container
 (`.table-responsive`).
 A long value list can run on in consecutive side-by-side tables on wide screens (`table.split` = 2 or 3,
@@ -129,7 +129,7 @@ checks that they exist, parse and hold the right number of triples.
 Static SVG built at build time by `_config/charts.js`, with no JavaScript and no chart library.
 Histograms of element contents (planning#23) appear on the analyses page of a publication; their data
 comes from `histogramsOf()` in `_data/lodam.js`. There is one chart per element, all on the same
-log10 axis (four bins per power of ten), with a count axis per chart. "Not detected", "< x" and 0
+log10 axis (four bins per power of ten), with a count axis per chart. "Not detected", upper limits ("< x", "≤ x") and 0
 are counted next to the chart, not plotted. Each bar has a native tooltip (`<title>`), each chart a
 text alternative, and a table view sits in a `<details>`. There is one mark colour per mode
 (`--lodam-chart-bar`), checked with the dataviz palette validator (lightness band for marks, 3:1 on the
@@ -190,7 +190,7 @@ has a search form (to `/search/`, like the navbar's), "Go Home", "Browse the dat
 
 ## Kind tiles (home page, `/data/`)
 A link to a kind list as a tile: kind logo, number of records, plural name (`.kind-tile`, `.kind-grid`).
-The home page shows sites, finds, analyses and released publications. `/data/` shows the main records
+The home page shows sites, finds, analyses and released publications, and links the list of publications rather than each one (there are over a hundred). `/data/` shows the main records
 (sites, features, finds, analyses, analysis runs, publications) in one row and the other kinds as
 compact tiles (`.kind-tile--compact`). The numbers are counts of the pages, not values from the data.
 

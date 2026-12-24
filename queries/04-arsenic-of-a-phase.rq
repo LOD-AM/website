@@ -1,7 +1,7 @@
 # title: Arsenic contents of the finds from contexts of one phase
 # question: Which arsenic contents have been reported for finds from contexts dated to Arslantepe VIB1, and in which publication?
 # columns: find findNumber context arsenic upperLimit notDetected unit publication
-# conventions: dating of contexts, chemical composition, "not detected", upper limits ("< x")
+# conventions: dating of contexts, chemical composition, "not detected", upper limits ("< x", "≤ x")
 # note: values as reported (mass fraction, unit as given). Exactly one of arsenic, upperLimit and
 # note: notDetected is set per row. Finds without a feature are dated through their site.
 PREFIX crm:        <http://www.cidoc-crm.org/cidoc-crm/>
@@ -27,7 +27,7 @@ SELECT ?find ?findNumber ?context ?arsenic ?upperLimit ?notDetected ?unit ?publi
   ?analysis afx:AFX_0000399 ?sample ; afx:AFX_0000395 ?result .
   ?result a afr:AFR_0002099 ; afx:AFX_0002816 obo:CHEBI_27563 .        # arsenic
   OPTIONAL { ?result qudt:numericValue ?arsenic }
-  OPTIONAL { ?result afx:AFX_0000331/qudt:numericValue ?upperLimit }
+  OPTIONAL { ?result afx:AFX_0000675|afx:AFX_0000676 ?upperLimit }      # "< x" | "≤ x"
   OPTIONAL { ?result crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> . BIND (true AS ?notDetected) }
   OPTIONAL { ?result qudt:unit ?unit }
   OPTIONAL { ?analysis crm:P70i_is_documented_in/dcterms:identifier ?publication }
