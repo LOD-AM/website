@@ -37,9 +37,9 @@ opens a pull request "Data release <id>" (or updates the open one) and starts `b
 triple changes listed in the pull request; merging deploys the pages. Setup: triplestore README "Website".
 
 ## Archive on Zenodo
-After the merge, `.github/workflows/data-archive.yml` hands `published/` and `release-manifest.json` over to
-[LOD-AM/data](https://github.com/LOD-AM/data), which adds CSV tables and publishes a GitHub release; Zenodo archives
-it as a dataset. Needs the secret `DATA_DEPLOY_KEY` (deploy key with write access on LOD-AM/data only).
+[LOD-AM/data](https://github.com/LOD-AM/data) fetches `published/` and `release-manifest.json` from `main` once a day,
+adds CSV tables and, if the data changed, publishes a GitHub release; Zenodo archives it as a dataset. This repository
+is public, so no key is needed.
 
 ## Adding a released publication
 1. Owner's OK; ingest `docs/decisions.md` lists it (later the database's `literature.released_on`, planning#27),
