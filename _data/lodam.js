@@ -676,7 +676,7 @@ function makeView(iri, kind) {
 		}
 		summary = [short(get("Time-span")), short(get("Part of (culture)")), short(get("Chronology system"))];
 	}
-	if (kind === "culture") list("Phases", use(P("crm", "P9_consists_of")).map(val));
+	if (kind === "culture") fact("Phases", sortLinks(use(P("crm", "P9_consists_of")).map(val)));   // beside the map of their sites
 	if (kind === "chronology") {
 		// the publication the chronology comes from (dcterms:source; knowledge-graph CONVENTIONS "Local periods")
 		fact("Source", use(P("dcterms", "source")).map(val));
@@ -1058,7 +1058,8 @@ if (siteMapData) {
 	// each record page has a map, and with a thousand sites the markers alone were 150 KB per page.
 	// markers.json for the zoomable map, markers.svg (dots on the canvas of the image) for the static one.
 	const json = JSON.stringify(sites.map((x) => [Number(x.lat), Number(x.lon), x.label, x.path]));
-	const dots = sites.map((x) => `M${(x.left * canvas.width / 100).toFixed(1)} ${(x.top * canvas.height / 100).toFixed(1)}h.01`).join("");
+	const dotsOf = (list) => list.map((x) => `M${(x.left * canvas.width / 100).toFixed(1)} ${(x.top * canvas.height / 100).toFixed(1)}h.01`).join("");
+	const dots = dotsOf(sites);
 	const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${canvas.width} ${canvas.height}" fill="none" stroke-linecap="round">` +
 		`<path stroke="#F5F0E6" stroke-width="16" d="${dots}"/><path stroke="#2B2219" stroke-width="11" d="${dots}"/></svg>\n`;
 	const version = createHash("sha256").update(json + svg).digest("hex").slice(0, 12);   // a new release, a new address
@@ -1074,6 +1075,18 @@ if (siteMapData) {
 	};
 	for (const r of byKind.feature) siteMap(r, siteOfFeature(r.iri));
 	for (const r of byKind.find) siteMap(r, contextOf(r.iri).sites);
+	// Phases and cultures: the sites dated to the phase, directly or through one of their features, by the
+	// same relation as the page's lists (P8i_witnessed); a culture: the sites of its phases
+	const sitesOfPhase = (ph) => subs(ph, P("crm", "P8i_witnessed")).flatMap((x) => (kindOf(x) === "site" ? [x] : siteOfFeature(x)));
+	const sitesMap = (r, siteIris) => {
+		const all = [...new Set(siteIris)], shown = all.map((i) => onMap.get(i)).filter(Boolean);
+		if (!shown.length) return;
+		const dots = dotsOf(shown);
+		r.map = { side: true, sites: shown.map((x) => x.path.split("/").at(-2)).join(" "), count: shown.length, missing: all.length - shown.length,
+			dots, box: `0 0 ${canvas.width} ${canvas.height}` };
+	};
+	for (const r of byKind.period) sitesMap(r, sitesOfPhase(r.iri));
+	for (const r of byKind.culture) sitesMap(r, iris(r.iri, P("crm", "P9_consists_of")).flatMap(sitesOfPhase));
 	for (const r of byKind.analysis) siteMap(r, findsOfAnalysis(r.iri).flatMap((f) => contextOf(f).sites));
 }
 

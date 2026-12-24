@@ -46,7 +46,7 @@ asks: what it is (type, material), where (feature, site), when (phase), by whom 
 where published (publication). "Name in the publication" (planning#108), right after the assigned type, is what the source
 calls the object, exactly as printed (`:object_name_as_reported`); a find without a recorded name has no such line.
 It is a name, not a number: find numbers come only from `E42_Identifier` (`numberOf()`). Labels are plain English ("Found in (feature)"), not property names.
-Features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
+Phases and cultures show the map of their sites (see "Site maps"); features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
 `.entity-with-map` over the full page width, a grid with the facts in 7 and the map in 5 of 12 parts, one zoom level further out than on a site page
 (`data-focus-zoom`). The site comes from the same relations as the facts (feature → site, find → context → site,
 analysis → sampled find → site); on phones the order is facts, results (`section.results`:
@@ -182,6 +182,10 @@ The image's tiles reach beyond the extent (they follow the tile grid); the frame
 (`lodam.maps.crop`), with the whole image on a larger canvas inside it, so the markers keep their
 percentages. A label in the eastern fifth sits left of its dot (`site-map__marker--flip`). The home page
 shows the same map in its hero (`mapShortCaption`, `mapEager`: a one-line caption that links to the sources).
+
+Phases and cultures show the sites dated to them beside their facts (`sitesMap()`, `record.map.sites`): sites that
+witnessed the phase themselves or through one of their features, for a culture those of all its phases. Only these
+sites are on the map (`data-only`), which opens zoomed to them.
 
 **Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
 `public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`
