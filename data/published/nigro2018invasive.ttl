@@ -1,0 +1,193 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Nietdolch (Nr. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@de,
+        "Chemical analysis of Riveted dagger (no. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/fe>,
+        <https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0> ;
+    crm:P3_has_note "energy-dispersive X-ray diffraction also detected Ca and Ni, without numbers" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/776679ba-7198-4852-ae13-f4b9e0da89de> .
+
+<https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.66 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 5.87 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/56dd2522-b9e3-4180-be00-bab5696fb773> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/776679ba-7198-4852-ae13-f4b9e0da89de> ;
+    skos:prefLabel "Tell es-Sultan, nach Nigro et al. 2018"@de,
+        "Tell es-Sultan, after Nigro et al. 2018"@en .
+
+<https://w3id.org/lod-am/id/culture/ff40f70f-4aa6-4ba0-bbbd-68ebd3925260> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit IV (südliche Levante)"@de,
+        "Early Bronze Age IV (southern Levant)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2> .
+
+<https://w3id.org/lod-am/id/feature/a83fbe45-b440-4477-8b00-9eca1215a139> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Jericho, necropolis of Tell es-Sultan, unbestimmter Kontext, Frühbronzezeit IVA (südliche Levante)"@de,
+        "Jericho, necropolis of Tell es-Sultan, unspecified context, Early Bronze Age IVA (southern Levant)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
+    crm:P3_has_note "Area A of the necropolis; handed in by a villager, the tomb is unknown" ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2> .
+
+<https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00> a crm:E22_Human-Made_Object ;
+    rdfs:label "Nietdolch (Nr. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@de,
+        "Riveted dagger (no. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/e7f9e0f0-7ba0-4c97-8c21-ed8689929658> ;
+    crm:P3_has_note "tang with four rivets; museum no. VO3008/I" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/776679ba-7198-4852-ae13-f4b9e0da89de> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/a83fbe45-b440-4477-8b00-9eca1215a139> .
+
+<https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "dagger" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/f65171f6-6869-4e0d-9d42-e2688af0ab00/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "TS.14.143" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0> a crm:E74_Group ;
+    rdfs:label "Sapienza University of Rome"@en,
+        "Sapienza – Università di Roma"@it ;
+    dcterms:identifier "02be6w209" ;
+    owl:sameAs ror:02be6w209 .
+
+<https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2350" ;
+    crm:P80_end_is_qualified_by "-2200" .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Südliche Levante"@de,
+        "Southern Levant"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((34.44747999137196 32.98974879607242,34.49272139747238 33.06547040392856,34.55407902415389 33.13269131991985,34.6293966452356 33.18901355389602,34.71600424254348 33.23242420115527,34.81081334497502 33.26136981226031,34.91043002216879 33.2748141112258,35.01128100515732 33.27227658703428,35.1097475688474 33.25385028368297,35.20230130417113 33.220198028277224,35.28563579276996 33.17252730230921,35.88853799289821 32.74900249938254,35.957358778469235 32.69034347879762,36.012270010750434 32.622026369716735,36.051447326989546 32.546365583061515,36.07360958419927 32.465917387651054,36.07805694553264 32.38339227919146,36.06468825288482 32.30156310687115,35.97434094219033 31.971706908618355,35.972314459599616 31.86447584266164,35.96691463379549 31.80700136234044,35.884389073627055 31.31775699206012,35.87934936278812 31.299995011633577,35.8767960797008 31.282460476390664,35.8676710380058 31.25883586920901,35.86049491148757 31.23354429538089,35.85118357148346 31.21615004562263,35.844404537810846 31.198599220876858,35.830573353257556 31.177648682420827,35.818342975250715 31.154801460689576,35.804762230879696 31.138551748251004,35.793674643427245 31.12175702424076,35.77599345898297 31.10412916744384,35.759522945374016 31.08442177125485,35.74186578447707 31.070104424310948,35.7265805130523 31.054865254297926,35.706007414409115 31.04102858770833,35.68622288941494 31.0249862630042,35.66487580063805 31.013365062834755,35.64570451964045 31.000471204312998,35.62325181909713 30.990705269436592,35.60114672092182 30.978671414453114,35.576684609944685 30.970450586438385,35.55413769074094 30.96064367059846,35.53082543311838 30.955038980876687,35.507415371549115 30.94717170849962,35.48058871314828 30.942961161875598,35.45536361953318 30.936896591673758,35.43217597336164 30.935362597230583,35.40845510832836 30.931639516752483,35.380169354796706 30.931922064142544,35.35312990371488 30.930133250935754,35.33097567540118 30.93241346154177,35.30787657234875 30.93264419929719,35.27916391723396 30.937746155545664,35.25131126412273 30.94061287309189,35.23098956388103 30.946306264045646,35.20934820997304 30.950151719659377,35.18133210882024 30.960218451611993,35.153768585427365 30.967940734337958,35.13594064167533 30.97652849169187,35.11646783153244 30.98352545243968,35.090321190287895 30.998503475715996,35.064208181148004 31.01108216619163,35.0493763062871 31.021958626986635,35.03263607348832 31.03154821802305,35.009534599682134 31.05117521382807,34.986045618717434 31.068400074674937,34.974540218803625 31.080906415069354,34.96093555765862 31.09246492555496,34.38506929360652 31.68082192190052,34.32193100920086 31.760705257036328,34.28001054631531 31.85021739480272,34.26127766882101 31.94528841640075,34.26665866758195 32.041582931343534,34.410988544994716 32.82232083252124,34.41097979925594 32.82378347365136,34.41992301242707 32.908221664381394,34.44747999137196 32.98974879607242)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38> a crm:E27_Site ;
+    rdfs:label "اريحا القديمة"@ar,
+        "Jericho, necropolis of Tell es-Sultan"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2> .
+
+<https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (35.4442 31.87062)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/geometry> .
+
+<https://w3id.org/lod-am/id/site/745e96b5-7e5c-4015-a533-af12e01acb38/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Jericho" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "unbestimmter Kontext"@de,
+        "unspecified context"@en .
+
+<https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300036973 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolche und andere Klingen"@de,
+        "daggers and other blades"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Gräberfeld"@de,
+        "burial ground"@en .
+
+<https://w3id.org/lod-am/id/type/7f997a47-1bb1-b180-935f-d2a455b92065> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300037058 ;
+    skos:broader <https://w3id.org/lod-am/id/type/8e23cf21-b1ec-f7c1-f531-f2fdeaf4fb1b> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolchklingen oder Dolche mit organischem Griff"@de,
+        "dagger blades or daggers with organic handle"@en .
+
+<https://w3id.org/lod-am/id/type/8e23cf21-b1ec-f7c1-f531-f2fdeaf4fb1b> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> ;
+    skos:closeMatch aat:300037058 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolche"@de,
+        "daggers"@en .
+
+<https://w3id.org/lod-am/id/type/e7f9e0f0-7ba0-4c97-8c21-ed8689929658> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300037058 ;
+    skos:broader <https://w3id.org/lod-am/id/type/7f997a47-1bb1-b180-935f-d2a455b92065> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Nietdolch"@de,
+        "riveted dagger"@en .
+
+<https://w3id.org/lod-am/id/analysis/2a0b5162-93da-4633-98f2-d60fbfb76a4f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Nietdolch (Nr. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@de,
+        "Sample from Riveted dagger (no. TS.14.143, Jericho, necropolis of Tell es-Sultan)"@en .
+
+<https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit IVA (südliche Levante)"@de,
+        "Early Bronze Age IVA (southern Levant)"@en ;
+    crm:P3_has_note "Sultan IIId1; the dagger is dated by its type" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/dd40b8c8-2b3f-4336-95fa-78a4c6bea8b2/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/ff40f70f-4aa6-4ba0-bbbd-68ebd3925260> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/56dd2522-b9e3-4180-be00-bab5696fb773> .
+
+<https://w3id.org/lod-am/id/pub/776679ba-7198-4852-ae13-f4b9e0da89de> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.5281/zenodo.1161359" ;
+    prism:endingPage "207" ;
+    prism:issueIdentifier "1" ;
+    prism:publicationName "Mediterranean Archaeology and Archaeometry" ;
+    prism:startingPage "199" ;
+    prism:volume "18" ;
+    dc:creator "Nigro, Lorenzo; Montanari, Daria; Mura, Francesco; Caminiti, Ruggero" ;
+    dcterms:identifier "nigro2018invasive" ;
+    dcterms:title "Not Invasive Analyses on a Tin-Bronze Dagger from Jericho: A Case Study" ;
+    fabio:hasPublicationYear "2018"^^xsd:gYear .
+

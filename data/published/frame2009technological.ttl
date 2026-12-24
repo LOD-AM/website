@@ -1,0 +1,573 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Pfriem (Nr. Q44-383, Seh Gabi)"@de,
+        "Chemical analysis of Awl (no. Q44-383, Seh Gabi)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/ag>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/as>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/fe>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/ni>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/pb>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/s>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sb>,
+        <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9457c5ae-5d8d-4e51-a240-9c94f947799d> ;
+    crm:P3_has_note "Table 7.2; total 96.91" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Perle (Nr. G18-37ss9, Seh Gabi)"@de,
+        "Chemical analysis of Bead (no. G18-37ss9, Seh Gabi)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/as>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/fe>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/ni>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/pb>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/s>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sb>,
+        <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9457c5ae-5d8d-4e51-a240-9c94f947799d> ;
+    crm:P3_has_note "Ag: not measured; Table 7.2; total 83.90; printed as 0.00: S; low total: corroded" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sample> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.55 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 2.84 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.85 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.47 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/as> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.01 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.04 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.01 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/d3913850-cddc-4420-a567-f7b8104fe4ca> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/f1277ce6-0d1c-4b1b-a578-420453a1b66b> ;
+    skos:prefLabel "Meymanatabad, nach Kashani et al. 2013"@de,
+        "Meymanatabad, after Kashani et al. 2013"@en .
+
+<https://w3id.org/lod-am/id/feature/3973c55a-791c-4d98-8c65-9f3d5b00386e> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Seh Gabi, unbestimmter Kontext, Godin VII"@de,
+        "Seh Gabi, unspecified context, Godin VII"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157> .
+
+<https://w3id.org/lod-am/id/feature/856ed556-118e-4c7a-a042-39afb9fd595d> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Seh Gabi, unbestimmter Kontext, Seh-Gabi-Zeit (Godin IX)"@de,
+        "Seh Gabi, unspecified context, Seh Gabi period (Godin IX)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554> .
+
+<https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c> a crm:E22_Human-Made_Object ;
+    rdfs:label "Perle (Nr. G18-37ss9, Seh Gabi)"@de,
+        "Bead (no. G18-37ss9, Seh Gabi)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/96cc406d-e41d-47a8-ae51-bc823f30367a> ;
+    crm:P3_has_note "Mound B, from a burial; three beads fused together by corrosion" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/856ed556-118e-4c7a-a042-39afb9fd595d> .
+
+<https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Bead" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/0cd256c0-2aa7-4eaa-969c-26fcfe46874c/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "G18-37ss9" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Pfriem (Nr. Q44-383, Seh Gabi)"@de,
+        "Awl (no. Q44-383, Seh Gabi)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/35d292b4-169a-4847-8ac5-428c9ca72ac5> ;
+    crm:P3_has_note "Mound A" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/3973c55a-791c-4d98-8c65-9f3d5b00386e> .
+
+<https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Awl Point" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/c7c5d4eb-2404-4ba0-9c6f-cce6cc6da99a/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "Q44-383" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/period/540291cf-92c8-464c-ac87-d23bb9e2fb31> a crm:E4_Period ;
+    rdfs:label "Hissar IB"@de,
+        "Hissar IB"@en ;
+    crm:P3_has_note "Gürsan-Salzmann 2016, Table 2.2 (p. 69): Schmidt's \"IB and earlier\", 4300–4000 BC (stratigraphic phase pre-F, unexcavated in 1976)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/540291cf-92c8-464c-ac87-d23bb9e2fb31/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> .
+
+<https://w3id.org/lod-am/id/period/540291cf-92c8-464c-ac87-d23bb9e2fb31/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4300" ;
+    crm:P80_end_is_qualified_by "-4000" .
+
+<https://w3id.org/lod-am/id/period/5b6c7697-f460-4c2f-8b32-f9d0918914e9> a crm:E4_Period ;
+    rdfs:label "Tepe Yahya VII"@de,
+        "Tepe Yahya VII"@en ;
+    crm:P3_has_note "5500–4500 BC (Encyclopaedia Iranica, Tepe Yahya)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/5b6c7697-f460-4c2f-8b32-f9d0918914e9/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> .
+
+<https://w3id.org/lod-am/id/period/5b6c7697-f460-4c2f-8b32-f9d0918914e9/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-5500" ;
+    crm:P80_end_is_qualified_by "-4500" .
+
+<https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4000" ;
+    crm:P80_end_is_qualified_by "-3800" .
+
+<https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4200" ;
+    crm:P80_end_is_qualified_by "-4000" .
+
+<https://w3id.org/lod-am/id/period/83add4cb-3dfc-4cc4-813b-0a7199ef73b6> a crm:E4_Period ;
+    rdfs:label "Tepe Yahya VI–VC"@de,
+        "Tepe Yahya VI–VC"@en ;
+    crm:P3_has_note "4500–3600 BC (Encyclopaedia Iranica, Tepe Yahya)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/83add4cb-3dfc-4cc4-813b-0a7199ef73b6/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> .
+
+<https://w3id.org/lod-am/id/period/83add4cb-3dfc-4cc4-813b-0a7199ef73b6/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4500" ;
+    crm:P80_end_is_qualified_by "-3600" .
+
+<https://w3id.org/lod-am/id/period/860e0b7c-39a4-4229-89e8-5e8801d80a31> a crm:E4_Period ;
+    rdfs:label "Tepe Yahya VA–IVC"@de,
+        "Tepe Yahya VA–IVC"@en ;
+    crm:P3_has_note "Beale 1986, ch. 2: VA 3600–3300, IVC 2850–2750 BC (uncalibrated); a span of periods, given for two tools; years corrected to the current chronology, 3600–2800 BC (Encyclopaedia Iranica, Tepe Yahya); before: 3600–2750" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/860e0b7c-39a4-4229-89e8-5e8801d80a31/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> .
+
+<https://w3id.org/lod-am/id/period/860e0b7c-39a4-4229-89e8-5e8801d80a31/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3600" ;
+    crm:P80_end_is_qualified_by "-2800" .
+
+<https://w3id.org/lod-am/id/period/9da370fc-debb-447f-a114-3064313c5664> a crm:E4_Period ;
+    rdfs:label "Hissar IIA"@de,
+        "Hissar IIA"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/9da370fc-debb-447f-a114-3064313c5664/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> .
+
+<https://w3id.org/lod-am/id/period/9da370fc-debb-447f-a114-3064313c5664/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3650" ;
+    crm:P80_end_is_qualified_by "-3400" .
+
+<https://w3id.org/lod-am/id/period/a13adeff-ec6a-46e4-8a0b-36b8addfbb10> a crm:E4_Period ;
+    rdfs:label "Sialk III"@de,
+        "Sialk III"@en ;
+    crm:P3_has_note "south mound, reoccupied from 4100 cal BC (Fazeli et al. 2013); end as Sialk III at Arisman; printed: Sialk III5, ca. 6000, probably before present" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/a13adeff-ec6a-46e4-8a0b-36b8addfbb10/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/a556e4cd-b793-48dc-89ec-415f3884e86e> .
+
+<https://w3id.org/lod-am/id/period/a13adeff-ec6a-46e4-8a0b-36b8addfbb10/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4100" ;
+    crm:P80_end_is_qualified_by "-3400" .
+
+<https://w3id.org/lod-am/id/period/aed3b60a-7966-48de-8531-bba1613a1bec> a crm:E4_Period ;
+    rdfs:label "Hissar IC"@de,
+        "Hissar IC"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/aed3b60a-7966-48de-8531-bba1613a1bec/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> .
+
+<https://w3id.org/lod-am/id/period/aed3b60a-7966-48de-8531-bba1613a1bec/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3900" ;
+    crm:P80_end_is_qualified_by "-3700" .
+
+<https://w3id.org/lod-am/id/period/b5834d0b-7490-4538-8a78-f013188a5587> a crm:E4_Period ;
+    rdfs:label "Sialk I"@de,
+        "Sialk I"@en ;
+    crm:P3_has_note "north mound, modelled 5841–5211 cal BC (Fazeli et al. 2013, new radiocarbon chronology for the North Central Plateau); printed ages without unit: ca. 7000–6100, probably before present" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/b5834d0b-7490-4538-8a78-f013188a5587/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/a556e4cd-b793-48dc-89ec-415f3884e86e> .
+
+<https://w3id.org/lod-am/id/period/b5834d0b-7490-4538-8a78-f013188a5587/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-5850" ;
+    crm:P80_end_is_qualified_by "-5200" .
+
+<https://w3id.org/lod-am/id/period/c106556f-8379-44c7-a2df-6d8ff0e80a0a> a crm:E4_Period ;
+    rdfs:label "Tepe Yahya VB–VA"@de,
+        "Tepe Yahya VB–VA"@en ;
+    crm:P3_has_note "3600–3200 BC (Encyclopaedia Iranica, Tepe Yahya)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/c106556f-8379-44c7-a2df-6d8ff0e80a0a/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> .
+
+<https://w3id.org/lod-am/id/period/c106556f-8379-44c7-a2df-6d8ff0e80a0a/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3600" ;
+    crm:P80_end_is_qualified_by "-3200" .
+
+<https://w3id.org/lod-am/id/period/db888e35-52f3-4246-a009-9b2addf24935> a crm:E4_Period ;
+    rdfs:label "Spätchalkolithikum (zentraliranisches Hochland)"@de,
+        "Late Chalcolithic (central Iranian plateau)"@en ;
+    crm:P3_has_note "4th millennium BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/db888e35-52f3-4246-a009-9b2addf24935/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/d3913850-cddc-4420-a567-f7b8104fe4ca> .
+
+<https://w3id.org/lod-am/id/period/db888e35-52f3-4246-a009-9b2addf24935/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4000" ;
+    crm:P80_end_is_qualified_by "-3000" .
+
+<https://w3id.org/lod-am/id/period/de3301f5-fb9c-4224-a651-eb2f72845683> a crm:E4_Period ;
+    rdfs:label "Sialk III/IV"@de,
+        "Sialk III/IV"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/de3301f5-fb9c-4224-a651-eb2f72845683/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> .
+
+<https://w3id.org/lod-am/id/period/de3301f5-fb9c-4224-a651-eb2f72845683/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4300" ;
+    crm:P80_end_is_qualified_by "-2900" .
+
+<https://w3id.org/lod-am/id/period/f12a59f9-eeeb-4f8c-9868-5d038f547676> a crm:E4_Period ;
+    rdfs:label "Sialk IV (Arisman)"@de,
+        "Sialk IV (Arisman)"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/f12a59f9-eeeb-4f8c-9868-5d038f547676/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> .
+
+<https://w3id.org/lod-am/id/period/f12a59f9-eeeb-4f8c-9868-5d038f547676/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3400" ;
+    crm:P80_end_is_qualified_by "-2900" .
+
+<https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "135" ;
+    prism:isbn "978-3-86757-392-4" ;
+    prism:startingPage "105" ;
+    dc:creator "Helwing, Barbara" ;
+    dcterms:identifier "helwing2013early" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4/book> ;
+    dcterms:publisher "Verlag Marie Leidorf" ;
+    dcterms:title "Early metallurgy in Iran: an innovative region as seen from the inside" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Burmeister, Stefan; Hansen, Svend; Kunst, Michael; Müller-Scheeßel, Nils" ;
+    dcterms:title "Metal matters: innovative technologies and social change in prehistory and antiquity" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/a3c84f33-3079-4f96-bdca-5915ea1c2752> a fabio:Book,
+        crm:E31_Document ;
+    prism:volume "142" ;
+    dc:creator "Gursan-Salzmann, Ayşe" ;
+    dcterms:identifier "gursan2016new" ;
+    dcterms:publisher "University of Pennsylvania Press" ;
+    dcterms:title "The new chronology of the Bronze Bge settlement of Tepe Hissar, Iran" ;
+    fabio:hasPublicationYear "2016"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/edd6d015-ec23-42ee-8647-5222ba22a41b> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "350" ;
+    prism:startingPage "329" ;
+    dc:creator "Nezafati, Nima; Pernicka, Ernst; Malek Shahmirzadi, Sadegh" ;
+    dcterms:identifier "nezafati2008evidence" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/edd6d015-ec23-42ee-8647-5222ba22a41b/book> ;
+    dcterms:publisher "Atılım University" ;
+    dcterms:title "Evidence on the ancient mining and metallurgy at Tappeh Sialk (Central Iran)" ;
+    fabio:hasPublicationYear "2008"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/edd6d015-ec23-42ee-8647-5222ba22a41b/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Yalçın, Ü.; Özbal, H.; Paşamehmetoğlu, A. G." ;
+    dcterms:title "Ancient Mining in Turkey and the Eastern Mediterranean" ;
+    fabio:hasPublicationYear "2008"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/f1277ce6-0d1c-4b1b-a578-420453a1b66b> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.24916/iansa.2013.2.6" ;
+    prism:endingPage "210" ;
+    prism:issueIdentifier "2" ;
+    prism:publicationName "Interdisciplinaria Archaeologica – Natural Sciences in Archaeology" ;
+    prism:startingPage "207" ;
+    prism:volume "4" ;
+    dc:creator "Kashani, Poorya; Sodaei, Bita; Yousefi Zoshk, Rouhollah; Hamivand, Mehdi" ;
+    dcterms:identifier "kashani2013arsenical" ;
+    dcterms:title "Arsenical Copper Production in the Late-Chalcolithic Period, Central Plateau, Iran. Case Study: Copper-based Artefacts in Meymanatabad" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/f1addb69-cdb3-4e96-be09-e9286778b467> a fabio:Book,
+        crm:E31_Document ;
+    dc:creator "Beale, Thomas Wight" ;
+    dcterms:identifier "beale1986excavations" ;
+    dcterms:publisher "Peabody Museum of Archaeology and Ethnology, Harvard University" ;
+    dcterms:title "Excavations at Tepe Yahya, Iran 1967–1975: The Early Periods" ;
+    fabio:hasPublicationYear "1986"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Iran"@de,
+        "Iran"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5/geometry> .
+
+<https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((47.909535157921255 31.794620210162805,47.906035751673656 31.79780355886698,47.88719283854687 31.824408088040304,47.85772855125089 31.863691323456187,47.85477362063596 31.870181160541573,47.850803717390846 31.875786313311174,47.838665435449464 31.905559147785528,47.82082522861339 31.944741129031005,47.818939552641936 31.953942885000142,47.81557032108449 31.962206951854903,47.81097207633852 31.992822721061,47.8031843892167 32.03082521859714,47.56594729401036 34.50683683506472,47.56667310069879 34.58990648942482,47.58594887918636 34.67182827525561,47.62317369957171 34.749800403245224,47.67712467742328 34.82114702355896,47.74599209668938 34.88341150745606,47.827436689411996 34.93444321925234,47.91866778852601 34.972474421428,50.9912203885431 35.920291246866036,51.03252370528134 35.930853969726705,54.24765296137195 36.588771092114484,54.28643524214781 36.593054298756044,54.31713533373978 36.598149310423324,54.33282828100707 36.59817805548692,54.350235437148335 36.60010054290394,54.356330043953605 36.59985468530809,54.36172590136513 36.60040498981626,54.392236768324615 36.5984062012285,54.39506628479296 36.59829205799686,54.428757821049786 36.598353771410906,54.44033890228262 36.596465752010346,54.453407578673676 36.59593855912307,54.46531900269936 36.59361853209309,54.476032675149895 36.592916671793425,54.505593526448365 36.58582754009175,54.53787991831624 36.58056401305181,54.545150114806184 36.5780695651919,54.55357719940332 36.57642819435269,54.5704344112339 36.57027773175718,54.58566463610591 36.566625297364354,54.61140322013955 36.5553377288461,54.64007505601598 36.5455002506238,54.643332133786004 36.54368052693113,54.64726068430115 36.542247169906204,54.667648821355925 36.53067141166445,54.68592214563221 36.522657707431335,54.70523438674027 36.50933148163064,54.73121018077981 36.49458322331104,54.76478697922745 36.46823778929009,54.772525604038 36.46289782584229,54.77524664974902 36.46003079599869,61.7392720845448 30.995832864838498,61.746656280398994 30.99112789633683,61.75335519761017 30.98478280219921,61.77040168027573 30.971407584634765,61.78916683108799 30.950862665783777,61.81418111112789 30.92716958873348,61.825324515758865 30.91127562996218,61.837140260839234 30.89833922853014,61.8493469364739 30.87701219099755,61.86621693994475 30.85295032224947,61.875071067655846 30.832067971323813,61.88502813594476 30.814671361839977,61.89114178721973 30.794165377583237,61.90086093465834 30.771242888306645,61.905635701988615 30.74555089587639,61.91205860568968 30.724007638622634,61.91305331899646 30.70563829975728,61.916871864573125 30.685091530194697,61.915788028677426 30.65513650342527,61.9171361313298 30.630241134802095,61.91713613084714 30.63024113216937,61.9171361313298 30.630241123256134,61.914334289694104 30.614958105261998,61.913709731986046 30.59769659645046,61.90505632321364 30.56435020263701,61.90011279948775 30.537385094725582,61.89503293899521 30.525724531958275,61.89154788720884 30.5122946903334,61.873654768350505 30.47665202277836,61.86178289495752 30.44940073801026,61.855992552406825 30.44146930834215,61.85125836795492 30.43203892541677,61.822195367951196 30.395174984795144,61.80383781860387 30.370029389305344,61.79881550096402 30.365519614453255,61.794372209736295 30.359883677902918,61.750333881639214 30.321985691810678,61.7287851106397 30.302636038420378,61.7257974857836 30.300870449042158,61.72301724108229 30.298477858778714,61.63983771278144 30.250071011536754,61.63983641210638 30.250070242879985,57.1190703235262 27.97700157804105,57.031069525556255 27.93929310278903,56.93709686475927 27.917256296464867,56.84057146956443 27.91168996987074,56.74499994692579 27.922794689382496,56.65385424676338 27.950166030703066,52.22072831756 29.5858048809081,52.1371981891037 29.62217175451207,48.06641113403533 31.67962143584617,48.06640943332807 31.679622444313168,47.98290431833496 31.72859599079721,47.98102725442518 31.730251445380905,47.978923314178864 31.731499017114796,47.95700977432472 31.751433381336316,47.912453646773834 31.790729137437953,47.909535157921255 31.794620210162805)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (48.11 34.555)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_area> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/geometry> .
+
+<https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "سه گابی" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/35d292b4-169a-4847-8ac5-428c9ca72ac5> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> ;
+    skos:closeMatch aat:300024663 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Pfriem"@de,
+        "awl"@en .
+
+<https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024841 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Pfrieme, Meißel und andere Geräte"@de,
+        "awls, chisels and other tools"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/96cc406d-e41d-47a8-ae51-bc823f30367a> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> ;
+    skos:closeMatch aat:300234006 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Perle"@de,
+        "bead"@en .
+
+<https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300209273 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Trachtbestandteile"@de,
+        "elements of dress and jewellery"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/analysis/021062f4-1739-44f6-8baf-3cf45adbe07f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Pfriem (Nr. Q44-383, Seh Gabi)"@de,
+        "Sample from Awl (no. Q44-383, Seh Gabi)"@en .
+
+<https://w3id.org/lod-am/id/analysis/12b0bda2-1beb-4466-8a20-6f54c1240fbc/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Perle (Nr. G18-37ss9, Seh Gabi)"@de,
+        "Sample from Bead (no. G18-37ss9, Seh Gabi)"@en .
+
+<https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4> ;
+    skos:prefLabel "Iran nach Helwing"@de,
+        "Iran after Helwing"@en .
+
+<https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> ;
+    skos:prefLabel "Seh Gabi und Godin Tepe, nach Frame 2009"@de,
+        "Seh Gabi and Godin Tepe, after Frame 2009"@en .
+
+<https://w3id.org/lod-am/id/chronology/a556e4cd-b793-48dc-89ec-415f3884e86e> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/edd6d015-ec23-42ee-8647-5222ba22a41b> ;
+    skos:prefLabel "Tepe Sialk, nach Nezafati et al. 2008"@de,
+        "Tepe Sialk, after Nezafati et al. 2008"@en .
+
+<https://w3id.org/lod-am/id/lab/9457c5ae-5d8d-4e51-a240-9c94f947799d> a crm:E74_Group ;
+    rdfs:label "University of Arizona"@en ;
+    dcterms:identifier "03m2x1q45" ;
+    owl:sameAs ror:03m2x1q45 .
+
+<https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e> a crm:E27_Site ;
+    rdfs:label "Seh Gabi"@en,
+        "سه گابی"@fa ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3daaa139-f975-4766-9c6f-7008a4086f4e/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157>,
+        <https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554> .
+
+<https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "unbestimmter Kontext"@de,
+        "unspecified context"@en .
+
+<https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/a3c84f33-3079-4f96-bdca-5915ea1c2752> ;
+    skos:prefLabel "Tepe Hissar Stufen"@de,
+        "Tepe Hissar periods"@en .
+
+<https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157> a crm:E4_Period ;
+    rdfs:label "Godin VII"@de,
+        "Godin VII"@en ;
+    crm:P3_has_note "Table 3.4 of Frame 2009 (Godin VII/VI:3)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> .
+
+<https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554> a crm:E4_Period ;
+    rdfs:label "Seh-Gabi-Zeit (Godin IX)"@de,
+        "Seh Gabi period (Godin IX)"@en ;
+    crm:P3_has_note "Table 3.4 of Frame 2009" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> .
+
+<https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/f1addb69-cdb3-4e96-be09-e9286778b467> ;
+    skos:prefLabel "Tepe Yahya, nach Beale 1986"@de,
+        "Tepe Yahya, after Beale 1986"@en .
+
+<https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> a fabio:Thesis,
+        crm:E31_Document ;
+    dc:creator "Frame, Lesley" ;
+    dcterms:identifier "frame2009technological" ;
+    dcterms:title "Technological change in southwestern Asia: metallurgical production styles and social values during the Chalcolithic and Early Bronze Age" ;
+    fabio:hasPublicationYear "2009"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/culture/5a2a89fe-329d-4344-8e2d-307fabe0c947> a crm:E4_Period ;
+    rdfs:label "Iranisches Chalkolithikum"@de,
+        "Iranian Chalcolithic"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/540291cf-92c8-464c-ac87-d23bb9e2fb31>,
+        <https://w3id.org/lod-am/id/period/5b6c7697-f460-4c2f-8b32-f9d0918914e9>,
+        <https://w3id.org/lod-am/id/period/7dcffc69-a0b2-441a-92a2-f0b618250157>,
+        <https://w3id.org/lod-am/id/period/818a2e7e-5d52-4f31-a90c-7eeabfb82554>,
+        <https://w3id.org/lod-am/id/period/83add4cb-3dfc-4cc4-813b-0a7199ef73b6>,
+        <https://w3id.org/lod-am/id/period/860e0b7c-39a4-4229-89e8-5e8801d80a31>,
+        <https://w3id.org/lod-am/id/period/9da370fc-debb-447f-a114-3064313c5664>,
+        <https://w3id.org/lod-am/id/period/a13adeff-ec6a-46e4-8a0b-36b8addfbb10>,
+        <https://w3id.org/lod-am/id/period/aed3b60a-7966-48de-8531-bba1613a1bec>,
+        <https://w3id.org/lod-am/id/period/b5834d0b-7490-4538-8a78-f013188a5587>,
+        <https://w3id.org/lod-am/id/period/c106556f-8379-44c7-a2df-6d8ff0e80a0a>,
+        <https://w3id.org/lod-am/id/period/db888e35-52f3-4246-a009-9b2addf24935>,
+        <https://w3id.org/lod-am/id/period/de3301f5-fb9c-4224-a651-eb2f72845683>,
+        <https://w3id.org/lod-am/id/period/f12a59f9-eeeb-4f8c-9868-5d038f547676> .
+
