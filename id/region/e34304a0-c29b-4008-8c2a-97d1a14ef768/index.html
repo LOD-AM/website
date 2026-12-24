@@ -39,7 +39,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=e99d80aa3e">
+		<link rel="stylesheet" href="/css/theme.css?v=75b50f5d65">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -121,48 +121,74 @@
   </div>
 </header>
 
-  
+  <div class="entity-with-map">
+    <div class="entity-with-map__facts">
 <dl class="entity-facts">
   <dt>Area</dt>
   <dd><span>polygon (area around its sites)</span></dd>
+  <dt>Released records</dt>
+  <dd><span>18 sites, 28 features, 105 finds, 106 analyses</span></dd>
 </dl>
+</div>
+    <section class="entity-with-map__map" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Sites on the map</h2>
+      
+<figure class="site-map mb-0" aria-labelledby="map-all-cap" data-tiles="/img/maps/tiles/{z}/{x}/{y}.webp?v=0b9bd601cb41" data-sites="/img/maps/markers.json?v=1c2b0f977185" data-min-zoom="5" data-max-zoom="8" data-canvas="5,4352,1792,2560,1792" data-extent="15,23,116,67" data-only="159bd685-fbeb-40a3-94ed-fc7db54e625b 5d813cea-4d9f-4d2c-a3bb-57fc0c69ad19 de55b758-543d-44c7-8cbe-4f4cc51792e8 5d39d64a-aa90-452d-be1a-f7160b8396a8 65c9a88a-fb8b-415b-a7cd-4b352dd5dde9 7c02e802-090e-4c0e-810a-e043899122ea 97b4b667-7146-46fe-975d-0f538c382d89 cc166c3f-eb38-4a22-9651-d0bdc6e53254 f0a4aa8b-20cd-41c3-90e3-2f8b8528e136 b0dbcdd9-69a3-4e68-839c-07762724fd89 c9bbbc53-7dda-4371-9a79-ba576c839785 ca92278a-6b09-4ad1-9da2-5c1a14a2b768 e94a6e33-411c-4810-9d96-8282444e6b33 8342e0ea-2d71-4621-8877-a6a60472b6a9 c4d7a96e-435a-492d-9464-a3c25ed697f5 8ec87f1e-91a7-4835-b256-900ec643d5c2 fc21eccd-e19d-411f-a671-c40f0ced3018 4e597dce-9bf2-4110-9596-8fcc0871120f">
+  <div class="site-map__frame" style="aspect-ratio: 1.4943">
+    <div class="site-map__canvas" style="width: 111.386%; height: 116.512%; left: -3.713%; top: -14.82%">
+    <img src="/img/maps/overview.webp?v=0b9bd601cb41" width="2560" height="1792" loading="lazy" decoding="async" alt="Relief map of the LOD-AM area (15–116° E, 23–67° N) with rivers and natural lakes; the sites in this region are marked." eventy:ignore="">
+    <svg class="site-map__sites" viewBox="0 0 2560 1792" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="M481.4 1458.4h.01M498.7 1445.0h.01M494.9 1452.8h.01M504.0 1448.5h.01M480.4 1456.9h.01M524.3 1439.3h.01M509.3 1455.0h.01M510.9 1453.3h.01M513.7 1443.8h.01M503.6 1459.9h.01M514.7 1448.2h.01M492.4 1450.5h.01M504.1 1448.7h.01M513.0 1450.2h.01M497.8 1443.2h.01M501.8 1459.7h.01M504.0 1453.1h.01M508.7 1456.0h.01"></path><path stroke="#2B2219" stroke-width="11" d="M481.4 1458.4h.01M498.7 1445.0h.01M494.9 1452.8h.01M504.0 1448.5h.01M480.4 1456.9h.01M524.3 1439.3h.01M509.3 1455.0h.01M510.9 1453.3h.01M513.7 1443.8h.01M503.6 1459.9h.01M514.7 1448.2h.01M492.4 1450.5h.01M504.1 1448.7h.01M513.0 1450.2h.01M497.8 1443.2h.01M501.8 1459.7h.01M504.0 1453.1h.01M508.7 1456.0h.01"></path></svg>
+    </div>
+  </div>
+  <figcaption id="map-all-cap" class="small text-body-secondary mt-2">
+    The 18 released sites in this region (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+</figure>
+<link rel="stylesheet" href="/css/leaflet.css?v=75b50f5d65">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v=75b50f5d65">
+<script src="/js/leaflet/leaflet.js?v=75b50f5d65" defer=""></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v=75b50f5d65" defer=""></script>
+<script src="/js/site-map.js?v=75b50f5d65" defer=""></script>
 
+    </section>
+  </div>
 
   
   <section class="mt-4 entity-wide" aria-labelledby="s1">
-    <h2 id="s1" class="h4">Sites in this region <span class="text-body-secondary fs-6">(18)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
+  <h2 id="s1" class="h4">Sites in this region <span class="text-body-secondary fs-6">(18)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Features, finds and analyses: the numbers of released records of the site. <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
 <div class="table-responsive">
   <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="site" data-nouns="sites">
-    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th></tr></thead>
+    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th><th scope="col" class="text-end">Analyses</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><a href="/id/site/fc21eccd-e19d-411f-a671-c40f0ced3018/">Alambra</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/5d39d64a-aa90-452d-be1a-f7160b8396a8/">Ayia Paraskevi</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/f0a4aa8b-20cd-41c3-90e3-2f8b8528e136/">Ayios Iakovos</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>5</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/">Chlorakas-Palloures</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/c9bbbc53-7dda-4371-9a79-ba576c839785/">Enkomi</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/">Hala Sultan Tekke</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>17</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/8ec87f1e-91a7-4835-b256-900ec643d5c2/">Kalavasos-Ayios Dhimitrios</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/8342e0ea-2d71-4621-8877-a6a60472b6a9/">Kalopsida</a></th><td><span></span></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/ca92278a-6b09-4ad1-9da2-5c1a14a2b768/">Katydhata</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/97b4b667-7146-46fe-975d-0f538c382d89/">Kition</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>4</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/5d813cea-4d9f-4d2c-a3bb-57fc0c69ad19/">Lapithos</a></th><td><span></span></td><td class="text-end entity-num"><span>10</span></td><td class="text-end entity-num"><span>44</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/">Leondari Vouno</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/65c9a88a-fb8b-415b-a7cd-4b352dd5dde9/">Maa-Palaeokastro</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>4</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/b0dbcdd9-69a3-4e68-839c-07762724fd89/">Maroni</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/7c02e802-090e-4c0e-810a-e043899122ea/">Nitovikla</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/cc166c3f-eb38-4a22-9651-d0bdc6e53254/">Pyla-Kokkinokremos</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>6</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/c4d7a96e-435a-492d-9464-a3c25ed697f5/">Vasilia</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/de55b758-543d-44c7-8cbe-4f4cc51792e8/">Vouno</a></th><td><span></span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/fc21eccd-e19d-411f-a671-c40f0ced3018/">Alambra</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/5d39d64a-aa90-452d-be1a-f7160b8396a8/">Ayia Paraskevi</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/f0a4aa8b-20cd-41c3-90e3-2f8b8528e136/">Ayios Iakovos</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>5</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/">Chlorakas-Palloures</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/c9bbbc53-7dda-4371-9a79-ba576c839785/">Enkomi</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/">Hala Sultan Tekke</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>17</span></td><td class="text-end entity-num"><span>17</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/8ec87f1e-91a7-4835-b256-900ec643d5c2/">Kalavasos-Ayios Dhimitrios</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/8342e0ea-2d71-4621-8877-a6a60472b6a9/">Kalopsida</a></th><td><span></span></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/ca92278a-6b09-4ad1-9da2-5c1a14a2b768/">Katydhata</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/97b4b667-7146-46fe-975d-0f538c382d89/">Kition</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>4</span></td><td class="text-end entity-num"><span>4</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/5d813cea-4d9f-4d2c-a3bb-57fc0c69ad19/">Lapithos</a></th><td><span></span></td><td class="text-end entity-num"><span>10</span></td><td class="text-end entity-num"><span>44</span></td><td class="text-end entity-num"><span>45</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/">Leondari Vouno</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/65c9a88a-fb8b-415b-a7cd-4b352dd5dde9/">Maa-Palaeokastro</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>4</span></td><td class="text-end entity-num"><span>4</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/b0dbcdd9-69a3-4e68-839c-07762724fd89/">Maroni</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/7c02e802-090e-4c0e-810a-e043899122ea/">Nitovikla</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/cc166c3f-eb38-4a22-9651-d0bdc6e53254/">Pyla-Kokkinokremos</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>6</span></td><td class="text-end entity-num"><span>6</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/c4d7a96e-435a-492d-9464-a3c25ed697f5/">Vasilia</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/de55b758-543d-44c7-8cbe-4f4cc51792e8/">Vouno</a></th><td><span></span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
     </tbody>
   </table>
 </div>
 
-    
-  </section>
+  
+</section>
+
   
   
 
@@ -198,7 +224,7 @@
     <dd data-pagefind-ignore=""><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place" rel="noopener">Place (CIDOC CRM E53)</a><br><a href="http://www.opengis.net/ont/geosparql#Feature" rel="noopener">geo:Feature</a></dd>
   </dl>
 </section>
-<script src="/js/table-filter.js?v=e99d80aa3e"></script>
+<script src="/js/table-filter.js?v=75b50f5d65"></script>
   <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
 </div>
 
@@ -229,7 +255,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=e99d80aa3e"></script>
+		<script src="/js/theme.js?v=75b50f5d65"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>

@@ -39,7 +39,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=e99d80aa3e">
+		<link rel="stylesheet" href="/css/theme.css?v=75b50f5d65">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -122,7 +122,8 @@
   </div>
 </header>
 
-  
+  <div class="entity-with-map">
+    <div class="entity-with-map__facts">
 <dl class="entity-facts">
   <dt>Time-span</dt>
   <dd><span>2600 BC – 2400 BC</span> <span class="text-body-secondary small">(as given by the chronology system)</span></dd>
@@ -132,18 +133,68 @@
   <dd><a href="/id/culture/ed136f17-17a3-46f2-9251-190d807ae14c/">Katakombnaya</a></dd>
   <dt>Note on the dating</dt>
   <dd><span>groups РКТК-I, РКТК-II and РКТК-п; the paper gives no years: dated like the Early Catacomb of the lower Don</span></dd>
+  <dt>Released records</dt>
+  <dd><span>8 sites, 20 features, 43 finds, 44 analyses</span></dd>
 </dl>
+</div>
+    <section class="entity-with-map__map" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Sites on the map</h2>
+      
+<figure class="site-map mb-0" aria-labelledby="map-all-cap" data-tiles="/img/maps/tiles/{z}/{x}/{y}.webp?v=0b9bd601cb41" data-sites="/img/maps/markers.json?v=1c2b0f977185" data-min-zoom="5" data-max-zoom="8" data-canvas="5,4352,1792,2560,1792" data-extent="15,23,116,67" data-only="fb236c8e-b810-4983-8a6e-f5f718d7cd3a 55b365c8-4cd7-4e3c-8342-14cbf83f3ead cac25985-94f7-4151-8f33-36d1e3959ee8 191cece0-7ae0-4f96-bcf4-b67cbe223b13 b10784f8-ee0c-4eb9-97b3-3e22930deb2e 8e045a6d-bc4d-4094-9d62-0835e42dc2b2 90498bbe-d247-414e-95de-62f7c953c9cb 041b017f-822b-4bf2-8212-1b972d8d2a2d">
+  <div class="site-map__frame" style="aspect-ratio: 1.4943">
+    <div class="site-map__canvas" style="width: 111.386%; height: 116.512%; left: -3.713%; top: -14.82%">
+    <img src="/img/maps/overview.webp?v=0b9bd601cb41" width="2560" height="1792" loading="lazy" decoding="async" alt="Relief map of the LOD-AM area (15–116° E, 23–67° N) with rivers and natural lakes; the sites dated to this phase are marked." eventy:ignore="">
+    <svg class="site-map__sites" viewBox="0 0 2560 1792" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="M706.6 1135.5h.01M720.4 1131.6h.01M678.1 1136.4h.01M711.8 1134.5h.01M715.4 1133.8h.01M722.0 1150.0h.01M747.1 1132.2h.01M743.0 1132.2h.01"></path><path stroke="#2B2219" stroke-width="11" d="M706.6 1135.5h.01M720.4 1131.6h.01M678.1 1136.4h.01M711.8 1134.5h.01M715.4 1133.8h.01M722.0 1150.0h.01M747.1 1132.2h.01M743.0 1132.2h.01"></path></svg>
+    </div>
+  </div>
+  <figcaption id="map-all-cap" class="small text-body-secondary mt-2">
+    The 8 released sites dated to this phase, directly or through a feature (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+</figure>
+<link rel="stylesheet" href="/css/leaflet.css?v=75b50f5d65">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v=75b50f5d65">
+<script src="/js/leaflet/leaflet.js?v=75b50f5d65" defer=""></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v=75b50f5d65" defer=""></script>
+<script src="/js/site-map.js?v=75b50f5d65" defer=""></script>
 
+    </section>
+  </div>
 
   
   <section class="mt-4 entity-wide" aria-labelledby="s1">
-    <h2 id="s1" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(20)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
+  <h2 id="s1" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(8)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Features, finds and analyses: the numbers of released records dated to this phase, finds and analyses by their context. A site can have more records of other phases. <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
 <div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="feature" data-nouns="features">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="site" data-nouns="sites">
+    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th><th scope="col" class="text-end">Analyses</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/id/site/90498bbe-d247-414e-95de-62f7c953c9cb/">Damba-Kalaus 2</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/55b365c8-4cd7-4e3c-8342-14cbf83f3ead/">Ipatovo 5</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>5</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/">Rasshevatskiy 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>14</span></td><td class="text-end entity-num"><span>14</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/041b017f-822b-4bf2-8212-1b972d8d2a2d/">Sharakhalsun 5</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/8e045a6d-bc4d-4094-9d62-0835e42dc2b2/">Sukhaya Buyvola 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/b10784f8-ee0c-4eb9-97b3-3e22930deb2e/">Vavilon 2</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/fb236c8e-b810-4983-8a6e-f5f718d7cd3a/">Yegorlyk–Kalaus interfluve</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/191cece0-7ae0-4f96-bcf4-b67cbe223b13/">Zolotarevka 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>6</span></td><td class="text-end entity-num"><span>15</span></td><td class="text-end entity-num"><span>16</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+  
+</section>
+
+  
+  <section class="mt-4 entity-wide" aria-labelledby="s2">
+  <h2 id="s2" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(20)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
+<div class="table-responsive">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="feature" data-nouns="features">
     <thead><tr><th scope="col">Feature</th><th scope="col" data-filter="">Site</th><th scope="col" data-filter="">Type</th><th scope="col">Part of</th><th scope="col" data-filter="">Phase</th></tr></thead>
     <tbody>
       <tr><th scope="row"><a href="/id/feature/56287183-d1db-428c-9188-70aeeff63881/">Kurgan 3, grave 6</a></th><td><a href="/id/site/90498bbe-d247-414e-95de-62f7c953c9cb/">Damba-Kalaus 2</a></td><td><a href="/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2/">grave</a></td><td><a href="/id/feature/df4fd186-171b-33db-7142-846448c983ff/">Kurgan 3</a></td><td><a href="/id/period/51764eff-1dad-4228-93cc-13d2250bca85/">Early Catacomb (Yegorlyk-Kalaus)</a></td></tr>
@@ -170,34 +221,16 @@
   </table>
 </div>
 
-    
-  </section>
   
-  <section class="mt-4 entity-wide" aria-labelledby="s2">
-    <h2 id="s2" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(2)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
-<div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="site" data-nouns="sites">
-    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><a href="/id/site/55b365c8-4cd7-4e3c-8342-14cbf83f3ead/">Ipatovo 5</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>10</span></td><td class="text-end entity-num"><span>6</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/fb236c8e-b810-4983-8a6e-f5f718d7cd3a/">Yegorlyk–Kalaus interfluve</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db/">North Caucasian steppe</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-    </tbody>
-  </table>
-</div>
+</section>
 
-    
-  </section>
   
   <section class="mt-4" aria-labelledby="s3">
-    <h2 id="s3" class="h4">In the Yegorlyk–Kalaus interfluve, after Gak &amp; Kalmykov 2014</h2>
-    
-    <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
-    
-    <div class="timeline">
+  <h2 id="s3" class="h4">In the Yegorlyk–Kalaus interfluve, after Gak &amp; Kalmykov 2014</h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
+  
+  <div class="timeline">
   <div class="timeline__row timeline__row--axis" aria-hidden="true">
     <span></span>
     <span class="timeline__track"><span class="timeline__tick" style="left: 0%"><span>2600 BC</span></span><span class="timeline__tick" style="left: 25%"><span>2550 BC</span></span><span class="timeline__tick" style="left: 50%"><span>2500 BC</span></span><span class="timeline__tick" style="left: 75%"><span>2450 BC</span></span><span class="timeline__tick" style="left: 100%"><span>2400 BC</span></span></span>
@@ -212,8 +245,9 @@
   </ol>
 </div>
 
-    
-  </section>
+  
+</section>
+
   
   
 
@@ -249,7 +283,7 @@
     <dd data-pagefind-ignore=""><a href="http://www.cidoc-crm.org/cidoc-crm/E4_Period" rel="noopener">Period (CIDOC CRM E4)</a></dd>
   </dl>
 </section>
-<script src="/js/table-filter.js?v=e99d80aa3e"></script>
+<script src="/js/table-filter.js?v=75b50f5d65"></script>
   <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
 </div>
 
@@ -280,7 +314,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=e99d80aa3e"></script>
+		<script src="/js/theme.js?v=75b50f5d65"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>

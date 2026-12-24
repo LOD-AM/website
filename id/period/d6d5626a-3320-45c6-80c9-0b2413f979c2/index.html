@@ -39,7 +39,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=e99d80aa3e">
+		<link rel="stylesheet" href="/css/theme.css?v=75b50f5d65">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -122,7 +122,8 @@
   </div>
 </header>
 
-  
+  <div class="entity-with-map">
+    <div class="entity-with-map__facts">
 <dl class="entity-facts">
   <dt>Time-span</dt>
   <dd><span>2010 BC – 1770 BC</span> <span class="text-body-secondary small">(as given by the chronology system)</span></dd>
@@ -130,18 +131,72 @@
   <dd><a href="/id/chronology/b002f6dc-fb53-4e65-939d-36ecee0df1cc/">after Molodin et al. 2014</a></dd>
   <dt>Part of (culture)</dt>
   <dd><a href="/id/culture/ae2249ca-596d-4b44-9a9b-1b80271c482c/">Sintashta</a></dd>
+  <dt>Released records</dt>
+  <dd><span>12 sites, 17 features, 153 finds, 153 analyses</span></dd>
 </dl>
+</div>
+    <section class="entity-with-map__map" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Sites on the map</h2>
+      
+<figure class="site-map mb-0" aria-labelledby="map-all-cap" data-tiles="/img/maps/tiles/{z}/{x}/{y}.webp?v=0b9bd601cb41" data-sites="/img/maps/markers.json?v=1c2b0f977185" data-min-zoom="5" data-max-zoom="8" data-canvas="5,4352,1792,2560,1792" data-extent="15,23,116,67" data-only="8f4d4123-1b70-42b6-8e46-b240bed44caa 99e35df6-2131-4d7c-a54f-ddfc046c3ab7 dc02b134-371d-4748-983f-b7e1fa5e3405 479900da-78f6-4fde-a9e8-eb494c443b0f 9e00a450-6741-44c8-91c7-80b050e27eb9 b4c0ba1c-3cf2-4d44-a620-7453f326631a 58351c17-d91a-4902-8690-0076bea1c872 d06442ab-8026-487e-8af5-6af08293ecbe 8c9fe8c4-44b7-4499-8049-31df20a42b25 1825a88d-c10d-4916-b25f-b3ecbc45dc83 18b8b182-92c4-41aa-b9a6-9e9cf2349123 4d0ab8ed-d556-40c3-bf9b-56b0087637be">
+  <div class="site-map__frame" style="aspect-ratio: 1.4943">
+    <div class="site-map__canvas" style="width: 111.386%; height: 116.512%; left: -3.713%; top: -14.82%">
+    <img src="/img/maps/overview.webp?v=0b9bd601cb41" width="2560" height="1792" loading="lazy" decoding="async" alt="Relief map of the LOD-AM area (15–116° E, 23–67° N) with rivers and natural lakes; the sites dated to this phase are marked." eventy:ignore="">
+    <svg class="site-map__sites" viewBox="0 0 2560 1792" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="M1110.2 891.6h.01M1110.2 891.6h.01M1110.2 891.6h.01M1079.3 941.8h.01M1118.2 873.8h.01M1118.8 895.4h.01M956.4 921.9h.01M1131.7 838.8h.01M1118.6 835.4h.01M968.2 884.9h.01M1028.6 936.3h.01M1146.4 802.3h.01"></path><path stroke="#2B2219" stroke-width="11" d="M1110.2 891.6h.01M1110.2 891.6h.01M1110.2 891.6h.01M1079.3 941.8h.01M1118.2 873.8h.01M1118.8 895.4h.01M956.4 921.9h.01M1131.7 838.8h.01M1118.6 835.4h.01M968.2 884.9h.01M1028.6 936.3h.01M1146.4 802.3h.01"></path></svg>
+    </div>
+  </div>
+  <figcaption id="map-all-cap" class="small text-body-secondary mt-2">
+    The 12 released sites dated to this phase, directly or through a feature (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+</figure>
+<link rel="stylesheet" href="/css/leaflet.css?v=75b50f5d65">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v=75b50f5d65">
+<script src="/js/leaflet/leaflet.js?v=75b50f5d65" defer=""></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v=75b50f5d65" defer=""></script>
+<script src="/js/site-map.js?v=75b50f5d65" defer=""></script>
 
+    </section>
+  </div>
 
   
   <section class="mt-4 entity-wide" aria-labelledby="s1">
-    <h2 id="s1" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(17)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
+  <h2 id="s1" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(12)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Features, finds and analyses: the numbers of released records dated to this phase, finds and analyses by their context. A site can have more records of other phases. <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
 <div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="feature" data-nouns="features">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="site" data-nouns="sites">
+    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th><th scope="col" class="text-end">Analyses</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/id/site/18b8b182-92c4-41aa-b9a6-9e9cf2349123/">Belyayevka 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/90621c63-9113-4264-943c-b436c4d1fedc/">Ural/Volga</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>5</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/58351c17-d91a-4902-8690-0076bea1c872/">Gerasimovka II</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/90621c63-9113-4264-943c-b436c4d1fedc/">Ural/Volga</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/9e00a450-6741-44c8-91c7-80b050e27eb9/">Kamennyy Ambar 5</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>35</span></td><td class="text-end entity-num"><span>35</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/d06442ab-8026-487e-8af5-6af08293ecbe/">Krivoye Ozero</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>40</span></td><td class="text-end entity-num"><span>40</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/479900da-78f6-4fde-a9e8-eb494c443b0f/">Novokumakskiy</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/4d0ab8ed-d556-40c3-bf9b-56b0087637be/">Shibayevo 1</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>9</span></td><td class="text-end entity-num"><span>9</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/b4c0ba1c-3cf2-4d44-a620-7453f326631a/">Sintashta 2</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>19</span></td><td class="text-end entity-num"><span>19</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/8f4d4123-1b70-42b6-8e46-b240bed44caa/">Sintashta, cemetery (SM)</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>6</span></td><td class="text-end entity-num"><span>9</span></td><td class="text-end entity-num"><span>9</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/dc02b134-371d-4748-983f-b7e1fa5e3405/">Sintashta, cemetery III (S III)</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/99e35df6-2131-4d7c-a54f-ddfc046c3ab7/">Sintashta, settlement (SP)</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>18</span></td><td class="text-end entity-num"><span>18</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/8c9fe8c4-44b7-4499-8049-31df20a42b25/">Stepnoye 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>14</span></td><td class="text-end entity-num"><span>14</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/1825a88d-c10d-4916-b25f-b3ecbc45dc83/">Turganikskoye</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/90621c63-9113-4264-943c-b436c4d1fedc/">Ural/Volga</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+  
+</section>
+
+  
+  <section class="mt-4 entity-wide" aria-labelledby="s2">
+  <h2 id="s2" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(17)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
+<div class="table-responsive">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="feature" data-nouns="features">
     <thead><tr><th scope="col">Feature</th><th scope="col" data-filter="">Site</th><th scope="col" data-filter="">Type</th><th scope="col">Part of</th><th scope="col" data-filter="">Phase</th></tr></thead>
     <tbody>
       <tr><th scope="row"><a href="/id/feature/78b640a7-df1b-4543-8dd5-ec86f8a214d8/">kurgan 1, grave 1</a></th><td><a href="/id/site/18b8b182-92c4-41aa-b9a6-9e9cf2349123/">Belyayevka 1</a></td><td><a href="/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2/">grave</a></td><td><a href="/id/feature/8a1af220-e35c-47c6-a059-2ef83f0e99fe/">kurgan 1</a></td><td><a href="/id/period/d6d5626a-3320-45c6-80c9-0b2413f979c2/">Sintashta</a></td></tr>
@@ -165,40 +220,16 @@
   </table>
 </div>
 
-    
-  </section>
   
-  <section class="mt-4 entity-wide" aria-labelledby="s2">
-    <h2 id="s2" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(8)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
-<div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="site" data-nouns="sites">
-    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><a href="/id/site/9e00a450-6741-44c8-91c7-80b050e27eb9/">Kamennyy Ambar 5</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>35</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/479900da-78f6-4fde-a9e8-eb494c443b0f/">Novokumakskiy</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/4d0ab8ed-d556-40c3-bf9b-56b0087637be/">Shibayevo 1</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>19</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/b4c0ba1c-3cf2-4d44-a620-7453f326631a/">Sintashta 2</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>19</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/8f4d4123-1b70-42b6-8e46-b240bed44caa/">Sintashta, cemetery (SM)</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>6</span></td><td class="text-end entity-num"><span>9</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/dc02b134-371d-4748-983f-b7e1fa5e3405/">Sintashta, cemetery III (S III)</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/99e35df6-2131-4d7c-a54f-ddfc046c3ab7/">Sintashta, settlement (SP)</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>18</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/8c9fe8c4-44b7-4499-8049-31df20a42b25/">Stepnoye 1</a></th><td><a href="/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14/">burial ground</a></td><td><a href="/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/">Transurals</a></td><td class="text-end entity-num"><span>5</span></td><td class="text-end entity-num"><span>14</span></td></tr>
-    </tbody>
-  </table>
-</div>
+</section>
 
-    
-  </section>
   
   <section class="mt-4" aria-labelledby="s3">
-    <h2 id="s3" class="h4">In the after Molodin et al. 2014</h2>
-    
-    <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
-    
-    <div class="timeline">
+  <h2 id="s3" class="h4">In the after Molodin et al. 2014</h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
+  
+  <div class="timeline">
   <div class="timeline__row timeline__row--axis" aria-hidden="true">
     <span></span>
     <span class="timeline__track"><span class="timeline__tick" style="left: 0%"><span>3000 BC</span></span><span class="timeline__tick" style="left: 20%"><span>2500 BC</span></span><span class="timeline__tick" style="left: 40%"><span>2000 BC</span></span><span class="timeline__tick" style="left: 60%"><span>1500 BC</span></span><span class="timeline__tick" style="left: 80%"><span>1000 BC</span></span><span class="timeline__tick" style="left: 100%"><span>500 BC</span></span></span>
@@ -345,8 +376,9 @@
   </ol>
 </div>
 
-    
-  </section>
+  
+</section>
+
   
   
 
@@ -382,7 +414,7 @@
     <dd data-pagefind-ignore=""><a href="http://www.cidoc-crm.org/cidoc-crm/E4_Period" rel="noopener">Period (CIDOC CRM E4)</a></dd>
   </dl>
 </section>
-<script src="/js/table-filter.js?v=e99d80aa3e"></script>
+<script src="/js/table-filter.js?v=75b50f5d65"></script>
   <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
 </div>
 
@@ -413,7 +445,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=e99d80aa3e"></script>
+		<script src="/js/theme.js?v=75b50f5d65"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>

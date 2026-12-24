@@ -39,7 +39,7 @@
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
 		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/theme.css?v=e99d80aa3e">
+		<link rel="stylesheet" href="/css/theme.css?v=75b50f5d65">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style></style>
 
@@ -122,7 +122,8 @@
   </div>
 </header>
 
-  
+  <div class="entity-with-map">
+    <div class="entity-with-map__facts">
 <dl class="entity-facts">
   <dt>Time-span</dt>
   <dd><span>3050 BC – 2030 BC</span> <span class="text-body-secondary small">(as given by the chronology system)</span></dd>
@@ -130,18 +131,69 @@
   <dd><a href="/id/chronology/7588c645-7f2f-4f9b-8995-8e7fe9a5a7dc/">after Karmanov et al. 2024</a></dd>
   <dt>Part of (culture)</dt>
   <dd><a href="/id/culture/690d8c7a-64dd-4fe8-a4ba-9b28f728373b/">Garino</a></dd>
+  <dt>Released records</dt>
+  <dd><span>9 sites, 2 features, 55 finds, 55 analyses</span></dd>
 </dl>
+</div>
+    <section class="entity-with-map__map" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Sites on the map</h2>
+      
+<figure class="site-map mb-0" aria-labelledby="map-all-cap" data-tiles="/img/maps/tiles/{z}/{x}/{y}.webp?v=0b9bd601cb41" data-sites="/img/maps/markers.json?v=1c2b0f977185" data-min-zoom="5" data-max-zoom="8" data-canvas="5,4352,1792,2560,1792" data-extent="15,23,116,67" data-only="394a188d-1b64-4695-b815-34dc66377cb8 3ff8f538-66b5-49ed-afd6-35d417b9b0e3 a579c013-ba12-4514-9231-7a14850ee8c3 da2ede3a-c56f-4c28-8f30-17ce9c6503e8 1ef1751f-587a-435a-b642-0b58eea44a55 86b9728e-80cd-4158-ac9c-304b5a24197a 189c0e33-f2c6-42ec-af12-5b579f5b0c75 7487c174-c746-48a9-b86d-8eabbf0e6736 f154cb01-86a3-4818-9517-6ee952a73a17">
+  <div class="site-map__frame" style="aspect-ratio: 1.4943">
+    <div class="site-map__canvas" style="width: 111.386%; height: 116.512%; left: -3.713%; top: -14.82%">
+    <img src="/img/maps/overview.webp?v=0b9bd601cb41" width="2560" height="1792" loading="lazy" decoding="async" alt="Relief map of the LOD-AM area (15–116° E, 23–67° N) with rivers and natural lakes; the sites dated to this phase are marked." eventy:ignore="">
+    <svg class="site-map__sites" viewBox="0 0 2560 1792" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="M1027.7 655.3h.01M1027.7 655.3h.01M1027.2 669.8h.01M1027.7 655.3h.01M1031.2 527.4h.01M1030.8 668.2h.01M1008.8 689.0h.01M1064.5 564.9h.01M970.5 728.9h.01"></path><path stroke="#2B2219" stroke-width="11" d="M1027.7 655.3h.01M1027.7 655.3h.01M1027.2 669.8h.01M1027.7 655.3h.01M1031.2 527.4h.01M1030.8 668.2h.01M1008.8 689.0h.01M1064.5 564.9h.01M970.5 728.9h.01"></path></svg>
+    </div>
+  </div>
+  <figcaption id="map-all-cap" class="small text-body-secondary mt-2">
+    The 9 released sites dated to this phase, directly or through a feature (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+</figure>
+<link rel="stylesheet" href="/css/leaflet.css?v=75b50f5d65">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v=75b50f5d65">
+<script src="/js/leaflet/leaflet.js?v=75b50f5d65" defer=""></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v=75b50f5d65" defer=""></script>
+<script src="/js/site-map.js?v=75b50f5d65" defer=""></script>
 
+    </section>
+  </div>
 
   
   <section class="mt-4 entity-wide" aria-labelledby="s1">
-    <h2 id="s1" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(2)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
+  <h2 id="s1" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(9)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Features, finds and analyses: the numbers of released records dated to this phase, finds and analyses by their context. A site can have more records of other phases. <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
 <div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="feature" data-nouns="features">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="site" data-nouns="sites">
+    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th><th scope="col" class="text-end">Analyses</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/id/site/394a188d-1b64-4695-b815-34dc66377cb8/">Basenkiy Borok</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>17</span></td><td class="text-end entity-num"><span>17</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/86b9728e-80cd-4158-ac9c-304b5a24197a/">Bor 5</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>9</span></td><td class="text-end entity-num"><span>9</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/3ff8f538-66b5-49ed-afd6-35d417b9b0e3/">Chernashka</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/f154cb01-86a3-4818-9517-6ee952a73a17/">Krasnoye Plotbishche</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>19</span></td><td class="text-end entity-num"><span>19</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/a579c013-ba12-4514-9231-7a14850ee8c3/">Levshino</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/7487c174-c746-48a9-b86d-8eabbf0e6736/">Pisanyy Kamen</a></th><td><a href="/id/type/7c4ec301-69c1-468f-90e2-faa39dfd39ad/">sanctuary</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/da2ede3a-c56f-4c28-8f30-17ce9c6503e8/">Starushka</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td><td class="text-end entity-num"><span>3</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/1ef1751f-587a-435a-b642-0b58eea44a55/">Vasyukovo 2</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>2</span></td><td class="text-end entity-num"><span>2</span></td></tr>
+      <tr><th scope="row"><a href="/id/site/189c0e33-f2c6-42ec-af12-5b579f5b0c75/">Zayurchimskoye 1</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>1</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+  
+</section>
+
+  
+  <section class="mt-4 entity-wide" aria-labelledby="s2">
+  <h2 id="s2" class="h4">Features dated to this phase <span class="text-body-secondary fs-6">(2)</span></h2>
+  
+  <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+  
+  
+<div class="table-responsive">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="feature" data-nouns="features">
     <thead><tr><th scope="col">Feature</th><th scope="col" data-filter="">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Phase</th></tr></thead>
     <tbody>
       <tr><th scope="row"><a href="/id/feature/0335233e-9fe1-488d-b040-b4c1c568c721/">pit-house 1</a></th><td><a href="/id/site/86b9728e-80cd-4158-ac9c-304b5a24197a/">Bor 5</a></td><td><a href="/id/type/4259dd83-d0b5-4e34-a8d5-3c3eecda7bd3/">building</a></td><td><a href="/id/period/9f3165ae-ba12-4ce5-8b8a-993f7f74afb4/">Garino</a></td></tr>
@@ -150,41 +202,16 @@
   </table>
 </div>
 
-    
-  </section>
   
-  <section class="mt-4 entity-wide" aria-labelledby="s2">
-    <h2 id="s2" class="h4">Sites dated to this phase <span class="text-body-secondary fs-6">(9)</span></h2>
-    
-    <p class="small text-body-secondary reading-column ms-0"> <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
-    
-    
-<div class="table-responsive">
-  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s2" data-filterable="" data-noun="site" data-nouns="sites">
-    <thead><tr><th scope="col">Site</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Region</th><th scope="col" class="text-end">Features</th><th scope="col" class="text-end">Finds</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><a href="/id/site/394a188d-1b64-4695-b815-34dc66377cb8/">Basenkiy Borok</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>17</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/86b9728e-80cd-4158-ac9c-304b5a24197a/">Bor 5</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>9</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/3ff8f538-66b5-49ed-afd6-35d417b9b0e3/">Chernashka</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/f154cb01-86a3-4818-9517-6ee952a73a17/">Krasnoye Plotbishche</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>20</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/a579c013-ba12-4514-9231-7a14850ee8c3/">Levshino</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/7487c174-c746-48a9-b86d-8eabbf0e6736/">Pisanyy Kamen</a></th><td><a href="/id/type/7c4ec301-69c1-468f-90e2-faa39dfd39ad/">sanctuary</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/da2ede3a-c56f-4c28-8f30-17ce9c6503e8/">Starushka</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>3</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/1ef1751f-587a-435a-b642-0b58eea44a55/">Vasyukovo 2</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>1</span></td><td class="text-end entity-num"><span>2</span></td></tr>
-      <tr><th scope="row"><a href="/id/site/189c0e33-f2c6-42ec-af12-5b579f5b0c75/">Zayurchimskoye 1</a></th><td><a href="/id/type/19d849fb-d725-45e5-8449-0080e31537b9/">settlement</a></td><td><a href="/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae/">Cis-Urals</a></td><td class="text-end entity-num"><span>0</span></td><td class="text-end entity-num"><span>1</span></td></tr>
-    </tbody>
-  </table>
-</div>
+</section>
 
-    
-  </section>
   
   <section class="mt-4" aria-labelledby="s3">
-    <h2 id="s3" class="h4">In the after Karmanov et al. 2024</h2>
-    
-    <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
-    
-    <div class="timeline">
+  <h2 id="s3" class="h4">In the after Karmanov et al. 2024</h2>
+  
+  <p class="small text-body-secondary reading-column ms-0">Each phase from its start to its end as given by the chronology system; this phase is highlighted.</p>
+  
+  <div class="timeline">
   <div class="timeline__row timeline__row--axis" aria-hidden="true">
     <span></span>
     <span class="timeline__track"><span class="timeline__tick" style="left: 0%"><span>3200 BC</span></span><span class="timeline__tick" style="left: 16.667%"><span>3000 BC</span></span><span class="timeline__tick" style="left: 33.333%"><span>2800 BC</span></span><span class="timeline__tick" style="left: 50%"><span>2600 BC</span></span><span class="timeline__tick" style="left: 66.667%"><span>2400 BC</span></span><span class="timeline__tick" style="left: 83.333%"><span>2200 BC</span></span><span class="timeline__tick" style="left: 100%"><span>2000 BC</span></span></span>
@@ -205,8 +232,9 @@
   </ol>
 </div>
 
-    
-  </section>
+  
+</section>
+
   
   
 
@@ -242,7 +270,7 @@
     <dd data-pagefind-ignore=""><a href="http://www.cidoc-crm.org/cidoc-crm/E4_Period" rel="noopener">Period (CIDOC CRM E4)</a></dd>
   </dl>
 </section>
-<script src="/js/table-filter.js?v=e99d80aa3e"></script>
+<script src="/js/table-filter.js?v=75b50f5d65"></script>
   <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
 </div>
 
@@ -273,7 +301,7 @@
 
 		<!-- Bootstrap JS Bundle with Popper -->
 		<script src="/js/bootstrap.bundle.min.js"></script>
-		<script src="/js/theme.js?v=e99d80aa3e"></script>
+		<script src="/js/theme.js?v=75b50f5d65"></script>
 		<script type="module" src=""></script>
 	</body>
 </html>
