@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ pub.path }}"
 eleventyComputed:
   title: "{{ pub.citation | safe }} · Publication · LOD-AM"
-  description: "Publication: {{ pub.title | safe }}. {{ pub.summary | join(' · ') | safe }}"
+  description: "Publication: {{ pub.fullTitle | safe }}. {{ pub.summary | join(' · ') | safe }}"
 ---
 <div class="entity entity--full" data-pagefind-body data-pagefind-filter="kind:Publication">
   {#- the finds table uses the full width (planning#66); the rest keeps the record width #}
@@ -15,6 +15,7 @@ eleventyComputed:
   {%- set entity = { kindLabel: "Publication", label: pub.title, summary: pub.summary, icon: "/img/literature-logo.svg" } %}
   {% include "lodam/header.njk" %}
   <dl class="entity-facts">
+    {% if pub.english %}<dt>English title</dt><dd>{{ pub.english.title }} <span class="text-body-secondary small">({{ "the publisher's own, registered with the DOI" if pub.english.from == "publisher" else "translated for LOD-AM, not part of the publication" }})</span></dd>{% endif %}
     <dt>Authors</dt><dd>{% for v in pub.authors %}{% include "lodam/value.njk" %}{% if not loop.last %}{{ pub.nameSep }}{% endif %}{% endfor %}</dd>
     {% if pub.editors.length %}<dt>{{ "Editors of the book" if pub.inBook else "Editors" }}</dt><dd>{% for v in pub.editors %}{% include "lodam/value.njk" %}{% if not loop.last %}{{ pub.nameSep }}{% endif %}{% endfor %}</dd>{% endif %}
     {% if pub.year %}<dt>Year</dt><dd>{{ pub.year }}</dd>{% endif %}

@@ -14,6 +14,8 @@ import { Parser, Writer, Store, DataFactory } from "n3";
 import metadata from "./metadata.js";
 import dataReleases from "./dataReleases.js";
 
+const englishTitles = JSON.parse(readFileSync("_data/englishTitles.json", "utf8"));
+
 const aatLabels = JSON.parse(readFileSync("_data/aatLabels.json", "utf8"));
 
 const ID = "https://w3id.org/lod-am/id/";
@@ -171,6 +173,11 @@ const pathOf = (iri) => "/id/" + iri.slice(ID.length) + "/";
 // (<pub>/book, a helper node of the chapter's record) has no citation key and no page of its own.
 const isDocument = (iri) => types(iri).includes(P("crm", "E31_Document")) && objs(iri, P("dcterms", "title")).length > 0;
 const isPublication = (iri) => isDocument(iri) && objs(iri, P("dcterms", "identifier")).length > 0;
+// English titles of publications with a Cyrillic or Georgian title (englishTitles.json, by the publication's
+// uuid; docs/components.md). Not part of the data: in square brackets after the title as published, the
+// usual form in citations.
+const englishTitle = (iri) => englishTitles[iri.split("/").pop()] || null;
+const pubTitle = (iri) => first(iri, P("dcterms", "title")) + (englishTitle(iri) ? ` [${englishTitle(iri).title}]` : "");
 const pubKey = (iri) => first(iri, P("dcterms", "identifier")) || iri.split("/").pop();
 // A publication named by its stored uuid (pub/<uuid>, LOD-AM/planning#70) has its page where w3id
 // forwards its IRI, /id/pub/<uuid>/, with Turtle and JSON-LD beside it. Data released before named
@@ -209,7 +216,7 @@ function citation(pub) {
 // A link (or text) for any IRI: own page, publication page, external IRI with a readable name
 function link(iri) {
 	if (kindOf(iri) && out.has(iri)) return { href: pathOf(iri), text: labelOf(iri) || iri.slice(ID.length) };
-	if (isPublication(iri)) return { href: pubPath(iri), text: `${citation(iri)}: ${first(iri, P("dcterms", "title"))}`, short: citation(iri) };
+	if (isPublication(iri)) return { href: pubPath(iri), text: `${citation(iri)}: ${pubTitle(iri)}`, short: citation(iri) };
 	if (isDocument(iri)) return { text: first(iri, P("dcterms", "title")) };   // e.g. the book of a chapter
 	if (iri.startsWith(ID) && labelOf(iri)) return { text: labelOf(iri), title: curie(iri) };  // local concept (knowledge-graph vocab)
 	let m;
@@ -1049,7 +1056,7 @@ const publications = [...out.keys()].filter(isPublication).map((iri) => {
 	return {
 		iri, key: pubKey(iri), path, legacyPath: legacyPubPath(iri),
 		files: hasPubIri(iri) ? { ttl: path.replace(/\/$/, ".ttl"), jsonld: path.replace(/\/$/, ".jsonld") } : null,
-		citation: citation(iri), title: first(iri, P("dcterms", "title")),
+		citation: citation(iri), title: first(iri, P("dcterms", "title")), fullTitle: pubTitle(iri), english: englishTitle(iri),
 		authors: [...names.map((a) => (a.iri ? link(a.iri) : { text: a.name })), ...(etAl ? [{ text: "et al." }] : [])],
 		// "Family, Given" names are separated as in the data, by semicolons
 		nameSep: [...names, ...editors.names].some((a) => !a.iri && a.name.includes(",")) ? "; " : ", ",
@@ -1245,7 +1252,7 @@ const listTables = {
 const publicationsTable = paged({ count: releasedPublications.length,
 	head: ["Publication", "Title", "Year", "Finds", "Analyses", "Released", "Download"], filters: [2, 5], counts: [3, 4], nowrap: [5], noun: ["publication", "publications"],
 	rows: datasets.filter((d) => d.publication).sort((a, b) => collator.compare(a.publication.citation, b.publication.citation)).map((d) => [
-		{ text: d.publication.citation, href: d.publication.path }, { text: d.publication.title || "" }, { text: d.publication.year || "" }, { text: String(d.finds) },
+		{ text: d.publication.citation, href: d.publication.path }, { text: d.publication.fullTitle || "" }, { text: d.publication.year || "" }, { text: String(d.finds) },
 		d.analyses ? { text: String(d.analyses), href: `${d.publication.path}analyses/` } : { text: "0" }, { text: d.released || "–" }, { text: "Turtle", href: d.file, title: `${d.key}.ttl, ${d.triples} triples` },
 	]),
 });

@@ -329,6 +329,27 @@ let indexed = 0;
   }
 }
 
+// English titles (docs/components.md): a new publication in Cyrillic or Georgian script may lack one. Only a
+// warning, as for a title whose publication is no longer in the data, so a data release is never held up.
+{
+  const english = JSON.parse(readFileSync("_data/englishTitles.json", "utf8"));
+  const D = "http://purl.org/dc/terms/", titles = new Map(), keyed = new Set();
+  for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl")))
+    for (const q of new Parser().parse(readFileSync(join("data/published", f), "utf8"))) {
+      if (!q.subject.value.includes("/id/pub/")) continue;
+      if (q.predicate.value === D + "title") titles.set(q.subject.value.split("/id/pub/")[1], q.object.value);
+      if (q.predicate.value === D + "identifier") keyed.add(q.subject.value.split("/id/pub/")[1]);
+    }
+  for (const [id, t] of titles)
+    if (keyed.has(id) && /[\u0400-\u04FF\u10A0-\u10FF]/.test(t) && !english[id]) console.warn(`warning: no English title for pub/${id} (${t}): add it to _data/englishTitles.json`);
+  for (const [id, e] of Object.entries(english)) {
+    if (!titles.has(id)) console.warn(`warning: _data/englishTitles.json: pub/${id} (${e.key}) is not in the released data`);
+    if (!e.title || !["publisher", "translation"].includes(e.from)) errors.push(`_data/englishTitles.json: pub/${id}: title missing or unknown "from"`);
+    const page = join(SITE, "id/pub", id, "index.html");
+    if (existsSync(page) && !readFileSync(page, "utf8").includes("<dt>English title</dt>")) errors.push(`/id/pub/${id}/: the English title is not shown`);
+  }
+}
+
 if (errors.length) {
   console.error(`Build check FAILED (${errors.length}):\n- ` + [...new Set(errors)].join("\n- "));
   process.exit(1);

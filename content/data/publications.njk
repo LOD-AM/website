@@ -11,6 +11,7 @@ description: "Publications whose data is released on LOD-AM, and publications ci
   <h2 id="released" class="h4">Released data</h2>
   <p class="small text-body-secondary">The data on this site comes from these {{ lodam.publicationsTable.count | count }} publications, released one by one. Finds and Analyses:
     the numbers of released records; the analyses link to all values of the publication.
+    English titles in square brackets are added for titles in Cyrillic or Georgian script.
     <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
   {%- set t = lodam.publicationsTable %}{% set tid = "released" %}
   {% include "lodam/table.njk" %}
@@ -24,7 +25,7 @@ description: "Publications whose data is released on LOD-AM, and publications ci
   records are on this site, not data from them.</p>
   <ul class="entity-list">
     {%- for p in cited %}
-    <li><a href="{{ p.path }}">{{ p.citation }}: {{ p.title }}</a>{% if p.chronologies.length %} <span class="text-body-secondary small">(source of {{ p.chronologies | length }} chronology system{% if p.chronologies.length != 1 %}s{% endif %})</span>{% endif %}</li>
+    <li><a href="{{ p.path }}">{{ p.citation }}: {{ p.fullTitle }}</a>{% if p.chronologies.length %} <span class="text-body-secondary small">(source of {{ p.chronologies | length }} chronology system{% if p.chronologies.length != 1 %}s{% endif %})</span>{% endif %}</li>
     {%- endfor %}
   </ul>
   {%- endif %}
