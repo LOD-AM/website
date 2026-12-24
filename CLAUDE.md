@@ -157,6 +157,9 @@ icon carries meaning). External fetches (link previews, Crossref) are cached in
 - nginx config: `docs/nginx/lod-am.conf` (owner copies it to the server; `docs/deployment.md`). It adds content
   negotiation for record IRIs (303 to `.ttl` / `.jsonld` / the page), relative redirects (live, nginx redirects to
   `http://lod-am.net:8080/…`) and the JSON-LD type (website#19). Check live with `scripts/check_conneg.sh` (only reads).
+- **Website releases** (2026-12-24): when the owner publishes a GitHub release, `release-metadata.yml` waits for its Zenodo
+  archive and opens the pull request "Cite release <tag>" (version, DOI, date in `_data/metadata.js`, `CITATION.cff`).
+  Before a release, set version and date in `CITATION.cff`: Zenodo archives it as it is.
 - `npm audit` (2026-11-26): 5 high, all in YASGUI's chain (`query-string`, `decode-uri-component`; no fix
   upstream; the editor parses no URL, `populateFromUrl` is off). The other 9 were fixed (`npm audit fix`,
   `@11ty/eleventy-img` 6 → 7 with a byte-identical build). Dependabot covers npm and GitHub Actions.

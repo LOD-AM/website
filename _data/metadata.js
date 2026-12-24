@@ -2,10 +2,10 @@ export default {
 	title: "Linked Open Data for Ancient Metallurgy",
 	url: "https://lod-am.net/",
 	language: "en",
-	description: "A sandbox project dedicated to ancient metallurgical & open data methodologies.",
+	description: "Open, citable data on ancient metal objects and their analyses, published as Linked Open Data.",
 	// Current release of the website and its data (Zenodo DOI per release, owner): used in
-	// "Cite this record" on the data pages. Set version, doi (without https://doi.org/) and
-	// date (YYYY-MM-DD) at each release; empty = no release yet.
+	// "Cite this record" on the data pages. Set by .github/workflows/release-metadata.yml after each
+	// GitHub release (scripts/release_metadata.mjs; keep it on one line); empty = no release yet.
 	release: { version: "0.2.2", doi: "10.5281/zenodo.24697172", date: "2026-11-30" },
 	// Public, read-only SPARQL endpoint of the LOD-AM triplestore (planning#22): the released
 	// publications plus the knowledge-graph vocabularies, the same data as the record pages.
