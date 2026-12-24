@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (43.0897 44.0985)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Inocemzevo / Иноземцево"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Inozemtsevo",
+     "@language": "en"
+    },
+    {
+     "@value": "Иноземцево",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/08a9614b-cdd6-4fc8-8385-6e05d40b4ce8"
+    }
+   ]
+  }
+ ]
+}

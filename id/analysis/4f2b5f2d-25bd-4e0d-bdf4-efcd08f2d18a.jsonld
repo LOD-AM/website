@@ -1,0 +1,345 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 16172 von Flachmeißel, Keil (Nr. 16172, Kastri (Syros))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 16172 of Flat chisel, wedge (no. 16172, Kastri (Syros))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/se"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "16172"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Zn: <0.003; Table 2; Ni by electron microprobe; also printed (ppm): In 1.6, Cr <9; Cu, Pb, Bi, S: not reported in Table 2"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/b84056c2-71ab-48bb-be7c-e8cf576c6998"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/1b5c0e6d-b48d-4206-af95-4388c239faf9"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0533",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.91",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.006",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0046",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.21",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.23",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0414",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/se",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27568"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0029",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "5.4",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.003",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4f2b5f2d-25bd-4e0d-bdf4-efcd08f2d18a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Flachmeißel, Keil (Nr. 16172, Kastri (Syros)) (16172)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Flat chisel, wedge (no. 16172, Kastri (Syros)) (16172)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

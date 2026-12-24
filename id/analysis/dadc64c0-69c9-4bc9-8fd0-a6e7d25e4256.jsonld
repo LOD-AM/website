@@ -1,0 +1,214 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Flachdolch oder Dolch, unbestimmt (Nr. D, Tepe Meymanatabad)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Flat dagger or dagger, unspecified (no. D, Tepe Meymanatabad)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/s"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/e688de1f-d35f-43b0-ab9e-7c56d3cdc090"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of the spots D1 and D2 (one mean per object): Cu 94.86 / 95.49, As 1.35 / 1.36, Fe 0.76 / 0.77, Ni 0.12 / 0.10, S 0.42 / 0.31; D1 also printed: Si 0.49, K 0.73, Cl 0.66, Ca 0.48, Ti 0.11, V 0.01; D2 also printed: Si 0.41, K 0.56, Cl 0.46, Ca 0.44, Ti 0.10"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/f1277ce6-0d1c-4b1b-a578-420453a1b66b"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/8c6c4be4-0a4f-42b2-8060-6d7eda5e91f5"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.355",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.765",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/mn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.11",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/s",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.365",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dadc64c0-69c9-4bc9-8fd0-a6e7d25e4256/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Flachdolch oder Dolch, unbestimmt (Nr. D, Tepe Meymanatabad)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Flat dagger or dagger, unspecified (no. D, Tepe Meymanatabad)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

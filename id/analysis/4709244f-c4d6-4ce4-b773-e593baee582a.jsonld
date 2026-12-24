@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 205 von Gussstück, Form unbestimmt (Nr. 485, Ustye I)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 205 of Casting, unspecified form (no. 485, Ustye I)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "205"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/2ec28e00-7a44-43e3-aff5-115c220d3046"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: main component; Sb: <0,01; Co: <0,001; AES, Institute of Inorganic Chemistry SB RAS"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/1a2068e4-8936-41ba-980b-2112e0f81486"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/c21baf60-723a-4920-ba67-6f88a9dfae6d"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.015",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.09",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.02",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.02",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.018",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4709244f-c4d6-4ce4-b773-e593baee582a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Gussstück, Form unbestimmt (Nr. 485, Ustye I) (205)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Casting, unspecified form (no. 485, Ustye I) (205)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

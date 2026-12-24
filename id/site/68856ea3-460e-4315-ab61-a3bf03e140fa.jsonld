@@ -1,0 +1,99 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (22.64611 44.18778)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/aa80be06-a553-4ea1-83b6-1b795e19ba4e"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Baley"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Балей",
+     "@language": "bg"
+    },
+    {
+     "@value": "Baley",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/498e0c55-98cc-4353-8fe6-26f18925a0eb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/e76ecbba-b593-48fd-8eb6-7fd94634e258"
+    }
+   ]
+  }
+ ]
+}

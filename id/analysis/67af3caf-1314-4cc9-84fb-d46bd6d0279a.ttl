@@ -1,0 +1,71 @@
+# Chemical analysis of Bracelet, unspecified (no. 967, Stepnoye VII)
+# https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Armring, unbestimmt (Nr. 967, Stepnoye VII)"@de, "Chemical analysis of Bracelet, unspecified (no. 967, Stepnoye VII)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/ag>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/as>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/au>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/bi>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/fe>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/ni>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/pb>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sb>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/se>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sn>, <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sample>;
+    crm:P3_has_note "portable XRF on the uncleaned surface, R. Doonan; sample as printed: \"Stepnoye VII, pit 17 554c-967\"; very high tin: corroded surface; Doonan also names the calibration as a possible cause";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/42088271-df34-4731-9986-c8bd18382a58>.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9c6d0a81-d49d-447c-9cd1-7c39842dd6be>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sample>.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.80;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.91;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/se> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 25.67;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/67af3caf-1314-4cc9-84fb-d46bd6d0279a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. 967, Stepnoye VII)"@de, "Sample from Bracelet, unspecified (no. 967, Stepnoye VII)"@en.

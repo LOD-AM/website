@@ -1,0 +1,24 @@
+# Berezki V
+# https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696> a crm:E27_Site;
+    rdfs:label "Berezki V"@en, "Березки V"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628>.
+<https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/geometry> a geo:Geometry;
+    geo:asWKT "POINT (60.51 55.49)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Березки V";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3c1fa948-57b4-43d2-9bd4-bc2ca6fc7696/geometry>.

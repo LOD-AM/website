@@ -1,0 +1,95 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (29.30889 40.48917)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/8feca6e1-98fd-4838-a18c-e801c952cce8"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Ilıpınar"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Ilıpınar",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/76f81306-49a3-41e4-a4ac-354d355bffb8"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/857d6c08-47b7-4283-95c1-0b5f8ec0f33f"
+    }
+   ]
+  }
+ ]
+}

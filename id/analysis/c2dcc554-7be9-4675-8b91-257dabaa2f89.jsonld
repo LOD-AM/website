@@ -1,0 +1,395 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse MA-175671 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 82–133, Hishuley Carmel)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis MA-175671 of Ingot, various or unspecified, raw material (no. 82–133, Hishuley Carmel)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/cu"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "MA-175671"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Fe: <96 µg/g; Co: <15 µg/g; printed in µg/g, except Sn: Cu 20, Pb 15, Bi 2, Ag 19, Sb 4, As 463, Fe <96, Ni 51, Co <15, Mn 18, Au 135; also Nb 1.8, In <1.6, Ta <1; semi-quantitative (italics), not entered: Zn, Te, W; Q-ICP-MS on solution"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/3775362d-f424-4ce0-b382-a96b1c81556e"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/b6a42145-ba81-45dc-91ae-3adeb0e8d342"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0019",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0463",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0135",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0002",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.0015",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.002",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.0096",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/mn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0018",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0051",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0015",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0004",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "99.92",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/c2dcc554-7be9-4675-8b91-257dabaa2f89/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 82–133, Hishuley Carmel) (MA-175671)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ingot, various or unspecified, raw material (no. 82–133, Hishuley Carmel) (MA-175671)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

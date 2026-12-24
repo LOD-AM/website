@@ -1,0 +1,58 @@
+# Chemical analysis 10 of Metal pin, metal rod (no. 277k/3, Harappa)
+# https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 10 von Metallstift, Metallstab (Nr. 277k/3, Harappa)"@de, "Chemical analysis 10 of Metal pin, metal rod (no. 277k/3, Harappa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/as>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/fe>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/ni>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/pb>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sb>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sn>, <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sample>;
+    dcterms:identifier "10";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "U.M. (unaltered metal)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/402b853a-6c60-4ea2-9207-9632e5b50890>.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/110766ba-7e0d-43b4-81fa-bf014a6ec3ec>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sample>.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.60;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.29;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.20;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 3.60;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/63eacea5-ef0e-4023-a7a3-5d2c3955017b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 277k/3, Harappa) (10)"@de, "Sample from Metal pin, metal rod (no. 277k/3, Harappa) (10)"@en.

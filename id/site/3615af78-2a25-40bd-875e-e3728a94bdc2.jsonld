@@ -1,0 +1,96 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (59.307 37.523)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Тайчанак-депе"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Taichanak-Depe",
+     "@language": "en"
+    },
+    {
+     "@value": "Тайчанак-депе",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/3615af78-2a25-40bd-875e-e3728a94bdc2/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/433c9255-8318-4650-8551-78ea8e11a56e"
+    }
+   ]
+  }
+ ]
+}

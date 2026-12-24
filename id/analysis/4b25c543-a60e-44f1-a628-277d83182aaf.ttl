@@ -1,0 +1,71 @@
+# Chemical analysis of Knife, form unspecified (no. Ro.08/Etd.15 / Etd_1140, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Messer, Form unbestimmt (Nr. Ro.08/Etd.15 / Etd_1140, Resuloğlu)"@de, "Chemical analysis of Knife, form unspecified (no. Ro.08/Etd.15 / Etd_1140, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/ag>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/as>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/au>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/bi>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/co>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/fe>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/ni>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/pb>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sb>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sn>, <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sample>;
+    crm:P3_has_note "blade; alloy type Cu-Sn; Table 2, no. 167";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a8e0a840-ecca-467c-89dd-98c302420bf3>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sample>.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 9.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4b25c543-a60e-44f1-a628-277d83182aaf/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. Ro.08/Etd.15 / Etd_1140, Resuloğlu)"@de, "Sample from Knife, form unspecified (no. Ro.08/Etd.15 / Etd_1140, Resuloğlu)"@en.

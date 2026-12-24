@@ -1,0 +1,49 @@
+# Lead isotope analysis 1 of Cup (no. M28, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 1 von Tasse (Nr. M28, Resuloğlu)"@de, "Lead isotope analysis 1 of Cup (no. M28, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/sample>;
+    dcterms:identifier "1";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0a11c76f-61aa-4bcd-88ef-4295036f0b53>;
+    crm:P3_has_note "206Pb/204Pb printed 187411, without the decimal point; 208Pb/207Pb 2.4819; TIMS (Thermo Fisher Triton)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0d946b4e-e26f-4ccb-923d-8532839886d6>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/sample>.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.7411.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.7003.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8377.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.9667.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0792.
+<https://w3id.org/lod-am/id/analysis/09b52eb6-e79a-4e47-bd4d-e5d1cc257aaa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tasse (Nr. M28, Resuloğlu) (1)"@de, "Sample from Cup (no. M28, Resuloğlu) (1)"@en.

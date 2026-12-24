@@ -1,0 +1,245 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse F220-m von Keulenkopf (Nr. F220, Fazael 2)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis F220-m of Macehead (no. F220, Fazael 2)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sb"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "F220-m"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "SEM-EDS pseudo-bulk; metallographic group: Low polymet; inclusions, corrosion, polishing powder: SiO2 7.49 / 6.80; section F220-c is left out: almost no metal in it, as the authors say; mean of 2 analyses of the section (one mean per object): Cu 92.51 / 93.20"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/fd627a3d-9132-477d-b02e-4828f0b378dd"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/6a996918-e267-40d9-b003-be943e24696d"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/as",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f3e74e06-1ec4-4f70-88b4-0af697243e17/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Keulenkopf (Nr. F220, Fazael 2) (F220-m)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Macehead (no. F220, Fazael 2) (F220-m)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

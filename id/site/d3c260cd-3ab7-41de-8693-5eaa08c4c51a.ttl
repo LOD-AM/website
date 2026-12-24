@@ -1,0 +1,23 @@
+# Mohenjo-daro
+# https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (68.13698 27.32207)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/57b48fce-3f00-4be3-915d-6e473861e46e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/geometry>.
+<https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Mohenjo-daro";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a> a crm:E27_Site;
+    rdfs:label "Mohenjo-daro"@en, "موہن جو دڑو"@ur;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/d3c260cd-3ab7-41de-8693-5eaa08c4c51a/location>.

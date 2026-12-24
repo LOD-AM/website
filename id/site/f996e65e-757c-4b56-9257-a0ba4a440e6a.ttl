@@ -1,0 +1,24 @@
+# Stara Maiachka
+# https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (33.1818 46.5107)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/geometry>.
+<https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Маячки (клад)";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a> a crm:E27_Site;
+    rdfs:label "Stara Maiachka"@en, "Стара Маячка"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f996e65e-757c-4b56-9257-a0ba4a440e6a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/ea4e75ff-fee2-4228-a614-5407c5b29056>.

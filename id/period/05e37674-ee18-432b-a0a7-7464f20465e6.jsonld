@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/05e37674-ee18-432b-a0a7-7464f20465e6/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-1000"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-800"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/05e37674-ee18-432b-a0a7-7464f20465e6",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Atlym",
+     "@language": "de"
+    },
+    {
+     "@value": "Atlym",
+     "@language": "en"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/05e37674-ee18-432b-a0a7-7464f20465e6/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/9db19199-f8d6-43d0-9003-3a3b93822115"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/b002f6dc-fb53-4e65-939d-36ecee0df1cc"
+    }
+   ]
+  }
+ ]
+}

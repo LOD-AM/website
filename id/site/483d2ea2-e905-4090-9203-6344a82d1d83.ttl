@@ -1,0 +1,24 @@
+# Geologicheskoe III
+# https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/geometry> a geo:Geometry;
+    geo:asWKT "POINT (63.36667 60.975)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Геологическое III";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/48559306-92ac-4069-ae53-337bf3284bdd>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/geometry>.
+<https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83> a crm:E27_Site;
+    rdfs:label "Geologicheskoe III"@en, "Геологическое III"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/483d2ea2-e905-4090-9203-6344a82d1d83/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/5ee02198-5e34-401f-a8c6-04ee64af6c8d>, <https://w3id.org/lod-am/id/period/ee568ba1-9d4c-49dd-acb5-4022830eb7c9>.

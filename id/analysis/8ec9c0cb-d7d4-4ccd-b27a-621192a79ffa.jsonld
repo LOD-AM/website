@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 49723 von Flachdolch oder Dolch, unbestimmt (Nr. 49723, Blizhnyaya Igumenka)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 49723 of Flat dagger or dagger, unspecified (no. 49723, Blizhnyaya Igumenka)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "49723"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: main component; Pb: <0,04; group: Cu (Zn)"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/c8686e6d-6735-4448-a312-a4c52875c902"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/75d86c54-e15e-4ce2-8283-f004c5e7926f"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.06",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.02",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/au",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/co",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.38",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.05",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.04",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.03",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.54",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ec9c0cb-d7d4-4ccd-b27a-621192a79ffa/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Flachdolch oder Dolch, unbestimmt (Nr. 49723, Blizhnyaya Igumenka) (49723)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Flat dagger or dagger, unspecified (no. 49723, Blizhnyaya Igumenka) (49723)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

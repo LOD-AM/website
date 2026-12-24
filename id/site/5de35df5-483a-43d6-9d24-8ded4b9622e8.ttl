@@ -1,0 +1,23 @@
+# Abzakovo
+# https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8> a crm:E27_Site;
+    rdfs:label "Abzakovo"@en, "Абзаково"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/c13cb5a6-2cb3-4918-adbe-29f97b98cff9>.
+<https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (58.48 52.8)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Абзаково";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/5de35df5-483a-43d6-9d24-8ded4b9622e8/geometry>.

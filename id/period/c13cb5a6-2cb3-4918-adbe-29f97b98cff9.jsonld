@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/c13cb5a6-2cb3-4918-adbe-29f97b98cff9/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-1900"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-1450"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/c13cb5a6-2cb3-4918-adbe-29f97b98cff9",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Alakul",
+     "@language": "de"
+    },
+    {
+     "@value": "Alakul",
+     "@language": "en"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/c13cb5a6-2cb3-4918-adbe-29f97b98cff9/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/0f083c0b-885e-4764-80af-8e6ff0fc539d"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/b002f6dc-fb53-4e65-939d-36ecee0df1cc"
+    }
+   ]
+  }
+ ]
+}

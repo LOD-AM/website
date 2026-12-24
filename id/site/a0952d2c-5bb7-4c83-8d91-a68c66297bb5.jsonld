@@ -1,0 +1,91 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Belyy Yar",
+     "@language": "en"
+    },
+    {
+     "@value": "Белый Яр",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (73.25 63.27)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Белый Яр"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/48559306-92ac-4069-ae53-337bf3284bdd"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a0952d2c-5bb7-4c83-8d91-a68c66297bb5/geometry"
+    }
+   ]
+  }
+ ]
+}

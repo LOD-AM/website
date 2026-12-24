@@ -1,0 +1,23 @@
+# Kubanka
+# https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da> a crm:E27_Site;
+    rdfs:label "Kubanka"@en, "Кубанка"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b2913ea0-5d49-4ea2-ad63-d0a738b6cd8e>.
+<https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/geometry> a geo:Geometry;
+    geo:asWKT "POINT (52.3 52.44)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Кубанка";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e920ae56-0997-43bf-9780-c4294c82e2da/geometry>.

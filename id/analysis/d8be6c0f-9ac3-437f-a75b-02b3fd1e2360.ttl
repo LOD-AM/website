@@ -1,0 +1,65 @@
+# Chemical analysis 1 of Flat adze, blade transverse to the haft (no. 1, Dvin)
+# https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1 von Flachbeil, quer (Nr. 1, Dvin)"@de, "Chemical analysis 1 of Flat adze, blade transverse to the haft (no. 1, Dvin)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/ag>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/as>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/bi>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/fe>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/ni>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/pb>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sb>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sn>, <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sample>;
+    dcterms:identifier "1";
+    crm:P3_has_note "Sn: <0.01; Ag: <0.01; Bi: <0.01; Sb: <0.01; Cr 0.07 (as printed); upper limits from the text, p. 49";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/168c57cd-98c2-489e-a86b-5bcd29eb8c41>.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/bbdd776d-cf38-4a34-8cee-46011f9a5f55>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sample>.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 4.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.16;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.10;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8be6c0f-9ac3-437f-a75b-02b3fd1e2360/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachbeil, quer (Nr. 1, Dvin) (1)"@de, "Sample from Flat adze, blade transverse to the haft (no. 1, Dvin) (1)"@en.

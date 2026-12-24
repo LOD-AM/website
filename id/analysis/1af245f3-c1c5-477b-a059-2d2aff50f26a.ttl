@@ -1,0 +1,54 @@
+# Chemical analysis F4-107-m of Axe, unspecified (no. F4-107, Fazael (sub-site not stated))
+# https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse F4-107-m von Beil oder Axt, unbestimmt (Nr. F4-107, Fazael (sub-site not stated))"@de, "Chemical analysis F4-107-m of Axe, unspecified (no. F4-107, Fazael (sub-site not stated))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ag>, <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/as>, <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/bi>, <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ni>, <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/pb>, <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sb>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample>;
+    dcterms:identifier "F4-107-m";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0>;
+    crm:P3_has_note "SEM-EDS pseudo-bulk; metallographic group: Unalloyed copper; inclusions, corrosion, polishing powder: SiO2 24.42 / 23.72; mean of 2 analyses of the section (one mean per object): Cu 75.58 / 76.28";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/fd627a3d-9132-477d-b02e-4828f0b378dd>.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a1183cae-13d5-42c9-a56b-5050947dcbe1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample>.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Beil oder Axt, unbestimmt (Nr. F4-107, Fazael (sub-site not stated)) (F4-107-m)"@de, "Sample from Axe, unspecified (no. F4-107, Fazael (sub-site not stated)) (F4-107-m)"@en.

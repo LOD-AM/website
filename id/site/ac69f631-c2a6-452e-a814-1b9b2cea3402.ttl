@@ -1,0 +1,23 @@
+# Knossos
+# https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/geometry> a geo:Geometry;
+    geo:asWKT "POINT (25.1631 35.2978)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/fe6cf407-2d10-4168-970c-2fe5c61315c3>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/geometry>.
+<https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Knossos";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402> a crm:E27_Site;
+    rdfs:label "Knossos"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ac69f631-c2a6-452e-a814-1b9b2cea3402/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/36844f4a-ad50-464f-a43b-e534191eb1d1>, <https://w3id.org/lod-am/id/period/5faf0715-3d03-4974-88ff-0e51de92263b>, <https://w3id.org/lod-am/id/period/8b605c30-ca89-46bf-b4b7-793332d8346b>, <https://w3id.org/lod-am/id/period/e2e90393-c2c8-45a9-b30b-095aab21db5b>.

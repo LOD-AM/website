@@ -1,0 +1,38 @@
+# Lead isotope analysis of Unknown (no. FT 7, Ftelia)
+# https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Unbekannt (Nr. FT 7, Ftelia)"@de, "Lead isotope analysis of Unknown (no. FT 7, Ftelia)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1eba9274-6ed4-465c-ae50-3a8e2c355f5d>.
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/99d95e55-0e7f-46d2-9943-4b7f99b9aa98>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/sample>.
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 19.043.
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.82735.
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.05794.
+<https://w3id.org/lod-am/id/analysis/b726b1a8-fa64-488f-a4f9-76974bd1e2de/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. FT 7, Ftelia)"@de, "Sample from Unknown (no. FT 7, Ftelia)"@en.

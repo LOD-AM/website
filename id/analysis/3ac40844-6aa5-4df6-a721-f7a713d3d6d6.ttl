@@ -1,0 +1,65 @@
+# Chemical analysis 336 of Awl (no. 336, Tepe Yahya)
+# https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 336 von Pfriem (Nr. 336, Tepe Yahya)"@de, "Chemical analysis 336 of Awl (no. 336, Tepe Yahya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/ag>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/as>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/bi>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/co>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/ni>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/pb>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sb>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sn>, <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sample>;
+    dcterms:identifier "336";
+    crm:P3_has_note "n.s. (below 100 ppm): Sn, Zn, Bi, Co; Table 1; by electron microprobe: As; also printed (ppm): Mg n.s., V 804.52; Cu: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ca5dc6e6-906b-41bb-ad34-d97928574bf4>.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b950c380-b035-4270-8645-8406cb996075>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sample>.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.083393;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 5.79968;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.035393;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.168888;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.010101;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ac40844-6aa5-4df6-a721-f7a713d3d6d6/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 336, Tepe Yahya) (336)"@de, "Sample from Awl (no. 336, Tepe Yahya) (336)"@en.

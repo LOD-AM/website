@@ -1,0 +1,96 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Nikolskoye (Beloye Ozero)",
+     "@language": "en"
+    },
+    {
+     "@value": "Никольское",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/904e73aa-3431-4ebd-b90a-8b68d2da0aa6"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (37.9785 60.263)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Никольское"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_area"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/2ac268e1-6dfc-43cd-9212-59cc4e54f5cb"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/7bb1a76b-ea3f-4500-84c9-c6921df2898d/geometry"
+    }
+   ]
+  }
+ ]
+}

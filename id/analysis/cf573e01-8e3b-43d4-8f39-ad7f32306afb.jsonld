@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse Tr-19/6 von Lanzenspitze, unbestimmt (Nr. 66.TMKC.11-14, Tülintepe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis Tr-19/6 of Spearhead, unspecified (no. 66.TMKC.11-14, Tülintepe)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "Tr-19/6"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 4"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/a89f85da-3b0e-4b65-a0b5-44d05a139c19"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/8239abf3-3846-492b-a2b5-58ad101da250"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.05305",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.8312",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.0687",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cf573e01-8e3b-43d4-8f39-ad7f32306afb/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Lanzenspitze, unbestimmt (Nr. 66.TMKC.11-14, Tülintepe) (Tr-19/6)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Spearhead, unspecified (no. 66.TMKC.11-14, Tülintepe) (Tr-19/6)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse MA-206614 von Pfriem (Nr. D03.0257, Hisarlık (Troy))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis MA-206614 of Awl (no. D03.0257, Hisarlık (Troy))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/se"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "MA-206614"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Fe <0.05; Co <0.05; Ni <0.05; Se <0.05; Ag <0.05; Sn <0.05; Sb <0.05; Pb <0.05; Cu by difference, as printed; µ-XRF (Fischerscope XAN 150, standard-free); Table 1"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/f8f85c5c-29a5-4f9b-a2c2-2e76962a696d"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/9bbc9c2f-a9f4-497c-af15-06f02cac96da"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "4.496",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/co",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/se",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27568"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4ddcf234-9d01-48e2-be16-5b8f810e197f/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Pfriem (Nr. D03.0257, Hisarlık (Troy)) (MA-206614)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Awl (no. D03.0257, Hisarlık (Troy)) (MA-206614)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

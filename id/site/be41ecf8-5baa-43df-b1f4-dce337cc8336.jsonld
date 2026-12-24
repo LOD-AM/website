@@ -1,0 +1,96 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Tamar-Utkul VIII",
+     "@language": "en"
+    },
+    {
+     "@value": "Тамар-Уткуль VIII",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (55.0165 51.08529)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "мог. Тамар-Уткуль VIII"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/be41ecf8-5baa-43df-b1f4-dce337cc8336/geometry"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+# Chemical analysis HN-13211 of Pin, special or unspecified form (no. HN-13211, Hacınebi)
+# https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse HN-13211 von Nadel, Sonderform, Form unbestimmt (Nr. HN-13211, Hacınebi)"@de, "Chemical analysis HN-13211 of Pin, special or unspecified form (no. HN-13211, Hacınebi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/ag>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/as>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/bi>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/fe>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/ni>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/pb>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sb>, <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sample>;
+    dcterms:identifier "HN-13211";
+    crm:P3_has_note "Sn: not determined; Co: not determined; Table 1; the method is not named for the metal objects: atomic absorption, as for the prills of the same table";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/2c5c6902-794a-4239-9829-4315091425a6>.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8131e6fd-1d9e-4eaf-bb21-05d26aea831c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sample>.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.16;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f492b4e-5829-4fd8-be33-a7770cf975eb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. HN-13211, Hacınebi) (HN-13211)"@de, "Sample from Pin, special or unspecified form (no. HN-13211, Hacınebi) (HN-13211)"@en.

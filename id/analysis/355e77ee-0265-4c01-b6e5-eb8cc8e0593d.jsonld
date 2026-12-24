@@ -1,0 +1,290 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d",
+   "@type": [
+    "afp:AFP_0002680",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 10 von Blechstück (Paravani (kurgan XL))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 10 of Piece of sheet metal (Paravani (kurgan XL))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "10"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: ფუძე (base); Zn: <0,05; Ag: ~0,1; Fe: კვალი (traces); Ni: >კვალი (more than traces); Au: უ/კვ (insignificant traces); quoted from Gambashidze et al. 2010; also printed: Ti <კვალი (less than traces)"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/dd10c14e-340f-4886-bcee-b2822e5e6b94"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/caa2c26c-0e78-4d08-9faf-a73b5d4e7145"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.8",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.02",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/co",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/mn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.04",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.05",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/355e77ee-0265-4c01-b6e5-eb8cc8e0593d/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Blechstück (Paravani (kurgan XL)) (10)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Piece of sheet metal (Paravani (kurgan XL)) (10)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

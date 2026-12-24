@@ -1,0 +1,51 @@
+# Chemical analysis of Spiral tube bead (no. погр. 1 нах. 29, Shushuk, archaeological complex)
+# https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Spiralröllchen (Nr. погр. 1 нах. 29, Shushuk, archaeological complex)"@de, "Chemical analysis of Spiral tube bead (no. погр. 1 нах. 29, Shushuk, archaeological complex)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/as>, <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/fe>, <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/ni>, <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/pb>, <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sb>, <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sample>;
+    crm:P3_has_note "Table 1, no. 12; group Cu+As+Sn+Sb";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/03452820-ead3-4280-8224-967b4f6bbf40>.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/be91611a-7033-4a76-8a97-e3913decc447>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sample>.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.27;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 1.63;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 1.95;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/870d8f41-e1a4-4181-aa93-efcede0c3b93/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Spiralröllchen (Nr. погр. 1 нах. 29, Shushuk, archaeological complex)"@de, "Sample from Spiral tube bead (no. погр. 1 нах. 29, Shushuk, archaeological complex)"@en.

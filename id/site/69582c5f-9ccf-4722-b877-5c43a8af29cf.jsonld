@@ -1,0 +1,91 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chervonohorod",
+     "@language": "en"
+    },
+    {
+     "@value": "Червоногород",
+     "@language": "uk"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/location"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (25.5931 48.804)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Червоноград Тернопольской обл."
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/69582c5f-9ccf-4722-b877-5c43a8af29cf/geometry"
+    }
+   ]
+  }
+ ]
+}

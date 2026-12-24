@@ -1,0 +1,245 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse F4-107-m von Beil oder Axt, unbestimmt (Nr. F4-107, Fazael (sub-site not stated))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis F4-107-m of Axe, unspecified (no. F4-107, Fazael (sub-site not stated))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sb"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "F4-107-m"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "SEM-EDS pseudo-bulk; metallographic group: Unalloyed copper; inclusions, corrosion, polishing powder: SiO2 24.42 / 23.72; mean of 2 analyses of the section (one mean per object): Cu 75.58 / 76.28"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/fd627a3d-9132-477d-b02e-4828f0b378dd"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/a1183cae-13d5-42c9-a56b-5050947dcbe1"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/as",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1af245f3-c1c5-477b-a059-2d2aff50f26a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Beil oder Axt, unbestimmt (Nr. F4-107, Fazael (sub-site not stated)) (F4-107-m)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Axe, unspecified (no. F4-107, Fazael (sub-site not stated)) (F4-107-m)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

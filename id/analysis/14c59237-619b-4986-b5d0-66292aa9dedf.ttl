@@ -1,0 +1,64 @@
+# Chemical analysis of Pendant, unspecified (Zolotarevka 3)
+# https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Anhänger, unbestimmt (Zolotarevka 3)"@de, "Chemical analysis of Pendant, unspecified (Zolotarevka 3)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/ag>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/as>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/cu>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/fe>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/ni>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/pb>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sb>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sn>, <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/2c34e858-d441-4096-8586-a706412eefd2>;
+    crm:P3_has_note "Table 1, no. 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/41b765f0-893d-48fc-9ffd-49e0c5ed7886>.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ddc7884f-2f84-4c87-8d03-7a97fbb8f537>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sample>.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.28;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 1.46;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.65;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 96.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/14c59237-619b-4986-b5d0-66292aa9dedf/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Zolotarevka 3)"@de, "Sample from Pendant, unspecified (Zolotarevka 3)"@en.

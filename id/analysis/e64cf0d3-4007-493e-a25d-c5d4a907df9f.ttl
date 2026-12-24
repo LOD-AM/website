@@ -1,0 +1,70 @@
+# Chemical analysis 50301 of Bead (no. 50301, Këndelen 1)
+# https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50301 von Perle (Nr. 50301, Këndelen 1)"@de, "Chemical analysis 50301 of Bead (no. 50301, Këndelen 1)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/ag>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/as>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/bi>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/co>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/fe>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/ni>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/pb>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sb>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sn>, <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sample>;
+    dcterms:identifier "50301";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; Pb: <0,05; group: Cu+As (Sb, Sn); монолит, размер меньше нормы, полностью патенизирован";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d3ac091b-4c31-488a-8e97-95110a2a55d5>.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a5f6b2bc-9fa0-4010-9349-34e3b5394989>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sample>.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.62;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.05;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.27;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e64cf0d3-4007-493e-a25d-c5d4a907df9f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 50301, Këndelen 1) (50301)"@de, "Sample from Bead (no. 50301, Këndelen 1) (50301)"@en.

@@ -1,0 +1,24 @@
+# Kalach-na-Donu
+# https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8> a crm:E27_Site;
+    rdfs:label "Kalach-na-Donu"@en, "Калач-на-Дону"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/c7122c54-aade-4b69-8f88-572d3c12ec36>.
+<https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.52638 48.69099)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Калач н/Дону";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/28d3ff20-c27f-4f0b-b924-24cf766280e8/geometry>.

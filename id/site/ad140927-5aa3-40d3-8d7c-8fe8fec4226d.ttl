@@ -1,0 +1,24 @@
+# Rishon LeZion
+# https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.78939 31.97102)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/geometry>.
+<https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Rishon le-Zion";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d> a crm:E27_Site;
+    rdfs:label "Rishon LeZion"@en, "ראשון לציון"@he;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/817a43de-ae38-47fc-ba6d-69c516f5f096>, <https://w3id.org/lod-am/id/period/8a1ba076-ce86-44b7-bef7-203e4bef358a>, <https://w3id.org/lod-am/id/period/ce892406-e6f0-494d-986a-97d846595d69>.

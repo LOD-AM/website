@@ -1,0 +1,39 @@
+# Lead isotope analysis of Pin, special or unspecified form (no. 315:A81, Lapithos)
+# https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Nadel, Sonderform, Form unbestimmt (Nr. 315:A81, Lapithos)"@de, "Lead isotope analysis of Pin, special or unspecified form (no. 315:A81, Lapithos)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Table 2.ii";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4433fe9e-3945-4084-8266-08fd838ea762>.
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9f97bee9-8558-446d-be1c-8a5f668a43fc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/sample>.
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.608.
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.84328.
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.08630.
+<https://w3id.org/lod-am/id/analysis/21806c4b-07ae-4761-9d26-3de15750daea/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 315:A81, Lapithos)"@de, "Sample from Pin, special or unspecified form (no. 315:A81, Lapithos)"@en.

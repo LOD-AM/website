@@ -1,0 +1,24 @@
+# Ustyanka
+# https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b> a crm:E27_Site;
+    rdfs:label "Ustyanka"@en, "Устьянка"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/904e73aa-3431-4ebd-b90a-8b68d2da0aa6>.
+<https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/geometry> a geo:Geometry;
+    geo:asWKT "POINT (78.7425 53.4527)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Устьянка, Бурлинский р-н, Алтайский край, комплекс";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/0856338d-1197-488c-8094-9b80131b197b/geometry>.

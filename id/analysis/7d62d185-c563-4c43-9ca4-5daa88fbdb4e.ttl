@@ -1,0 +1,70 @@
+# Chemical analysis 16177 of Awl (no. 16177, Kastri (Syros))
+# https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 16177 von Pfriem (Nr. 16177, Kastri (Syros))"@de, "Chemical analysis 16177 of Awl (no. 16177, Kastri (Syros))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/ag>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/as>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/au>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/co>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/fe>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/ni>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sb>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/se>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sn>, <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sample>;
+    dcterms:identifier "16177";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Zn: <0.008; Table 2; Ni by electron microprobe; also printed (ppm): In 0.25, Cr <20; Cu, Pb, Bi, S: not reported in Table 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b84056c2-71ab-48bb-be7c-e8cf576c6998>.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/59716c2e-6b7f-4ba3-8e7b-1ebf6f702352>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sample>.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0413;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.73;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00051;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.43;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.1155;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.008;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7d62d185-c563-4c43-9ca4-5daa88fbdb4e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 16177, Kastri (Syros)) (16177)"@de, "Sample from Awl (no. 16177, Kastri (Syros)) (16177)"@en.

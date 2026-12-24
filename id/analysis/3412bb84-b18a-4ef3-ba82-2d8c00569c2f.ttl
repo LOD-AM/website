@@ -1,0 +1,48 @@
+# Chemical analysis of Pin, special or unspecified form (no. A, Tepe Meymanatabad)
+# https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Nadel, Sonderform, Form unbestimmt (Nr. A, Tepe Meymanatabad)"@de, "Chemical analysis of Pin, special or unspecified form (no. A, Tepe Meymanatabad)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/as>, <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/fe>, <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/mn>, <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/ni>, <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/s>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/e688de1f-d35f-43b0-ab9e-7c56d3cdc090>;
+    crm:P3_has_note "also printed: Si 2.91, K 0.87, Cl 0.84, Ca 0.74, Ti 0.10, V 0.06, Cr: 0.04";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f1277ce6-0d1c-4b1b-a578-420453a1b66b>.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/dff79599-bf8e-4b0c-815a-bb021f7bef0b>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/sample>.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.73;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.96;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.68;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3412bb84-b18a-4ef3-ba82-2d8c00569c2f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. A, Tepe Meymanatabad)"@de, "Sample from Pin, special or unspecified form (no. A, Tepe Meymanatabad)"@en.

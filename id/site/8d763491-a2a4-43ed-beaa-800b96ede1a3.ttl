@@ -1,0 +1,23 @@
+# Obukhivka (Mykolaiv)
+# https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3> a crm:E27_Site;
+    rdfs:label "Obukhivka (Mykolaiv)"@en, "Обухівка"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/location>.
+<https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/geometry> a geo:Geometry;
+    geo:asWKT "POINT (31.4762 47.9806)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Обуховка Николаевской обл.";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/8d763491-a2a4-43ed-beaa-800b96ede1a3/geometry>.

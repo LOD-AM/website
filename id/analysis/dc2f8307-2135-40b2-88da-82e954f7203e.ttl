@@ -1,0 +1,41 @@
+# Lead isotope analysis AAN174 of Spiral, wire spiral, wire ring (no. AAN174, Gözlükule)
+# https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse AAN174 von Spirale, Drahtspirale, Drahtring (Nr. AAN174, Gözlükule)"@de, "Lead isotope analysis AAN174 of Spiral, wire spiral, wire ring (no. AAN174, Gözlükule)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/sample>;
+    dcterms:identifier "AAN174";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192>;
+    crm:P3_has_note "Table 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042>.
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/61f81e8f-769d-49ab-9cdb-b3eb7026ed14>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/sample>.
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.052735.
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.82968.
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.06954.
+<https://w3id.org/lod-am/id/analysis/dc2f8307-2135-40b2-88da-82e954f7203e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Spirale, Drahtspirale, Drahtring (Nr. AAN174, Gözlükule) (AAN174)"@de, "Sample from Spiral, wire spiral, wire ring (no. AAN174, Gözlükule) (AAN174)"@en.

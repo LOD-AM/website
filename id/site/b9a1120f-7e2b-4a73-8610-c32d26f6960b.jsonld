@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Loshniv",
+     "@language": "en"
+    },
+    {
+     "@value": "Лошнів",
+     "@language": "uk"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/3be1b3e0-5f54-4c3d-9ea3-9092236b5349"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (25.717751 49.361774)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Loshniv"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/geometry"
+    }
+   ]
+  }
+ ]
+}

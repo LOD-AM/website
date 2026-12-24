@@ -1,0 +1,77 @@
+# Chemical analysis 1361 of Sheet-metal disc (no. 1361, Velyka Kosnytsia)
+# https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1361 von Blechscheibe (Nr. 1361, Velyka Kosnytsia)"@de, "Chemical analysis 1361 of Sheet-metal disc (no. 1361, Velyka Kosnytsia)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/ag>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/as>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/bi>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/co>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/fe>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/ni>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/p>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/pb>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/s>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sb>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sn>, <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/te>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sample>;
+    dcterms:identifier "1361";
+    crm:P3_has_note "other elements as printed: Cl 0,66, Si 0,442, Ca 0,056, Cr 0,031; method not printed, XRF inferred from the elements";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d494e83d-53e8-4f2c-80b0-c9b2fcc79ed4>.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/691bd000-ab58-4e20-9ba0-6a53700d1d37>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sample>.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.049;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.024;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.505;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.041;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6f917454-3664-40fd-90a7-5ae16c3f4dcb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechscheibe (Nr. 1361, Velyka Kosnytsia) (1361)"@de, "Sample from Sheet-metal disc (no. 1361, Velyka Kosnytsia) (1361)"@en.

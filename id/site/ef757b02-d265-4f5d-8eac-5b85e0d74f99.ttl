@@ -1,0 +1,24 @@
+# Murdychev
+# https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99> a crm:E27_Site;
+    rdfs:label "Murdychev"@en, "Мурдычев"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/904e73aa-3431-4ebd-b90a-8b68d2da0aa6>.
+<https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/geometry> a geo:Geometry;
+    geo:asWKT "POINT (37.61581 49.71003)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Мурдычев, Купянский у., Харьковская губ., н";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ef757b02-d265-4f5d-8eac-5b85e0d74f99/geometry>.

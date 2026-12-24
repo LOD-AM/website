@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Shaytanskoye Ozero II",
+     "@language": "en"
+    },
+    {
+     "@value": "Шайтанское озеро II",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/location"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (60.12 57.32)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/5dd9f4c2-27e5-4cf0-98ab-fb5539e66612/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Шайтанское озеро II"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  }
+ ]
+}

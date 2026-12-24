@@ -1,0 +1,64 @@
+# Chemical analysis of Socketed spearhead (no. A135/2, Borodino)
+# https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Tüllenlanzenspitze (Nr. A135/2, Borodino)"@de, "Chemical analysis of Socketed spearhead (no. A135/2, Borodino)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/ag>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/as>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/au>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/bi>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/cu>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/ni>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/pb>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sb>, <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fdd66d29-407b-416e-88d4-06fea2cb9a22>;
+    crm:P3_has_note "ICP-AES and ICP-MS (АСИЦ ИПТМ РАН); Hommel et al. 2019b, Table 1; Hg: 0,00051; Pd: < 0,00005; Pt: 0,000034";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/040ff3e6-4328-4cce-a9e4-84e7e7bd8d52>.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7f412179-a921-4c5d-870c-d257721911cf>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sample>.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 68.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.16;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.0057;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.0016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 31.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0089;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0087;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.00052;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5c73ea13-c001-41cd-a65b-d47a09d08819/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenlanzenspitze (Nr. A135/2, Borodino)"@de, "Sample from Socketed spearhead (no. A135/2, Borodino)"@en.

@@ -1,0 +1,23 @@
+# Annin Ostrov
+# https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73> a crm:E27_Site;
+    rdfs:label "Annin Ostrov"@en, "Аннин остров"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/location>.
+<https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/geometry> a geo:Geometry;
+    geo:asWKT "POINT (60.21415 57.49233)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Ст. Аннин остров, Невьянский р-н";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/fde6e176-e863-4917-bc47-d2b4954a6c73/geometry>.

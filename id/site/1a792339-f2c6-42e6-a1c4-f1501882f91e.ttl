@@ -1,0 +1,24 @@
+# Sokuluk, hoard 2
+# https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e> a crm:E27_Site;
+    rdfs:label "Sokuluk, hoard 2"@en, "Сокулукский 2 клад"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628>.
+<https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (74.30257 42.85401)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Сокулукский 2 клад";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/916aa6fc-d87d-43f0-85c9-413e513ac175>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/1a792339-f2c6-42e6-a1c4-f1501882f91e/geometry>.

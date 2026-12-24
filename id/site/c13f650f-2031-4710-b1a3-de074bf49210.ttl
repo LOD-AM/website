@@ -1,0 +1,23 @@
+# Tanalyk
+# https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210> a crm:E27_Site;
+    rdfs:label "Tanalyk"@en, "Таналык"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/06e70047-1506-45d8-b082-ed96b64d4fcc>.
+<https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/geometry> a geo:Geometry;
+    geo:asWKT "POINT (58.17 52.1)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Таналык";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c13f650f-2031-4710-b1a3-de074bf49210/geometry>.

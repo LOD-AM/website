@@ -1,0 +1,58 @@
+# Chemical analysis 8 of Flat dagger or dagger, unspecified (Harappa)
+# https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 8 von Flachdolch oder Dolch, unbestimmt (Harappa)"@de, "Chemical analysis 8 of Flat dagger or dagger, unspecified (Harappa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/as>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/fe>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/ni>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/pb>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sb>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sn>, <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sample>;
+    dcterms:identifier "8";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "U.M. (unaltered metal)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/402b853a-6c60-4ea2-9207-9632e5b50890>.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3625b26c-4b0f-43a3-b072-8674e3dd969e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sample>.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 6.58;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 2.80;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.00;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe8262b4-2f94-4ca1-91fa-f17206485aa6/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Harappa) (8)"@de, "Sample from Flat dagger or dagger, unspecified (Harappa) (8)"@en.

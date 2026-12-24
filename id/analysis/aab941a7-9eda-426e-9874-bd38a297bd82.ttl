@@ -1,0 +1,74 @@
+# Chemical analysis 293 of Awl (no. 448, Krivoye Ozero)
+# https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 293 von Pfriem (Nr. 448, Krivoye Ozero)"@de, "Chemical analysis 293 of Awl (no. 448, Krivoye Ozero)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/ag>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/as>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/au>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/bi>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/co>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/fe>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/ni>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/pb>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sb>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sn>, <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sample>;
+    dcterms:identifier "293";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/2ec28e00-7a44-43e3-aff5-115c220d3046>;
+    crm:P3_has_note "Cu: main component; AES, Institute of Inorganic Chemistry SB RAS; structure no. 448";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5e57795a-1935-4a26-bdaf-9a005ca4fefa>.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b7573c94-1eef-4a75-9650-73055ef2aa3f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sample>.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.6;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.002;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aab941a7-9eda-426e-9874-bd38a297bd82/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 448, Krivoye Ozero) (293)"@de, "Sample from Awl (no. 448, Krivoye Ozero) (293)"@en.

@@ -1,0 +1,62 @@
+# Chemical analysis HZ293 of Sceptre-shaped ceremonial object (no. 1979YXFT:24, Fanba)
+# https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse HZ293 von Zepterförmiger Zeremonialgegenstand (Nr. 1979YXFT:24, Fanba)"@de, "Chemical analysis HZ293 of Sceptre-shaped ceremonial object (no. 1979YXFT:24, Fanba)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/ag>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/bi>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/fe>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/ni>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/pb>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/s>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sb>, <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sample>;
+    dcterms:identifier "HZ293";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/7347ef4e-aa85-4785-8eb0-23334049fa36>;
+    crm:P3_has_note "Sn: tr.; As: tr.; sample: broken section, middle part; oxygen 0.40, total 97.4";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4161aa2a-b37c-4ce3-b064-6be040a667c6>.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ef3b9b47-3416-4e60-a7b0-6fa35d822d44>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sample>.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f31a5a5-1079-400d-b5c6-0127a126d3db/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Zepterförmiger Zeremonialgegenstand (Nr. 1979YXFT:24, Fanba) (HZ293)"@de, "Sample from Sceptre-shaped ceremonial object (no. 1979YXFT:24, Fanba) (HZ293)"@en.

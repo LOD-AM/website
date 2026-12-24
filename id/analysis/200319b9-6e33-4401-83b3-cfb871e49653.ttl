@@ -1,0 +1,62 @@
+# Chemical analysis 42 of Unknown (İkiztepe)
+# https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 42 von Unbekannt (İkiztepe)"@de, "Chemical analysis 42 of Unknown (İkiztepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/as>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/bi>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/fe>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/ni>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/pb>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sb>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sn>, <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sample>;
+    dcterms:identifier "42";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f285c38c-db4b-4ede-8f4e-0994cf12eb00>;
+    crm:P3_has_note "printed as 0 (below 100 ppm): Bi, Sb, Ni";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/bdd20626-a69e-4182-8afe-7c5faff3e713>.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e0e11cc0-c8b4-4404-a909-e9d45c6beec7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sample>.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.115;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/200319b9-6e33-4401-83b3-cfb871e49653/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (İkiztepe) (42)"@de, "Sample from Unknown (İkiztepe) (42)"@en.

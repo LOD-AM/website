@@ -1,0 +1,70 @@
+# Chemical analysis P17 of Axe, unspecified (no. 17575, Brad)
+# https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse P17 von Beil oder Axt, unbestimmt (Nr. 17575, Brad)"@de, "Chemical analysis P17 of Axe, unspecified (no. 17575, Brad)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/ag>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/as>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/au>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/co>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/fe>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/ni>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sb>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/se>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sn>, <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sample>;
+    dcterms:identifier "P17";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "printed in ppm; other elements as printed: Hg –, Cr 360";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/44014a4f-78b5-4313-934a-ea9c5c955d64>.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f2f52489-6a26-48d3-99ae-13383b21b08c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sample>.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0046;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00029;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.00015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.752;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0278;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.00004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.4385;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.062;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0504;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a69c059d-0b8f-4532-98eb-83789ad48673/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Beil oder Axt, unbestimmt (Nr. 17575, Brad) (P17)"@de, "Sample from Axe, unspecified (no. 17575, Brad) (P17)"@en.

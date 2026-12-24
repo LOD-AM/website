@@ -1,0 +1,74 @@
+# Chemical analysis 50859 of Raw copper (no. 50859, Dongal)
+# https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50859 von Rohkupfer (Nr. 50859, Dongal)"@de, "Chemical analysis 50859 of Raw copper (no. 50859, Dongal)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/ag>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/as>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/au>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/bi>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/co>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/fe>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/ni>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/pb>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sb>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sn>, <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sample>;
+    dcterms:identifier "50859";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; group: Cu+Sn (As)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c1605952-8151-4ca8-96a5-2c0a50f1008f>.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2f6002e3-5635-4469-abfa-7f286cb4e6fe>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sample>.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 5.78;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/bedc734c-63b5-415f-b18d-81252711ceab/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Rohkupfer (Nr. 50859, Dongal) (50859)"@de, "Sample from Raw copper (no. 50859, Dongal) (50859)"@en.

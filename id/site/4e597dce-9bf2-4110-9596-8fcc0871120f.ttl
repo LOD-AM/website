@@ -1,0 +1,23 @@
+# Hala Sultan Tekke
+# https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f> a crm:E27_Site;
+    rdfs:label "Hala Sultan Tekke"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/aec3b16b-fc0e-436b-9a90-84c48279a374>.
+<https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (33.6068 34.8859)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Hala Sultan Tekke";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/4e597dce-9bf2-4110-9596-8fcc0871120f/geometry>.

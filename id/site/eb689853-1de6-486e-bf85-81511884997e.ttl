@@ -1,0 +1,22 @@
+# Samshvilde
+# https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e> a crm:E27_Site;
+    rdfs:label "Samshvilde"@en, "სამშვილდე"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>.
+<https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.5056 41.5072)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Samschwilde";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/geometry>.

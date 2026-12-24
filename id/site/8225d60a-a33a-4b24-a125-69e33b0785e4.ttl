@@ -1,0 +1,24 @@
+# Xushui
+# https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4> a crm:E27_Site;
+    rdfs:label "Xushui"@en, "湑水"@zh;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/63cdafd3-1ebe-44e6-8672-3b74ca0859a3>.
+<https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/geometry> a geo:Geometry;
+    geo:asWKT "POINT (107.38433 33.16246)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Xushui Village";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/06cabb8e-b7dd-4c80-9fcf-4aa460122aba>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/8225d60a-a33a-4b24-a125-69e33b0785e4/geometry>.

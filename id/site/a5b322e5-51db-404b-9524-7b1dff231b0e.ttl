@@ -1,0 +1,22 @@
+# Inozemtsevo
+# https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.0897 44.0985)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/geometry>.
+<https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Inocemzevo / Иноземцево";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e> a crm:E27_Site;
+    rdfs:label "Inozemtsevo"@en, "Иноземцево"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a5b322e5-51db-404b-9524-7b1dff231b0e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/08a9614b-cdd6-4fc8-8385-6e05d40b4ce8>.

@@ -1,0 +1,23 @@
+# Bolshaya Plavitsa
+# https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6> a crm:E27_Site;
+    rdfs:label "Bolshaya Plavitsa"@en, "Большая Плавица"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/61eb41cf-44f6-4e35-beb2-78c4e9c1ba84>.
+<https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/geometry> a geo:Geometry;
+    geo:asWKT "POINT (40.35 52.2)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Большая Плавица";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/78e07c15-c815-4a92-a0a8-e2e00d3840b6/geometry>.

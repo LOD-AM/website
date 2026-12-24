@@ -1,0 +1,24 @@
+# Farm No. 9
+# https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (59.53864 50.75779)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_uncertain;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/geometry>.
+<https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "М-к у фермы № 9";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f> a crm:E27_Site;
+    rdfs:label "Farm No. 9"@en, "ферма № 9"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/64433732-da5f-4a32-89cc-3306189be69f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/c59ee3bd-6b67-4cfb-a9b9-7e5cc5340a69>.

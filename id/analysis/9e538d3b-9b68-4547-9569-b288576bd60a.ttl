@@ -1,0 +1,70 @@
+# Chemical analysis S134 of Macehead (no. Nr. 725, Demircihüyük-Sarıket)
+# https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse S134 von Keulenkopf (Nr. Nr. 725, Demircihüyük-Sarıket)"@de, "Chemical analysis S134 of Macehead (no. Nr. 725, Demircihüyük-Sarıket)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/ag>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/as>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/au>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/bi>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/fe>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/ni>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/pb>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sb>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sn>, <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sample>;
+    dcterms:identifier "S134";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd>;
+    crm:P3_has_note "Sn: mean of the 4 readings with a number, 2 bdl; Pb: mean of the 3 readings with a number, 3 bdl; Bi: the only reading with a number, 5 bdl; mean of 6 readings (one mean per object): Rim (top): Cu 92.8, Sn 0.1, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.1, Sb 0.1, As 5.2, Fe 0.9, Ni 0.1, Au 0.1; Knob: Cu 95.3, Sn 0.1, Pb bdl, Zn 0.2, Bi bdl, Ag 0.1, Sb 0.1, As 3.2, Fe 0.3, Ni 0.1, Au 0.1; Knob: Cu 95.6, Sn bdl, Pb bdl, Zn 0.2, Bi bdl, Ag 0.1, Sb 0.1, As 2.9, Fe 0.3, Ni 0.1, Au 0.1; Rim (bottom): Cu 93.8, Sn 0.1, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.1, Sb 0.1, As 4.6, Fe 0.4, Ni 0.1, Au 0.1; Knob: Cu 94.9, Sn bdl, Pb bdl, Zn 0.2, Bi 0.1, Ag 0.1, Sb 0.1, As 3.6, Fe 0.3, Ni 0.1, Au 0.1; Rim (bottom): Cu 93.3, Sn 0.1, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.1, Sb 0.1, As 5.0, Fe 0.5, Ni 0.1, Au 0.1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2>.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f51d060d-350a-42d8-83be-f877fba5f9ac>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sample>.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 4.083;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.45;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e538d3b-9b68-4547-9569-b288576bd60a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Keulenkopf (Nr. Nr. 725, Demircihüyük-Sarıket) (S134)"@de, "Sample from Macehead (no. Nr. 725, Demircihüyük-Sarıket) (S134)"@en.

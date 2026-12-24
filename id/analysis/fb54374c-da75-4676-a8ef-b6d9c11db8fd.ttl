@@ -1,0 +1,78 @@
+# Chemical analysis 9600 of Macehead (no. 2188/34, Lchashen)
+# https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 9600 von Keulenkopf (Nr. 2188/34, Lchashen)"@de, "Chemical analysis 9600 of Macehead (no. 2188/34, Lchashen)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/ag>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/as>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/au>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/bi>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/co>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/fe>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/mn>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/ni>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/pb>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sb>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sn>, <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sample>;
+    dcterms:identifier "9600";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; the only table of the paper";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1eb5a4e9-a232-40f9-a458-c3707ae5c6f2>.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4c4d7fae-fd28-4e6d-ab60-d955b5f23224>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sample>.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.00048;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.021;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.025;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.035;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.028;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 20.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fb54374c-da75-4676-a8ef-b6d9c11db8fd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Keulenkopf (Nr. 2188/34, Lchashen) (9600)"@de, "Sample from Macehead (no. 2188/34, Lchashen) (9600)"@en.

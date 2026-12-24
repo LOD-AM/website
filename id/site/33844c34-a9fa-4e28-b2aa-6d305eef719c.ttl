@@ -1,0 +1,24 @@
+# Kurganskaya region
+# https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c> a crm:E27_Site;
+    rdfs:label "Kurganskaya region"@en, "Курганская обл."@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/f7f9d1fc-ae9a-41b0-9c4f-61ab8df284f7>.
+<https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/geometry> a geo:Geometry;
+    geo:asWKT "POINT (64.80833 55.45)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Курганская обл.";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/33844c34-a9fa-4e28-b2aa-6d305eef719c/geometry>.

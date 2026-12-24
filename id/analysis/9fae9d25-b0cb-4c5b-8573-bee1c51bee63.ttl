@@ -1,0 +1,65 @@
+# Chemical analysis 377 of Pin, special or unspecified form (no. 377, Tepe Yahya)
+# https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 377 von Nadel, Sonderform, Form unbestimmt (Nr. 377, Tepe Yahya)"@de, "Chemical analysis 377 of Pin, special or unspecified form (no. 377, Tepe Yahya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/ag>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/as>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/bi>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/co>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/ni>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/pb>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sb>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sn>, <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sample>;
+    dcterms:identifier "377";
+    crm:P3_has_note "n.s. (below 100 ppm): Sn, Pb, Zn, Bi, Sb, Ni, Co; Table 1; also printed (ppm): Mg n.s., V 868.33; Cu: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ca5dc6e6-906b-41bb-ad34-d97928574bf4>.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3a463abd-95b7-49d5-83ce-872fcd2b0a4b>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sample>.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.044738;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 3.65943;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9fae9d25-b0cb-4c5b-8573-bee1c51bee63/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 377, Tepe Yahya) (377)"@de, "Sample from Pin, special or unspecified form (no. 377, Tepe Yahya) (377)"@en.

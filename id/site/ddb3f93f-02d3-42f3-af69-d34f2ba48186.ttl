@@ -1,0 +1,23 @@
+# Bolshaya Yelnya
+# https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186> a crm:E27_Site;
+    rdfs:label "Bolshaya Yelnya"@en, "Большая Ельня"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/location>.
+<https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.11014 56.22066)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "С. Б. Ельня близ Горького";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ddb3f93f-02d3-42f3-af69-d34f2ba48186/geometry>.

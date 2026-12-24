@@ -1,0 +1,314 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Metallstift, Metallstab (Nr. mf 0874, Tal-e Malyan)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Metal pin, metal rod (no. mf 0874, Tal-e Malyan)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/s"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/295c8a3f-65b7-4128-8fef-8b026557eacc"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Sn: ≤0.070; Zn: ≤0.57; S: ≤0.010; Cl: ≤0.002"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/9a6f30d7-8735-4d07-9d7d-f3fb7f4738c9"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/2faffe20-76ac-4303-bc8a-5011437bf8d2"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.048",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.60",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.006",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.10",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.042",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/s",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.010",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.12",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.070",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.57",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dab1c773-171c-497a-8199-933fa498fbca/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Metallstift, Metallstab (Nr. mf 0874, Tal-e Malyan)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Metal pin, metal rod (no. mf 0874, Tal-e Malyan)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

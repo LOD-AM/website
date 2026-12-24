@@ -1,0 +1,39 @@
+# Chemical analysis of Sheet-metal bands, headbands (no. H IIIA-CF 55 X-10 in P. Rec. 22, Tepe Hissar (Damghan))
+# https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Blechbänder, Stirnbänder (Nr. H IIIA-CF 55 X-10 in P. Rec. 22, Tepe Hissar (Damghan))"@de, "Chemical analysis of Sheet-metal bands, headbands (no. H IIIA-CF 55 X-10 in P. Rec. 22, Tepe Hissar (Damghan))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/ag>, <https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/pb>, <https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sample>;
+    crm:P3_has_note "Fe: trace; undetermined 1.31";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/689efe2d-d54c-460b-b2cb-ba9e3e1c32ef>.
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e6a1ca01-5534-4d35-a31c-cfb81049954e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sample>.
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.35;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 2.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/cecef715-7fcf-4338-a90d-78b2ac29fbed/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechbänder, Stirnbänder (Nr. H IIIA-CF 55 X-10 in P. Rec. 22, Tepe Hissar (Damghan))"@de, "Sample from Sheet-metal bands, headbands (no. H IIIA-CF 55 X-10 in P. Rec. 22, Tepe Hissar (Damghan))"@en.

@@ -1,0 +1,66 @@
+# Chemical analysis 50219 of Bead (no. 50219, Shaytanskoye Ozero II)
+# https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50219 von Perle (Nr. 50219, Shaytanskoye Ozero II)"@de, "Chemical analysis 50219 of Bead (no. 50219, Shaytanskoye Ozero II)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/ag>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/as>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/bi>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/co>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/fe>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/ni>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/pb>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sb>, <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sample>;
+    dcterms:identifier "50219";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; Sn: >28,94; group: Cu+Sn";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d3ac091b-4c31-488a-8e97-95110a2a55d5>.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/338c27ab-329d-46d0-9ee7-7f004a4545a1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sample>.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.31;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3048e9cb-8625-46cc-bb7c-5732b82e2cbf/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 50219, Shaytanskoye Ozero II) (50219)"@de, "Sample from Bead (no. 50219, Shaytanskoye Ozero II) (50219)"@en.

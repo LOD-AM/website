@@ -1,0 +1,24 @@
+# Dzaghina
+# https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.7519 42.2277)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/geometry>.
+<https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "ძაღინა";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0> a crm:E27_Site;
+    rdfs:label "Dzaghina"@en, "ძაღინა"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/eecc0454-71a2-499b-8961-677a86187de0/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/0873a3ac-a577-4150-85a2-c060dfe69c55>.

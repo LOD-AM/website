@@ -1,0 +1,234 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Schrifttafel (Boğazköy)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Inscribed tablet (Boğazköy)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sample"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 4 areas (one mean per object); as printed: T1: Cu 63.34, Fe 0.33, Pb 0.11, Sn 36.22 | T2: Cu 62.58, Fe 1.12, Sn 36.29 | T3: Cu 68.36, Sn 31.64 | T4: Cu 61.18, Fe 0.99, Sn 37.83; no mean of Fe, Pb: not detected in every one of the areas; surface: the authors think that the tablet may be tinned, so the tin may not be that of the alloy"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/11353c97-fad3-4327-8f6a-4b5e1b6bd949"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/bf2f69a2-355b-4cab-9cdb-0d21fd7ea44a"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/co",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "35.495",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Schrifttafel (Boğazköy)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Inscribed tablet (Boğazköy)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

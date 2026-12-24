@@ -1,0 +1,64 @@
+# Chemical analysis of Awl (no. mf 1514, Tal-e Malyan)
+# https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Pfriem (Nr. mf 1514, Tal-e Malyan)"@de, "Chemical analysis of Awl (no. mf 1514, Tal-e Malyan)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/ag>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/as>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/fe>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/ni>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/pb>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/s>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sb>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sn>, <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/295c8a3f-65b7-4128-8fef-8b026557eacc>;
+    crm:P3_has_note "Sn: ≤0.070; Sb: ≤0.032; Zn: ≤0.57; Cl: ≤0.012";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/9a6f30d7-8735-4d07-9d7d-f3fb7f4738c9>.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/11849b6e-91a9-47c2-a8d5-f16aa39de244>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sample>.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.16;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.047;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.103;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sb> a afr:AFR_0002099;
+    afx:AFX_0000676 0.032;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.070;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/zn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.57;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed791465-a3d3-4285-b534-b6e0760d7e15/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. mf 1514, Tal-e Malyan)"@de, "Sample from Awl (no. mf 1514, Tal-e Malyan)"@en.

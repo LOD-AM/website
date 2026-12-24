@@ -1,0 +1,102 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (34.78939 31.97102)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Rishon le-Zion"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Rishon LeZion",
+     "@language": "en"
+    },
+    {
+     "@value": "ראשון לציון",
+     "@language": "he"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/ad140927-5aa3-40d3-8d7c-8fe8fec4226d/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/817a43de-ae38-47fc-ba6d-69c516f5f096"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/8a1ba076-ce86-44b7-bef7-203e4bef358a"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/ce892406-e6f0-494d-986a-97d846595d69"
+    }
+   ]
+  }
+ ]
+}

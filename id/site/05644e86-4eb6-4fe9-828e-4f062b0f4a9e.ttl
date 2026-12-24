@@ -1,0 +1,21 @@
+# Izvoare
+# https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (26.433 46.867)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/aa80be06-a553-4ea1-83b6-1b795e19ba4e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/geometry>.
+<https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Izvoare";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e> a crm:E27_Site;
+    rdfs:label "Izvoare"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/05644e86-4eb6-4fe9-828e-4f062b0f4a9e/location>.

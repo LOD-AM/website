@@ -1,0 +1,22 @@
+# Loshniv
+# https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b> a crm:E27_Site;
+    rdfs:label "Loshniv"@en, "Лошнів"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3be1b3e0-5f54-4c3d-9ea3-9092236b5349>.
+<https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/geometry> a geo:Geometry;
+    geo:asWKT "POINT (25.717751 49.361774)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Loshniv";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/b9a1120f-7e2b-4a73-8610-c32d26f6960b/geometry>.

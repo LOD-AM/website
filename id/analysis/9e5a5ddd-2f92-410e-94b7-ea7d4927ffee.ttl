@@ -1,0 +1,68 @@
+# Chemical analysis of Flat dagger or dagger, unspecified (no. 5, Chekon)
+# https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Flachdolch oder Dolch, unbestimmt (Nr. 5, Chekon)"@de, "Chemical analysis of Flat dagger or dagger, unspecified (no. 5, Chekon)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/as>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/au>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/bi>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/fe>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/ni>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/p>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/pb>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/s>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sn>, <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "other elements as printed: Cr 0.14; mean of the points as printed (10 or 30); sigma: Cu 0.08, As 0.08, Pb 0.04, Zn 0.00, Bi 0.05, Ni 0.01, Fe 0.01, P 0.11";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/631a08de-1076-44ad-b570-288c0b350f25>.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d9d9a6b4-6983-4d5d-8b85-c3bad420eada>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sample>.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.47;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.10;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.89;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e5a5ddd-2f92-410e-94b7-ea7d4927ffee/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. 5, Chekon)"@de, "Sample from Flat dagger or dagger, unspecified (no. 5, Chekon)"@en.

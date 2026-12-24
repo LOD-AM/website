@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 2 von Sichel (Nr. 29769, Starokumlyakskoye)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 2 of Sickle (no. 29769, Starokumlyakskoye)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "2"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: main component; As: not in every point (2a —, 2b 0,024), left as not detected; Fe: not in every point (2a —, 2b 0,018), left as not detected; Ni: not in every point (2a 0,155, 2b —), left as not detected; mean of the 2 points printed in Table 2 (2a, 2b), computed for LOD-AM (one mean per object); arithmetic mean per element, rounded to one decimal place more than the most precise printed point; the points as printed: ingest docs/review/2026-12-21_degtyareva2019alekseevka; XRF (M1 Mistral), Institute of Mineralogy UrO RAN (Miass)"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/4bc16799-f71e-4707-95fa-6efb4dfb8273"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/b4638287-cb79-4064-a717-114a7a9a8cae"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0750",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/as",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/au",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/co",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0400",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1735",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Sichel (Nr. 29769, Starokumlyakskoye) (2)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sickle (no. 29769, Starokumlyakskoye) (2)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

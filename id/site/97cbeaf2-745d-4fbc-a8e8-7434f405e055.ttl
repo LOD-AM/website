@@ -1,0 +1,22 @@
+# Moshny
+# https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055> a crm:E27_Site;
+    rdfs:label "Moshny"@en, "Мошни"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e9c9ae3e-b275-4887-a64d-4e0beb9d73c9>.
+<https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/geometry> a geo:Geometry;
+    geo:asWKT "POINT (31.736491 49.518039)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/geometry>.
+<https://w3id.org/lod-am/id/site/97cbeaf2-745d-4fbc-a8e8-7434f405e055/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Moshny";
+    crm:P2_has_type :name_as_reported.

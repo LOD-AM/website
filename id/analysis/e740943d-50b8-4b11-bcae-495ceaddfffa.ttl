@@ -1,0 +1,52 @@
+# Chemical analysis of Sickle (no. 63-3, Kostromskaya)
+# https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Sichel (Nr. 63-3, Kostromskaya)"@de, "Chemical analysis of Sickle (no. 63-3, Kostromskaya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/as>, <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/fe>, <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/ni>, <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/pb>, <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sb>, <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d>;
+    crm:P3_has_note "Cu: main component; As: <0,9; Ag: Сл.; Fe: <0,2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6>.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample>.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.9;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.2;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. 63-3, Kostromskaya)"@de, "Sample from Sickle (no. 63-3, Kostromskaya)"@en.

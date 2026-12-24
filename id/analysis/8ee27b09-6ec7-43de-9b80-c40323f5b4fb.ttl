@@ -1,0 +1,71 @@
+# Chemical analysis of Flat dagger or dagger, unspecified (no. MS4183, Gournia)
+# https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Flachdolch oder Dolch, unbestimmt (Nr. MS4183, Gournia)"@de, "Chemical analysis of Flat dagger or dagger, unspecified (no. MS4183, Gournia)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/ag>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/as>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/au>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/co>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/fe>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/mn>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/ni>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/pb>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sb>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sn>, <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sample>;
+    crm:P3_has_note "measured on: Rivet 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/da448928-be76-4f2d-aa7c-5effe7b43d42>.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fbe96e82-1ea8-435f-80e4-3d390625458b/rivet>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sample>.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 1.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8ee27b09-6ec7-43de-9b80-c40323f5b4fb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. MS4183, Gournia), Niet"@de, "Sample from Flat dagger or dagger, unspecified (no. MS4183, Gournia), rivet"@en.

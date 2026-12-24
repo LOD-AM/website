@@ -1,0 +1,23 @@
+# Tobolsk
+# https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f> a crm:E27_Site;
+    rdfs:label "Tobolsk"@en, "Тобольск"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628>.
+<https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (68.25 58.18)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Тобольск";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/48559306-92ac-4069-ae53-337bf3284bdd>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/0800a28b-898f-438f-aa21-c287e4d9683f/geometry>.

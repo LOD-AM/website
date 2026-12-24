@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-3300"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-2500"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Yamnaya",
+     "@language": "de"
+    },
+    {
+     "@value": "Yamnaya",
+     "@language": "en"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/379790da-4e66-440a-84f8-0e1eca8babef"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Sichel (Sovetskiy Put-1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Sickle (Sovetskiy Put-1)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/8ecae216-2e05-4bf0-a0f0-448f57ce9c7d"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 4 readings (one mean per object); as printed: 1: Cu 98.01, Zn 1.26, Fe 0.55, Pb 0.18 | 2: Cu 98.04, Zn 1.24, Fe 0.54, Pb 0.18 | 3: Cu 97.96, Zn 1.29, Fe 0.55, Pb 0.2 | 4: Cu 97.84, Zn 1.35, Fe 0.55, Pb 0.26"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/66fa88a5-87a7-4512-a022-1d3de010aff5"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/87ed1d1a-fe37-495c-ba4f-2b4a1b18b3d6"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.5475",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.205",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.285",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/ad0d0611-1fc4-4571-b221-7751e77cbe79/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Sichel (Sovetskiy Put-1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sickle (Sovetskiy Put-1)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

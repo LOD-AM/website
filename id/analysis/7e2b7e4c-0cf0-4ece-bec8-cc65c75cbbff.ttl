@@ -1,0 +1,78 @@
+# Chemical analysis FG-050599 E of Bead (Aratashen)
+# https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse FG-050599 E von Perle (Aratashen)"@de, "Chemical analysis FG-050599 E of Bead (Aratashen)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/ag>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/as>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/bi>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/co>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/fe>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/ni>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/pb>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sb>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/se>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sn>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/te>, <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sample>;
+    dcterms:identifier "FG-050599 E";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Pb: <100 ppm; Bi: <50 ppm; Sb: <50 ppm; Ni: <100 ppm; Te: <80 ppm; Co: <50 ppm; Zn: <1000 ppm; Table 1 (mg/kg)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/9744a988-7bdb-4439-b05c-a558a6608471>.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/11dbe00e-55a2-4346-a08a-d5a86f72ce51>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sample>.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.028;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.033;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/te> a afr:AFR_0002099;
+    afx:AFX_0000675 0.008;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.1;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e2b7e4c-0cf0-4ece-bec8-cc65c75cbbff/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Aratashen) (FG-050599 E)"@de, "Sample from Bead (Aratashen) (FG-050599 E)"@en.

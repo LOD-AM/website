@@ -1,0 +1,78 @@
+# Chemical analysis MA-081315 of Spiral arm ring (no. 15915, Apa)
+# https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-081315 von Armspirale (Nr. 15915, Apa)"@de, "Chemical analysis MA-081315 of Spiral arm ring (no. 15915, Apa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/ag>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/as>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/bi>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/co>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/fe>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/ni>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/pb>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sb>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/se>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sn>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/te>, <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sample>;
+    dcterms:identifier "MA-081315";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Pb: <0.01; Fe: <0.02; Bi: <0.005; Zn: <0.01; Se: <0.01; Te: <0.005; limits of Zn, Se, Te and Bi from the caption of the table";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/91c46dd4-0fb0-4e29-98ef-1fa669a945d8>.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/19cb27d2-f24a-4a45-9cb8-f1fbfe5e754e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sample>.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.021;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.45;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.022;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/se> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 8.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/te> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/80b8c999-f5fe-498f-ae83-a0800e228631/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armspirale (Nr. 15915, Apa) (MA-081315)"@de, "Sample from Spiral arm ring (no. 15915, Apa) (MA-081315)"@en.

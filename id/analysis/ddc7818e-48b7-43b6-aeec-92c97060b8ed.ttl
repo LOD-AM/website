@@ -1,0 +1,74 @@
+# Chemical analysis 50039 of Unknown (no. 50039, Kamenka (Fatyanovo-3))
+# https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50039 von Unbekannt (Nr. 50039, Kamenka (Fatyanovo-3))"@de, "Chemical analysis 50039 of Unknown (no. 50039, Kamenka (Fatyanovo-3))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/ag>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/as>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/au>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/bi>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/co>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/fe>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/ni>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/pb>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sb>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sn>, <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sample>;
+    dcterms:identifier "50039";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; Pb: <0,04; group: Cu (Zn)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c8686e6d-6735-4448-a312-a4c52875c902>.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/36e3674f-fdc7-4316-bcf7-cfe7c234efd4>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sample>.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.28;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.04;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.73;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddc7818e-48b7-43b6-aeec-92c97060b8ed/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. 50039, Kamenka (Fatyanovo-3)) (50039)"@de, "Sample from Unknown (no. 50039, Kamenka (Fatyanovo-3)) (50039)"@en.

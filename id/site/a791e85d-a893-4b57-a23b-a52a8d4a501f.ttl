@@ -1,0 +1,23 @@
+# Zarudnya
+# https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f> a crm:E27_Site;
+    rdfs:label "Zarudnya"@en, "Зарудня"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/963d9900-72f0-43f4-bc21-1a59052e0d9a>.
+<https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (39.07 55.12)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Зарудня";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3854381e-215f-4ebd-be4b-4043cb447679>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/a791e85d-a893-4b57-a23b-a52a8d4a501f/geometry>.

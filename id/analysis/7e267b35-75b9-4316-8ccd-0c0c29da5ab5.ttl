@@ -1,0 +1,74 @@
+# Chemical analysis 294 of Staple (no. 449, Krivoye Ozero)
+# https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 294 von Klammer (Nr. 449, Krivoye Ozero)"@de, "Chemical analysis 294 of Staple (no. 449, Krivoye Ozero)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/ag>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/as>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/au>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/bi>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/co>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/fe>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/ni>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/pb>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sb>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sn>, <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sample>;
+    dcterms:identifier "294";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/2ec28e00-7a44-43e3-aff5-115c220d3046>;
+    crm:P3_has_note "Cu: main component; Co: <0,002; AES, Institute of Inorganic Chemistry SB RAS; structure no. 449";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5e57795a-1935-4a26-bdaf-9a005ca4fefa>.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b1221e76-8124-4ecc-bd0e-43c37255c2b3>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sample>.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.002;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.032;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7e267b35-75b9-4316-8ccd-0c0c29da5ab5/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Klammer (Nr. 449, Krivoye Ozero) (294)"@de, "Sample from Staple (no. 449, Krivoye Ozero) (294)"@en.

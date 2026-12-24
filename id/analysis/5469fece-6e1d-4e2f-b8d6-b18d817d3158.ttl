@@ -1,0 +1,55 @@
+# Chemical analysis of Shaft-tube axe (Zarzis-Gora)
+# https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Schaftröhrenaxt (Zarzis-Gora)"@de, "Chemical analysis of Shaft-tube axe (Zarzis-Gora)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/as>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/co>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/fe>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/pb>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sb>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sn>, <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sample>;
+    crm:P3_has_note "quoted from Gambashidze et al. 2010";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c7787f20-a366-4270-81f4-3a1acfeb7dfb>.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c6959a4a-b461-4c93-9a64-ae99686d382e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sample>.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.29;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.61;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5469fece-6e1d-4e2f-b8d6-b18d817d3158/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Schaftröhrenaxt (Zarzis-Gora)"@de, "Sample from Shaft-tube axe (Zarzis-Gora)"@en.

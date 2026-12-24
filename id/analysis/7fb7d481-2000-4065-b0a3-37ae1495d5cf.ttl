@@ -1,0 +1,66 @@
+# Chemical analysis 7772 of Flat dagger or dagger, unspecified (Rostovka)
+# https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 7772 von Flachdolch oder Dolch, unbestimmt (Rostovka)"@de, "Chemical analysis 7772 of Flat dagger or dagger, unspecified (Rostovka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/ag>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/as>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/co>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/fe>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/ni>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/pb>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sb>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sn>, <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sample>;
+    dcterms:identifier "7772";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Bi: ?; Au: 0,003-0,01; Table 3.2, no. 22, p. 294/295; Cu: main component";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/6996f889-a961-4977-8fa6-da7be986b3cf>.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2105b0d8-f0de-4fc7-996b-e818758bbbcf>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sample>.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 1.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7fb7d481-2000-4065-b0a3-37ae1495d5cf/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Rostovka) (7772)"@de, "Sample from Flat dagger or dagger, unspecified (Rostovka) (7772)"@en.

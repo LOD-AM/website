@@ -1,0 +1,24 @@
+# Petrykiv
+# https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf> a crm:E27_Site;
+    rdfs:label "Petrykiv"@en, "Петриків"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/30b98512-9739-4eca-8cfd-12a31426b02e>.
+<https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/geometry> a geo:Geometry;
+    geo:asWKT "POINT (25.58097 49.52782)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/geometry>.
+<https://w3id.org/lod-am/id/site/12c633ba-09a7-47a1-8dff-e32d6adb83cf/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Петриків";
+    crm:P2_has_type :name_as_reported.

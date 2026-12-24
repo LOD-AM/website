@@ -1,0 +1,23 @@
+# Kfar Samir south
+# https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46> a crm:E27_Site;
+    rdfs:label "Kfar Samir south"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/43863c42-7a2b-4de3-acb0-4a4f61355f1c>.
+<https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.945 32.795)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/geometry>.
+<https://w3id.org/lod-am/id/site/565347b7-f4fc-4c84-8447-f51b107a1f46/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kfar Samir south";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,170 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse S197 von Ring, unbestimmt (Nr. Nr. 1199, Demircihüyük-Sarıket)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis S197 of Ring, unspecified (no. Nr. 1199, Demircihüyük-Sarıket)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/cu"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "S197"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 3 readings (one mean per object); Au/Ag/Cu: 97.1/3.1/0.3; 96.9/3.0/0.3; 96.9/3.4/0.2; Sn, Pb, Zn, Bi, Sb, As, Fe, Ni: not reported in Table 7"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/806ae280-7264-4f5f-9003-5568f4b465fe"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.167",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "96.967",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.267",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e2e3f25d-c721-4109-ab71-87d139be899a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Ring, unbestimmt (Nr. Nr. 1199, Demircihüyük-Sarıket) (S197)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ring, unspecified (no. Nr. 1199, Demircihüyük-Sarıket) (S197)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# Chlorakas-Palloures
+# https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/geometry> a geo:Geometry;
+    geo:asWKT "POINT (32.40653 34.79836)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/geometry>.
+<https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Chlorakas-Palloures";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b> a crm:E27_Site;
+    rdfs:label "Chlorakas-Palloures"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/159bd685-fbeb-40a3-94ed-fc7db54e625b/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/db9a9048-768e-4e10-ac02-306b18eaa211>.

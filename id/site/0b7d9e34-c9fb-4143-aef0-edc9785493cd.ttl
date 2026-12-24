@@ -1,0 +1,24 @@
+# Ilıpınar
+# https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/geometry> a geo:Geometry;
+    geo:asWKT "POINT (29.30889 40.48917)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8feca6e1-98fd-4838-a18c-e801c952cce8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/geometry>.
+<https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Ilıpınar";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd> a crm:E27_Site;
+    rdfs:label "Ilıpınar"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/0b7d9e34-c9fb-4143-aef0-edc9785493cd/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/76f81306-49a3-41e4-a4ac-354d355bffb8>, <https://w3id.org/lod-am/id/period/857d6c08-47b7-4283-95c1-0b5f8ec0f33f>.

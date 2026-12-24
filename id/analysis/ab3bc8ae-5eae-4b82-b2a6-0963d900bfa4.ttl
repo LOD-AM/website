@@ -1,0 +1,70 @@
+# Chemical analysis P69 of Piece of sheet metal (no. 6453, Traian)
+# https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse P69 von Blechstück (Nr. 6453, Traian)"@de, "Chemical analysis P69 of Piece of sheet metal (no. 6453, Traian)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/ag>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/as>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/au>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/co>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/fe>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/ni>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sb>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/se>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sn>, <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sample>;
+    dcterms:identifier "P69";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "printed in ppm; other elements as printed: Hg 3.2, Cr –";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/44014a4f-78b5-4313-934a-ea9c5c955d64>.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/304502c3-71b5-40cb-b0f7-ba27824ba064>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sample>.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0542;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0215;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0023;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.0495;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ab3bc8ae-5eae-4b82-b2a6-0963d900bfa4/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechstück (Nr. 6453, Traian) (P69)"@de, "Sample from Piece of sheet metal (no. 6453, Traian) (P69)"@en.

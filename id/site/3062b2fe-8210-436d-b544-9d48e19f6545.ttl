@@ -1,0 +1,24 @@
+# Faskau
+# https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545> a crm:E27_Site;
+    rdfs:label "Faskau"@en, "Фаскау"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/8bf56448-0266-4d9a-82c0-2fc4a5205b96>.
+<https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.85 42.922)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/geometry>.
+<https://w3id.org/lod-am/id/site/3062b2fe-8210-436d-b544-9d48e19f6545/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Фаскау";
+    crm:P2_has_type :name_as_reported.

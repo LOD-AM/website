@@ -1,0 +1,66 @@
+# Chemical analysis MA-206626 of Unknown (no. D05.0532, Hisarlık (Troy))
+# https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-206626 von Unbekannt (Nr. D05.0532, Hisarlık (Troy))"@de, "Chemical analysis MA-206626 of Unknown (no. D05.0532, Hisarlık (Troy))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/ag>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/as>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/co>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/fe>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/ni>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/pb>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sb>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/se>, <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sample>;
+    dcterms:identifier "MA-206626";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Co <0.01; Se <0.005; Sn <0.005; Cu by difference, as printed; EDXRF (Spectro XEPOS HE); Table 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f8f85c5c-29a5-4f9b-a2c2-2e76962a696d>.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5fa5c066-9d33-4eb4-ba1d-07bc68cbbec2>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sample>.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.51;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 2.49;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 7.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.031;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/se> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2dd504d7-3acc-4fab-b692-935ba958e22f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. D05.0532, Hisarlık (Troy)) (MA-206626)"@de, "Sample from Unknown (no. D05.0532, Hisarlık (Troy)) (MA-206626)"@en.

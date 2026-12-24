@@ -1,0 +1,23 @@
+# Karnab
+# https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (65.509049 39.832445)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/geometry>.
+<https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Karnab";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f> a crm:E27_Site;
+    rdfs:label "Karnab"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/dcb53ce4-963e-47dc-8002-953a4fc89b1f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/9a820078-1b33-433f-ac17-20995cc69afd>.

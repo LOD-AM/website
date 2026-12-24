@@ -1,0 +1,70 @@
+# Chemical analysis P39 of Awl (no. 6440, Traian)
+# https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse P39 von Pfriem (Nr. 6440, Traian)"@de, "Chemical analysis P39 of Awl (no. 6440, Traian)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/ag>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/as>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/au>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/co>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/fe>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/ni>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sb>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/se>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sn>, <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sample>;
+    dcterms:identifier "P39";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "As: <0.001; printed in ppm; other elements as printed: Hg –, Cr 170";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/44014a4f-78b5-4313-934a-ea9c5c955d64>.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/977469f0-d100-414e-894f-12fba7b4b4a6>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sample>.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0027;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.0064;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.904;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0074;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.0006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.026;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0491;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dd62b479-58f9-4f3f-a87d-1eb4259d691a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 6440, Traian) (P39)"@de, "Sample from Awl (no. 6440, Traian) (P39)"@en.

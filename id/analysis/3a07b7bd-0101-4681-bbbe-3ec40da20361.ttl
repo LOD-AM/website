@@ -1,0 +1,78 @@
+# Chemical analysis 1884 of Horse harness, wheel etc. (no. 1884, Biriuky)
+# https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1884 von Pferdegeschirr, Rad usw. (Nr. 1884, Biriuky)"@de, "Chemical analysis 1884 of Horse harness, wheel etc. (no. 1884, Biriuky)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/ag>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/as>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/bi>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/co>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/fe>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/ni>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/p>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/pb>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/s>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sb>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sn>, <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sample>;
+    dcterms:identifier "1884";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fd5f1b5e-4f88-4d56-9406-39853945c21d>;
+    crm:P3_has_note "Co: <0.093; Cl 0.492 (as printed); Cu, Au: not reported in Table 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d0c69d7c-be91-470c-952a-a303c85b25dc>.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b6388b9d-715b-4655-8395-d7c481745a56>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sample>.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.714;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.764;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.093;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.176;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.169;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 1.916;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 2.855;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.048;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 1.448;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 17.791;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.299;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3a07b7bd-0101-4681-bbbe-3ec40da20361/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pferdegeschirr, Rad usw. (Nr. 1884, Biriuky) (1884)"@de, "Sample from Horse harness, wheel etc. (no. 1884, Biriuky) (1884)"@en.

@@ -1,0 +1,314 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Blechstück (Nr. mf 1143, Tal-e Malyan)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Piece of sheet metal (no. mf 1143, Tal-e Malyan)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/s"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/295c8a3f-65b7-4128-8fef-8b026557eacc"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Sn: ≤0.025; Pb: ≤0.058; Ni: ≤0.022; Ag: ≤0.018; Zn: ≤0.57; Cl: 0.97"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/9a6f30d7-8735-4d07-9d7d-f3fb7f4738c9"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/b7b62b79-8618-43e2-a840-f12ea9c6ab7c"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.018",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.96",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.077",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.022",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.058",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/s",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.048",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.24",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.025",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000676": [
+    {
+     "@value": "0.57",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/7d12770e-7d18-43e9-ad03-bdd8bff9826a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Blechstück (Nr. mf 1143, Tal-e Malyan)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Piece of sheet metal (no. mf 1143, Tal-e Malyan)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

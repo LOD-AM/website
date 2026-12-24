@@ -1,0 +1,24 @@
+# Sosnovaya Maza
+# https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e> a crm:E27_Site;
+    rdfs:label "Sosnovaya Maza"@en, "Сосновая Маза"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd>.
+<https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (47.8806 52.49703)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/geometry>.
+<https://w3id.org/lod-am/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Сосновая Маза, Хвалынский р-н";
+    crm:P2_has_type :name_as_reported.

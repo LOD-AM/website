@@ -1,0 +1,320 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 145 von Nadel, Sonderform, Form unbestimmt (Nr. C8 (8) A242, 2, Arslantepe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 145 of Pin, special or unspecified form (no. C8 (8) A242, 2, Arslantepe)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "145"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 3 points (one mean per object and part); as printed: 1 core: Cu 95.31, Bi 0.64, Ag 0.25, As 1.82, Fe 0.05, Ni 1.92 | 2 rim: Cu 95.86, Zn 0.07, Sb 0.13, As 1.76, Ni 2.19 | 3 rim: Cu 95.32, Zn 0.04, Bi 0.71, Ag 0.17, As 1.74, Fe 0.05, Ni 1.77; no mean of Zn, Bi, Ag, Sb, Fe: not detected in every one of the points; Table 1, sample 145"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/a8f76a74-6310-4b3c-8110-8d9db6211562"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/fa2218b8-0ce2-4273-a947-5afcca463bee"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.7733",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.96",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a9dcbaed-f0ab-4dea-bca5-e6091a7ea11f/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Nadel, Sonderform, Form unbestimmt (Nr. C8 (8) A242, 2, Arslantepe) (145)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Pin, special or unspecified form (no. C8 (8) A242, 2, Arslantepe) (145)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

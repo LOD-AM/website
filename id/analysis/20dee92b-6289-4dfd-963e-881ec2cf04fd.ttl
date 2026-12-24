@@ -1,0 +1,42 @@
+# Chemical analysis S006 of Diadem (no. Nr. 132, Demircihüyük-Sarıket)
+# https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse S006 von Diadem (Nr. Nr. 132, Demircihüyük-Sarıket)"@de, "Chemical analysis S006 of Diadem (no. Nr. 132, Demircihüyük-Sarıket)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/ag>, <https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/au>, <https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/cu>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/sample>;
+    dcterms:identifier "S006";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd>;
+    crm:P3_has_note "mean of 2 readings (one mean per object); Au/Ag/Cu: 68.4/29.7/1.0; 67.5/30.5/0.9; Sn, Pb, Zn, Bi, Sb, As, Fe, Ni: not reported in Table 7";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2>.
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/99fbd04c-6b3e-411e-9743-dadc1de14858>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/sample>.
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 30.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 67.95;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 0.95;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/20dee92b-6289-4dfd-963e-881ec2cf04fd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Diadem (Nr. Nr. 132, Demircihüyük-Sarıket) (S006)"@de, "Sample from Diadem (no. Nr. 132, Demircihüyük-Sarıket) (S006)"@en.

@@ -1,0 +1,22 @@
+# Uvak
+# https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/geometry> a geo:Geometry;
+    geo:asWKT "POINT (55.7864 51.7058)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/geometry>.
+<https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Uvak / Увак";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc> a crm:E27_Site;
+    rdfs:label "Uvak"@en, "Увак"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f31ab65d-f11c-4271-b391-e5db85cb34cc/location>.

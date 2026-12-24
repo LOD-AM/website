@@ -1,0 +1,38 @@
+# Lead isotope analysis of Cypriot dagger (no. 320:100, Lapithos)
+# https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Zyprischer Dolch (Nr. 320:100, Lapithos)"@de, "Lead isotope analysis of Cypriot dagger (no. 320:100, Lapithos)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/92348eed-8bd3-4185-a3d3-99d57c5a9e12>.
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/63e9781a-7ee3-4e95-82da-4ed7407cf13d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/sample>.
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.723.
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.83700.
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.07277.
+<https://w3id.org/lod-am/id/analysis/bb780381-6176-49d1-baf6-b8d7105be2de/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Zyprischer Dolch (Nr. 320:100, Lapithos)"@de, "Sample from Cypriot dagger (no. 320:100, Lapithos)"@en.

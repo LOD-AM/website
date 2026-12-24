@@ -1,0 +1,61 @@
+# Chemical analysis 796-61 170 of Sickle (Beltyry)
+# https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 796-61 170 von Sichel (Beltyry)"@de, "Chemical analysis 796-61 170 of Sickle (Beltyry)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/as>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/au>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/bi>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/co>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/fe>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sb>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sn>, <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sample>;
+    dcterms:identifier "796-61 170";
+    crm:P3_has_note "Pb: present; Ni: present; Ag: present; quoted from Хаврин 1997; laboratory in Leningrad; Al: present";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dba60374-2250-47a8-b7b8-ebe9e9e418e2>.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ce12bed1-f0a8-4e1d-b2fb-bae21d5165ad>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sample>.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/507454b6-554d-4465-8c06-58ca602edbb3/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Beltyry) (796-61 170)"@de, "Sample from Sickle (Beltyry) (796-61 170)"@en.

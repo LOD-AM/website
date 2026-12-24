@@ -1,0 +1,145 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse Sample B von Flachmeißel, Keil (Nr. Sample B, Tepe Yahya)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis Sample B of Flat chisel, wedge (no. Sample B, Tepe Yahya)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "Sample B"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/3b9e0c97-688e-4524-876e-8d881990ec80"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Sn: <0.01; qualitative (arc spectrography): As in all, Sn only in C, Pb c. 0.05, Ni and Bi <0.01, Sb not detected (<0.1); swarf largely corrosion product (C), interpret with caution"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/3f1b8734-bc5c-4d23-9f7e-35b00d70e02d"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/51366fd5-7bc3-4d66-9750-d14ff694a302"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.7",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2ae3230e-7f67-47e3-b939-5795e56703f4/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Flachmeißel, Keil (Nr. Sample B, Tepe Yahya) (Sample B)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Flat chisel, wedge (no. Sample B, Tepe Yahya) (Sample B)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

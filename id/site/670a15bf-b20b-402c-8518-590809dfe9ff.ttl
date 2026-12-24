@@ -1,0 +1,23 @@
+# Provatsa
+# https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff> a crm:E27_Site;
+    rdfs:label "Provatsa"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/34f110b2-f7f8-4c7b-84da-ba99434e204e>.
+<https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/geometry> a geo:Geometry;
+    geo:asWKT "POINT (24.12523 37.70165)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Provatsa";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/fe6cf407-2d10-4168-970c-2fe5c61315c3>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/670a15bf-b20b-402c-8518-590809dfe9ff/geometry>.

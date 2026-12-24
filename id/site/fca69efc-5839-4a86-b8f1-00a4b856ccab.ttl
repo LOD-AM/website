@@ -1,0 +1,21 @@
+# Nalchik
+# https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab> a crm:E27_Site;
+    rdfs:label "Nalchik"@en, "Нальчик"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/location>.
+<https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.5954 43.4814)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/geometry>.
+<https://w3id.org/lod-am/id/site/fca69efc-5839-4a86-b8f1-00a4b856ccab/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Nalchik / Нальчик";
+    crm:P2_has_type :name_as_reported.

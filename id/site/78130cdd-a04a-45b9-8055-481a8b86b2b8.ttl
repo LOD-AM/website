@@ -1,0 +1,22 @@
+# Borovlyanka 2
+# https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8> a crm:E27_Site;
+    rdfs:label "Borovlyanka 2"@en, "Боровлянка 2"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/location>.
+<https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (70.97 56.67)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/48559306-92ac-4069-ae53-337bf3284bdd>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/geometry>.
+<https://w3id.org/lod-am/id/site/78130cdd-a04a-45b9-8055-481a8b86b2b8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Боровлянка 2";
+    crm:P2_has_type :name_as_reported.

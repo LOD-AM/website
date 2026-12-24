@@ -1,0 +1,24 @@
+# Leondari Vouno
+# https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33> a crm:E27_Site;
+    rdfs:label "Leondari Vouno"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b3833245-a713-4a5c-b566-7346a4934b23>.
+<https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/geometry> a geo:Geometry;
+    geo:asWKT "POINT (33.40106 35.14822)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Leondari Vouno tombs";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e94a6e33-411c-4810-9d96-8282444e6b33/geometry>.

@@ -1,0 +1,41 @@
+# Chemical analysis 2 of Riveted dagger (no. L1069 B9165, Rishon LeZion)
+# https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 2 von Nietdolch (Nr. L1069 B9165, Rishon LeZion)"@de, "Chemical analysis 2 of Riveted dagger (no. L1069 B9165, Rishon LeZion)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/as>, <https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/pb>, <https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sample>;
+    dcterms:identifier "2";
+    crm:P3_has_note "Sn: cell empty as printed; surface XRF, point 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/7888f267-2571-4044-957d-c768f425d17e>.
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ebd8aaa1-fadc-4c09-92f5-79fad63a2475>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sample>.
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/98827c6f-3534-460b-b6e7-90d146dfac7a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nietdolch (Nr. L1069 B9165, Rishon LeZion) (2)"@de, "Sample from Riveted dagger (no. L1069 B9165, Rishon LeZion) (2)"@en.

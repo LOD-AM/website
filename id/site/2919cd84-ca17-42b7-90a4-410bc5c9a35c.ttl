@@ -1,0 +1,24 @@
+# Verkhnyaya Rutkha
+# https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c> a crm:E27_Site;
+    rdfs:label "Verkhnyaya Rutkha"@en, "Верхняя Рутха"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/8bf56448-0266-4d9a-82c0-2fc4a5205b96>.
+<https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.757 42.9899)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/geometry>.
+<https://w3id.org/lod-am/id/site/2919cd84-ca17-42b7-90a4-410bc5c9a35c/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Верхняя Рутха";
+    crm:P2_has_type :name_as_reported.

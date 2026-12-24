@@ -1,0 +1,53 @@
+# Chemical analysis BÜ-33/82 of Ingot, various or unspecified, raw material (no. T.71.520, Tepecik (Elazığ))
+# https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse BÜ-33/82 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. T.71.520, Tepecik (Elazığ))"@de, "Chemical analysis BÜ-33/82 of Ingot, various or unspecified, raw material (no. T.71.520, Tepecik (Elazığ))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/ag>, <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/as>, <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/fe>, <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/ni>, <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sb>, <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sample>;
+    dcterms:identifier "BÜ-33/82";
+    crm:P3_has_note "Sn: no value; Pb: no value; Bi: no value; Sb: <0.01; Fe: <0.01; quoted from Yalçın & Yalçın 2008, Table 3; method not stated";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/abef8904-0413-43ad-8cd3-7c3ca2ee3f15>.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c3190a49-1ceb-47a9-944c-cde01205bc99>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sample>.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.020;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 4.82;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 2.68;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.002;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0fb509b9-44a5-4811-bb1e-f2e7a1b68474/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. T.71.520, Tepecik (Elazığ)) (BÜ-33/82)"@de, "Sample from Ingot, various or unspecified, raw material (no. T.71.520, Tepecik (Elazığ)) (BÜ-33/82)"@en.

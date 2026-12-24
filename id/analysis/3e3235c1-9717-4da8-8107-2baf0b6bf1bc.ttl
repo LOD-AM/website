@@ -1,0 +1,69 @@
+# Chemical analysis 34 of Bead (Urbnisi/Kvatskhelebi)
+# https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 34 von Perle (Urbnisi/Kvatskhelebi)"@de, "Chemical analysis 34 of Bead (Urbnisi/Kvatskhelebi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/ag>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/as>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/au>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/bi>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/co>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/mn>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/ni>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/pb>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sn>, <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sample>;
+    dcterms:identifier "34";
+    crm:P3_has_note "Bi: <0,001; Sb: ცოტა (little); Fe: ცოტა (little); quoted from Gambashidze et al. 2010";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10c14e-340f-4886-bcee-b2822e5e6b94>.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2ddd53f0-3d59-4756-bcd0-d15cc890a8e6>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sample>.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.77;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 5.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3e3235c1-9717-4da8-8107-2baf0b6bf1bc/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Urbnisi/Kvatskhelebi) (34)"@de, "Sample from Bead (Urbnisi/Kvatskhelebi) (34)"@en.

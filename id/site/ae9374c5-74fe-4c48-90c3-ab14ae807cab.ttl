@@ -1,0 +1,24 @@
+# Brad
+# https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab> a crm:E27_Site;
+    rdfs:label "Brad"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b21f6f91-a9d3-4fa7-8dc4-c4c39896a523>.
+<https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/geometry> a geo:Geometry;
+    geo:asWKT "POINT (26.95 46.71667)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Brad hoard";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/aa80be06-a553-4ea1-83b6-1b795e19ba4e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ae9374c5-74fe-4c48-90c3-ab14ae807cab/geometry>.

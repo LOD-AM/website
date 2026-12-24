@@ -1,0 +1,66 @@
+# Chemical analysis 7575.x17-S2 of Bead (no. 7575.x17, Çatalhöyük)
+# https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 7575.x17-S2 von Perle (Nr. 7575.x17, Çatalhöyük)"@de, "Chemical analysis 7575.x17-S2 of Bead (no. 7575.x17, Çatalhöyük)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/ag>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/as>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/fe>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/pb>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sb>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/se>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sn>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/te>, <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sample>;
+    dcterms:identifier "7575.x17-S2";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Fe: <5 ppm; Zn: <5 ppm; Sn: <1 ppm; Pb: <1 ppm; Table 17.2 (µg/g), printed median of the spots; Cu, Bi: not reported in Table 17.2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/2581674f-d623-467c-ab8b-06e5c6ca98fa>.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1d9dbc01-2fe3-4f93-a3b5-8fe1a643c035>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sample>.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.033;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.00053;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0005;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0001;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.00012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.00088;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0001;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/te> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30452;
+    qudt:numericValue 0.00084;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0005;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/529e328c-384e-4c99-a557-087689565654/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 7575.x17, Çatalhöyük) (7575.x17-S2)"@de, "Sample from Bead (no. 7575.x17, Çatalhöyük) (7575.x17-S2)"@en.

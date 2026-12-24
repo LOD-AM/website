@@ -1,0 +1,24 @@
+# Betegeli-1
+# https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6> a crm:E27_Site;
+    rdfs:label "Betegeli-1"@en, "Бетегелі-1"@kk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/00b337ba-9d76-4521-8347-37f11a0a1697>.
+<https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/geometry> a geo:Geometry;
+    geo:asWKT "POINT (82.061 50.022)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/68ca782c-e343-41d0-a8e5-ba7aa48a96dd>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/geometry>.
+<https://w3id.org/lod-am/id/site/ccbae9c2-7857-4249-84ed-24897b1f54c6/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Бетегели-1";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,74 @@
+# Chemical analysis 070 of Pendant, unspecified (no. 539, Khripunovskiy)
+# https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 070 von Anhänger, unbestimmt (Nr. 539, Khripunovskiy)"@de, "Chemical analysis 070 of Pendant, unspecified (no. 539, Khripunovskiy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/ag>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/as>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/au>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/bi>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/co>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/fe>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/ni>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/pb>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sb>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sn>, <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sample>;
+    dcterms:identifier "070";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/2ec28e00-7a44-43e3-aff5-115c220d3046>;
+    crm:P3_has_note "Cu: main component; Sb: <0,001; As: <0,01; Co: <0,0008; Au: <0,001; AES, Institute of Inorganic Chemistry SB RAS; structure no. 539";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/6b78af1c-9007-4680-b623-894b5296b5eb>.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ac4b2e53-872e-4268-b693-f89903c2700a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sample>.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0008;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 20.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/86bf683b-fea6-4bfc-9eb7-b39476b14d1f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Nr. 539, Khripunovskiy) (070)"@de, "Sample from Pendant, unspecified (no. 539, Khripunovskiy) (070)"@en.

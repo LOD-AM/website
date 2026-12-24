@@ -1,0 +1,48 @@
+# Lead isotope analysis FG-850259 of Bead (no. 99/ 41, Vuadil')
+# https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse FG-850259 von Perle (Nr. 99/ 41, Vuadil')"@de, "Lead isotope analysis FG-850259 of Bead (no. 99/ 41, Vuadil')"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/sample>;
+    dcterms:identifier "FG-850259";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b>.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1a3c351b-d1fb-4e82-ace6-c4c42bc2e360>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/sample>.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.215.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.626.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.85789.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.32.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.1038.
+<https://w3id.org/lod-am/id/analysis/e1a19ab7-37e7-4a62-82b9-71d793bd0921/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 99/ 41, Vuadil') (FG-850259)"@de, "Sample from Bead (no. 99/ 41, Vuadil') (FG-850259)"@en.

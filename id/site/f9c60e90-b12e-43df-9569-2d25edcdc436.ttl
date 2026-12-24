@@ -1,0 +1,24 @@
+# Novopavlovskiy
+# https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436> a crm:E27_Site;
+    rdfs:label "Novopavlovskiy"@en, "Новопавловский"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a>.
+<https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/geometry> a geo:Geometry;
+    geo:asWKT "POINT (55.60481 51.14155)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "мог. Новопавловский";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f9c60e90-b12e-43df-9569-2d25edcdc436/geometry>.

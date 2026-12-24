@@ -1,0 +1,71 @@
+# Chemical analysis of Ring, unspecified (no. 8_27_2005 / 7699_1, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Ring, unbestimmt (Nr. 8_27_2005 / 7699_1, Resuloğlu)"@de, "Chemical analysis of Ring, unspecified (no. 8_27_2005 / 7699_1, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/ag>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/as>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/au>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/bi>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/co>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/fe>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/ni>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/pb>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sb>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sn>, <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sample>;
+    crm:P3_has_note "alloy type Cu-Ag; Table 2, no. 58";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f48bd2d0-a15c-44a9-8626-fd549b487ed2>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sample>.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 34.46;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.88;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36e4670c-eba6-4966-a4d1-9d95cadf37ba/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. 8_27_2005 / 7699_1, Resuloğlu)"@de, "Sample from Ring, unspecified (no. 8_27_2005 / 7699_1, Resuloğlu)"@en.

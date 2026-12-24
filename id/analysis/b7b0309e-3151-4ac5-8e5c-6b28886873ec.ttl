@@ -1,0 +1,48 @@
+# Lead isotope analysis FG-850250 of Bead (no. 99/ 29, Kashkarchi)
+# https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse FG-850250 von Perle (Nr. 99/ 29, Kashkarchi)"@de, "Lead isotope analysis FG-850250 of Bead (no. 99/ 29, Kashkarchi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/sample>;
+    dcterms:identifier "FG-850250";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b>.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/06ad5495-ad69-4ea3-a473-815a929dfaf7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/sample>.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.155.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.61.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.85982.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.263.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.1076.
+<https://w3id.org/lod-am/id/analysis/b7b0309e-3151-4ac5-8e5c-6b28886873ec/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 99/ 29, Kashkarchi) (FG-850250)"@de, "Sample from Bead (no. 99/ 29, Kashkarchi) (FG-850250)"@en.

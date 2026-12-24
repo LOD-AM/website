@@ -1,0 +1,45 @@
+# Chemical analysis 3 of Small spiral (Amiranis Gora)
+# https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 3 von Spirale, klein (Amiranis Gora)"@de, "Chemical analysis 3 of Small spiral (Amiranis Gora)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/bi>, <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/pb>, <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sn>, <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sample>;
+    dcterms:identifier "3";
+    crm:P3_has_note "Cu: არის (present); Ag: ძ. ბევრი (very much); Sb: კვალი (traces); As: კვალი (traces); Fe: კვალი (traces); Au: კვალი (traces); quoted from Gambashidze et al. 2010; also printed: Al კვალი (traces)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/7f37ec52-a3fd-485a-bf99-44e9925c5251>.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7d804bdb-38bd-4231-a869-e7300f9e0cdc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sample>.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f2ebe338-9933-406e-bbd4-5a2cdf744693/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Spirale, klein (Amiranis Gora) (3)"@de, "Sample from Small spiral (Amiranis Gora) (3)"@en.

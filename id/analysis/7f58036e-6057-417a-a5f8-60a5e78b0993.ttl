@@ -1,0 +1,38 @@
+# Chemical analysis Sample C of Flat dagger or dagger, unspecified (no. Sample C, Tepe Yahya)
+# https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Sample C von Flachdolch oder Dolch, unbestimmt (Nr. Sample C, Tepe Yahya)"@de, "Chemical analysis Sample C of Flat dagger or dagger, unspecified (no. Sample C, Tepe Yahya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/as>, <https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sample>;
+    dcterms:identifier "Sample C";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3b9e0c97-688e-4524-876e-8d881990ec80>;
+    crm:P3_has_note "qualitative (arc spectrography): As in all, Sn only in C, Pb c. 0.05, Ni and Bi <0.01, Sb not detected (<0.1); swarf largely corrosion product (C), interpret with caution";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/3f1b8734-bc5c-4d23-9f7e-35b00d70e02d>.
+<https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/99b14ced-1b05-4bed-8c1e-400d53eac6f9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sample>.
+<https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 3.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7f58036e-6057-417a-a5f8-60a5e78b0993/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. Sample C, Tepe Yahya) (Sample C)"@de, "Sample from Flat dagger or dagger, unspecified (no. Sample C, Tepe Yahya) (Sample C)"@en.

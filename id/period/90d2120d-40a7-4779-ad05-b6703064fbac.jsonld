@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/90d2120d-40a7-4779-ad05-b6703064fbac/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-2600"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-1850"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/90d2120d-40a7-4779-ad05-b6703064fbac",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Fatjanovo-Balanovo",
+     "@language": "de"
+    },
+    {
+     "@value": "Fatyanovo-Balanovo",
+     "@language": "en"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/90d2120d-40a7-4779-ad05-b6703064fbac/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/b724007f-bd2c-4a40-a4b9-f2ce323c2b76"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/a6b077c8-89ed-4e6d-a0ce-ff04bd82c394"
+    }
+   ]
+  }
+ ]
+}

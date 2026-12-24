@@ -1,0 +1,24 @@
+# Sol-Iletsk
+# https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7> a crm:E27_Site;
+    rdfs:label "Sol-Iletsk"@en, "Соль-Илецк"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/c59ee3bd-6b67-4cfb-a9b9-7e5cc5340a69>.
+<https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/geometry> a geo:Geometry;
+    geo:asWKT "POINT (54.99157 51.16239)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "г. Соль-Илецк";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/de6faa77-fa1c-4fd3-920c-6bbb1fed65c7/geometry>.

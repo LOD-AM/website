@@ -1,0 +1,39 @@
+# Lead isotope analysis of Unknown (no. F1548*, Hala Sultan Tekke)
+# https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Unbekannt (Nr. F1548*, Hala Sultan Tekke)"@de, "Lead isotope analysis of Unknown (no. F1548*, Hala Sultan Tekke)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Table 5; published before in Stos-Gale & Gale 1994, pp. 214 and 216 (not seen)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4433fe9e-3945-4084-8266-08fd838ea762>.
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/27a29280-56f4-4a65-8b32-803d4f481fb2>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/sample>.
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 17.996.
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.87111.
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.12200.
+<https://w3id.org/lod-am/id/analysis/1209fe40-3bf3-4534-b0a8-f37035e74c29/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. F1548*, Hala Sultan Tekke)"@de, "Sample from Unknown (no. F1548*, Hala Sultan Tekke)"@en.

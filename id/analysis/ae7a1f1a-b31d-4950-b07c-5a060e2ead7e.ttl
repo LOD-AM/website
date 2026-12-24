@@ -1,0 +1,86 @@
+# Chemical analysis MA-134005 of Piece of sheet metal (no. 39-5, Gonur Depe)
+# https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-134005 von Blechstück (Nr. 39-5, Gonur Depe)"@de, "Chemical analysis MA-134005 of Piece of sheet metal (no. 39-5, Gonur Depe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/ag>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/as>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/au>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/bi>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/co>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/fe>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/mn>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/ni>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/pb>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sb>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/se>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sn>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/te>, <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sample>;
+    dcterms:identifier "MA-134005";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Mn: <0,01; Co: <0,01; Zn: <0,1; Au: <0,01; Sb: <0,005; sample quality P3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b>.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/822a8c7c-29c2-43d0-b36f-3f9328a016fc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sample>.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.74;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/mn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.019;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 13.6;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/te> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30452;
+    qudt:numericValue 0.006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.1;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ae7a1f1a-b31d-4950-b07c-5a060e2ead7e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechstück (Nr. 39-5, Gonur Depe) (MA-134005)"@de, "Sample from Piece of sheet metal (no. 39-5, Gonur Depe) (MA-134005)"@en.

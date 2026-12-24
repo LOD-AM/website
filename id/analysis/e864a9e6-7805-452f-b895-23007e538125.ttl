@@ -1,0 +1,48 @@
+# Lead isotope analysis MA-130272 of Bead (no. Mol-17/7, Molali)
+# https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse MA-130272 von Perle (Nr. Mol-17/7, Molali)"@de, "Lead isotope analysis MA-130272 of Bead (no. Mol-17/7, Molali)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/sample>;
+    dcterms:identifier "MA-130272";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b>.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9779e506-2e51-42e4-aa7b-155970faa3d5>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/sample>.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.284.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.661.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.85656.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.376.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0989.
+<https://w3id.org/lod-am/id/analysis/e864a9e6-7805-452f-b895-23007e538125/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. Mol-17/7, Molali) (MA-130272)"@de, "Sample from Bead (no. Mol-17/7, Molali) (MA-130272)"@en.

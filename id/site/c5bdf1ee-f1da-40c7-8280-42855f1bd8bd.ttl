@@ -1,0 +1,23 @@
+# Tel Tsaf
+# https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd> a crm:E27_Site;
+    rdfs:label "Tel Tsaf"@en, "תל צף"@he;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/cd77166f-0870-4b07-a82b-ccc5774babb9>.
+<https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/geometry> a geo:Geometry;
+    geo:asWKT "POINT (35.54739 32.40305)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/geometry>.
+<https://w3id.org/lod-am/id/site/c5bdf1ee-f1da-40c7-8280-42855f1bd8bd/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tel Tsaf";
+    crm:P2_has_type :name_as_reported.

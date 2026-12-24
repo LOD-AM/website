@@ -1,0 +1,38 @@
+# Lead isotope analysis of Diadem (no. NM5234/80, Kastri (Syros))
+# https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Diadem (Nr. NM5234/80, Kastri (Syros))"@de, "Lead isotope analysis of Diadem (no. NM5234/80, Kastri (Syros))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1eba9274-6ed4-465c-ae50-3a8e2c355f5d>.
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/dae98ed6-a5aa-45db-9044-7ea5d93f0b35>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/sample>.
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.707.
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.83836.
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.07729.
+<https://w3id.org/lod-am/id/analysis/f5852e9e-73bd-4cba-b418-3056f037a07d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Diadem (Nr. NM5234/80, Kastri (Syros))"@de, "Sample from Diadem (no. NM5234/80, Kastri (Syros))"@en.

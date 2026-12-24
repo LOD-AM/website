@@ -1,0 +1,23 @@
+# Viuntsi
+# https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806> a crm:E27_Site;
+    rdfs:label "Viuntsi"@en, "В'юнці"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/location>.
+<https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.55367 49.58925)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Вьюнцы Полтавской обл.";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/97ae0e14-f410-462e-b5b4-f9d646b0d806/geometry>.

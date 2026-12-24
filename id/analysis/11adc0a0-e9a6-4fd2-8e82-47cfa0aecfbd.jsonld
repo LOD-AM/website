@@ -1,0 +1,315 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 414.2 von Ring, unbestimmt (Nr. 414.2, Tepe Yahya)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 414.2 of Ring, unspecified (no. 414.2, Tepe Yahya)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "414.2"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "n.s. (below 100 ppm): Sn, Zn, Bi, Sb, Co; Table 1; also printed (ppm): Mg 201.05, V 198.93; Cu: not reported"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/ca5dc6e6-906b-41bb-ad34-d97928574bf4"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/c5e52e46-4270-40b4-ac17-cff24f572b0f"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.020079",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.54621",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.11366",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.329482",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11adc0a0-e9a6-4fd2-8e82-47cfa0aecfbd/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Ring, unbestimmt (Nr. 414.2, Tepe Yahya) (414.2)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ring, unspecified (no. 414.2, Tepe Yahya) (414.2)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

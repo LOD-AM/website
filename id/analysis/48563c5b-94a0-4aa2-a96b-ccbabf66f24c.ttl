@@ -1,0 +1,49 @@
+# Lead isotope analysis 36 of Pin, special or unspecified form (no. Ro.06/M126 / Etd_4, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 36 von Nadel, Sonderform, Form unbestimmt (Nr. Ro.06/M126 / Etd_4, Resuloğlu)"@de, "Lead isotope analysis 36 of Pin, special or unspecified form (no. Ro.06/M126 / Etd_4, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/sample>;
+    dcterms:identifier "36";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0a11c76f-61aa-4bcd-88ef-4295036f0b53>;
+    crm:P3_has_note "208Pb/207Pb 2.4920; TIMS (Thermo Fisher Triton)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4919537f-0f14-4cf1-9242-156eebb308d7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/sample>.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.8456.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.6490.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8303.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.9985.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0692.
+<https://w3id.org/lod-am/id/analysis/48563c5b-94a0-4aa2-a96b-ccbabf66f24c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. Ro.06/M126 / Etd_4, Resuloğlu) (36)"@de, "Sample from Pin, special or unspecified form (no. Ro.06/M126 / Etd_4, Resuloğlu) (36)"@en.

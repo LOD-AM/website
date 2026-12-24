@@ -1,0 +1,41 @@
+# Lead isotope analysis FG-011771 of Flat chisel, wedge (no. E04/05.0432, Hisarlık (Troy))
+# https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse FG-011771 von Flachmeißel, Keil (Nr. E04/05.0432, Hisarlık (Troy))"@de, "Lead isotope analysis FG-011771 of Flat chisel, wedge (no. E04/05.0432, Hisarlık (Troy))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/sample>;
+    dcterms:identifier "FG-011771";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "MC-ICP-MS (Neptune Plus); Table 2, no. 3 in the figures";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f8f85c5c-29a5-4f9b-a2c2-2e76962a696d>.
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9206ef45-fa68-458b-a110-4cc9ff9bd7ca>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/sample>.
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.332.
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.85466.
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0955.
+<https://w3id.org/lod-am/id/analysis/3607ba4c-a407-413b-9c23-3dd75f4183db/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachmeißel, Keil (Nr. E04/05.0432, Hisarlık (Troy)) (FG-011771)"@de, "Sample from Flat chisel, wedge (no. E04/05.0432, Hisarlık (Troy)) (FG-011771)"@en.

@@ -1,0 +1,22 @@
+# gora Tatarka
+# https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/geometry> a geo:Geometry;
+    geo:asWKT "POINT (89.28 55.15)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/geometry>.
+<https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "гора Татарка";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273> a crm:E27_Site;
+    rdfs:label "gora Tatarka"@en, "гора Татарка"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/6af63938-1264-48f2-95fd-95b4d1420273/location>.

@@ -1,0 +1,73 @@
+# Chemical analysis 57 of Bracelet, unspecified (Dzaghina)
+# https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 57 von Armring, unbestimmt (Dzaghina)"@de, "Chemical analysis 57 of Bracelet, unspecified (Dzaghina)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/as>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/au>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/bi>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/co>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/fe>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/mn>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/ni>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/pb>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sb>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sn>, <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sample>;
+    dcterms:identifier "57";
+    crm:P3_has_note "Cu: ფუძე (base); Zn: <0,05; Ag: ~0,1; quoted from Gambashidze et al. 2010; also printed: Ti კვალი (traces)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10c14e-340f-4886-bcee-b2822e5e6b94>.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8a20d407-fc22-4c1f-983a-3f80363e1fba>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sample>.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 3.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.05;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912a695f-29fa-46a2-bea2-ea5cf00d2802/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Dzaghina) (57)"@de, "Sample from Bracelet, unspecified (Dzaghina) (57)"@en.

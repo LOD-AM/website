@@ -1,0 +1,70 @@
+# Chemical analysis LG26 of Axe, unspecified (no. In 11, Vâlcele)
+# https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse LG26 von Beil oder Axt, unbestimmt (Nr. In 11, Vâlcele)"@de, "Chemical analysis LG26 of Axe, unspecified (no. In 11, Vâlcele)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/ag>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/as>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/au>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/co>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/fe>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/ni>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sb>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/se>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sn>, <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sample>;
+    dcterms:identifier "LG26";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "printed in ppm; other elements as printed: Hg –, Cr –, Sc 0.02, Ta 0.22";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/bb41fcdc-19b6-467f-ade9-38f1c234c666>.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a114ad50-75a9-4bdd-8d07-6b7cd25ad9ca>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sample>.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.00695;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.00477;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.000123;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.00144;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0093;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36d03a0a-cebd-4d19-b096-1adc95d0d3de/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Beil oder Axt, unbestimmt (Nr. In 11, Vâlcele) (LG26)"@de, "Sample from Axe, unspecified (no. In 11, Vâlcele) (LG26)"@en.

@@ -1,0 +1,320 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 28 von Schwert, unbestimmt (Nr. TR-8/28, Arslantepe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 28 of Sword, unspecified (no. TR-8/28, Arslantepe)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "28"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 3 points (one mean per object and part); as printed: 1 core: Cu 95.54, Ag 0.22, Sb 0.17, As 3.86, Fe 0.01, Ni 0.20 | 2 rim: Cu 95.63, Bi 0.56, As 3.67, Fe 0.04, Ni 0.10 | 3 rim: Cu 93.89, Sn 0.50, Bi 0.40, Ag 0.09, Sb 0.26, As 4.85; no mean of Sn, Bi, Ag, Sb, Fe, Ni: not detected in every one of the points; Table 1, sample 28; inventory number 2334"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/a8f76a74-6310-4b3c-8110-8d9db6211562"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/83a82b77-02b5-4aac-b2f3-8903d97cd0cf/blade"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "4.1267",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/bi",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8bdfaed2-9a21-443d-aa3e-41c152dcd62c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Schwert, unbestimmt (Nr. TR-8/28, Arslantepe), Klinge (28)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sword, unspecified (no. TR-8/28, Arslantepe), blade (28)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

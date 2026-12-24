@@ -1,0 +1,24 @@
+# Krasnyy Yar (Sterlitamak)
+# https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb> a crm:E27_Site;
+    rdfs:label "Krasnyy Yar (Sterlitamak)"@en, "Красный Яр"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b2913ea0-5d49-4ea2-ad63-d0a738b6cd8e>.
+<https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/geometry> a geo:Geometry;
+    geo:asWKT "POINT (55.9533 53.63793)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "С. Красный Яр, Стерлитамакского р-на";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/89665b93-3101-45cd-bf83-d568f00de0bb/geometry>.

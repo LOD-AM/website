@@ -1,0 +1,24 @@
+# Chuberi gorge
+# https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb> a crm:E27_Site;
+    rdfs:label "Chuberi gorge"@en, "ჭუბერის ხეობა"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>.
+<https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/geometry> a geo:Geometry;
+    geo:asWKT "POINT (42.4419 43.0508)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "ჭუბერის ხეობა";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c18b02c5-da04-4ebd-b6cb-b9c7bcc313cb/geometry>.

@@ -1,0 +1,24 @@
+# Baley
+# https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/geometry> a geo:Geometry;
+    geo:asWKT "POINT (22.64611 44.18778)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/aa80be06-a553-4ea1-83b6-1b795e19ba4e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/geometry>.
+<https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Baley";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa> a crm:E27_Site;
+    rdfs:label "Балей"@bg, "Baley"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/68856ea3-460e-4315-ab61-a3bf03e140fa/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/498e0c55-98cc-4353-8fe6-26f18925a0eb>, <https://w3id.org/lod-am/id/period/e76ecbba-b593-48fd-8eb6-7fd94634e258>.

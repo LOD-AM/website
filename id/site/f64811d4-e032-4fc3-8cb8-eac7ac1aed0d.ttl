@@ -1,0 +1,22 @@
+# Novosvobodnaya
+# https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/geometry> a geo:Geometry;
+    geo:asWKT "POINT (40.3894 44.3857)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/geometry>.
+<https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Novosvobodnaya / Новосободная";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d> a crm:E27_Site;
+    rdfs:label "Novosvobodnaya"@en, "Новосвободная"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f64811d4-e032-4fc3-8cb8-eac7ac1aed0d/location>.

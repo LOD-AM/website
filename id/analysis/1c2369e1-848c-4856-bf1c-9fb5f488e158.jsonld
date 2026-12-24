@@ -1,0 +1,320 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse S217 von Pfriem (Nr. G8.356, Demircihüyük)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis S217 of Awl (no. G8.356, Demircihüyük)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "S217"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Bi: bdl; mean of 3 readings (one mean per object): Shaft: Cu 98.0, Sn 0.1, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.2, Sb 0.1, As 0.4, Fe 0.2, Ni 0.1, Au 0.1; Shaft: Cu 98.0, Sn 0.1, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.3, Sb 0.1, As 0.4, Fe 0.2, Ni 0.1, Au 0.1; Shaft: Cu 98.1, Sn 0.2, Pb 0.1, Zn 0.2, Bi bdl, Ag 0.3, Sb 0.1, As 0.2, Fe 0.2, Ni 0.1, Au 0.1"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/d050ce38-4c5d-41b9-98e4-bdf9cc6817a9"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.267",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.333",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.133",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c2369e1-848c-4856-bf1c-9fb5f488e158/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Pfriem (Nr. G8.356, Demircihüyük) (S217)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Awl (no. G8.356, Demircihüyük) (S217)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

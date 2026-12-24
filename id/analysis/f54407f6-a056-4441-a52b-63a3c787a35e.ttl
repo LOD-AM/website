@@ -1,0 +1,78 @@
+# Chemical analysis MA-092915 of Sickle (Odaia Turcului)
+# https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-092915 von Sichel (Odaia Turcului)"@de, "Chemical analysis MA-092915 of Sickle (Odaia Turcului)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/ag>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/as>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/bi>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/co>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/fe>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/ni>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/pb>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sb>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/se>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sn>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/te>, <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sample>;
+    dcterms:identifier "MA-092915";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Sn: <0.005; Fe: <0.02; Co: <0.01; Zn: <0.01; Se: <0.01; Te: <0.005; limits of Zn, Se, Te from the caption of the table";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/91c46dd4-0fb0-4e29-98ef-1fa669a945d8>.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/16eff686-d27e-4fb4-b0c2-f899dcfc0635>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sample>.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.052;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.58;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.019;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.050;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.63;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.043;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/se> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/te> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f54407f6-a056-4441-a52b-63a3c787a35e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Odaia Turcului) (MA-092915)"@de, "Sample from Sickle (Odaia Turcului) (MA-092915)"@en.

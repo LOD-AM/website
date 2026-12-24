@@ -1,0 +1,22 @@
+# Rasshevatskiy 1
+# https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (41.05 45.57)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/geometry>.
+<https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Rasshevatsij 1 / Расшеватский 1";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8> a crm:E27_Site;
+    rdfs:label "Rasshevatskiy 1"@en, "Расшеватский 1"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/cac25985-94f7-4151-8f33-36d1e3959ee8/location>.

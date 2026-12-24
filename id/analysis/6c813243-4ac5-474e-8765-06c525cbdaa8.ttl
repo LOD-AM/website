@@ -1,0 +1,51 @@
+# Chemical analysis of Chain (Boğazköy)
+# https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Kette (Boğazköy)"@de, "Chemical analysis of Chain (Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/co>, <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/fe>, <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/ni>, <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/pb>, <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sn>, <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sample>;
+    crm:P3_has_note "mean of 2 areas (one mean per object); as printed: C1: Cu 89.82, Fe 2.12, Co 0.90, Ni 7.17 | C2: Cu 89.89, Fe 2.69, Co 0.93, Ni 6.49; surface";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/11353c97-fad3-4327-8f6a-4b5e1b6bd949>.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/60e1d3b7-c569-4054-9c88-f37beac315c7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sample>.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.915;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 2.405;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 6.83;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/6c813243-4ac5-474e-8765-06c525cbdaa8/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Kette (Boğazköy)"@de, "Sample from Chain (Boğazköy)"@en.

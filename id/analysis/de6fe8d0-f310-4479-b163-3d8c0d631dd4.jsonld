@@ -1,0 +1,159 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4",
+   "@type": [
+    "afp:AFP_0001185",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Ringbruchstück, meist Armring (Nr. H IIIC-CF 65 #20, Tepe Hissar (Damghan))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Ring fragment, mostly bracelet (no. H IIIC-CF 65 #20, Tepe Hissar (Damghan))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/cu"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sample"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "silver chloride 0.69; Pb: trace; Fe: trace; Sn: not mentioned"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/689efe2d-d54c-460b-b2cb-ba9e3e1c32ef"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/1535ef0f-22ed-448c-9bf7-9531943df903"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "60.80",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "38.51",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/de6fe8d0-f310-4479-b163-3d8c0d631dd4/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Ringbruchstück, meist Armring (Nr. H IIIC-CF 65 #20, Tepe Hissar (Damghan))",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ring fragment, mostly bracelet (no. H IIIC-CF 65 #20, Tepe Hissar (Damghan))",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# Pinezauri gorge
+# https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11> a crm:E27_Site;
+    rdfs:label "Pinezauri gorge"@en, "ფინეზაურის ხეობა"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792>.
+<https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.2029 41.3318)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "ფინეზაურის ხეობა";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/db871925-f66b-4ca9-a93e-ece5ad4fbb11/geometry>.

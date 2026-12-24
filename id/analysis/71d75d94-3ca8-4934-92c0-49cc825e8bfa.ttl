@@ -1,0 +1,70 @@
+# Chemical analysis 49496 of Flat dagger or dagger, unspecified (no. 49496, gora Tatarka)
+# https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 49496 von Flachdolch oder Dolch, unbestimmt (Nr. 49496, gora Tatarka)"@de, "Chemical analysis 49496 of Flat dagger or dagger, unspecified (no. 49496, gora Tatarka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/ag>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/as>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/bi>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/co>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/fe>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/ni>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/pb>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sb>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sn>, <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sample>;
+    dcterms:identifier "49496";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Fe: <0,02; group: Cu+Sn (Zn)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5c44f208-2fb2-452a-a554-115eb42ea88a>.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1cac4fdf-e55b-4e68-ac99-ce036d59230b>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sample>.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 4.64;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.43;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/71d75d94-3ca8-4934-92c0-49cc825e8bfa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. 49496, gora Tatarka) (49496)"@de, "Sample from Flat dagger or dagger, unspecified (no. 49496, gora Tatarka) (49496)"@en.

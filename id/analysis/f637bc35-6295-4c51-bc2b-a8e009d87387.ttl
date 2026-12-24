@@ -1,0 +1,45 @@
+# Lead isotope analysis 835/12 of Sewing needle (no. 835/12, Arslantepe)
+# https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 835/12 von Nähnadel (Nr. 835/12, Arslantepe)"@de, "Lead isotope analysis 835/12 of Sewing needle (no. 835/12, Arslantepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/sample>;
+    dcterms:identifier "835/12";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "MC-ICP-MS (Neptune Plus), FIERCE, Frankfurt; Table 5";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f44ba662-35ee-4e93-afc5-9ccf864d0bef>.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/bdcf290c-345a-4661-9729-62668d4ba682>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/sample>.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.924.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.829.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 39.132.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.068.
+<https://w3id.org/lod-am/id/analysis/f637bc35-6295-4c51-bc2b-a8e009d87387/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nähnadel (Nr. 835/12, Arslantepe) (835/12)"@de, "Sample from Sewing needle (no. 835/12, Arslantepe) (835/12)"@en.

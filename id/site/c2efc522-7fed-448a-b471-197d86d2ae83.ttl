@@ -1,0 +1,24 @@
+# Trostyanka
+# https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83> a crm:E27_Site;
+    rdfs:label "Trostyanka"@en, "Тростянка"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/c7122c54-aade-4b69-8f88-572d3c12ec36>.
+<https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.0776 51.5173)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Курганы у с. Тростянки Балашовск. у.";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c2efc522-7fed-448a-b471-197d86d2ae83/geometry>.

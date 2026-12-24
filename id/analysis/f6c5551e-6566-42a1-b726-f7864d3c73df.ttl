@@ -1,0 +1,67 @@
+# Chemical analysis of Finger ring (no. MS4739, Gournia)
+# https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Fingerring (Nr. MS4739, Gournia)"@de, "Chemical analysis of Finger ring (no. MS4739, Gournia)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/ag>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/as>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/co>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/fe>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/mn>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/ni>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/pb>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sb>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sn>, <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sample>;
+    crm:P3_has_note "Au: Tr.; measured on: Bezel";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/da448928-be76-4f2d-aa7c-5effe7b43d42>.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b900b2b7-f3ee-41b8-a636-d95811b36cd2/bezel>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sample>.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 1.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f6c5551e-6566-42a1-b726-f7864d3c73df/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Fingerring (Nr. MS4739, Gournia), Ringplatte"@de, "Sample from Finger ring (no. MS4739, Gournia), bezel"@en.

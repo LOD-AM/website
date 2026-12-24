@@ -1,0 +1,42 @@
+# Chemical analysis of Ring, unspecified (no. H IIIC-CG 22 X-2 #8, Tepe Hissar (Damghan))
+# https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Ring, unbestimmt (Nr. H IIIC-CG 22 X-2 #8, Tepe Hissar (Damghan))"@de, "Chemical analysis of Ring, unspecified (no. H IIIC-CG 22 X-2 #8, Tepe Hissar (Damghan))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/ag>, <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/fe>, <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/pb>, <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sample>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/689efe2d-d54c-460b-b2cb-ba9e3e1c32ef>.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8a9318ed-456f-4e1b-a5f2-ccb72a2bee0d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sample>.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.43;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.78;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2a061be7-45cc-473c-ba32-38f4929ea7fb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. H IIIC-CG 22 X-2 #8, Tepe Hissar (Damghan))"@de, "Sample from Ring, unspecified (no. H IIIC-CG 22 X-2 #8, Tepe Hissar (Damghan))"@en.

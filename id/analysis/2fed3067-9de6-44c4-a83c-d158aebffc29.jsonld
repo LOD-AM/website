@@ -1,0 +1,170 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse S023 von Diadem (Nr. Nr. 297, Demircihüyük-Sarıket)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis S023 of Diadem (no. Nr. 297, Demircihüyük-Sarıket)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/cu"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "S023"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 3 readings (one mean per object); Au/Ag/Cu: 97.2/3.1/0.6; 96.0/3.2/0.6; 96.7/3.0/0.4; Sn, Pb, Zn, Bi, Sb, As, Fe, Ni: not reported in Table 7"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/ebc2c1ff-9b6f-4db7-a366-c7144eda59f0"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "96.633",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.533",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/2fed3067-9de6-44c4-a83c-d158aebffc29/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Diadem (Nr. Nr. 297, Demircihüyük-Sarıket) (S023)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Diadem (no. Nr. 297, Demircihüyük-Sarıket) (S023)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

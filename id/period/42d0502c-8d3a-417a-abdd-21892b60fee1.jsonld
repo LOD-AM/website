@@ -1,0 +1,62 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/42d0502c-8d3a-417a-abdd-21892b60fee1/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-1400"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-1000"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/42d0502c-8d3a-417a-abdd-21892b60fee1",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Meshowka",
+     "@language": "de"
+    },
+    {
+     "@value": "Mezhovka",
+     "@language": "en"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "From the AMS dates of one dwelling in the Trans-Urals (Левобережное), which the authors attribute to Mezhovka only conditionally."
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/42d0502c-8d3a-417a-abdd-21892b60fee1/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/5e9a758e-419f-4952-9919-d2519707e2a7"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/26f2cf8f-ca61-4f5b-b0a2-f14965589589"
+    }
+   ]
+  }
+ ]
+}

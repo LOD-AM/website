@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse AAN008 von Anhänger, unbestimmt (Nr. AAN008, Alişar)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis AAN008 of Pendant, unspecified (no. AAN008, Alişar)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "AAN008"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 2; 208Pb/206Pb is 2.0715 in Sayre et al. 2001"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/e49cc2e5-771c-4dc1-b24c-d8adc85706e3"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.053271",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.83357",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.07196",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dfd3daaf-f206-4210-9e44-3ed1a24298a1/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Anhänger, unbestimmt (Nr. AAN008, Alişar) (AAN008)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Pendant, unspecified (no. AAN008, Alişar) (AAN008)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

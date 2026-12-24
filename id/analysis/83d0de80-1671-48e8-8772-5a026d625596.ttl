@@ -1,0 +1,70 @@
+# Chemical analysis LG35 of Bead (no. VI 1293, Decea Mureșului)
+# https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse LG35 von Perle (Nr. VI 1293, Decea Mureșului)"@de, "Chemical analysis LG35 of Bead (no. VI 1293, Decea Mureșului)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/ag>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/as>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/au>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/co>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/fe>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/ni>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sb>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/se>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sn>, <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sample>;
+    dcterms:identifier "LG35";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "printed in ppm; other elements as printed: Hg 0.926, Cr 1.3, Sc 0.115, Ta 0.08";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/bb41fcdc-19b6-467f-ade9-38f1c234c666>.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/48096568-d294-425e-ab5b-e0b9f0916eff>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sample>.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.00271;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.000276;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.114;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.00677;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.00142;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.00023;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.00168;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/83d0de80-1671-48e8-8772-5a026d625596/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. VI 1293, Decea Mureșului) (LG35)"@de, "Sample from Bead (no. VI 1293, Decea Mureșului) (LG35)"@en.

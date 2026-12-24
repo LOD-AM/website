@@ -1,0 +1,24 @@
+# Tharrounia
+# https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05> a crm:E27_Site;
+    rdfs:label "Tharrounia"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d12ab108-4510-44a0-b75c-5d5ab3b30106>.
+<https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/geometry> a geo:Geometry;
+    geo:asWKT "POINT (23.9756 38.51258)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tharrounia";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/fe6cf407-2d10-4168-970c-2fe5c61315c3>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/71e339d2-8958-423a-bb8e-64c6d4356a05/geometry>.

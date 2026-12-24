@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<script>(function(){var t;try{t=localStorage.getItem("lodam-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-bs-theme",t)})();</script>
+		<title>hoard · Feature · LOD-AM</title>
+		<meta name="description" content="Feature: hoard. hoard · Sosnovaya Maza">
+		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Linked Open Data for Ancient Metallurgy">
+		<link rel="canonical" href="https://lod-am.net/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10/">
+		<link rel="alternate" type="text/turtle" href="/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10.ttl">
+		<link rel="alternate" type="application/ld+json" href="/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10.jsonld">
+
+		<!-- Mastodon verification -->
+		<link rel="me" href="https://archaeo.social/@FabianF">
+
+		<!-- OpenGraph / Social Media Meta Tags -->
+		<meta property="og:title" content="hoard · Feature · LOD-AM">
+		<meta property="og:description" content="Feature: hoard. hoard · Sosnovaya Maza">
+		<meta property="og:url" content="https://lod-am.net/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10/">
+		<meta property="og:type" content="website">
+		<meta property="og:image" content="https://lod-am.net/img/logo.png">
+		<meta property="og:image:alt" content="LOD-AM logo">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="hoard · Feature · LOD-AM">
+		<meta name="twitter:description" content="Feature: hoard. hoard · Sosnovaya Maza">
+		<meta name="twitter:image" content="https://lod-am.net/img/logo.png">
+
+		<!-- Fediverse creator attribution for blog posts -->
+		
+
+		<!-- schema.org metadata (JSON-LD) -->
+
+		<!-- Favicon -->
+		<link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+		<link rel="icon" type="image/png" href="/img/logo.svg">
+
+		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
+		<link rel="stylesheet" href="/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/css/theme.css?v=cb4cb423fc">
+		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
+		<style></style>
+
+	</head>
+	<body class="d-flex flex-column min-vh-100">
+		<a href="#main" id="skip-link" class="visually-hidden-focusable">Skip to main content</a>
+
+		<!-- Bootstrap Navbar -->
+		<nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark">
+			<div class="container">
+				<a class="navbar-brand" href="/">
+					<img src="/img/logo.svg" alt="Linked Open Data for Ancient Metallurgy: home" width="75" height="75" class="d-inline-block align-top">
+				</a>
+				<button type="button" class="btn btn-sm theme-toggle ms-auto me-2 order-lg-last ms-lg-2 me-lg-0" id="theme-toggle" aria-label="Switch between light and dark mode" hidden="">
+					<span class="icon-sun"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-sun" viewBox="0 0 16 16">
+  <path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"></path>
+</svg></span><span class="icon-moon"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-stars" viewBox="0 0 16 16">
+  <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"></path>
+  <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"></path>
+</svg></span>
+				</button>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav me-auto">
+						<li class="nav-item">
+							<a class="nav-link" href="/">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/blog/">Blog</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/about/">About</a>
+						</li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="/data/" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-current="true">Data</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="/data/">Overview</a></li>
+								<li><a class="dropdown-item" href="/data/model/">Data model</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/data/sites/">Sites</a></li>
+								<li><a class="dropdown-item" href="/data/finds/">Finds</a></li>
+								<li><a class="dropdown-item" href="/data/analyses/">Analyses</a></li>
+								<li><a class="dropdown-item" href="/data/types/">Types</a></li>
+								<li><a class="dropdown-item" href="/data/phases/">Phases</a></li>
+								<li><a class="dropdown-item" href="/data/cultures/">Cultures</a></li>
+								<li><a class="dropdown-item" href="/data/publications/">Publications</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/data/runs/">Analysis runs</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="/query/">SPARQL query</a></li>
+								<li><a class="dropdown-item" href="/query/examples/">Example queries</a></li>
+							</ul>
+						</li>
+					</ul>
+					<form class="site-search d-flex my-2 my-lg-0" role="search" action="/search/" method="get">
+						<input class="form-control form-control-sm" type="search" name="q" id="site-search-q" placeholder="Search" aria-label="Search posts and records" autocomplete="off">
+						<button class="btn btn-sm site-search__btn ms-1" type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"></path>
+</svg></button>
+					</form>
+				</div>
+			</div>
+		</nav>
+
+		<main id="main" class="flex-grow-1">
+			<div class="container py-4">
+				<heading-anchors>
+					<div class="entity entity--sections" data-pagefind-body="" data-pagefind-filter="kind:Feature">
+  <nav aria-label="Breadcrumb" class="small mb-2" data-pagefind-ignore="">
+    <a href="/data/">Data</a> › <a href="/data/features/">Features</a>
+  </nav>
+  <header class="entity-header mb-4 entity-header--icon">
+  <img src="/img/feature-logo.svg" alt="" width="72" height="72" class="entity-icon">
+  <div>
+  <p class="entity-kind mb-1">Feature</p>
+  <h1 class="mb-2" id="hoard">hoard</h1>
+  <p class="entity-summary mb-0">hoard · Sosnovaya Maza</p>
+  </div>
+</header>
+
+  <div class="row g-4 entity-with-map">
+    <div class="col-lg-7">
+<dl class="entity-facts">
+  <dt>Type</dt>
+  <dd><a href="/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816/">hoard</a></dd>
+  <dt>Part of</dt>
+  <dd><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></dd>
+  <dt>Dated to (phase)</dt>
+  <dd><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></dd>
+</dl>
+</div>
+    <section class="col-lg-5" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">Site on the map</h2>
+      
+<figure class="site-map mb-0" aria-labelledby="map-9804349e-aa6e-4255-89e6-e8103434fd6e-cap" data-tiles="/img/maps/tiles/{z}/{x}/{y}.webp?v=0b9bd601cb41" data-sites="/img/maps/markers.json?v=1c2b0f977185" data-min-zoom="5" data-max-zoom="8" data-canvas="5,4352,1792,2560,1792" data-extent="15,23,116,67" data-focus="52.49703,47.8806" data-focus-zoom="6">
+  <div class="site-map__frame" style="aspect-ratio: 1.4943">
+    <div class="site-map__canvas" style="width: 111.386%; height: 116.512%; left: -3.713%; top: -14.82%">
+    <img src="/img/maps/overview.webp?v=0b9bd601cb41" width="2560" height="1792" loading="lazy" decoding="async" alt="Relief map of the LOD-AM area (15–116° E, 23–67° N) with rivers and natural lakes; the 1073 released sites are marked, Sosnovaya Maza highlighted.">
+    <img class="site-map__sites" src="/img/maps/markers.svg?v=1c2b0f977185" alt="" loading="lazy" decoding="async">
+    <a class="site-map__marker site-map__marker--current" href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/" data-lat="52.49703" data-lon="47.8806" style="left: 32.561%; top: 49.97%" aria-current="page">
+      <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">Sosnovaya Maza</span>
+    </a>
+    </div>
+  </div>
+  <figcaption id="map-9804349e-aa6e-4255-89e6-e8103434fd6e-cap" class="small text-body-secondary mt-2">
+    The site of this feature, Sosnovaya Maza, highlighted (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+</figure>
+<link rel="stylesheet" href="/css/leaflet.css?v=cb4cb423fc">
+<link rel="stylesheet" href="/css/leaflet-markercluster.css?v=cb4cb423fc">
+<script src="/js/leaflet/leaflet.js?v=cb4cb423fc" defer=""></script>
+<script src="/js/leaflet/leaflet.markercluster.js?v=cb4cb423fc" defer=""></script>
+<script src="/js/site-map.js?v=cb4cb423fc" defer=""></script>
+
+    </section>
+  </div>
+
+  
+  <section class="mt-4 entity-wide" aria-labelledby="s1">
+    <h2 id="s1" class="h4">Finds <span class="text-body-secondary fs-6">(65)</span></h2>
+    
+    <p class="small text-body-secondary reading-column ms-0">Find number as in the source; the phase is that of the find&#39;s context (feature or site). <span class="table-filter-hint" hidden="">Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span></p>
+    
+    <div class="table-responsive">
+  <table class="table table-sm entity-table entity-table--wide entity-table--list" aria-labelledby="s1" data-filterable="" data-noun="find" data-nouns="finds">
+    <thead><tr><th scope="col">Find</th><th scope="col" data-filter="">Type</th><th scope="col" data-filter="">Material</th><th scope="col" data-filter="">Site</th><th scope="col" data-filter="">Phase (by context)</th><th scope="col">Analyses</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/id/find/cb6b9503-74a8-4e01-ad31-1b041a02f50a/" title="Casting, unspecified form (Sosnovaya Maza)">Casting, unspecified form (Sosnovaya Maza)</a></th><td><a href="/id/type/879982d8-07b9-4191-bc3e-39167e12bb1a/">casting, unspecified form</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/41f7ee81-749f-47ef-b4e4-b32170d694fa/" title="Chemical analysis 542а of Casting, unspecified form (Sosnovaya Maza)">Chemical analysis 542а</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/81a54175-7e29-4581-847b-8bd33fcf205d/" title="Socketed axe (Sosnovaya Maza)">fig. 48,19</a></th><td><a href="/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c/">socketed axe</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/b53e166f-9afe-4dd4-8c32-fa83916bd771/" title="Chemical analysis 1679 of Socketed axe (Sosnovaya Maza)">Chemical analysis 1679</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/d07fa5bb-2d12-4138-b2ab-a17413987f75/" title="Socketed axe (Sosnovaya Maza)">fig. 48,20</a></th><td><a href="/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c/">socketed axe</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/56df19ba-0581-4c20-8b7e-90aff38d8ba8/" title="Chemical analysis 542 of Socketed axe (Sosnovaya Maza)">Chemical analysis 542</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e8329f8e-ba73-40b3-af22-fc603acc4897/" title="Socketed axe (Sosnovaya Maza)">fig. 48,21</a></th><td><a href="/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c/">socketed axe</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/78797709-22b5-4952-bd99-a35d45825d81/" title="Chemical analysis 541 of Socketed axe (Sosnovaya Maza)">Chemical analysis 541</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/7d2858b3-0255-431b-aee2-7981f1dbdbf0/" title="Socketed axe (Sosnovaya Maza)">fig. 48,22</a></th><td><a href="/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c/">socketed axe</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/a0076210-ef4e-4d8f-9ea0-0a1390684b07/" title="Chemical analysis 540 of Socketed axe (Sosnovaya Maza)">Chemical analysis 540</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/3d269031-7936-4fe6-a462-2b47eca1cd5a/" title="Socketed chisel (Sosnovaya Maza)">fig. 52,23</a></th><td><a href="/id/type/f57ba98b-5d3f-4626-94dd-d7a1ab654627/">socketed chisel</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/005a240a-e621-41a6-8242-7a965a0f45dc/" title="Chemical analysis 539 of Socketed chisel (Sosnovaya Maza)">Chemical analysis 539</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/011ec7f3-658e-411c-902b-39f4e773fca0/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/37db2b66-8d5b-44c4-a4cb-f3b232b53c46/" title="Chemical analysis 531 of Sickle (Sosnovaya Maza)">Chemical analysis 531</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/02e12b89-d4fa-4d2c-a6ad-c9c2a1a58b98/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/f155a3bf-2b3a-4eb4-863c-6675b05cb7c1/" title="Chemical analysis 522 of Sickle (Sosnovaya Maza)">Chemical analysis 522</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/0b13430a-fa4e-49fb-a054-bca871e550e5/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/1bb871be-bf21-4341-883f-92709dd60598/" title="Chemical analysis 514 of Sickle (Sosnovaya Maza)">Chemical analysis 514</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/0b954b0c-6d34-4513-802c-3075b20f035d/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/89acd192-dff5-41d6-b4f7-a574eb2ed9d2/" title="Chemical analysis 502 of Sickle (Sosnovaya Maza)">Chemical analysis 502</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/10c33eaf-858c-44dd-9d08-2ce773235289/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/748845e2-1127-401d-b954-7ad40a3008ea/" title="Chemical analysis 506 of Sickle (Sosnovaya Maza)">Chemical analysis 506</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/180f5c24-310b-49a2-bffd-f4b1b3963ff7/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/a2965d58-9dac-4f89-a05a-fefa87f60b8d/" title="Chemical analysis 493 of Sickle (Sosnovaya Maza)">Chemical analysis 493</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/1acd86ee-f854-4eec-aca1-c12802bc1f5f/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/08129f2c-4cf0-45ef-a99c-d7dcd9723d84/" title="Chemical analysis 1693 of Sickle (Sosnovaya Maza)">Chemical analysis 1693</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/26432d0c-a8af-4d09-801a-0da4885322ce/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/bbfa7cba-dc5c-415d-879f-d08d8ea0f9f1/" title="Chemical analysis 505 of Sickle (Sosnovaya Maza)">Chemical analysis 505</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/2675307d-bb93-4814-bc63-20e15a9ae5e4/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/" title="Chemical analysis 500 of Sickle (Sosnovaya Maza)">Chemical analysis 500</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/26b27235-f698-458c-bccf-e7bd17e8973b/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/1b1c8424-4aab-480b-a389-a9d6aef9e675/" title="Chemical analysis 528 of Sickle (Sosnovaya Maza)">Chemical analysis 528</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/3dfd671b-00ff-4516-b36c-409b29b34980/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/e69a4a8c-032f-4652-83e9-93d1b2e90756/" title="Chemical analysis 525 of Sickle (Sosnovaya Maza)">Chemical analysis 525</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/4b2b415a-5588-41ed-97d8-7d66c022bd2c/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/11f873c9-20f1-4751-bfb3-ce61d2594557/" title="Chemical analysis 495 of Sickle (Sosnovaya Maza)">Chemical analysis 495</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/4eabbe33-6f1b-4dd3-931b-8f171d77bf04/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/e5b1e354-57f4-44a7-a681-c05ac4ca9e5d/" title="Chemical analysis 486 of Sickle (Sosnovaya Maza)">Chemical analysis 486</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/5a7b8ac1-1952-47c8-8e43-38fe4f207a88/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/085b36f3-9ead-48cd-a6e9-810d2d8e4824/" title="Chemical analysis 517 of Sickle (Sosnovaya Maza)">Chemical analysis 517</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/64ae0d98-1b39-4871-a94d-0806ac0d20ab/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/e402b99c-32b0-46bc-bfca-98afc2ba808a/" title="Chemical analysis 516 of Sickle (Sosnovaya Maza)">Chemical analysis 516</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/64e9a3bf-7499-4de9-be59-bcf082240b3f/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/23894b35-34f1-4850-ae0d-286ce5f2723c/" title="Chemical analysis 526 of Sickle (Sosnovaya Maza)">Chemical analysis 526</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/66bec27a-01d6-4f96-b564-11740fb81058/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6264bb7f-3f71-48a3-9710-db7d3d93126c/" title="Chemical analysis 519 of Sickle (Sosnovaya Maza)">Chemical analysis 519</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/6c034aa5-2fbf-41fd-b15e-832ce901e7b1/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/cd8cf812-845f-4c7a-9a99-7c8da42ef520/" title="Chemical analysis 487 of Sickle (Sosnovaya Maza)">Chemical analysis 487</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/7a19b453-e501-4a21-9cd1-4b221f11db40/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/a14f2101-e501-46e4-b828-2427edd361af/" title="Chemical analysis 498 of Sickle (Sosnovaya Maza)">Chemical analysis 498</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/7b150a24-20d0-4079-859b-28086bb83e4f/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6d6a28a1-f91b-48fd-b811-0676d633490b/" title="Chemical analysis 511 of Sickle (Sosnovaya Maza)">Chemical analysis 511</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/826dbb8b-92f9-4afa-b427-92c1edd488a0/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/28ab4eb6-734a-4e02-9664-dee8a6760ae0/" title="Chemical analysis 501 of Sickle (Sosnovaya Maza)">Chemical analysis 501</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/8390a343-bd04-4144-b1a9-e8a28abe8ac0/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6af618b9-d4ed-41ff-850a-dcfd21a8123a/" title="Chemical analysis 513 of Sickle (Sosnovaya Maza)">Chemical analysis 513</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/8520d61b-a491-4ada-8b67-3e1b449f7908/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/5bc5ca77-b85f-4d2a-b335-128a1f953d58/" title="Chemical analysis 494 of Sickle (Sosnovaya Maza)">Chemical analysis 494</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/88633774-2457-4f02-9e47-7a3f4e8b45d4/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/2fcf33ea-1481-4fbd-b629-1b2ba6ffc494/" title="Chemical analysis 488 of Sickle (Sosnovaya Maza)">Chemical analysis 488</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/887999ce-ee93-4ce4-9870-a1de16c44432/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/e580685f-d948-44e6-a380-01e7cddafcea/" title="Chemical analysis 496 of Sickle (Sosnovaya Maza)">Chemical analysis 496</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/9c7267c7-9b67-4874-86bb-5580297c95b6/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6b4b8593-5f46-4671-8bc8-67c740e57575/" title="Chemical analysis 492 of Sickle (Sosnovaya Maza)">Chemical analysis 492</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/9d5a4067-da43-4cbc-af51-98f8eade13a5/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/05032bb5-3130-4f70-b1c2-fed3653b07ec/" title="Chemical analysis 529 of Sickle (Sosnovaya Maza)">Chemical analysis 529</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/abee00bc-bbbb-4566-8ca0-25d1337e9ff6/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/ad18b1d0-f420-4493-8817-d67dd2cd8ed3/" title="Chemical analysis 521 of Sickle (Sosnovaya Maza)">Chemical analysis 521</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/b51e68e4-9e5a-49f3-b488-47192be46b4a/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/1f3ef4c6-9c86-41a7-b137-80fa9b414299/" title="Chemical analysis 523 of Sickle (Sosnovaya Maza)">Chemical analysis 523</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/b585b114-7d5c-4f95-b004-686b01484553/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/926166fc-f783-4f13-8fb6-e76656fa80b9/" title="Chemical analysis 491 of Sickle (Sosnovaya Maza)">Chemical analysis 491</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/bf64a634-798b-411d-b6ee-5034aa8d7f35/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/872a2e7e-7671-4e2a-aad7-bd4c6164b6df/" title="Chemical analysis 533 of Sickle (Sosnovaya Maza)">Chemical analysis 533</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/c45b6621-b086-47a0-bc86-afc6d5b0cebe/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/eacd4044-6dd1-446a-98f5-f5fac040ce04/" title="Chemical analysis 518 of Sickle (Sosnovaya Maza)">Chemical analysis 518</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/c4ba61ae-018d-4599-a0e3-9147172f991a/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/f7be666e-a20c-4588-9e3b-15cf0fac5657/" title="Chemical analysis 520 of Sickle (Sosnovaya Maza)">Chemical analysis 520</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/c858e0c1-adc4-4e57-ba01-03d410125aac/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/9774b024-ef3e-4c6b-afb3-e9fa71938451/" title="Chemical analysis 489 of Sickle (Sosnovaya Maza)">Chemical analysis 489</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/cdbc5178-1026-4602-adb2-2f4ed200ab2d/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/3625d343-d10f-49fa-8a92-0b92ebc5d275/" title="Chemical analysis 499 of Sickle (Sosnovaya Maza)">Chemical analysis 499</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/d1f35ed2-c02d-419c-8de3-11eb71004ea6/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/ba74be6e-2957-45a1-bb61-29a31f198ef8/" title="Chemical analysis 503 of Sickle (Sosnovaya Maza)">Chemical analysis 503</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/d5cc3674-ac74-4706-9eb1-9aa9833f6122/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/2e2fbc41-25c3-49a0-af1f-baf5b023bf8c/" title="Chemical analysis 507 of Sickle (Sosnovaya Maza)">Chemical analysis 507</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/d7479038-d729-4984-bb1e-1833b46f4692/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/dda65201-0e0e-4de2-8d56-bfccce098b55/" title="Chemical analysis 497 of Sickle (Sosnovaya Maza)">Chemical analysis 497</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/de5bcfa3-d55d-4d1f-839c-b65f6c9c2da5/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/cc878ed8-3f20-42dc-95cb-ab4a4bb67e5d/" title="Chemical analysis 484 of Sickle (Sosnovaya Maza)">Chemical analysis 484</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/dec70021-9d61-43fd-837b-1e7dcb6b0491/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/f6b40e18-b97b-4d7a-b613-fb04268c1b65/" title="Chemical analysis 512 of Sickle (Sosnovaya Maza)">Chemical analysis 512</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e004d356-3f8f-464d-9323-47fbb91962b1/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/1a13c278-c80c-4c49-82b2-58ffdb7d46e0/" title="Chemical analysis 532 of Sickle (Sosnovaya Maza)">Chemical analysis 532</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e0b51a9d-8bc8-4394-9610-40c49d88df42/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6cf7dab9-a97e-4331-8048-50687475630e/" title="Chemical analysis 527 of Sickle (Sosnovaya Maza)">Chemical analysis 527</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e143a4cd-969e-4adb-9d3b-a7a4be42f0eb/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/904884b4-b1c3-4afc-83a0-edf6064530ee/" title="Chemical analysis 504 of Sickle (Sosnovaya Maza)">Chemical analysis 504</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e1bfde1a-5f52-4936-a8eb-01e397477c72/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/bc68857d-9804-44dd-a5ac-58f30b37df50/" title="Chemical analysis 509 of Sickle (Sosnovaya Maza)">Chemical analysis 509</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e62c6862-3be3-4a22-b6b6-2ff9d8f8be7f/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/fb20c08b-e3e9-40c4-9141-effef411e442/" title="Chemical analysis 524 of Sickle (Sosnovaya Maza)">Chemical analysis 524</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/eac5d4f9-4ea1-40bd-af9c-cc32d7cf4030/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/0a47e258-78ca-4d0e-b760-44182a7a8edd/" title="Chemical analysis 485 of Sickle (Sosnovaya Maza)">Chemical analysis 485</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/f4e90fc2-773d-4e83-9610-2eda53ddafe8/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/925cf7d9-f351-480b-b686-a690403b7859/" title="Chemical analysis 490 of Sickle (Sosnovaya Maza)">Chemical analysis 490</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/f5f2a648-62e3-4a81-9e96-ca1dac7ab0e0/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/1a721041-7f85-4b16-a06e-3e7d4bfdd4cb/" title="Chemical analysis 508 of Sickle (Sosnovaya Maza)">Chemical analysis 508</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/f857e781-cd68-431d-9f2a-8cb1e8f97944/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/ad1262a0-2532-4289-a78a-351cbcadf187/" title="Chemical analysis 510 of Sickle (Sosnovaya Maza)">Chemical analysis 510</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/fa39f68e-988a-46ae-9ed0-99e51cf84063/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/9bbb9745-e804-4234-97c7-f541565be7de/" title="Chemical analysis 530 of Sickle (Sosnovaya Maza)">Chemical analysis 530</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/fbac669b-c351-48a7-8114-eef22819da08/" title="Sickle (Sosnovaya Maza)">fig. 55,11-13</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/b2f9040b-7043-4056-b640-1744d1fd2793/" title="Chemical analysis 515 of Sickle (Sosnovaya Maza)">Chemical analysis 515</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/e61781ff-beb9-4ebc-8573-436664958fe6/" title="Sickle (Sosnovaya Maza)">fig. 55,14</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6097f4c9-701e-4fad-9c9c-b2b5622cd579/" title="Chemical analysis 1694 of Sickle (Sosnovaya Maza)">Chemical analysis 1694</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/1c070b5e-28b1-46b5-b5f4-d2f3810007f1/" title="Flat dagger or dagger, unspecified (Sosnovaya Maza)">fig. 59,8</a></th><td><a href="/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca/">flat dagger or dagger, unspecified</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/aae45f66-3cbf-4256-9d04-3c48be95a3aa/" title="Chemical analysis 537 of Flat dagger or dagger, unspecified (Sosnovaya Maza)">Chemical analysis 537</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/6c634cd8-d8a4-4ec1-b80f-a86b04bdc33b/" title="Flat dagger or dagger, unspecified (Sosnovaya Maza)">fig. 59,9</a></th><td><a href="/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca/">flat dagger or dagger, unspecified</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/de996123-4392-4a55-8da4-7595a0b09001/" title="Chemical analysis 535 of Flat dagger or dagger, unspecified (Sosnovaya Maza)">Chemical analysis 535</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/330c150b-6d8c-4e7b-b5cf-744e84e90d46/" title="Flat dagger or dagger, unspecified (Sosnovaya Maza)">fig. 59,10</a></th><td><a href="/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca/">flat dagger or dagger, unspecified</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/11173371-784d-40ea-9606-c3486fd196d7/" title="Chemical analysis 536 of Flat dagger or dagger, unspecified (Sosnovaya Maza)">Chemical analysis 536</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/947c51b3-6ef1-439d-aeb0-39d3ee020158/" title="Flat dagger or dagger, unspecified (Sosnovaya Maza)">fig. 59,11</a></th><td><a href="/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca/">flat dagger or dagger, unspecified</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/6fb9a0d5-976d-49bb-9cb9-ca5bb671feb3/" title="Chemical analysis 538 of Flat dagger or dagger, unspecified (Sosnovaya Maza)">Chemical analysis 538</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/71bfc298-7e6d-46f3-a0ce-ad08ff971284/" title="Flat dagger or dagger, unspecified (Sosnovaya Maza)">fig. 59,12</a></th><td><a href="/id/type/6e7f3e75-af89-42aa-8afa-aa0c403d81ca/">flat dagger or dagger, unspecified</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/e5fd6510-0d9a-4af6-9cb5-f3203983ffab/" title="Chemical analysis 534 of Flat dagger or dagger, unspecified (Sosnovaya Maza)">Chemical analysis 534</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/3a37a259-7d99-47a1-be75-844a5d38d431/" title="Sickle (no. Оп. А 307/59, Sosnovaya Maza)">Оп. А 307/59</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/0d3571ed-7cec-40aa-a078-a0a370f78557/" title="Chemical analysis 1.1 of Sickle (no. Оп. А 307/59, Sosnovaya Maza)">Chemical analysis 1.1</a><br><a href="/id/analysis/1a33dc27-aa89-4c16-b1e4-450f9fe0b0db/" title="Chemical analysis 1.2 of Sickle (no. Оп. А 307/59, Sosnovaya Maza)">Chemical analysis 1.2</a><br><a href="/id/analysis/929559eb-aba6-4ac4-8d1d-b56c98352b84/" title="Chemical analysis 1.3 of Sickle (no. Оп. А 307/59, Sosnovaya Maza)">Chemical analysis 1.3</a></td></tr>
+      <tr><th scope="row"><a href="/id/find/2070f659-57e4-4b34-b05c-a01b9b283c77/" title="Sickle (no. Оп. А 307/60, Sosnovaya Maza)">Оп. А 307/60</a></th><td><a href="/id/type/aa375702-2835-4c47-898d-846b34795589/">sickle</a></td><td><a href="http://vocab.getty.edu/aat/300241441" rel="noopener">copper and copper alloy</a></td><td><a href="/id/site/9804349e-aa6e-4255-89e6-e8103434fd6e/">Sosnovaya Maza</a></td><td><a href="/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/">Sosnovaya Maza</a></td><td><a href="/id/analysis/106c0998-003b-4d22-bca2-f08c59a6b005/" title="Chemical analysis 2.3 of Sickle (no. Оп. А 307/60, Sosnovaya Maza)">Chemical analysis 2.3</a><br><a href="/id/analysis/5bebdbae-b23a-44e7-abd8-0a9517124bf3/" title="Chemical analysis 2.1 of Sickle (no. Оп. А 307/60, Sosnovaya Maza)">Chemical analysis 2.1</a><br><a href="/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/" title="Chemical analysis 2.2 of Sickle (no. Оп. А 307/60, Sosnovaya Maza)">Chemical analysis 2.2</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+    
+  </section>
+  
+  
+
+  <section class="entity-cite mt-5" aria-labelledby="cite" data-pagefind-ignore="">
+  <h2 id="cite" class="h5">Cite and download</h2>
+  <p class="mb-2">Fricke, Fabian (2026): hoard. Feature in LOD-AM – Linked Open Data for Ancient Metallurgy, version 0.2.2. https://w3id.org/lod-am/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10. https://doi.org/10.5281/zenodo.24697172.</p>
+  <details class="mb-3">
+    <summary>BibTeX</summary>
+    <pre class="entity-bibtex mt-2 mb-0"><code>@misc{lodam_feature_f3c78818,
+  author       = {Fricke, Fabian},
+  title        = {hoard},
+  howpublished = {Feature in LOD-AM – Linked Open Data for Ancient Metallurgy},
+  year         = {2026},
+  version      = {0.2.2},
+  doi          = {10.5281/zenodo.24697172},
+  url          = {https://w3id.org/lod-am/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10},
+}</code></pre>
+  </details>
+  <p class="mb-0">Data of this record:
+    <a href="/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10.ttl" type="text/turtle" download="">Turtle</a> ·
+    <a href="/id/feature/f3c78818-aa87-4d97-9355-03977db2bf10.jsonld" type="application/ld+json" download="">JSON-LD</a>
+    <span class="text-body-secondary small">(the record and its own nodes; licence CC BY 4.0)</span></p>
+</section>
+
+  <section class="entity-technical mt-5" aria-labelledby="technical">
+  <h2 id="technical" class="h5">Technical details</h2>
+  <dl class="entity-facts">
+    <dt data-pagefind-ignore="">IRI</dt>
+    <dd data-pagefind-ignore=""><code class="entity-iri">https:/<wbr>/<wbr>w3id.org/<wbr>lod-am/<wbr>id/<wbr>feature/<wbr>f3c78818-aa87-4d97-9355-03977db2bf10</code></dd>
+    <dt>Names</dt>
+    <dd><span lang="de">Hort</span> <span class="text-body-secondary small">(German)</span><br><span lang="en">hoard</span> <span class="text-body-secondary small">(English)</span></dd>
+    <dt data-pagefind-ignore="">Class</dt>
+    <dd data-pagefind-ignore=""><a href="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature" rel="noopener">Human-Made Feature (CIDOC CRM E25)</a><br><a href="http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit" rel="noopener">Stratigraphic Volume Unit (CRMarchaeo A2)</a></dd>
+  </dl>
+</section>
+<script src="/js/table-filter.js?v=cb4cb423fc"></script>
+  <p class="small text-body-secondary mt-5">Data released by the author under CC BY 4.0. Modelling: <a href="https://github.com/LOD-AM/knowledge-graph/blob/main/CONVENTIONS.md">LOD-AM conventions</a>.</p>
+</div>
+
+
+				</heading-anchors>
+			</div>
+		</main>
+
+		<!-- Bootstrap Footer -->
+		<footer class="site-footer py-4 mt-auto text-center" data-bs-theme="dark">
+			<div class="container">
+				<nav aria-label="Footer" class="footer-links small mb-2">
+					<a href="/impressum/">Impressum</a>
+					<a href="/privacy/">Privacy Policy</a>
+					<a href="/feed/feed.xml">Feed (Atom)</a>
+					<a href="https://github.com/LOD-AM/website">GitHub</a>
+					<a rel="me" href="https://archaeo.social/@FabianF">Mastodon</a>
+				</nav>
+				<p class="mb-1 small">
+					<a href="https://github.com/LOD-AM/website">LOD-AM Website</a> &copy; 2026 by <a href="https://lod-am.net">Fabian Fricke</a> is licensed under
+					<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+					<img src="/img/cc/cc.svg" alt="" width="16" height="16" class="cc-icon">
+					<img src="/img/cc/by.svg" alt="" width="16" height="16" class="cc-icon">
+				</p>
+				<p class="mb-0 small">Built with <a href="https://www.11ty.dev/">Eleventy v3.1.6</a></p>
+			</div>
+		</footer>
+
+		<!-- Bootstrap JS Bundle with Popper -->
+		<script src="/js/bootstrap.bundle.min.js"></script>
+		<script src="/js/theme.js?v=cb4cb423fc"></script>
+		<script type="module" src=""></script>
+	</body>
+</html>

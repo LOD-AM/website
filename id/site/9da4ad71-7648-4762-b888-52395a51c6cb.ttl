@@ -1,0 +1,22 @@
+# Orchosani
+# https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb> a crm:E27_Site;
+    rdfs:label "Orchosani"@en, "ორჭოსანი"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>.
+<https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.3311 42.0508)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Orčosani";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/geometry>.

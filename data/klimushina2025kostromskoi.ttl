@@ -1,0 +1,629 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Tüllenmeißel (Nr. 63-5, Kostromskaya)"@de,
+        "Chemical analysis of Socketed chisel (no. 63-5, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/ag>,
+        <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/fe>,
+        <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/ni>,
+        <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sb>,
+        <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: 4,0–5,0; Pb: Сл.; Fe: <0,3" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sample> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Sichel (Nr. 63-2, Kostromskaya)"@de,
+        "Chemical analysis of Sickle (no. 63-2, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/fe>,
+        <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/ni>,
+        <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/pb>,
+        <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sb>,
+        <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: 1,0–2,0; Ag: Сл.; Fe: <0,2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sample> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Flachbeil, quer (Nr. 63-6, Kostromskaya)"@de,
+        "Chemical analysis of Flat adze, blade transverse to the haft (no. 63-6, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/ag>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/as>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/fe>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/ni>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/pb>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sb>,
+        <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: <0,3; Pb: <0,4; Fe: <0,3" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sample> .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Tüllenmeißel (Nr. 63-4, Kostromskaya)"@de,
+        "Chemical analysis of Socketed chisel (no. 63-4, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/fe>,
+        <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/ni>,
+        <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/pb>,
+        <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sb>,
+        <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: 2,5–3,0; Pb: <0,5; Ag: Сл.; Fe: <0,4; other elements as printed: Zn-?" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sample> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Sichel (Nr. 63-1, Kostromskaya)"@de,
+        "Chemical analysis of Sickle (no. 63-1, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/ag>,
+        <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/fe>,
+        <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/ni>,
+        <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/pb>,
+        <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sb>,
+        <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: 1,0–1,5; Pb: <0,5; Fe: <0,7" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sample> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Sichel (Nr. 63-3, Kostromskaya)"@de,
+        "Chemical analysis of Sickle (no. 63-3, Kostromskaya)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/as>,
+        <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/fe>,
+        <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/ni>,
+        <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/pb>,
+        <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sb>,
+        <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> ;
+    crm:P3_has_note "Cu: main component; As: <0,9; Ag: Сл.; Fe: <0,2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.3 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.2 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/as> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.3 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.3 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/pb> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.4 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.4 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/pb> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.5 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.7 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/pb> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.5 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/as> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.9 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/fe> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.2 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/chronology/1545cf52-b42a-4b9c-a432-f2314c5dc577> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    skos:prefLabel "Kostromskaja-Stufe, nach Klimušina 2025"@de,
+        "Kostromskaya stage, after Klimushina 2025"@en .
+
+<https://w3id.org/lod-am/id/culture/a8ca0b9c-c529-4f55-b5a0-aa29c52a46b3> a crm:E4_Period ;
+    rdfs:label "Kostromskaja-Stufe (Nordwestkaukasus)"@de,
+        "Kostromskaya stage (north-western Caucasus)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/889cddc4-398b-4dce-9508-7853c5f27af9> .
+
+<https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sichel (Nr. 63-1, Kostromskaya)"@de,
+        "Sickle (no. 63-1, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/drawing_number>,
+        <https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
+    crm:P3_has_note "may be one of the sickles 1086–1096 of Chernykh 1966; no number links them" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Серп" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/23fd7c92-a440-40f0-962c-279e429121b3/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sichel (Nr. 63-2, Kostromskaya)"@de,
+        "Sickle (no. 63-2, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/drawing_number>,
+        <https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
+    crm:P3_has_note "may be one of the sickles 1086–1096 of Chernykh 1966; no number links them" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Серп" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/75e60739-45a8-4c25-9a4d-b55e45a93168/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc> a crm:E22_Human-Made_Object ;
+    rdfs:label "Flachbeil, quer (Nr. 63-6, Kostromskaya)"@de,
+        "Flat adze, blade transverse to the haft (no. 63-6, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/drawing_number>,
+        <https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/455b02b9-8706-45c0-be4e-828434ac9de8> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 6" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Тесло" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/7682d896-5044-41a9-b58c-08c151d69ebc/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-6" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sichel (Nr. 63-3, Kostromskaya)"@de,
+        "Sickle (no. 63-3, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/drawing_number>,
+        <https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
+    crm:P3_has_note "may be one of the sickles 1086–1096 of Chernykh 1966; no number links them" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 3" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Серп" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/793ae7bc-7408-45e2-bcf3-47a5edf4ea8f/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-3" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3> a crm:E22_Human-Made_Object ;
+    rdfs:label "Tüllenmeißel (Nr. 63-5, Kostromskaya)"@de,
+        "Socketed chisel (no. 63-5, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/drawing_number>,
+        <https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f57ba98b-5d3f-4626-94dd-d7a1ab654627> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 5" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Долото" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/a6bf5e84-0d25-42cf-85b2-245f0273b6b3/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-5" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439> a crm:E22_Human-Made_Object ;
+    rdfs:label "Tüllenmeißel (Nr. 63-4, Kostromskaya)"@de,
+        "Socketed chisel (no. 63-4, Kostromskaya)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/drawing_number>,
+        <https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f57ba98b-5d3f-4626-94dd-d7a1ab654627> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> .
+
+<https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 4" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Долото" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/c24b63e8-1566-4e53-893a-b992c0a34439/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "63-4" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/period/889cddc4-398b-4dce-9508-7853c5f27af9/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2200" ;
+    crm:P80_end_is_qualified_by "-1800" .
+
+<https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Ciskaukasus"@de,
+        "Ciscaucasus"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450/geometry> .
+
+<https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((37.37212833826994 44.487006436508096,36.42806573401589 44.715114847690565,36.31656641209978 44.75019545399821,36.2164543592697 44.79964803153801,36.13140833731209 44.861675135709305,36.064587655949246 44.93401439939689,36.01851439069318 45.01401708639236,35.99497370469573 45.09874150579242,35.994936730207506 45.18505851884206,36.01851033742665 45.26976576432259,36.06491765989835 45.34970666394711,36.132512377899815 45.42188979546684,36.21882844977345 45.483603896758474,36.32066525434257 45.532523648757305,36.43420606852617 45.56680153004228,38.760715124888634 46.059559981763314,38.883435652975415 46.075346818808626,39.00829128355046 46.074530500935005,39.13055983211808 46.057145643567765,40.575631910289374 45.738105920826406,40.5986556451767 45.736065722320504,40.84985095645375 45.19239257704687,40.93948848804645 45.1599410882416,40.94408957426285 45.158179148525676,41.20458168705511 44.98839020071982,41.340020135517214 45.00004027103443,41.69660051104614 44.736081633425215,42.27773963881151 44.820297923947855,42.28184135331903 44.817319880415866,42.4075451827958 44.51333219557354,42.482812951770015 44.39109373671264,42.856942944067605 44.380089913409776,42.98160561842209 44.41977767052972,43.15809328109284 44.67293283993357,43.01311730629978 44.912458363504705,43.09778425395439 45.026758742838425,43.244861454751444 45.44838054204733,43.27658044496937 45.46583439471697,43.75626172144022 44.91701030333256,43.877107546877426 44.80387804122114,44.07748175182482 45.090620437956204,44.74070580732544 45.25642645183136,44.77345272211599 45.248668129697094,44.86718400578132 45.21351335733024,44.9512178937101 45.168077008171764,47.48469314327082 43.47911030010057,47.56559651321154 43.410512338516,47.62573520095518 43.33191454134322,47.662764700229836 43.24650105858574,47.77245348101423 42.859058122366534,47.45076854268419 42.10845993292979,47.36960403838268 42.05868324359788,47.260580950098436 42.00513648042388,47.13815667032301 41.97002142438157,47.00798206385075 41.95495898856122,46.60098650092354 41.93961023986716,46.477352665283696 41.943855524417295,46.47232814099904 41.94478721918159,46.383027170990275 42.00638037015826,46.03146264928318 42.44993109624188,45.74830195897171 42.37438949470005,45.63446631771046 42.42091403098665,45.38480174996522 42.88754719767497,45.22872316292509 42.88533391309838,44.8336112250449 42.681643828981436,44.789709601880304 42.7168801536,44.08293413655057 42.64058102665531,43.95421885896017 42.71059236519611,43.85766366189605 42.666220208578245,43.83587849289642 42.66325917693127,43.38690019205868 42.775012547473764,43.37174897370113 42.77950681946211,43.199577500003926 42.76408379069573,43.02956708494518 43.158394457106446,42.83925028103217 43.21229602507519,42.81512409216614 43.225635381010306,42.21107370041233 42.91110867185157,40.21724422400448 43.75153554809936,39.59618120367617 44.2031844446283,39.41392866339969 44.22957196456958,39.080222441652054 44.11614435708758,39.01716310409679 44.0888084042191,37.38578642632872 44.48376104685788,37.37212833826994 44.487006436508096)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d> a crm:E27_Site ;
+    rdfs:label "Kostromskaya"@en,
+        "ст. Костромская"@ru ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/location> .
+
+<https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (40.591355 44.514804)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/geometry> .
+
+<https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Kostromskaya Station / ст. Костромская" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300036973 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolche und andere Klingen"@de,
+        "daggers and other blades"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/455b02b9-8706-45c0-be4e-828434ac9de8> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300023553 ;
+    skos:broader <https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Flachbeil, quer"@de,
+        "flat adze, blade transverse to the haft"@en .
+
+<https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024841 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Pfrieme, Meißel und andere Geräte"@de,
+        "awls, chisels and other tools"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024662 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Äxte und Beile"@de,
+        "axes and adzes"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/analysis/11084810-c712-45b4-be96-91d47e1df0e6/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Tüllenmeißel (Nr. 63-5, Kostromskaya)"@de,
+        "Sample from Socketed chisel (no. 63-5, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/analysis/2eb569c0-5ce6-4fa2-bc13-2f2452ffd665/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Sichel (Nr. 63-2, Kostromskaya)"@de,
+        "Sample from Sickle (no. 63-2, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/analysis/6d2ed0c2-4b8d-47e0-bd9c-329cdfd53632/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Flachbeil, quer (Nr. 63-6, Kostromskaya)"@de,
+        "Sample from Flat adze, blade transverse to the haft (no. 63-6, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/analysis/6ea223dd-0ba4-4e7b-bb06-bce6dd6bed0a/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Tüllenmeißel (Nr. 63-4, Kostromskaya)"@de,
+        "Sample from Socketed chisel (no. 63-4, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/analysis/d25310ad-7390-4454-b92b-e368a646a9d5/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Sichel (Nr. 63-1, Kostromskaya)"@de,
+        "Sample from Sickle (no. 63-1, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/analysis/e740943d-50b8-4b11-bcae-495ceaddfffa/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Sichel (Nr. 63-3, Kostromskaya)"@de,
+        "Sample from Sickle (no. 63-3, Kostromskaya)"@en .
+
+<https://w3id.org/lod-am/id/period/889cddc4-398b-4dce-9508-7853c5f27af9> a crm:E4_Period ;
+    rdfs:label "Kostromskaja-Stufe"@de,
+        "Kostromskaya stage"@en ;
+    crm:P3_has_note "end of the 3rd to the beginning of the 2nd millennium BC, contemporary with the post-Catacomb cultures, whose radiocarbon scale (Babino, Lola) is 2200–1800 calBC (Климушина 2025, p. 109)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/889cddc4-398b-4dce-9508-7853c5f27af9/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/a8ca0b9c-c529-4f55-b5a0-aa29c52a46b3> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/1545cf52-b42a-4b9c-a432-f2314c5dc577> .
+
+<https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300195474 ;
+    skos:prefLabel "Hort"@de,
+        "hoard"@en .
+
+<https://w3id.org/lod-am/id/type/f57ba98b-5d3f-4626-94dd-d7a1ab654627> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024665 ;
+    skos:broader <https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Tüllenmeißel"@de,
+        "socketed chisel"@en .
+
+<https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> ;
+    skos:closeMatch aat:300264860 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Sichel"@de,
+        "sickle"@en .
+
+<https://w3id.org/lod-am/id/feature/06013830-6fe0-45bd-be53-852a51559b7b> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Hort von 1914"@de,
+        "hoard of 1914"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> ;
+    crm:P3_has_note "State Hermitage, collection 63; the hoard of 1914 has three sickles, two chisels, an axe, an adze and two copper ingots" ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/1312f612-76fe-47ae-8a28-ad2fe7764d7d> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/889cddc4-398b-4dce-9508-7853c5f27af9> .
+
+<https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d> a crm:E74_Group ;
+    rdfs:label "State Hermitage Museum"@en,
+        "Государственный Эрмитаж"@ru ;
+    dcterms:identifier "00a65ez32" ;
+    owl:sameAs ror:00a65ez32 .
+
+<https://w3id.org/lod-am/id/pub/cbc9f02e-1449-4552-a52f-930a49e162c6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.31600/1817-6976-2025-48-94-111" ;
+    prism:endingPage "111" ;
+    prism:publicationName "Археологические вести" ;
+    prism:startingPage "94" ;
+    prism:volume "48" ;
+    dc:creator "Климушина, А. И." ;
+    dcterms:identifier "klimushina2025kostromskoi" ;
+    dcterms:title "Костромской клад и одноименный период металлопроизводства среднего бронзового века Северо-Западного Кавказа и Юга Восточной Европы" ;
+    fabio:hasPublicationYear "2025"^^xsd:gYear .
+

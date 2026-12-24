@@ -1,0 +1,24 @@
+# Bagineti
+# https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da> a crm:E27_Site;
+    rdfs:label "Bagineti"@en, "ბაგინეთი"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792>.
+<https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.7187 41.8451)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "ბაგინეთი";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3d28d171-afd3-42ab-946e-43842cbc93da/geometry>.

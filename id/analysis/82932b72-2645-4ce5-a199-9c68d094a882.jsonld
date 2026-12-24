@@ -1,0 +1,295 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 22-3627 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 945/1173, Sintashta, settlement (SP))",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 22-3627 of Ingot, various or unspecified, raw material (no. 945/1173, Sintashta, settlement (SP))",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/s"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "22-3627"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/fc58de92-fd9b-417c-a3a9-09e00de16c76"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "mean of 2 points (one mean per object); as printed: 1: Fe 0.28, As 0.25, Cu 98.34 | 2: S 0.042, Fe 0.34, Cu 98.1; no mean of S, As: not detected in every one of the points; Si and total as printed: 1: 0.03, 98.90 | 2: n.d., 98.48"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/68d80ef8-b4ec-435f-994b-39d8d16e99d6"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/df102cc8-5a8c-4d41-8ba4-d1ef0155a4e2"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/as",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.31",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/ni",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/s",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/82932b72-2645-4ce5-a199-9c68d094a882/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 945/1173, Sintashta, settlement (SP)) (22-3627)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ingot, various or unspecified, raw material (no. 945/1173, Sintashta, settlement (SP)) (22-3627)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

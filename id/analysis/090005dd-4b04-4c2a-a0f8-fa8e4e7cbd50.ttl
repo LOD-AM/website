@@ -1,0 +1,77 @@
+# Chemical analysis MAN277 of Ring, unspecified (no. MAN277, Tello (Lagash))
+# https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MAN277 von Ring, unbestimmt (Nr. MAN277, Tello (Lagash))"@de, "Chemical analysis MAN277 of Ring, unspecified (no. MAN277, Tello (Lagash))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/ag>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/as>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/au>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/co>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/cu>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/fe>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/mn>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/ni>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/pb>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sb>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sn>, <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sample>;
+    dcterms:identifier "MAN277";
+    crm:P3_has_note "Zn: <0.03; Table 3; Cd ND; printed as AAN277";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042>.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d64555a6-46b6-431d-87ae-93946fea4bc1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sample>.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 80.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.0549;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 0.46;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.74;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.03;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/090005dd-4b04-4c2a-a0f8-fa8e4e7cbd50/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. MAN277, Tello (Lagash)) (MAN277)"@de, "Sample from Ring, unspecified (no. MAN277, Tello (Lagash)) (MAN277)"@en.

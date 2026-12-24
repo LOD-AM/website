@@ -1,0 +1,71 @@
+# Chemical analysis of Pin, special or unspecified form (no. Ro.07/Etd.15 / Etd_1093, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Nadel, Sonderform, Form unbestimmt (Nr. Ro.07/Etd.15 / Etd_1093, Resuloğlu)"@de, "Chemical analysis of Pin, special or unspecified form (no. Ro.07/Etd.15 / Etd_1093, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/ag>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/as>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/au>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/bi>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/co>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/fe>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/ni>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/pb>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sb>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sn>, <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sample>;
+    crm:P3_has_note "alloy type Cu-Sn; Table 2, no. 117";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/bfda2b20-7cb1-4781-b118-e04f94e02cf5/shaft>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sample>.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.53;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.38;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 2.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b6314611-482d-4077-a9ac-4f3b49e60cba/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. Ro.07/Etd.15 / Etd_1093, Resuloğlu), Schaft"@de, "Sample from Pin, special or unspecified form (no. Ro.07/Etd.15 / Etd_1093, Resuloğlu), shaft"@en.

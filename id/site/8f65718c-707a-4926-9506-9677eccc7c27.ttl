@@ -1,0 +1,22 @@
+# Berezhnovka 2
+# https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/geometry> a geo:Geometry;
+    geo:asWKT "POINT (45.8967 50.2567)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/geometry>.
+<https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Berezhnovka 2 / Бережновка 2";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27> a crm:E27_Site;
+    rdfs:label "Berezhnovka 2"@en, "Бережновка 2"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8f65718c-707a-4926-9506-9677eccc7c27/location>.

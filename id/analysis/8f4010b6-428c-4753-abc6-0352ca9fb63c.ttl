@@ -1,0 +1,60 @@
+# Chemical analysis of Flat chisel, wedge (no. DK 7856, Mohenjo-daro)
+# https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Flachmeißel, Keil (Nr. DK 7856, Mohenjo-daro)"@de, "Chemical analysis of Flat chisel, wedge (no. DK 7856, Mohenjo-daro)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/ag>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/as>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/fe>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/ni>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/pb>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/s>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sb>, <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "total as printed 85.85";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f4a7d87c-9254-4d57-8ffb-7395dbec4728>.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/21744ea5-1895-48fa-ae2c-5b7902f0d84c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sample>.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.00;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.51;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.61;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.00;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 1.25;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 7.84;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f4010b6-428c-4753-abc6-0352ca9fb63c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachmeißel, Keil (Nr. DK 7856, Mohenjo-daro)"@de, "Sample from Flat chisel, wedge (no. DK 7856, Mohenjo-daro)"@en.

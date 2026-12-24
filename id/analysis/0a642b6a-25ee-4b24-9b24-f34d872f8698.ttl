@@ -1,0 +1,49 @@
+# Lead isotope analysis 39 of Ring, unspecified (no. Ro.05/Etd.11 / Etd_1011, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 39 von Ring, unbestimmt (Nr. Ro.05/Etd.11 / Etd_1011, Resuloğlu)"@de, "Lead isotope analysis 39 of Ring, unspecified (no. Ro.05/Etd.11 / Etd_1011, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/sample>;
+    dcterms:identifier "39";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0a11c76f-61aa-4bcd-88ef-4295036f0b53>;
+    crm:P3_has_note "208Pb/207Pb 2.4810; TIMS (Thermo Fisher Triton)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/af3a66f6-d54f-4c61-be1f-168810d28c38>.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fa365f40-e430-4957-91b6-334562569e16>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/sample>.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.8609.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.6565.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8300.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.8396.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0592.
+<https://w3id.org/lod-am/id/analysis/0a642b6a-25ee-4b24-9b24-f34d872f8698/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. Ro.05/Etd.11 / Etd_1011, Resuloğlu) (39)"@de, "Sample from Ring, unspecified (no. Ro.05/Etd.11 / Etd_1011, Resuloğlu) (39)"@en.

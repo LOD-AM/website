@@ -1,0 +1,54 @@
+# Chemical analysis 6 of Shouldered axe (no. 277a/19, Harappa)
+# https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 6 von Schulterbeil (Nr. 277a/19, Harappa)"@de, "Chemical analysis 6 of Shouldered axe (no. 277a/19, Harappa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/as>, <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/fe>, <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/ni>, <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/pb>, <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sn>, <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sample>;
+    dcterms:identifier "6";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "Sb: .; U.M. (unaltered metal)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/402b853a-6c60-4ea2-9207-9632e5b50890>.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f40c9544-39ac-4b6f-b590-b81defb40ff4>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sample>.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.40;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.10;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.00;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/11d44a1a-adca-4537-b0d0-acef052241db/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Schulterbeil (Nr. 277a/19, Harappa) (6)"@de, "Sample from Shouldered axe (no. 277a/19, Harappa) (6)"@en.

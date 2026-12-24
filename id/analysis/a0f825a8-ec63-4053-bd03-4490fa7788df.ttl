@@ -1,0 +1,73 @@
+# Chemical analysis MAN168 of Pendant, unspecified (no. MAN168, Assur)
+# https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MAN168 von Anhänger, unbestimmt (Nr. MAN168, Assur)"@de, "Chemical analysis MAN168 of Pendant, unspecified (no. MAN168, Assur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/ag>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/as>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/au>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/co>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/fe>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/mn>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/ni>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/pb>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sb>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sn>, <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sample>;
+    dcterms:identifier "MAN168";
+    crm:P3_has_note "Pb: <0.03; Zn: <0.08; Table 3; Cd ND; printed as AAN168";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042>.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a11c994a-ef58-4557-b3ae-56826498acd8>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sample>.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.009;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.0003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.67;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.56;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.03;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.08;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a0f825a8-ec63-4053-bd03-4490fa7788df/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Nr. MAN168, Assur) (MAN168)"@de, "Sample from Pendant, unspecified (no. MAN168, Assur) (MAN168)"@en.

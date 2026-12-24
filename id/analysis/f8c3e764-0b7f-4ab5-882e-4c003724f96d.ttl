@@ -1,0 +1,74 @@
+# Chemical analysis 1003 of Awl (no. 1003, Chornianka)
+# https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1003 von Pfriem (Nr. 1003, Chornianka)"@de, "Chemical analysis 1003 of Awl (no. 1003, Chornianka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/ag>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/as>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/au>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/bi>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/co>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/fe>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/ni>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/pb>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sb>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sn>, <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sample>;
+    dcterms:identifier "1003";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fd5f1b5e-4f88-4d56-9406-39853945c21d>;
+    crm:P3_has_note "Fe: <0.046; Ni: <0.051; Co, Bi: the author notes that the spectrometer cannot determine them reliably; Fe, Ni, Co and Au are printed with the same values for 1003 and 129";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/11177a18-ec96-40c1-b198-ac389ab8c492>.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/bf5c08f7-99d3-4c0e-86df-127f41b6c2bf>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sample>.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.264;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.044;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.071;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.046;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.051;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.036;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.216;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f8c3e764-0b7f-4ab5-882e-4c003724f96d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 1003, Chornianka) (1003)"@de, "Sample from Awl (no. 1003, Chornianka) (1003)"@en.

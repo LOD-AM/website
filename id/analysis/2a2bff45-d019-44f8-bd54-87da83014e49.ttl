@@ -1,0 +1,51 @@
+# Chemical analysis of Pin, special or unspecified form (no. 18_26_2007 / 8639, Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Nadel, Sonderform, Form unbestimmt (Nr. 18_26_2007 / 8639, Resuloğlu)"@de, "Chemical analysis of Pin, special or unspecified form (no. 18_26_2007 / 8639, Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/ag>, <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/as>, <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/fe>, <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/pb>, <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sb>, <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sample>;
+    crm:P3_has_note "Fig. 1: 18-26-2007b, \"Pin (Head)\"; Au: not reported in Fig. 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f1e6cefa-3395-48f6-a92d-b4975434f9b1>.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a5087eec-7ed3-40bc-91b3-1e4490496f8e/head>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sample>.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 6.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 3.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2a2bff45-d019-44f8-bd54-87da83014e49/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 18_26_2007 / 8639, Resuloğlu), Kopf"@de, "Sample from Pin, special or unspecified form (no. 18_26_2007 / 8639, Resuloğlu), head"@en.

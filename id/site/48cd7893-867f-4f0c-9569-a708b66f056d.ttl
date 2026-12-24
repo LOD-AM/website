@@ -1,0 +1,22 @@
+# Bedeni
+# https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d> a crm:E27_Site;
+    rdfs:label "Bedeni"@en, "ბედენი"@ka;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/0873a3ac-a577-4150-85a2-c060dfe69c55>.
+<https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.2659 41.6169)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/geometry>.
+<https://w3id.org/lod-am/id/site/48cd7893-867f-4f0c-9569-a708b66f056d/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Bedeni";
+    crm:P2_has_type :name_as_reported.

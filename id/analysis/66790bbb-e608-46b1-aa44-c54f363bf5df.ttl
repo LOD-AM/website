@@ -1,0 +1,71 @@
+# Chemical analysis of Spiral, wire spiral, wire ring (no. 952, Stepnoye VII)
+# https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Spirale, Drahtspirale, Drahtring (Nr. 952, Stepnoye VII)"@de, "Chemical analysis of Spiral, wire spiral, wire ring (no. 952, Stepnoye VII)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/ag>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/as>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/au>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/bi>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/fe>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/ni>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/pb>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sb>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/se>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sn>, <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sample>;
+    crm:P3_has_note "portable XRF on the uncleaned surface, R. Doonan; sample as printed: \"Stepnoye VII, pit 17 554c-952 spiral r\"";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/42088271-df34-4731-9986-c8bd18382a58>.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b266f39d-4119-4832-b771-9268330de15d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sample>.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.27;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.79;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.52;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/se> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 18.97;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66790bbb-e608-46b1-aa44-c54f363bf5df/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Spirale, Drahtspirale, Drahtring (Nr. 952, Stepnoye VII)"@de, "Sample from Spiral, wire spiral, wire ring (no. 952, Stepnoye VII)"@en.

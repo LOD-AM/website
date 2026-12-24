@@ -1,0 +1,72 @@
+# Chemical analysis of Socketed spearhead (no. А1664/207, Turbinskiy)
+# https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Tüllenlanzenspitze (Nr. А1664/207, Turbinskiy)"@de, "Chemical analysis of Socketed spearhead (no. А1664/207, Turbinskiy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/ag>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/as>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/au>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/bi>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/co>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/fe>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/ni>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/pb>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sb>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sn>, <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/te>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fdd66d29-407b-416e-88d4-06fea2cb9a22>;
+    crm:P3_has_note "ICP-AES and ICP-MS (АСИЦ ИПТМ РАН); micro-sample drilled from the inside of the socket; Shishlina et al. 2022, Table 3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/32e7b4a3-7567-4eaf-b072-ca0174888619>.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/26e46a23-ede8-490c-9fc4-70625191412c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sample>.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.60;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.79;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.0016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.00071;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.072;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0080;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.46;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.057;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 18.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/te> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30452;
+    qudt:numericValue 0.0090;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/de6349f7-a198-4ad0-a9cd-5464e3f1633a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenlanzenspitze (Nr. А1664/207, Turbinskiy)"@de, "Sample from Socketed spearhead (no. А1664/207, Turbinskiy)"@en.

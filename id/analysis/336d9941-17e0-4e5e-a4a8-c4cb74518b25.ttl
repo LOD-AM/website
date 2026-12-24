@@ -1,0 +1,66 @@
+# Chemical analysis 3 of Spearhead, unspecified (no. 2315, Arslantepe)
+# https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 3 von Lanzenspitze, unbestimmt (Nr. 2315, Arslantepe)"@de, "Chemical analysis 3 of Spearhead, unspecified (no. 2315, Arslantepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/ag>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/as>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/bi>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/fe>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/ni>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/pb>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sb>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sn>, <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sample>;
+    dcterms:identifier "3";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0>;
+    crm:P3_has_note "mean of 3 points (one mean per object and part); as printed: 1 rim: Cu 97.13, Sn 0.11, Bi 0.40, Sb 0.06, As 2.29 | 2 core: Cu 96.31, Sn 0.32, Ag 0.08, Sb 0.34, As 2.95 | 3 core: Cu 96.26, Bi 1.28, Ag 0.07, As 2.36, Ni 0.03; no mean of Sn, Bi, Ag, Sb, Ni: not detected in every one of the points; Table 1, sample 3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a8f76a74-6310-4b3c-8110-8d9db6211562>.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/37ae7b3d-3c8b-42ee-b056-08e208df06cb/tang>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sample>.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.5333;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/336d9941-17e0-4e5e-a4a8-c4cb74518b25/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. 2315, Arslantepe), Griffangel (3)"@de, "Sample from Spearhead, unspecified (no. 2315, Arslantepe), tang (3)"@en.

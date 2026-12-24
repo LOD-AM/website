@@ -1,0 +1,22 @@
+# Dolgaya 1
+# https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe> a crm:E27_Site;
+    rdfs:label "Dolgaya 1"@en, "Долгая 1"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/location>.
+<https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/geometry> a geo:Geometry;
+    geo:asWKT "POINT (85.32 55.67)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Долгая 1";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e9586e9b-cc56-4835-a57f-849f2aa09bbe/geometry>.

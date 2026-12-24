@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse AAN409 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AAN409, Mahmatlar)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis AAN409 of Ingot, various or unspecified, raw material (no. AAN409, Mahmatlar)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "AAN409"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 2"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/6d535581-9f9c-42cc-b52d-71538bd1f7df"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.052777",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.83135",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.06895",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1c770678-1842-4a84-bd6f-6532a8860c3f/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AAN409, Mahmatlar) (AAN409)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ingot, various or unspecified, raw material (no. AAN409, Mahmatlar) (AAN409)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

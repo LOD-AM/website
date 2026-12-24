@@ -1,0 +1,70 @@
+# Chemical analysis 49643 of Ring, unspecified (no. 49643, Sobachye ozero)
+# https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 49643 von Ring, unbestimmt (Nr. 49643, Sobachye ozero)"@de, "Chemical analysis 49643 of Ring, unspecified (no. 49643, Sobachye ozero)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/ag>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/as>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/bi>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/co>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/fe>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/ni>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/pb>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sb>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sn>, <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sample>;
+    dcterms:identifier "49643";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Fe: <0,03; group: Cu+Sn+Zn; реставрация";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5c44f208-2fb2-452a-a554-115eb42ea88a>.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b8be4621-d0d4-4324-88bd-7b5b4f53656c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sample>.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.03;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 4.97;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 3.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45d1c64f-74b6-4c3d-8791-1914effaf05b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. 49643, Sobachye ozero) (49643)"@de, "Sample from Ring, unspecified (no. 49643, Sobachye ozero) (49643)"@en.

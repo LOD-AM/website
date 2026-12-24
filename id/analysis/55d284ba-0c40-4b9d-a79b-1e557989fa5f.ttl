@@ -1,0 +1,74 @@
+# Chemical analysis 50786 of Unknown (no. 50786, Bolshoy Ipatovskiy (Ipatovo 3))
+# https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50786 von Unbekannt (Nr. 50786, Bolshoy Ipatovskiy (Ipatovo 3))"@de, "Chemical analysis 50786 of Unknown (no. 50786, Bolshoy Ipatovskiy (Ipatovo 3))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/ag>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/as>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/au>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/bi>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/co>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/fe>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/ni>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/pb>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sb>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sn>, <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sample>;
+    dcterms:identifier "50786";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; Pb: <0,04; Fe: <0,02; group: Cu+As (Zn)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c1605952-8151-4ca8-96a5-2c0a50f1008f>.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/37b1b613-52aa-4ba5-b66d-2805543a0c13>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sample>.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 6.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.04;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/55d284ba-0c40-4b9d-a79b-1e557989fa5f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. 50786, Bolshoy Ipatovskiy (Ipatovo 3)) (50786)"@de, "Sample from Unknown (no. 50786, Bolshoy Ipatovskiy (Ipatovo 3)) (50786)"@en.

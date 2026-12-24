@@ -1,0 +1,74 @@
+# Chemical analysis 2 of Sickle (no. 29769, Starokumlyakskoye)
+# https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 2 von Sichel (Nr. 29769, Starokumlyakskoye)"@de, "Chemical analysis 2 of Sickle (no. 29769, Starokumlyakskoye)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ag>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/as>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/au>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/bi>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/co>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/fe>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ni>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/pb>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sb>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sn>, <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample>;
+    dcterms:identifier "2";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb>;
+    crm:P3_has_note "Cu: main component; As: not in every point (2a —, 2b 0,024), left as not detected; Fe: not in every point (2a —, 2b 0,018), left as not detected; Ni: not in every point (2a 0,155, 2b —), left as not detected; mean of the 2 points printed in Table 2 (2a, 2b), computed for LOD-AM (one mean per object); arithmetic mean per element, rounded to one decimal place more than the most precise printed point; the points as printed: ingest docs/review/2026-12-21_degtyareva2019alekseevka; XRF (M1 Mistral), Institute of Mineralogy UrO RAN (Miass)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4bc16799-f71e-4707-95fa-6efb4dfb8273>.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b4638287-cb79-4064-a717-114a7a9a8cae>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample>.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0750;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0400;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.1735;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db66bde7-8747-4bb6-81c4-94b8e596d93d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. 29769, Starokumlyakskoye) (2)"@de, "Sample from Sickle (no. 29769, Starokumlyakskoye) (2)"@en.

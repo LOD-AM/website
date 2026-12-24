@@ -1,0 +1,48 @@
+# Lead isotope analysis FG-850044 of Unknown (no. A433-1797, Sapalli Tepe)
+# https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse FG-850044 von Unbekannt (Nr. A433-1797, Sapalli Tepe)"@de, "Lead isotope analysis FG-850044 of Unknown (no. A433-1797, Sapalli Tepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/sample>;
+    dcterms:identifier "FG-850044";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b>.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/533fb46e-42d1-42c4-a747-1b67ca2c1039>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/sample>.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.643.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.674.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.84071.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.919.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0875.
+<https://w3id.org/lod-am/id/analysis/c5282d17-688b-4868-b660-93d1ca0848e1/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. A433-1797, Sapalli Tepe) (FG-850044)"@de, "Sample from Unknown (no. A433-1797, Sapalli Tepe) (FG-850044)"@en.

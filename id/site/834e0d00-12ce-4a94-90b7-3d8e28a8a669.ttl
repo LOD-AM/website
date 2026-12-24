@@ -1,0 +1,24 @@
+# Chekon
+# https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669> a crm:E27_Site;
+    rdfs:label "Chekon"@en, "Чекон"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/2c9c80b9-137a-4c53-a114-1d1ea84cc199>.
+<https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/geometry> a geo:Geometry;
+    geo:asWKT "POINT (37.50925 45.10468)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Чекон";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/9b210529-e8ca-4b9a-91cb-a3cfdee36450>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/834e0d00-12ce-4a94-90b7-3d8e28a8a669/geometry>.

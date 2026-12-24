@@ -1,0 +1,41 @@
+# Chemical analysis 3 of Flat dagger or dagger, unspecified (no. L1031 B6811, Rishon LeZion)
+# https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 3 von Flachdolch oder Dolch, unbestimmt (Nr. L1031 B6811, Rishon LeZion)"@de, "Chemical analysis 3 of Flat dagger or dagger, unspecified (no. L1031 B6811, Rishon LeZion)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/as>, <https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/pb>, <https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sample>;
+    dcterms:identifier "3";
+    crm:P3_has_note "surface XRF, point 3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/7888f267-2571-4044-957d-c768f425d17e>.
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2a50af50-6daa-4825-be4f-7261e31978b7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sample>.
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 14.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9342d50e-347b-4df5-a7e5-ea95f8cdb4af/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. L1031 B6811, Rishon LeZion) (3)"@de, "Sample from Flat dagger or dagger, unspecified (no. L1031 B6811, Rishon LeZion) (3)"@en.

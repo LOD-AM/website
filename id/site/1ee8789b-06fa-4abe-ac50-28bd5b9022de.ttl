@@ -1,0 +1,23 @@
+# Ubagan 3
+# https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de> a crm:E27_Site;
+    rdfs:label "Ubagan 3"@en, "Убаган 3"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/f7f9d1fc-ae9a-41b0-9c4f-61ab8df284f7>.
+<https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/geometry> a geo:Geometry;
+    geo:asWKT "POINT (65.1 54.9)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Убаган 3";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/1ee8789b-06fa-4abe-ac50-28bd5b9022de/geometry>.

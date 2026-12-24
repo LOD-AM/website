@@ -1,0 +1,41 @@
+# Lead isotope analysis AAN843 of Pin, special or unspecified form (no. AAN843, Acemhöyük)
+# https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse AAN843 von Nadel, Sonderform, Form unbestimmt (Nr. AAN843, Acemhöyük)"@de, "Lead isotope analysis AAN843 of Pin, special or unspecified form (no. AAN843, Acemhöyük)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/sample>;
+    dcterms:identifier "AAN843";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192>;
+    crm:P3_has_note "Table 9";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/32951b67-fe41-4558-83d9-88a9411cc682>.
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c367f6fa-0684-41b1-8a2c-a1705bb1a523>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/sample>.
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.05382.
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8400.
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0805.
+<https://w3id.org/lod-am/id/analysis/1ccf199a-7abc-4e17-b9e2-4d529a24fa99/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. AAN843, Acemhöyük) (AAN843)"@de, "Sample from Pin, special or unspecified form (no. AAN843, Acemhöyük) (AAN843)"@en.

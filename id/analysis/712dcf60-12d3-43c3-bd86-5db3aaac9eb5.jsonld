@@ -1,0 +1,209 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Spirale, Drahtspirale, Drahtring (Nr. 38729/1, Aynabulak-Temirsu-1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Spiral, wire spiral, wire ring (no. 38729/1, Aynabulak-Temirsu-1)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/cu"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/pb"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/sample"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "printed mean of the spots (n=3); soil elements printed: Al na, Si na; As, P: not reported in Table 2"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/dad4999a-630f-48fe-90cc-26a66adcb385"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/c4fa977d-7303-4319-aff1-82e4c1ac6e38"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "92.3",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "4.5",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/712dcf60-12d3-43c3-bd86-5db3aaac9eb5/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Spirale, Drahtspirale, Drahtring (Nr. 38729/1, Aynabulak-Temirsu-1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Spiral, wire spiral, wire ring (no. 38729/1, Aynabulak-Temirsu-1)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

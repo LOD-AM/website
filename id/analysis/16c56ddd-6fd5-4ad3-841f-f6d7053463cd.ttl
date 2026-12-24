@@ -1,0 +1,41 @@
+# Lead isotope analysis SRP 83 of Sewing needle (no. NML85, Tepe Sialk)
+# https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse SRP 83 von Nähnadel (Nr. NML85, Tepe Sialk)"@de, "Lead isotope analysis SRP 83 of Sewing needle (no. NML85, Tepe Sialk)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/sample>;
+    dcterms:identifier "SRP 83";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/d1be416e-1a3c-4d33-a17f-16f0d7ae834f>;
+    crm:P3_has_note "Table 5";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/edd6d015-ec23-42ee-8647-5222ba22a41b>.
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f3661214-f9a6-4c9b-8412-bda7a2859b7d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/sample>.
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 19.544.
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8041.
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 1.984.
+<https://w3id.org/lod-am/id/analysis/16c56ddd-6fd5-4ad3-841f-f6d7053463cd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nähnadel (Nr. NML85, Tepe Sialk) (SRP 83)"@de, "Sample from Sewing needle (no. NML85, Tepe Sialk) (SRP 83)"@en.

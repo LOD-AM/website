@@ -1,0 +1,24 @@
+# Galich hoard
+# https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9> a crm:E27_Site;
+    rdfs:label "Galich hoard"@en, "Галичский клад"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/904e73aa-3431-4ebd-b90a-8b68d2da0aa6>.
+<https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/geometry> a geo:Geometry;
+    geo:asWKT "POINT (42.36849 58.45527)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3854381e-215f-4ebd-be4b-4043cb447679>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/geometry>.
+<https://w3id.org/lod-am/id/site/01b69536-f3ee-4817-8a0d-64fae486e5d9/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Галический клад";
+    crm:P2_has_type :name_as_reported.

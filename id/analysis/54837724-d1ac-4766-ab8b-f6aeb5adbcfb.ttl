@@ -1,0 +1,65 @@
+# Chemical analysis 624-3847 of Awl (no. 624-3847, Çamlıbel Tarlası)
+# https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 624-3847 von Pfriem (Nr. 624-3847, Çamlıbel Tarlası)"@de, "Chemical analysis 624-3847 of Awl (no. 624-3847, Çamlıbel Tarlası)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/ag>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/as>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/au>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/fe>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/ni>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/pb>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/s>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sn>, <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sample>;
+    dcterms:identifier "624-3847";
+    crm:P3_has_note "Pb: <0.0194; Fe: <0.0123; Sn: <0.0068; limits: average detection limits of the table; also printed: Cl 0.047; mean of 8 points, normalised; total before 80.7";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98674610-0437-441b-ae5c-8b90b1c58e08>.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2cafb6b7-05c7-457a-8090-ab9cfe7afaa9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sample>.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.031;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 4.19;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.019;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0123;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.133;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0194;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.026;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0068;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.074;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/54837724-d1ac-4766-ab8b-f6aeb5adbcfb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 624-3847, Çamlıbel Tarlası) (624-3847)"@de, "Sample from Awl (no. 624-3847, Çamlıbel Tarlası) (624-3847)"@en.

@@ -1,0 +1,74 @@
+# Chemical analysis 3878 of Pendant, unspecified (Gerasimovka 1)
+# https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 3878 von Anhänger, unbestimmt (Gerasimovka 1)"@de, "Chemical analysis 3878 of Pendant, unspecified (Gerasimovka 1)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/ag>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/as>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/bi>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/co>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/fe>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/mn>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/ni>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/pb>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sb>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sn>, <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sample>;
+    dcterms:identifier "3878";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Au: >0,001; P: ~0,1; Table III, p. 141; chemical group in the book: ЕУ; Cu: main component";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c3bc4c32-2b90-4be0-aded-ebf931cf526d>.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c871e1c5-da88-4745-b6ea-abce71160246>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sample>.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0008;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0006;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e4eaa0f-e6b2-4921-953f-bd83a2967ece/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Gerasimovka 1) (3878)"@de, "Sample from Pendant, unspecified (Gerasimovka 1) (3878)"@en.

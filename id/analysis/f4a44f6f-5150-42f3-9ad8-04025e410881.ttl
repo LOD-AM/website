@@ -1,0 +1,70 @@
+# Chemical analysis P82 of Axe, unspecified (no. 4697, Sărata (Piatra Neamț))
+# https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse P82 von Beil oder Axt, unbestimmt (Nr. 4697, Sărata (Piatra Neamț))"@de, "Chemical analysis P82 of Axe, unspecified (no. 4697, Sărata (Piatra Neamț))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/ag>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/as>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/au>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/co>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/fe>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/ni>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sb>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/se>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sn>, <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sample>;
+    dcterms:identifier "P82";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "Au: <0.00002; printed in ppm; other elements as printed: Hg 1.3, Cr 72";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/44014a4f-78b5-4313-934a-ea9c5c955d64>.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c8d1078f-ffe0-4de8-a7bf-0a92bf4a0d78>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sample>.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0013;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.00002;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0002;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.272;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0201;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.0804;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0154;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f4a44f6f-5150-42f3-9ad8-04025e410881/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Beil oder Axt, unbestimmt (Nr. 4697, Sărata (Piatra Neamț)) (P82)"@de, "Sample from Axe, unspecified (no. 4697, Sărata (Piatra Neamț)) (P82)"@en.

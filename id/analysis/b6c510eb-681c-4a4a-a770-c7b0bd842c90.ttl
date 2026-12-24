@@ -1,0 +1,70 @@
+# Chemical analysis S076 of Pin, special or unspecified form (no. Nr. 829, Demircihüyük-Sarıket)
+# https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse S076 von Nadel, Sonderform, Form unbestimmt (Nr. Nr. 829, Demircihüyük-Sarıket)"@de, "Chemical analysis S076 of Pin, special or unspecified form (no. Nr. 829, Demircihüyük-Sarıket)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/ag>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/as>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/au>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/bi>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/fe>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/ni>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/pb>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sb>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sn>, <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sample>;
+    dcterms:identifier "S076";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fa1c8743-c294-47d5-b10b-154efa3b99bd>;
+    crm:P3_has_note "mean of 4 readings (one mean per object): Head: Cu 70.8, Sn 14.8, Pb 6.1, Zn 0.2, Bi 0.2, Ag 0.1, Sb 0.5, As 3.5, Fe 0.7, Ni 0.1, Au 0.3; Shaft: Cu 86.8, Sn 8.7, Pb 1.9, Zn 0.2, Bi 0.1, Ag 0.1, Sb 0.3, As 1.1, Fe 0.3, Ni 0.1, Au 0.1; Shaft: Cu 55.4, Sn 20.9, Pb 5.4, Zn 0.2, Bi 0.3, Ag 0.2, Sb 0.7, As 6.3, Fe 0.5, Ni 0.1, Au 0.6; Shaft: Cu 71.1, Sn 14.6, Pb 6.2, Zn 0.2, Bi 0.1, Ag 0.1, Sb 0.5, As 3.6, Fe 0.5, Ni 0.1, Au 0.3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/2a618b43-b607-43f3-aa97-5f21c42292b2>.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/357749fc-4566-4f1a-a926-80f7db2ddffd>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sample>.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.125;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 3.625;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.325;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.175;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 4.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 14.75;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b6c510eb-681c-4a4a-a770-c7b0bd842c90/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. Nr. 829, Demircihüyük-Sarıket) (S076)"@de, "Sample from Pin, special or unspecified form (no. Nr. 829, Demircihüyük-Sarıket) (S076)"@en.

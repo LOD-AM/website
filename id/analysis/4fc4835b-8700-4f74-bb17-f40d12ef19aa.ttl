@@ -1,0 +1,64 @@
+# Chemical analysis of Casting residue, sprue, slag (no. mf 1515, Tal-e Malyan)
+# https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Gussrückstand, Gusszapfen, Schlacke (Nr. mf 1515, Tal-e Malyan)"@de, "Chemical analysis of Casting residue, sprue, slag (no. mf 1515, Tal-e Malyan)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/ag>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/as>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/fe>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/ni>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/pb>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/s>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sb>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sn>, <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/295c8a3f-65b7-4128-8fef-8b026557eacc>;
+    crm:P3_has_note "Sn: ≤0.028; Pb: ≤0.044; Ni: ≤0.022; Zn: ≤0.57; Cl: 0.41";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/9a6f30d7-8735-4d07-9d7d-f3fb7f4738c9>.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b7b8a017-6bd7-4e9a-8e57-bc8cc0dc0882>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sample>.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.067;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/ni> a afr:AFR_0002099;
+    afx:AFX_0000676 0.022;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/pb> a afr:AFR_0002099;
+    afx:AFX_0000676 0.044;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.026;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.028;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/zn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.57;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4fc4835b-8700-4f74-bb17-f40d12ef19aa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. mf 1515, Tal-e Malyan)"@de, "Sample from Casting residue, sprue, slag (no. mf 1515, Tal-e Malyan)"@en.

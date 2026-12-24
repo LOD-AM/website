@@ -1,0 +1,74 @@
+# Chemical analysis 462 of Staple (no. 462, Chistolebyazhskiy)
+# https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 462 von Klammer (Nr. 462, Chistolebyazhskiy)"@de, "Chemical analysis 462 of Staple (no. 462, Chistolebyazhskiy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/ag>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/as>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/au>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/bi>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/co>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/fe>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/ni>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/pb>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sb>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sn>, <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sample>;
+    dcterms:identifier "462";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/2ec28e00-7a44-43e3-aff5-115c220d3046>;
+    crm:P3_has_note "Cu: main component; Sb: <0,01; As: <0,01; Co: <0,001; Au: <0,001; AES, Institute of Inorganic Chemistry SB RAS; structure no. 815";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/baa77efb-acb0-48f9-96be-1e40925b6d11>.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c8392f10-6c42-4bff-880a-f2c33bc1cbc9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sample>.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.24;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6759effd-3fd5-441f-b7fc-6cf99e70f063/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Klammer (Nr. 462, Chistolebyazhskiy) (462)"@de, "Sample from Staple (no. 462, Chistolebyazhskiy) (462)"@en.

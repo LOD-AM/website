@@ -1,0 +1,22 @@
+# Tello (Lagash)
+# https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade> a crm:E27_Site;
+    rdfs:label "تلو (لكش)"@ar, "Tello (Lagash)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b548fca5-f1ae-1530-54b9-a5f1c97a3468>.
+<https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry> a geo:Geometry;
+    geo:asWKT "POINT (46.15 31.617)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry>.
+<https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Telloh (Lagasch)";
+    crm:P2_has_type :name_as_reported.

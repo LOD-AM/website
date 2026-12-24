@@ -1,0 +1,86 @@
+# Chemical analysis FG-883205 of Ingot, various or unspecified, raw material (no. 81–605, Kfar Samir south)
+# https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse FG-883205 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 81–605, Kfar Samir south)"@de, "Chemical analysis FG-883205 of Ingot, various or unspecified, raw material (no. 81–605, Kfar Samir south)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/ag>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/as>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/au>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/bi>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/co>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/cu>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/fe>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/mn>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/ni>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/pb>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sb>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sn>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/te>, <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sample>;
+    dcterms:identifier "FG-883205";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Zn: <4.7 µg/g; Ag: <1 µg/g; As: <196 µg/g; Ni: <16 µg/g; Co: <15 µg/g; Au: <0.3 µg/g; Te: <1.3 µg/g; printed in µg/g, except Sn: Cu 15, Pb 55, Zn <4.7, Bi 16, Ag <1, Sb 14, As <196, Fe 268, Ni <16, Co <15, Mn 8, Au <0.3, Te <1.3; also Nb <0.6, In 24, Ta <1; semi-quantitative (italics), not entered: W; Q-ICP-MS on solution";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/3775362d-f424-4ce0-b382-a96b1c81556e>.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f05abb13-d89e-4552-bd6e-79fc4e7f5264>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sample>.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0001;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0196;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.00003;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.0016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0015;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 0.0015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.0268;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.0008;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0016;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0055;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0014;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 99.96;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/te> a afr:AFR_0002099;
+    afx:AFX_0000675 0.00013;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.00047;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f9e8fb63-c57f-45eb-9134-d63934df9d1b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 81–605, Kfar Samir south) (FG-883205)"@de, "Sample from Ingot, various or unspecified, raw material (no. 81–605, Kfar Samir south) (FG-883205)"@en.

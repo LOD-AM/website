@@ -1,0 +1,68 @@
+# Chemical analysis of Socketed axe (no. 7589, Dykyi Sad)
+# https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Tüllenbeil (Nr. 7589, Dykyi Sad)"@de, "Chemical analysis of Socketed axe (no. 7589, Dykyi Sad)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/ag>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/as>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/bi>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/co>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/fe>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/ni>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/pb>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/s>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sb>, <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fd5f1b5e-4f88-4d56-9406-39853945c21d>;
+    crm:P3_has_note "composition group as printed: Cu+Sn";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/081165d6-e4cb-4eb4-a1f6-b708872060dc>.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/17b52bd2-a912-44fa-82ef-6867d2dc7aab>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sample>.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.483;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.758;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.268;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.468;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.038;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.202;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 4.544;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/064ad8bf-8d9e-4213-a246-36443930a192/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenbeil (Nr. 7589, Dykyi Sad)"@de, "Sample from Socketed axe (no. 7589, Dykyi Sad)"@en.

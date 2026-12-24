@@ -1,0 +1,24 @@
+# Wulangmiao
+# https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78> a crm:E27_Site;
+    rdfs:label "Wulangmiao"@en, "五郎庙"@zh;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/83f03564-8723-40a0-af43-345ce656c15b>.
+<https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/geometry> a geo:Geometry;
+    geo:asWKT "POINT (107.309 33.18619)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Wulangmiao Village";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/06cabb8e-b7dd-4c80-9fcf-4aa460122aba>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/fffbbdfa-3cd7-4889-8a3b-cf0641557f78/geometry>.

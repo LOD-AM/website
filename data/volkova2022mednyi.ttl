@@ -1,0 +1,202 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Tüllenbeil (Svetloye Pole II)"@de,
+        "Chemical analysis of Socketed axe (Svetloye Pole II)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/ag>,
+        <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/as>,
+        <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/pb>,
+        <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sb>,
+        <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/7ed7b99b-4c1c-42b2-8c48-a7b13e069d5c> ;
+    crm:P3_has_note "Cu: main component; text p. 447: cast of copper with small admixtures" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/28a7a0a1-aa10-4e01-9511-a24b8b257422> .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3364a998-c8e6-4deb-9dc8-358237f4e585> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sample> .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.3 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.09 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.027 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.008 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.003 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/cc6b47dc-0f5e-4689-8295-43e4008ad9f3> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/28a7a0a1-aa10-4e01-9511-a24b8b257422> ;
+    skos:prefLabel "Endbronzezeit der Wolgaregion um Samara, nach Volkova et al. 2022"@de,
+        "Final Bronze Age of the Samara Volga region, after Volkova et al. 2022"@en .
+
+<https://w3id.org/lod-am/id/culture/0d4fb077-0ff5-47cb-b6a1-fbd03f8717cb> a crm:E4_Period ;
+    rdfs:label "Maklaševka"@de,
+        "Maklasheevka"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb> .
+
+<https://w3id.org/lod-am/id/feature/2681265b-6102-48de-9de0-6d04dd20b839> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Kurgan 1, Hügelschüttung"@de,
+        "kurgan 1, mound"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/1cee90f2-67ce-14b0-67f0-fac8ff124a5c> ;
+    crm:P3_has_note "the celt was put into the mound later than the burial under it" ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/feature/28597d31-23cc-4156-b8b5-7232359eebec>,
+        <https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb> .
+
+<https://w3id.org/lod-am/id/feature/28597d31-23cc-4156-b8b5-7232359eebec> a crm:E25_Human-Made_Feature ;
+    rdfs:label "Kurgan 1"@de,
+        "kurgan 1"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/c7b53ffc-6c81-8a1f-3483-52caf7a158b0> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a> .
+
+<https://w3id.org/lod-am/id/find/3364a998-c8e6-4deb-9dc8-358237f4e585> a crm:E22_Human-Made_Object ;
+    rdfs:label "Tüllenbeil (Svetloye Pole II)"@de,
+        "Socketed axe (Svetloye Pole II)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3364a998-c8e6-4deb-9dc8-358237f4e585/object_name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c> ;
+    crm:P3_has_note "late Maklasheevka type, transitional to the early Ananyino culture" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/28a7a0a1-aa10-4e01-9511-a24b8b257422> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/2681265b-6102-48de-9de0-6d04dd20b839> .
+
+<https://w3id.org/lod-am/id/find/3364a998-c8e6-4deb-9dc8-358237f4e585/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "кельт" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/lab/7ed7b99b-4c1c-42b2-8c48-a7b13e069d5c> a crm:E74_Group ;
+    rdfs:label "Samara National Research University"@en,
+        "Самарский национальный исследовательский университет имени академика С. П. Королёва"@ru ;
+    dcterms:identifier "05ggagb37" ;
+    owl:sameAs ror:05ggagb37 .
+
+<https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1000" ;
+    crm:P80_end_is_qualified_by "-800" .
+
+<https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Ural/Wolga"@de,
+        "Ural/Volga"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc/geometry> .
+
+<https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((43.85613987686792 51.317266277026164,44.057814372798646 51.643927864152914,44.043096632401145 51.973702787639546,43.94617904462765 52.13530595991167,44.04526104666663 52.613306132549404,44.08234668011058 52.70645394842465,44.15233764677861 52.79240083203151,44.25212305342812 52.86709987695423,46.26079654832766 53.98442864323117,46.912628138082106 53.881633683034956,47.07352576075002 53.954126721092905,47.101159939959985 53.95200245163441,48.12989761027984 54.34879822903017,48.496629054822975 54.28202344371028,48.63627606399662 54.48483084087797,48.93228758405671 54.9530056342374,49.0264339847982 54.89729188464376,49.44440913320057 54.776927089968005,49.43557823657609 54.81463528381164,49.44158874860373 54.966892481675345,49.51897866364279 55.15721738193025,49.547845933192384 55.211395117740594,49.55426952997183 55.21559227945157,49.80395270763806 55.15240085794346,50.011201897914034 54.91773529496281,50.04883945229376 54.995706146658065,49.98683204559661 55.219234460102975,50.04393058712501 55.35338506456168,50.349971882112015 55.6164373616897,50.39015406521241 55.25905141711234,51.1424910014164 54.75306185537614,51.19313044765191 54.68056899842077,51.18853655155546 54.4791980587733,51.374912992251495 54.283103183550686,54.03324847157389 54.17180379506103,54.45054260146764 53.81445246835644,54.68080693324179 54.284888375176315,54.95165298510259 54.23559452275875,55.575055920697544 53.94555032862779,55.63205995010237 53.99685395509213,55.74658946901508 54.099930522113574,55.74673703112349 54.10006332801114,55.74773162939297 54.100958466453676,55.92216216216217 54.16216216216217,56.158822963959345 54.00080252457318,56.59724129100412 53.701880937951735,56.679325876125255 53.64591417536914,56.86329880859114 53.520478085051494,57.346224374495556 53.19121065375302,57.24863968782404 52.92667385253506,57.751281668666245 52.70407526101923,57.75335108812817 52.70315880382895,58.60574067383007 52.32567198730383,58.87793664439831 52.20512805748075,58.88093563593649 52.199704625482674,58.899270272511544 52.10871487422612,58.88728642172047 52.0174510917322,58.845657593350346 51.92969700292135,58.77626218781682 51.84907033648225,58.68208167816272 51.778877112438686,58.56706144789902 51.72198132289106,57.81628763173216 51.41324175756398,57.77870325529405 51.39778599206614,57.78208984481416 51.27797893671759,57.71110938880959 51.09344110495098,57.6978575664867 51.0879174529824,57.56748169955614 51.054399683726885,55.828394117184914 50.714466519051996,55.81602225802252 50.71203547711773,55.81582145158092 50.71198670633379,55.81565340893728 50.71196299911892,55.81436733162317 50.711710287878006,55.35111520088995 50.62298729002515,55.1779077057312 50.60384504140113,54.62033066584972 50.58530836741781,54.50544047561826 50.58710085229943,51.614883578635386 50.74545057806794,46.41275804550698 47.74759463320308,44.95032943264644 46.786098667359745,44.92924781882185 46.77442456220669,44.909812616082014 46.76097175961955,44.878638779832855 46.746399419171226,44.85018226115137 46.73064140395751,44.84884001932713 46.73015527979064,44.84768777587329 46.72952013569034,44.825989823585864 46.72178844384731,44.804635278608714 46.71180617227063,44.76918234840819 46.7013053972945,44.73608531378165 46.689318534649246,44.7331748331035 46.68871541947533,44.73054571937325 46.68777858004858,44.70912444562652 46.68351689521353,44.68753571113698 46.67712254525115,44.64898277489737 46.67126898589873,44.61236443179993 46.66368086530699,44.607823680852434 46.66336347492113,44.603550244007195 46.662513290136964,44.583502478613745 46.66132699864442,44.56283313215419 46.658188735827686,44.54809495678987 46.65790076370411,44.54399279387061 46.65898908207547,44.49116579000164 46.67300427356008,44.17360016171819 46.75725556103349,44.14907844587873 46.76376125921531,43.87408311486367 46.91898993591837,43.868749243837556 46.92548772983825,43.86410639473446 46.935266323091334,43.85749132195294 46.94420957751093,43.85632224590345 46.947146499713945,43.85429894566609 46.95000445734399,43.8428009305268 46.980139086329814,43.82927517155783 47.00862652851457,43.82738368503275 47.01984519367932,43.82316064979789 47.030454192085145,43.823023614414616 47.03197256159981,43.82243876436532 47.03350536870036,43.819748768026976 47.06512893020751,43.81465611366007 47.095334159472685,43.79139036486392 47.7685448821121,43.85147723121656 47.80456021689812,43.85493338028545 47.869674298540495,44.02725700133396 48.05176556008946,44.002243167041435 49.117756615007366,44.03734255323807 49.21135899326742,44.191077917412734 49.492674102552016,43.97409733608596 49.958998427668725,43.70780896958717 50.187031044173494,43.68545050695069 50.83398880686993,43.69083613983422 50.903458095906515,43.73193974206786 51.10175373547165,43.85613987686792 51.317266277026164)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (50.26251 53.49839)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/90621c63-9113-4264-943c-b436c4d1fedc> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/geometry> .
+
+<https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Светлое Поле II" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/1cee90f2-67ce-14b0-67f0-fac8ff124a5c> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Schicht"@de,
+        "layer"@en .
+
+<https://w3id.org/lod-am/id/type/4365b1c5-b6b3-400f-ac94-96f4395d0e1c> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> ;
+    skos:closeMatch aat:300400605 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Tüllenbeil"@de,
+        "socketed axe"@en .
+
+<https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Gräberfeld"@de,
+        "burial ground"@en .
+
+<https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024662 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Äxte und Beile"@de,
+        "axes and adzes"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/c7b53ffc-6c81-8a1f-3483-52caf7a158b0> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300391500 ;
+    skos:prefLabel "Kurgan"@de,
+        "kurgan"@en .
+
+<https://w3id.org/lod-am/id/analysis/fc0c8f9f-b582-44f0-8770-88575b860a67/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Tüllenbeil (Svetloye Pole II)"@de,
+        "Sample from Socketed axe (Svetloye Pole II)"@en .
+
+<https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a> a crm:E27_Site ;
+    rdfs:label "Svetloye Pole II"@en,
+        "Светлое Поле II"@ru ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/4f9e5ade-71e2-4183-990a-7bbab9f7ba0a/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb> .
+
+<https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb> a crm:E4_Period ;
+    rdfs:label "Maklaševka-Stufe"@de,
+        "Maklasheevka stage"@en ;
+    crm:P3_has_note "10th–9th centuries BC, perhaps into the 8th (Волкова et al. 2022)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/715225c5-b328-47e6-b18f-2c06f6e9a6fb/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/0d4fb077-0ff5-47cb-b6a1-fbd03f8717cb> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/cc6b47dc-0f5e-4689-8295-43e4008ad9f3> .
+
+<https://w3id.org/lod-am/id/pub/28a7a0a1-aa10-4e01-9511-a24b8b257422> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.24852/2587-6112.2022.2.446.451" ;
+    prism:endingPage "451" ;
+    prism:issueIdentifier "2" ;
+    prism:publicationName "Археология евразийских степей" ;
+    prism:startingPage "446" ;
+    dc:creator "Волкова, Е. В.; Денисов, А. В.; Кормилицын, Д. В.; Платонов, В. И." ;
+    dcterms:identifier "volkova2022mednyi" ;
+    dcterms:title "Медный кельт из курганного могильника Светлое Поле II" ;
+    fabio:hasPublicationYear "2022"^^xsd:gYear .
+

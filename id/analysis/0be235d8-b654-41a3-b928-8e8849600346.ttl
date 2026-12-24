@@ -1,0 +1,77 @@
+# Chemical analysis MAN194 of Bracelet, unspecified (no. MAN194, Assur)
+# https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MAN194 von Armring, unbestimmt (Nr. MAN194, Assur)"@de, "Chemical analysis MAN194 of Bracelet, unspecified (no. MAN194, Assur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/ag>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/as>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/au>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/co>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/cu>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/fe>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/mn>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/ni>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/pb>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sb>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sn>, <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sample>;
+    dcterms:identifier "MAN194";
+    crm:P3_has_note "Zn: <0.09; Fe: <0.24; Ni: <0.02; Table 3; Cd ND; printed as AAN194";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042>.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7249a017-0915-4c6f-9d98-3550db9e3792>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sample>.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 73.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.295;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 17.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.24;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.51;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.09;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/0be235d8-b654-41a3-b928-8e8849600346/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. MAN194, Assur) (MAN194)"@de, "Sample from Bracelet, unspecified (no. MAN194, Assur) (MAN194)"@en.

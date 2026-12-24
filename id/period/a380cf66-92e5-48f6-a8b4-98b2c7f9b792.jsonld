@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-3000"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-2000"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Frühbronzezeit (Georgien), nicht näher datiert",
+     "@language": "de"
+    },
+    {
+     "@value": "Early Bronze Age (Georgia), not dated closer",
+     "@language": "en"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "3rd millennium BC (Gambashidze et al. 2010)"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792/time_span"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/b36d1e22-bc37-48c2-b7b7-94b50e791a5e"
+    }
+   ]
+  }
+ ]
+}

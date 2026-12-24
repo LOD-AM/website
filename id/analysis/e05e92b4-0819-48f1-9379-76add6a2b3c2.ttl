@@ -1,0 +1,74 @@
+# Chemical analysis 32908 of Saw (Kaninskaya Cave)
+# https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 32908 von Säge (Kaninskaya Cave)"@de, "Chemical analysis 32908 of Saw (Kaninskaya Cave)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/ag>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/as>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/au>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/bi>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/co>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/fe>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/ni>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/pb>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sb>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sn>, <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sample>;
+    dcterms:identifier "32908";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Au: <0,001; Table 3.2, no. 107, p. 295/296; Cu: main component";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/6996f889-a961-4977-8fa6-da7be986b3cf>.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e93870ec-4694-4b1e-981e-e30c499225d6>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sample>.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.035;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.095;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0065;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 8.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e05e92b4-0819-48f1-9379-76add6a2b3c2/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Säge (Kaninskaya Cave) (32908)"@de, "Sample from Saw (Kaninskaya Cave) (32908)"@en.

@@ -1,0 +1,65 @@
+# Chemical analysis 379 of Bracelet, unspecified (no. 379, Tepe Yahya)
+# https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 379 von Armring, unbestimmt (Nr. 379, Tepe Yahya)"@de, "Chemical analysis 379 of Bracelet, unspecified (no. 379, Tepe Yahya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/ag>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/as>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/bi>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/co>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/ni>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/pb>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sb>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sn>, <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sample>;
+    dcterms:identifier "379";
+    crm:P3_has_note "n.s. (below 100 ppm): Sn, Pb, Zn, Bi, Ag, Sb; Table 1; also printed (ppm): Mg n.s., V 760.05; Cu: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ca5dc6e6-906b-41bb-ad34-d97928574bf4>.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/09218fcf-5585-4af3-950f-a34da5579615>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sample>.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 3.91008;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.11365;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.57177;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a583594b-fe24-4676-95a3-901eb67aed9e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. 379, Tepe Yahya) (379)"@de, "Sample from Bracelet, unspecified (no. 379, Tepe Yahya) (379)"@en.

@@ -1,0 +1,74 @@
+# Chemical analysis 338 of Unknown (Volosnikovo)
+# https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 338 von Unbekannt (Volosnikovo)"@de, "Chemical analysis 338 of Unknown (Volosnikovo)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/ag>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/as>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/au>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/bi>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/co>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/fe>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/mn>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/pb>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sb>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sn>, <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sample>;
+    dcterms:identifier "338";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c5dc0343-037c-4c08-a409-f5ec5e066559>;
+    crm:P3_has_note "Zn: uncertain as printed (0,01?); Ag: <0,001; Ni: +; other elements as printed: Ti +?; also printed in Тигеева 2013, there with other values: no Mn (corrected to this older publication)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e96f9edd-849c-40af-9c34-c0fe3b810371>.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/09a5de9f-973f-480b-91ac-d9156f91e39e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sample>.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e86ea9e9-5bc0-4716-af0a-fd3f0ab6391c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Volosnikovo) (338)"@de, "Sample from Unknown (Volosnikovo) (338)"@en.

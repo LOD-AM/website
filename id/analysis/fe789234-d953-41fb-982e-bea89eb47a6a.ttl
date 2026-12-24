@@ -1,0 +1,82 @@
+# Chemical analysis 1759 of Pendant, unspecified (Rovnoye)
+# https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1759 von Anhänger, unbestimmt (Rovnoye)"@de, "Chemical analysis 1759 of Pendant, unspecified (Rovnoye)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/ag>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/as>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/au>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/bi>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/co>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/fe>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/mn>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/ni>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/p>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/pb>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sb>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sn>, <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sample>;
+    dcterms:identifier "1759";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Au: <0,001; Table I, p. 132; chemical group in the book: ВК; Cu: main component";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c3bc4c32-2b90-4be0-aded-ebf931cf526d>.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c19b4329-92ef-4554-85dc-f7fdbcfc9753>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sample>.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 2.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.35;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 5.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fe789234-d953-41fb-982e-bea89eb47a6a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Rovnoye) (1759)"@de, "Sample from Pendant, unspecified (Rovnoye) (1759)"@en.

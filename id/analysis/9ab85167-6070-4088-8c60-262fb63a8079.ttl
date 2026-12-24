@@ -1,0 +1,74 @@
+# Chemical analysis 38535 of Piece of sheet metal (no. 38535, Ustye I)
+# https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 38535 von Blechstück (Nr. 38535, Ustye I)"@de, "Chemical analysis 38535 of Piece of sheet metal (no. 38535, Ustye I)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/ag>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/as>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/au>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/bi>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/co>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/fe>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/ni>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/pb>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sb>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sn>, <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sample>;
+    dcterms:identifier "38535";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; spectral analysis, IA RAN";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1a2068e4-8936-41ba-980b-2112e0f81486>.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2e7d69a8-177b-4682-b75a-fe6e8a987252>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sample>.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0079;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0017;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0022;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.0005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0017;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9ab85167-6070-4088-8c60-262fb63a8079/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechstück (Nr. 38535, Ustye I) (38535)"@de, "Sample from Piece of sheet metal (no. 38535, Ustye I) (38535)"@en.

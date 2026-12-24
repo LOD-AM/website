@@ -1,0 +1,70 @@
+# Chemical analysis 50404 of Bead (no. 50404, Starshiy Nikitinskiy)
+# https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 50404 von Perle (Nr. 50404, Starshiy Nikitinskiy)"@de, "Chemical analysis 50404 of Bead (no. 50404, Starshiy Nikitinskiy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/ag>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/as>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/bi>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/co>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/fe>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/ni>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/pb>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sb>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sn>, <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sample>;
+    dcterms:identifier "50404";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: main component; group: Cu (Pb, Ag, Sb, Fe); вся покрыта патиной; покрывает около 1/5 окна прибора";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/72af9d75-32aa-453c-94e9-816e180101fb>.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/20c09c84-e69e-4377-8fa3-b17ac7488240>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sample>.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.25;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.37;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.33;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/81d26795-c0b2-40d6-8600-d282302c924e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 50404, Starshiy Nikitinskiy) (50404)"@de, "Sample from Bead (no. 50404, Starshiy Nikitinskiy) (50404)"@en.

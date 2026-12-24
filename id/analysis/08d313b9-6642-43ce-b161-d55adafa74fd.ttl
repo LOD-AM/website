@@ -1,0 +1,56 @@
+# Chemical analysis of Axe, unspecified (no. DK 5486, Mohenjo-daro)
+# https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Beil oder Axt, unbestimmt (Nr. DK 5486, Mohenjo-daro)"@de, "Chemical analysis of Axe, unspecified (no. DK 5486, Mohenjo-daro)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/ag>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/as>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/fe>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/ni>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/pb>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/s>, <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "Sb: tr.; total as printed 85.54";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f4a7d87c-9254-4d57-8ffb-7395dbec4728>.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a8445253-68d5-42d3-86b3-be56d24ea1f0>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sample>.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.10;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.34;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.58;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.20;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.00;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 1.76;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/08d313b9-6642-43ce-b161-d55adafa74fd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Beil oder Axt, unbestimmt (Nr. DK 5486, Mohenjo-daro)"@de, "Sample from Axe, unspecified (no. DK 5486, Mohenjo-daro)"@en.

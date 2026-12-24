@@ -1,0 +1,39 @@
+# Lead isotope analysis of Figurine, Luristan horse bit, standard (no. Enkomi 1960, No. 126, Enkomi)
+# https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Plastik, Luristantrense, Standarte (Nr. Enkomi 1960, No. 126, Enkomi)"@de, "Lead isotope analysis of Figurine, Luristan horse bit, standard (no. Enkomi 1960, No. 126, Enkomi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Table 2.ii";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4433fe9e-3945-4084-8266-08fd838ea762>.
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1877d747-0085-486a-b016-836bfea1a036>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/sample>.
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.995.
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.82656.
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.05504.
+<https://w3id.org/lod-am/id/analysis/76c9305e-4b65-4886-be67-51bdfb3545da/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Plastik, Luristantrense, Standarte (Nr. Enkomi 1960, No. 126, Enkomi)"@de, "Sample from Figurine, Luristan horse bit, standard (no. Enkomi 1960, No. 126, Enkomi)"@en.

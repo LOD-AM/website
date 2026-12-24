@@ -1,0 +1,46 @@
+# Chemical analysis 1307 of Bead (no. 1307, Trostianchyk)
+# https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1307 von Perle (Nr. 1307, Trostianchyk)"@de, "Chemical analysis 1307 of Bead (no. 1307, Trostianchyk)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/pb>, <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/s>, <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sb>, <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sample>;
+    dcterms:identifier "1307";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fd5f1b5e-4f88-4d56-9406-39853945c21d>;
+    crm:P3_has_note "Ag: ~0,016; Fe: сл.; Ni: сл.; Co: сл.; Ca 0,389, Cl 0,48 (as printed)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/452bd03d-dc42-496f-a74d-df0d4b0286d0>.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fb25a4ec-6713-45aa-a781-0f65c1ff0efa>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sample>.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/7916d99a-704c-4d2f-9d78-e77c6363c1b1/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 1307, Trostianchyk) (1307)"@de, "Sample from Bead (no. 1307, Trostianchyk) (1307)"@en.

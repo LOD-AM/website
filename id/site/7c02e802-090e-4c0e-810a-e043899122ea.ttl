@@ -1,0 +1,23 @@
+# Nitovikla
+# https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.29013 35.48686)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/geometry>.
+<https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Nitovikla";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea> a crm:E27_Site;
+    rdfs:label "Nitovikla"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/7c02e802-090e-4c0e-810a-e043899122ea/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/5ef4171d-e77a-4138-b29e-aa198c0adf79>, <https://w3id.org/lod-am/id/period/8a70e581-1261-46ca-9bae-e0520a5d2e1f>.

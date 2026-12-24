@@ -1,0 +1,31 @@
+# Chemical analysis of Sickle (no. ЛМИК 11323, Alchanovskiy)
+# https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Sichel (Nr. ЛМИК 11323, Alchanovskiy)"@de, "Chemical analysis of Sickle (no. ЛМИК 11323, Alchanovskiy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/fe>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/sample>;
+    crm:P3_has_note "text p. 118: Cu 94,6 ± 4,3, Fe 5,4 ± 0,15; As: traces; Pb: traces; Sn, Zn, Bi, Ag, Sb, Ni, Co: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/30e78133-0c3a-474b-a940-d3108a7176a0>.
+<https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/efb32992-e0bf-4c3c-ae13-86e31b5ae1b2>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/sample>.
+<https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 5.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/682dbb97-3557-4bc4-b791-4c41d810c28a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. ЛМИК 11323, Alchanovskiy)"@de, "Sample from Sickle (no. ЛМИК 11323, Alchanovskiy)"@en.

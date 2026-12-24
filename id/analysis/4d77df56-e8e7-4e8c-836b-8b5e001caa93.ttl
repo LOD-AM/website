@@ -1,0 +1,50 @@
+# Chemical analysis 5 of Piece of sheet metal (no. 277, Harappa)
+# https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 5 von Blechstück (Nr. 277, Harappa)"@de, "Chemical analysis 5 of Piece of sheet metal (no. 277, Harappa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/as>, <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/fe>, <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/ni>, <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/pb>, <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sample>;
+    dcterms:identifier "5";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "Sb: tr; Zn: .; U.M. (unaltered metal)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/402b853a-6c60-4ea2-9207-9632e5b50890>.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3b7a572f-508a-4fde-ae84-ace45d0a7db3>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sample>.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.19;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.85;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d77df56-e8e7-4e8c-836b-8b5e001caa93/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechstück (Nr. 277, Harappa) (5)"@de, "Sample from Piece of sheet metal (no. 277, Harappa) (5)"@en.

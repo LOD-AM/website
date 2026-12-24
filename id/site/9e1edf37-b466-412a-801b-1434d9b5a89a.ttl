@@ -1,0 +1,22 @@
+# Shantimes
+# https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a> a crm:E27_Site;
+    rdfs:label "Shantimes"@en, "Шаңтимес"@kk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/location>.
+<https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (74.38 50.45)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/edf33934-2d36-4112-8091-d659d48edc77>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/geometry>.
+<https://w3id.org/lod-am/id/site/9e1edf37-b466-412a-801b-1434d9b5a89a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Шантимес";
+    crm:P2_has_type :name_as_reported.

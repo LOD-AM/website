@@ -1,0 +1,41 @@
+# Lead isotope analysis MAN194 of Bracelet, unspecified (no. MAN194, Assur)
+# https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse MAN194 von Armring, unbestimmt (Nr. MAN194, Assur)"@de, "Lead isotope analysis MAN194 of Bracelet, unspecified (no. MAN194, Assur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/sample>;
+    dcterms:identifier "MAN194";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192>;
+    crm:P3_has_note "Table 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042>.
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7249a017-0915-4c6f-9d98-3550db9e3792>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/sample>.
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.053703.
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.84245.
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.08331.
+<https://w3id.org/lod-am/id/analysis/3ed02148-6cf8-4fba-b025-c1f130acfe7a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. MAN194, Assur) (MAN194)"@de, "Sample from Bracelet, unspecified (no. MAN194, Assur) (MAN194)"@en.

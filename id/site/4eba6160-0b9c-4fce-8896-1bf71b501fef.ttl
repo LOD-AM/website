@@ -1,0 +1,24 @@
+# Berezovaya Luka
+# https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef> a crm:E27_Site;
+    rdfs:label "Berezovaya Luka"@en, "Березовая Лука"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e5f69808-f4dd-4292-b7b3-9d8f80dda309>.
+<https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/geometry> a geo:Geometry;
+    geo:asWKT "POINT (82.77466 52.49631)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "поселение Березовая Лука";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/4eba6160-0b9c-4fce-8896-1bf71b501fef/geometry>.

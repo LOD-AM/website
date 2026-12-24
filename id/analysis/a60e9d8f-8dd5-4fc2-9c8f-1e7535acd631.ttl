@@ -1,0 +1,64 @@
+# Chemical analysis of Metal pin, metal rod (no. mf 6774, Tal-e Malyan)
+# https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Metallstift, Metallstab (Nr. mf 6774, Tal-e Malyan)"@de, "Chemical analysis of Metal pin, metal rod (no. mf 6774, Tal-e Malyan)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/ag>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/as>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/fe>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/ni>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/pb>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/s>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sb>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sn>, <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/295c8a3f-65b7-4128-8fef-8b026557eacc>;
+    crm:P3_has_note "Sn: ≤0.036; Sb: ≤0.034; Zn: ≤0.57; Cl: 0.018";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/9a6f30d7-8735-4d07-9d7d-f3fb7f4738c9>.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/266df589-4b35-447f-becc-0ce69253a5ab>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sample>.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.26;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.77;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.036;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sb> a afr:AFR_0002099;
+    afx:AFX_0000676 0.034;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.036;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/zn> a afr:AFR_0002099;
+    afx:AFX_0000676 0.57;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a60e9d8f-8dd5-4fc2-9c8f-1e7535acd631/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. mf 6774, Tal-e Malyan)"@de, "Sample from Metal pin, metal rod (no. mf 6774, Tal-e Malyan)"@en.

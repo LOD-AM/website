@@ -1,0 +1,24 @@
+# Shor-Depe
+# https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33> a crm:E27_Site;
+    rdfs:label "Shor-Depe"@en, "Шор-депе"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/433c9255-8318-4650-8551-78ea8e11a56e>.
+<https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/geometry> a geo:Geometry;
+    geo:asWKT "POINT (58.988 37.798)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/geometry>.
+<https://w3id.org/lod-am/id/site/05aceb33-1d9f-428b-a61e-ca27a1cf9c33/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Шор-депе";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,24 @@
+# Aygurskiy 2
+# https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.32306 45.6775)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/geometry>.
+<https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Айгурский-2";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086> a crm:E27_Site;
+    rdfs:label "Aygurskiy 2"@en, "Айгурский 2"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/11cc8625-f2de-437f-9045-dd2985fa2086/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3b02726f-7790-44b0-9f4a-9464d3328e20>.

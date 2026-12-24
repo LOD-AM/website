@@ -1,0 +1,66 @@
+# Chemical analysis MA-206650 of Pin, special or unspecified form (no. D08.0810, Hisarlık (Troy))
+# https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-206650 von Nadel, Sonderform, Form unbestimmt (Nr. D08.0810, Hisarlık (Troy))"@de, "Chemical analysis MA-206650 of Pin, special or unspecified form (no. D08.0810, Hisarlık (Troy))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/ag>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/as>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/co>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/fe>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/ni>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/pb>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sb>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/se>, <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sample>;
+    dcterms:identifier "MA-206650";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Fe <0.05; Co <0.01; Sn <0.005; Cu by difference, as printed; EDXRF (Spectro XEPOS HE); Table 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f8f85c5c-29a5-4f9b-a2c2-2e76962a696d>.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/10411cc3-e4a6-4fa6-a9a2-f343b06f4a1c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sample>.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.185;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.30;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.80;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.033;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8aea7550-da0a-43bb-802e-e0d3bc720b19/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. D08.0810, Hisarlık (Troy)) (MA-206650)"@de, "Sample from Pin, special or unspecified form (no. D08.0810, Hisarlık (Troy)) (MA-206650)"@en.

@@ -1,0 +1,24 @@
+# Nikolaevskiy 3
+# https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (42.6671 44.4348)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/0f5ca2f6-2d1e-44fd-b91a-bb41dfd742db>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/geometry>.
+<https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Николаевский-3";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a> a crm:E27_Site;
+    rdfs:label "Nikolaevskiy 3"@en, "Николаевский-3"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/42858f5c-0b95-4329-b30b-239fa35db37a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3b02726f-7790-44b0-9f4a-9464d3328e20>.

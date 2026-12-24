@@ -1,0 +1,23 @@
+# Kelmentsi district
+# https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f> a crm:E27_Site;
+    rdfs:label "Kelmentsi district"@en, "Кельменецький район"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d0c7f145-02db-41a1-bcef-f873650271a1>.
+<https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/geometry> a geo:Geometry;
+    geo:asWKT "POINT (26.82736 48.459602)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/geometry>.
+<https://w3id.org/lod-am/id/site/a342627c-f8ad-41d7-9c63-afba73294d9f/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kelmenets district";
+    crm:P2_has_type :name_as_reported.

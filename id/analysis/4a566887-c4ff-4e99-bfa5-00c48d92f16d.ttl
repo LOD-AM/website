@@ -1,0 +1,78 @@
+# Chemical analysis 500 of Sickle (Sosnovaya Maza)
+# https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 500 von Sichel (Sosnovaya Maza)"@de, "Chemical analysis 500 of Sickle (Sosnovaya Maza)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/ag>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/as>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/au>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/bi>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/co>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/fe>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/mn>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/ni>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/p>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sb>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sn>, <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sample>;
+    dcterms:identifier "500";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Pb: ?; Table II, p. 134; chemical group in the book: СМ; Cu: main component";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c3bc4c32-2b90-4be0-aded-ebf931cf526d>.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2675307d-bb93-4814-bc63-20e15a9ae5e4>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sample>.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 4.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.25;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4a566887-c4ff-4e99-bfa5-00c48d92f16d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Sosnovaya Maza) (500)"@de, "Sample from Sickle (Sosnovaya Maza) (500)"@en.

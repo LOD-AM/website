@@ -1,0 +1,23 @@
+# Ufa governorate
+# https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf> a crm:E27_Site;
+    rdfs:label "Ufa governorate"@en, "Уфимская губерния"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/location>.
+<https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/geometry> a geo:Geometry;
+    geo:asWKT "POINT (55.96779 54.74306)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Б. Уфимская губ.";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/379f6d3e-974f-4c33-8d47-9566699d8faf/geometry>.

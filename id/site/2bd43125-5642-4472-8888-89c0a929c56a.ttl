@@ -1,0 +1,24 @@
+# Raihorodok
+# https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a> a crm:E27_Site;
+    rdfs:label "Raihorodok"@en, "Райгородок"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/ea4e75ff-fee2-4228-a614-5407c5b29056>.
+<https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (39.0757 48.8205)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/geometry>.
+<https://w3id.org/lod-am/id/site/2bd43125-5642-4472-8888-89c0a929c56a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Райгородок (клад)";
+    crm:P2_has_type :name_as_reported.

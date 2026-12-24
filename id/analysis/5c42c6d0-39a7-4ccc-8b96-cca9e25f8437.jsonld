@@ -1,0 +1,340 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse AAN298 von Blechbänder, Stirnbänder (Nr. AAN298, Karataş-Semayük)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis AAN298 of Sheet-metal bands, headbands (no. AAN298, Karataş-Semayük)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/cu"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "AAN298"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Sn: <0.21; Zn: <0.08; Sb: dash as printed; As: <0.01; Fe: <0.51; Ni: <0.02; Co: dash as printed; Table 3; Cd —"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/d69a26ae-331f-42e2-b832-5a3757c85431"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "74.4",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0693",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.49",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.51",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/mn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.02",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.35",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.21",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.08",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5c42c6d0-39a7-4ccc-8b96-cca9e25f8437/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Blechbänder, Stirnbänder (Nr. AAN298, Karataş-Semayük) (AAN298)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sheet-metal bands, headbands (no. AAN298, Karataş-Semayük) (AAN298)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

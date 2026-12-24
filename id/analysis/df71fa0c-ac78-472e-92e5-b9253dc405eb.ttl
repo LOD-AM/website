@@ -1,0 +1,65 @@
+# Chemical analysis 316B of Pin, special or unspecified form (no. 316, Tepe Yahya)
+# https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 316B von Nadel, Sonderform, Form unbestimmt (Nr. 316, Tepe Yahya)"@de, "Chemical analysis 316B of Pin, special or unspecified form (no. 316, Tepe Yahya)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/ag>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/as>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/bi>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/co>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/ni>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/pb>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sb>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sn>, <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sample>;
+    dcterms:identifier "316B";
+    crm:P3_has_note "n.s. (below 100 ppm): Zn, Co; Table 1; sample printed as Pin-wrap; also printed (ppm): Mg 1343.0, V 1351.4; Cu: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ca5dc6e6-906b-41bb-ad34-d97928574bf4>.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fa7a70a5-5af5-4144-96b5-7cab511a1585/wrapping>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sample>.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.051302;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.60521;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.010541;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.029018;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0296993;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.027094;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 2.98917;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.01;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/df71fa0c-ac78-472e-92e5-b9253dc405eb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 316, Tepe Yahya), Umwicklung (316B)"@de, "Sample from Pin, special or unspecified form (no. 316, Tepe Yahya), wrapping (316B)"@en.

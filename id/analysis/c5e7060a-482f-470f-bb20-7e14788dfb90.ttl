@@ -1,0 +1,66 @@
+# Chemical analysis 2.2 of Sickle (no. Оп. А 307/60, Sosnovaya Maza)
+# https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 2.2 von Sichel (Nr. Оп. А 307/60, Sosnovaya Maza)"@de, "Chemical analysis 2.2 of Sickle (no. Оп. А 307/60, Sosnovaya Maza)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/as>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/co>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/fe>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/ni>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/pb>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sb>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/se>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sn>, <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sample>;
+    dcterms:identifier "2.2";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/d41f9818-8b6e-485d-a1fb-9e6dc366b4d4>;
+    crm:P3_has_note "Table 2; ICP-MS; sample cleaned, scheme 1 (10% Trilon B); also printed: Al 0,004, Rh 0,001, Na 0,000, Mg 0,001, Cr 0,001, V 0,043, Ca 0,037; total 99,720; Ag: not reported in Table 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/11bf5ee1-3714-4d80-b54e-a95795a045c1>.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2070f659-57e4-4b34-b05c-a01b9b283c77>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sample>.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.102;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.037;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.652;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.185;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.002;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.002;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.024;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c5e7060a-482f-470f-bb20-7e14788dfb90/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. Оп. А 307/60, Sosnovaya Maza) (2.2)"@de, "Sample from Sickle (no. Оп. А 307/60, Sosnovaya Maza) (2.2)"@en.

@@ -1,0 +1,23 @@
+# Lepliava
+# https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e> a crm:E27_Site;
+    rdfs:label "Lepliava"@en, "Леплява"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/location>.
+<https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (31.5495 49.7875)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Леплява Гельмязовского р-на";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/43151431-a613-4fe1-aaef-d3205c64602e/geometry>.

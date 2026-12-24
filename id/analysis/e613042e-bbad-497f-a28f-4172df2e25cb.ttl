@@ -1,0 +1,65 @@
+# Chemical analysis 117 of Small open wire ring (Nacherkecevi)
+# https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 117 von Ring, klein, offen, Draht (Nacherkecevi)"@de, "Chemical analysis 117 of Small open wire ring (Nacherkecevi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/ag>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/au>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/bi>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/mn>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/ni>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/pb>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sb>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sn>, <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sample>;
+    dcterms:identifier "117";
+    crm:P3_has_note "Cu: ფუძე (base); Ag: <0,1; As: >6,0; Fe: კვალი (traces); Co: >კვალი (more than traces); quoted from Gambashidze et al. 2010";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10c14e-340f-4886-bcee-b2822e5e6b94>.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5eb2e5d3-4024-44df-a8c6-e4b7374f0f89>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sample>.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.1;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e613042e-bbad-497f-a28f-4172df2e25cb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, klein, offen, Draht (Nacherkecevi) (117)"@de, "Sample from Small open wire ring (Nacherkecevi) (117)"@en.

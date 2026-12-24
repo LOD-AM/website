@@ -1,0 +1,24 @@
+# Dykyi Sad
+# https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e> a crm:E27_Site;
+    rdfs:label "Dykyi Sad"@en, "Дикий Сад"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/17a201a1-1744-4e69-b21e-217497f6b010>.
+<https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (31.99296 46.97625)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/geometry>.
+<https://w3id.org/lod-am/id/site/e66f19a2-5b0b-4905-bbfc-c3e368df087e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Дикий Сад";
+    crm:P2_has_type :name_as_reported.

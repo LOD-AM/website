@@ -1,0 +1,67 @@
+# Chemical analysis of Flat dagger or dagger, unspecified (no. 233, Stepnoye 1)
+# https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Flachdolch oder Dolch, unbestimmt (Nr. 233, Stepnoye 1)"@de, "Chemical analysis of Flat dagger or dagger, unspecified (no. 233, Stepnoye 1)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/ag>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/as>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/bi>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/fe>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/ni>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/pb>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sb>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/se>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sn>, <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sample>;
+    crm:P3_has_note "Au: not analysed; portable XRF, R. Doonan; an element that the table leaves out may be a trace; first published in Doonan 2015; portable XRF on the uncleaned surface, R. Doonan; sample as printed: \"Stepnoye I, k. 4 pit 6 knife 233\"; also printed in Куприянова & Таскаев 2018, there with other values: As 6.0, no Fe, no Ag, no Ni";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/42088271-df34-4731-9986-c8bd18382a58>.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/dc7a50d0-80ae-43ce-9e6c-2ecef21dce50>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sample>.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 6.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.35;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/se> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27568;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/e31f64bd-9a2e-42f9-bd23-78000644f270/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. 233, Stepnoye 1)"@de, "Sample from Flat dagger or dagger, unspecified (no. 233, Stepnoye 1)"@en.

@@ -1,0 +1,54 @@
+# Chemical analysis 16 of Flat chisel, wedge (no. X, Harappa)
+# https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 16 von Flachmeißel, Keil (Nr. X, Harappa)"@de, "Chemical analysis 16 of Flat chisel, wedge (no. X, Harappa)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/as>, <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/fe>, <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/ni>, <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/pb>, <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sb>, <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sample>;
+    dcterms:identifier "16";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/69806e7a-a071-4470-9981-c49faf6e6388>;
+    crm:P3_has_note "Zn: .; U.M. (unaltered metal)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/402b853a-6c60-4ea2-9207-9632e5b50890>.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/95ab25b3-d060-414c-bcae-39cc94e4323f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sample>.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.10;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.34;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.52;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 10.45;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ef5d3308-66cb-4e9a-9342-01e7f4cdbe5d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachmeißel, Keil (Nr. X, Harappa) (16)"@de, "Sample from Flat chisel, wedge (no. X, Harappa) (16)"@en.

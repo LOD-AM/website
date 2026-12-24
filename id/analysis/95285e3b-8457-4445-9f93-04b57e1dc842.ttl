@@ -1,0 +1,66 @@
+# Chemical analysis 123 of Chisel, unspecified (no. D9 (10) 6c; 2555, Arslantepe)
+# https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 123 von Meißel, unbestimmt (Nr. D9 (10) 6c; 2555, Arslantepe)"@de, "Chemical analysis 123 of Chisel, unspecified (no. D9 (10) 6c; 2555, Arslantepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/ag>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/as>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/bi>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/fe>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/ni>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/pb>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sb>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sn>, <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sample>;
+    dcterms:identifier "123";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/240542be-dd95-4d9f-8b02-d0886c64a5b0>;
+    crm:P3_has_note "mean of 3 points (one mean per object and part); as printed: 1 core: Cu 97.35, Sn 0.41, Ag 0.22, As 1.30, Fe 0.01, Ni 0.71 | 2 rim: Cu 97.03, Sn 0.01, Zn 0.07, Bi 0.04, Sb 0.33, As 1.26, Fe 0.07, Ni 0.83 | 3 rim: Cu 97.39, Sn 0.24, Sb 0.29, As 0.97, Ni 1.11; no mean of Zn, Bi, Ag, Sb, Fe: not detected in every one of the points; Table 1, sample 123";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a8f76a74-6310-4b3c-8110-8d9db6211562>.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8b8add4e-7ca1-4ed3-807e-6c197824814f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sample>.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.1767;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.8833;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/95285e3b-8457-4445-9f93-04b57e1dc842/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Meißel, unbestimmt (Nr. D9 (10) 6c; 2555, Arslantepe) (123)"@de, "Sample from Chisel, unspecified (no. D9 (10) 6c; 2555, Arslantepe) (123)"@en.

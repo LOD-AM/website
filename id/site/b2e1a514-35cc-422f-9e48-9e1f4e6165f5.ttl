@@ -1,0 +1,24 @@
+# Grokhan
+# https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5> a crm:E27_Site;
+    rdfs:label "Grokhan"@en, "Грохань"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/904e73aa-3431-4ebd-b90a-8b68d2da0aa6>.
+<https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/geometry> a geo:Geometry;
+    geo:asWKT "POINT (49.12214 55.78874)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Грохань, н";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/ff93568f-2efd-4459-a463-7a45d63ec8ae>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/b2e1a514-35cc-422f-9e48-9e1f4e6165f5/geometry>.

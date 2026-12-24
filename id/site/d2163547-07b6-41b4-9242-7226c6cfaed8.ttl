@@ -1,0 +1,21 @@
+# Boğazköy
+# https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8> a crm:E27_Site;
+    rdfs:label "Boğazköy"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/location>.
+<https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.617 40.033)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8feca6e1-98fd-4838-a18c-e801c952cce8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/geometry>.
+<https://w3id.org/lod-am/id/site/d2163547-07b6-41b4-9242-7226c6cfaed8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Bogazkoey";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,22 @@
+# Podgornoye 1
+# https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/geometry> a geo:Geometry;
+    geo:asWKT "POINT (41.19 50.47)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/geometry>.
+<https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Подгорное";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68> a crm:E27_Site;
+    rdfs:label "Podgornoye 1"@en, "Подгорное 1"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8f5a6180-cb02-4120-a80a-a6e7757a4e68/location>.

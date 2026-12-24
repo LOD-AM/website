@@ -1,0 +1,24 @@
+# Bobrytsia
+# https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007> a crm:E27_Site;
+    rdfs:label "Bobrytsia"@en, "Бобриця"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/90b62122-ff60-4a48-9f3e-5b78e64cf1f6>.
+<https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/geometry> a geo:Geometry;
+    geo:asWKT "POINT (31.41474 49.80193)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/geometry>.
+<https://w3id.org/lod-am/id/site/43fffedd-10ec-4ae0-b39f-4c47a2a4f007/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Бобриця";
+    crm:P2_has_type :name_as_reported.
