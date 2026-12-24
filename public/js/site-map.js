@@ -25,7 +25,9 @@
 		const bounds = L.latLngBounds([south, west], [north, east]);
 		const minNative = Number(fig.dataset.minZoom), maxZoom = Number(fig.dataset.maxZoom);
 		const here = frame.querySelector("a.site-map__marker--current")?.getAttribute("href");
-		const sites = released.map(([lat, lon, label, href]) => ({ lat, lon, label, href, current: href === here }));
+		// Phases, cultures and regions: only their sites (data-only, their ids)
+		const only = fig.dataset.only && new Set(fig.dataset.only.split(" "));
+		const sites = released.filter((x) => !only || only.has(x[3].split("/").at(-2))).map(([lat, lon, label, href]) => ({ lat, lon, label, href, current: href === here }));
 
 		const overview = frame.querySelector("img").getAttribute("src");
 		const holder = document.createElement("div");
@@ -102,8 +104,9 @@
 		map.on("zoomend", labelClusters);
 
 		const focus = fig.dataset.focus && fig.dataset.focus.split(",").map(Number);
-		if (focus) {
-			map.setView(focus, Math.max(whole, Number(fig.dataset.focusZoom) || FOCUS_ZOOM), { animate: false });
+		if (focus || (only && sites.length)) {
+			if (focus) map.setView(focus, Math.max(whole, Number(fig.dataset.focusZoom) || FOCUS_ZOOM), { animate: false });
+			else map.fitBounds(sites.map((s) => [s.lat, s.lon]), { maxZoom: 6, padding: [30, 30], animate: false });
 			// Back to the whole area
 			const Whole = L.Control.extend({
 				options: { position: "topright" },

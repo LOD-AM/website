@@ -18,12 +18,16 @@ eleventyComputed:
 
   {%- set facts = record.facts %}
   {%- if record.map and record.map.side %}
-  {#- features, finds, analyses: the facts with a small map of their site beside them (planning#66) #}
-  <div class="row g-4 entity-with-map">
-    <div class="col-lg-7">{% include "lodam/facts.njk" %}</div>
-    <section class="col-lg-5" aria-labelledby="map-heading">
-      <h2 id="map-heading" class="entity-side-heading">Site on the map</h2>
-      {%- set currentIri = record.map.current %}{% set mapSide = { site: record.map.site, kind: record.kindLabel | lower } %}
+  {#- features, finds, analyses (their site), phases, cultures and regions (their sites): the facts with a small map beside them (planning#66). The results stand
+      between the two, so on phones they come before the map; on wide screens the grid puts them below both #}
+  <div class="entity-with-map">
+    <div class="entity-with-map__facts">{% include "lodam/facts.njk" %}</div>
+    {%- for s in record.sections %}{% if s.results %}
+    {% set n = loop.index %}{% include "lodam/section.njk" %}
+    {%- endif %}{% endfor %}
+    <section class="entity-with-map__map" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="entity-side-heading">{{ "Sites" if record.map.sites else "Site" }} on the map</h2>
+      {%- set currentIri = record.map.current %}{% set mapSide = { site: record.map.site, kind: record.kindLabel | lower, sites: record.map } %}
       {% include "lodam/map.njk" %}
     </section>
   </div>
@@ -39,33 +43,8 @@ eleventyComputed:
   </section>
   {%- endif %}
 
-  {% for s in record.sections %}{% if not s.tech %}
-  <section class="mt-4{% if s.computed %} computed-box{% endif %}{% if s.wide %} entity-wide{% endif %}" aria-labelledby="s{{ loop.index }}">
-    <h2 id="s{{ loop.index }}" class="h4">{{ s.heading }}{% if s.list or s.count %} <span class="text-body-secondary fs-6">({{ s.count or s.list.length }})</span>{% endif %}</h2>
-    {% if s.computed %}<p class="computed-label">Computed by this analysis run, not reported data</p>{% endif %}
-    {% if s.caption or (s.table and s.table.filters) %}<p class="small text-body-secondary reading-column ms-0">{{ s.caption }}
-    {%- if s.table and s.table.filters %} <span class="table-filter-hint" hidden>Search or choose values to narrow the list; the address of the page keeps the filter, so you can link to it.</span>{% endif %}</p>{% endif %}
-    {% if s.list %}
-    <ul class="entity-list">
-      {%- for v in s.list %}<li>{% include "lodam/value.njk" %}</li>{% endfor %}
-    </ul>
-    {% elif s.timeline %}
-    {%- set tl = s.timeline %}
-    {% include "lodam/timeline.njk" %}
-    {% elif s.table and s.table.split > 1 %}
-    {#- one list of values in columns: the same table cut into consecutive parts, read down then across #}
-    {%- set tid = "s" + loop.index %}{% set whole = s.table %}
-    <div class="entity-table-split entity-table-split--{{ whole.split }}">
-      {%- for part in whole.rows | batch((whole.rows.length / whole.split) | round(0, "ceil")) %}
-      {%- set t = { head: whole.head, numeric: whole.numeric, rows: part } %}
-      {% include "lodam/table.njk" %}
-      {%- endfor %}
-    </div>
-    {% elif s.table %}
-    {%- set t = s.table %}{% set tid = "s" + loop.index %}
-    {% include "lodam/table.njk" %}
-    {% endif %}
-  </section>
+  {% for s in record.sections %}{% if not s.tech and not (s.results and record.map and record.map.side) %}
+  {% set n = loop.index %}{% include "lodam/section.njk" %}
   {% endif %}{% endfor %}
 
   {%- set posts = collections.blog | postsAbout(record.iri) %}

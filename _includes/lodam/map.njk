@@ -1,7 +1,8 @@
 {#- Relief map of the whole LOD-AM area with the released sites (planning#18, docs/components.md).
     Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner).
     Optional `mapSide` ({site, kind}): the small map beside the facts of a feature, find or analysis
-    (planning#66), with a one-line caption naming the site.
+    (planning#66), with a one-line caption naming the site. With `mapSide.sites` ({sites, count, missing, dots,
+    box}; phases, cultures and regions) the map shows only those sites and opens zoomed to them.
     Optional `mapShortCaption`: one line with the sources link instead of the full caption, and
     `mapEager`: load the image at once (both for the home page, where the map is in the first screen).
     Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
@@ -15,12 +16,16 @@
 {%- set mapId = "map-" + (currentIri | replace("https://w3id.org/lod-am/id/site/", "") if currentIri else "all") %}
 {%- set cur = m.byIri[currentIri] if currentIri else false %}
 {%- set focus = (cur.lat + "," + cur.lon) if cur else false %}
-<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}?v={{ m.tiles.version }}" data-sites="{{ m.markers.jsonPath }}?v={{ m.markers.version }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-canvas="{{ m.zoom }},{{ m.canvas.originX }},{{ m.canvas.originY }},{{ m.canvas.width }},{{ m.canvas.height }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if focus %} data-focus="{{ focus }}"{% if mapSide %} data-focus-zoom="6"{% endif %}{% endif %}{% endif %}>
+<figure class="site-map mb-0" aria-labelledby="{{ mapId }}-cap"{% if m.tiles %} data-tiles="{{ m.tiles.url }}?v={{ m.tiles.version }}" data-sites="{{ m.markers.jsonPath }}?v={{ m.markers.version }}" data-min-zoom="{{ m.tiles.minZoom }}" data-max-zoom="{{ m.tiles.maxZoom }}" data-canvas="{{ m.zoom }},{{ m.canvas.originX }},{{ m.canvas.originY }},{{ m.canvas.width }},{{ m.canvas.height }}" data-extent="{{ m.extent.west }},{{ m.extent.south }},{{ m.extent.east }},{{ m.extent.north }}"{% if mapSide and mapSide.sites.sites %} data-only="{{ mapSide.sites.sites }}"{% endif %}{% if focus %} data-focus="{{ focus }}"{% if mapSide %} data-focus-zoom="6"{% endif %}{% endif %}{% endif %}>
   <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
     <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
     <img src="{{ m.overview.src }}?v={{ m.tiles.version }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
-      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; {% if m.sites.length == 1 %}the one released site is{% else %}the {{ m.sites.length }} released sites are{% endif %} marked{% if cur %}, {{ cur.label }} highlighted{% endif %}." eleventy:ignore>
+      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; {% if mapSide and mapSide.sites.sites %}the sites {{ "in" if mapSide.kind == "region" else "dated to" }} this {{ mapSide.kind }} are marked{% else %}{% if m.sites.length == 1 %}the one released site is{% else %}the {{ m.sites.length }} released sites are{% endif %} marked{% if cur %}, {{ cur.label }} highlighted{% endif %}{% endif %}." eventy:ignore>
+    {%- if mapSide and mapSide.sites.sites %}
+    <svg class="site-map__sites" viewBox="{{ mapSide.sites.box }}" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="{{ mapSide.sites.dots }}"/><path stroke="#2B2219" stroke-width="11" d="{{ mapSide.sites.dots }}"/></svg>
+    {%- else %}
     <img class="site-map__sites" src="{{ m.markers.svgPath }}?v={{ m.markers.version }}" alt="" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async" eleventy:ignore>
+    {%- endif %}
     {%- if cur %}
     <a class="site-map__marker site-map__marker--current{% if cur.flip %} site-map__marker--flip{% endif %}" href="{{ cur.path }}" data-lat="{{ cur.lat }}" data-lon="{{ cur.lon }}" style="left: {{ cur.left | round(3) }}%; top: {{ cur.top | round(3) }}%" aria-current="page">
       <span class="site-map__dot" aria-hidden="true"></span><span class="site-map__label">{{ cur.label }}</span>
@@ -28,7 +33,11 @@
     {%- endif %}
     </div>
   </div>
-  {%- if mapSide %}
+  {%- if mapSide and mapSide.sites.sites %}
+  <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
+    {% if mapSide.sites.count == 1 %}The released site{% else %}The {{ mapSide.sites.count }} released sites{% endif %} {% if mapSide.kind == "region" %}in this region{% else %}dated to {{ "a phase of this culture" if mapSide.kind == "culture" else "this phase" }}, directly or through a feature{% endif %}{% if mapSide.sites.missing %}; {{ mapSide.sites.missing }} more without coordinates{% endif %} (<a href="/data/#map-sources">map sources</a>).
+  </figcaption>
+  {%- elif mapSide %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
     The site of this {{ mapSide.kind }}, {{ mapSide.site }}, highlighted (<a href="/data/#map-sources">map sources</a>).
   </figcaption>

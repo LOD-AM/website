@@ -241,6 +241,39 @@ if (existsSync("data/analyses/runs")) {
   }
 }
 
+// Phase, culture and region pages: the map and the list show exactly the sites dated to the phase (or to a phase of the
+// culture), directly or through a feature, or falling within the region, read here from the released data on its own.
+if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
+  const C = "http://www.cidoc-crm.org/cidoc-crm/", kindOf = (i) => i.match(/\/id\/([a-z]+)\/[^/]+$/)?.[1];   // records only, not their nodes (site/<uuid>/place)
+  const partOf = new Map(), datedTo = new Map(), cultureOf = new Map(), within = new Map(), placeOf = new Map();
+  const put = (m, k, v) => (m.has(k) ? m.get(k) : m.set(k, new Set()).get(k)).add(v);
+  for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl")))
+    for (const q of parsed.get(join("data/published", f)) || []) {
+      const s = q.subject.value, p = q.predicate.value, o = q.object.value;
+      if (p === C + "P46i_forms_part_of") put(partOf, s, o);
+      if (p === C + "P8i_witnessed") put(datedTo, o, s);
+      if (p === C + "P89_falls_within" && kindOf(o) === "region") put(within, o, s);
+      if (p === C + "P53_has_former_or_current_location" && kindOf(s) === "site") put(placeOf, o, s);
+      if (p === C + "P9_consists_of" && kindOf(s) === "culture") put(cultureOf, s, o);
+    }
+  const siteOf = (x) => (kindOf(x) === "site" ? [x] : [...(partOf.get(x) || [])].flatMap(siteOf));
+  const sitesOf = (ph) => [...(datedTo.get(ph) || [])].flatMap(siteOf);
+  const want = new Map([...datedTo.keys()].map((ph) => [ph, new Set(sitesOf(ph))]));
+  for (const [c, phases] of cultureOf) want.set(c, new Set([...phases].flatMap(sitesOf)));
+  for (const [r, xs] of within) want.set(r, new Set([...xs].flatMap((x) => (kindOf(x) === "site" ? [x] : [...(placeOf.get(x) || [])]))));
+  for (const [iri, sites] of want) {
+    const page = join(SITE, new URL(iri).pathname.replace("/lod-am/", "/"), "index.html");
+    if (!sites.size || !existsSync(page)) continue;
+    const html = readFileSync(page, "utf8");
+    const listed = Number(html.match(/Sites (?:dated to this phase|of this culture|in this region) <span[^>]*>\(([\d,]+)\)/)?.[1].replaceAll(",", ""));
+    if (listed !== sites.size) errors.push(`${iri}: lists ${listed} sites, the data has ${sites.size}`);
+    const shown = new Set((html.match(/data-only="([^"]*)"/)?.[1] || "").split(" ").filter(Boolean));
+    const ids = [...sites].map((x) => x.split("/").at(-1));
+    if (ids.length !== shown.size || ids.some((x) => !shown.has(x))) errors.push(`${iri}: map shows ${shown.size} sites, the data has ${ids.length}`);
+  }
+  if (!want.size) errors.push("no phase with sites found in the released data");
+}
+
 // Data model page (website#20): the diagram and the vocabulary list name only what the released
 // data and the published analysis runs use. A property drawn but no longer used (or renamed in
 // CONVENTIONS.md) fails here.
