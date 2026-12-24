@@ -251,15 +251,17 @@ function contextOf(find) {
 	return { features, sites, phases, withoutFeature: features.length === 0 };
 }
 // Results of an analysis (has output): element mass fractions and lead isotope ratios, each value
-// as reported: the number, "< x" (upper limit), "not detected", or "–"
+// as reported: the number, an upper limit ("< x" or "≤ x", CONVENTIONS "chemical composition"), "not detected".
+// "–" means a measurement without any of them; `npm run check` fails on it.
 function resultsOf(analysis) {
 	const elementRows = [], ratioRows = [];
 	for (const m of iris(analysis, P("afx", "AFX_0000395"))) {
 		const analyte = first(m, P("afx", "AFX_0002816"));
 		const value = first(m, P("qudt", "numericValue"));
-		const max = iris(m, P("afx", "AFX_0000331")).map((x) => first(x, P("qudt", "numericValue")))[0];
+		const below = first(m, P("afx", "AFX_0000675")), atMost = first(m, P("afx", "AFX_0000676"));   // maximum value exclusive, inclusive
+		const limit = below != null ? `< ${below}` : atMost != null ? `≤ ${atMost}` : null;
 		const notDetected = iris(m, P("crm", "P2_has_type")).includes(ID + "not_detected");
-		const shown = value != null ? { text: value, num: true } : max != null ? { text: `< ${max}`, num: true } : notDetected ? { text: "not detected", note: true } : { text: "–" };
+		const shown = value != null ? { text: value, num: true } : limit != null ? { text: limit, num: true, limit: true } : notDetected ? { text: "not detected", note: true } : { text: "–" };
 		const unit = first(m, P("qudt", "unit"));
 		if (types(m).includes(P("afr", "AFR_0002368"))) {
 			const ref = first(m, P("afx", "AFX_0001550"));
@@ -477,7 +479,7 @@ function makeView(iri, kind) {
 		// Results (has output): element mass fractions and lead isotope ratios
 		used.add(P("afx", "AFX_0000395"));
 		const { elementRows, ratioRows } = resultsOf(iri);
-		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
+		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “≤ x” = at most x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
 			// on wide screens the rows run on in two or three side-by-side tables (planning#66; layout only)
 			split: elementRows.length >= 12 ? 3 : elementRows.length >= 6 ? 2 : 1 } });
 		summary = [[elementRows.length && "Chemical composition", ratioRows.length && "Lead isotope ratios"].filter(Boolean).join(", "),
@@ -805,7 +807,7 @@ function resultsTables(analyses) {
 // Histograms of the reported element contents of a publication (planning#23, owner 2026-11-19:
 // "histograms with a log10 scale of all present elements"). One per element, all on the same
 // log10 axis (quarter-decade bins) and the same count axis, so the elements can be compared.
-// Only reported numbers are plotted. "Not detected", upper limits ("< x") and 0 have no place
+// Only reported numbers are plotted. "Not detected", upper limits ("< x", "≤ x") and 0 have no place
 // on a log scale; they are counted next to the chart instead. The values themselves are not
 // changed; the binning is only for drawing.
 const BINS_PER_DECADE = 4;
@@ -820,7 +822,7 @@ function histogramsOf(analyses) {
 		if (!byElement.has(r.key)) byElement.set(r.key, { head: r.head, sort: r.sort, unit: r.unit, values: [], nd: 0, limit: 0, zero: 0 });
 		const e = byElement.get(r.key);
 		if (r.shown.text === "not detected") e.nd++;
-		else if (r.shown.text.startsWith("<")) e.limit++;
+		else if (r.shown.limit) e.limit++;
 		else if (Number(r.shown.text) > 0) e.values.push(Number(r.shown.text));
 		else if (Number(r.shown.text) === 0) e.zero++;
 	}
@@ -854,7 +856,7 @@ const ratioLabel = (key) => key.replace(/lead-(\d+) \/ lead-(\d+)/, (_, a, b) =>
 function isotopePlotsOf(analyses) {
 	const rows = analyses.map((a) => {
 		const v = {};
-		for (const r of resultsOf(a).ratioRows) if (r.shown.num && !r.shown.text.startsWith("<")) v[r.key] = Number(r.shown.text);
+		for (const r of resultsOf(a).ratioRows) if (r.shown.num && !r.shown.limit) v[r.key] = Number(r.shown.text);
 		return { a, v };
 	}).filter((x) => Object.keys(x.v).length);
 	if (!rows.length) return null;

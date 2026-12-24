@@ -98,6 +98,29 @@ function ownCount(path, iri) {
 }
 const ownQuadsHave = (path, subject) => parsed.get(path).some((q) => q.subject.value === subject);
 // A record's page and its Turtle and JSON-LD downloads (planning#13), which hold the record's own triples
+// Every measurement of an analysis is on its page as reported: the number, "< x", "≤ x" or "not detected".
+// (When the data moved to another property for upper limits, the pages showed "–" for 4,261 values.)
+const AFX = "http://purl.allotrope.org/ontologies/property#";
+const valuesOf = new Map();   // file → Map(measurement → text)
+function checkValues(path, iri, html) {
+  if (!valuesOf.has(path)) {
+    const m = new Map(), of = new Map();
+    for (const { subject: s, predicate: p, object: o } of parsed.get(path)) {
+      if (p.value === AFX + "AFX_0000395") of.set(s.value, [...(of.get(s.value) || []), o.value]);
+      else if (p.value === "http://qudt.org/schema/qudt#numericValue" || p.value === "http://qudt.org/schema/qudt/numericValue") m.set(s.value, o.value);
+      else if (p.value === AFX + "AFX_0000675") m.set(s.value, `< ${o.value}`);
+      else if (p.value === AFX + "AFX_0000676") m.set(s.value, `≤ ${o.value}`);
+      else if (o.value === "https://w3id.org/lod-am/id/not_detected") m.set(s.value, "not detected");
+    }
+    valuesOf.set(path, { m, of });
+  }
+  const { m, of } = valuesOf.get(path);
+  const want = (of.get(iri) || []).map((x) => m.get(x) ?? `no value (${x})`).sort();
+  const got = [...html.matchAll(/<td class="text-end entity-num">([\s\S]*?)<\/td>/g)]
+    .map((c) => c[1].replace(/<[^>]*>/g, "").replaceAll("&lt;", "<").trim()).sort();
+  if (want.join("|") !== got.join("|")) errors.push(`${iri}: values on the page (${got.join(", ")}) are not those in the data (${want.join(", ")})`);
+}
+
 function checkRecordPage(path, iri) {
   const [kind, uuid] = iri.slice("https://w3id.org/lod-am/id/".length).split("/");
   records++;
@@ -111,6 +134,7 @@ function checkRecordPage(path, iri) {
     // The object name as reported (planning#108) is a key fact of the find's page
     if (kind === "find" && ownQuadsHave(path, iri + "/object_name_as_reported") && !readFileSync(join(base, "index.html"), "utf8").includes("<dt>Name in the publication</dt>"))
       errors.push(`${iri}: object name as reported not on the page`);
+    if (kind === "analysis") checkValues(path, iri, readFileSync(join(base, "index.html"), "utf8"));
     const doc = JSON.parse(readFileSync(base + ".jsonld", "utf8"));
     if (!doc["@graph"]?.some((x) => x["@id"] === iri)) errors.push(`${iri}.jsonld: record node missing`);
   } catch (e) { errors.push(`${iri}: download does not parse (${e.message})`); }
