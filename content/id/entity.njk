@@ -6,14 +6,14 @@ pagination:
   addAllPagesToCollections: true
 permalink: "{{ record.path }}"
 eleventyComputed:
-  title: "{{ record.label | safe }} · {{ record.kindLabel }} · LOD-AM"
+  title: "{{ record.title | safe }} · {{ record.kindLabel }} · LOD-AM"
   description: "{{ record.description | safe }}"
 ---
 <div class="entity entity--sections" data-pagefind-body data-pagefind-filter="kind:{{ record.kindLabel }}">
   <nav aria-label="Breadcrumb" class="small mb-2" data-pagefind-ignore>
     <a href="/data/">Data</a> › <a href="/data/{{ lodam.KINDS[record.kind].slug }}/">{{ lodam.KINDS[record.kind].plural }}</a>
   </nav>
-  {%- set entity = { kindLabel: record.kindLabel, label: record.label, summary: record.summary, icon: "/img/" + record.kind + "-logo.svg" } %}
+  {%- set entity = { kindLabel: record.kindLabel, label: record.title, summary: record.summary, icon: "/img/" + record.kind + "-logo.svg" } %}
   {% include "lodam/header.njk" %}
 
   {%- set facts = record.facts %}

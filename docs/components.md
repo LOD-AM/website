@@ -28,9 +28,12 @@ where and when it is from, and where it was published. The modelling comes last.
   decorative (`alt=""`): the kind is written next to it. A new kind needs its own logo; `npm run check` fails on
   the missing image. The kind lists (`/data/<kinds>/`, `/data/publications/`) show the same logo next to the `<h1>`.
 - **Kind**: `record.kindLabel` ("Find", "Analysis", …) above the title.
-- **Title**: the record's English label (`labelOf`).
+- **Title**: the record's English label (`labelOf`). A feature is named with its site ("kurgan 1, Sovetskoye 2"), because
+  many features share a label (`titleOf`, `record.title`; also in the page title and the citation). The label in the data
+  and in its downloads is unchanged.
 - **Summary line**: `record.summary`, a few short values joined by " · ", for example
-  `awl · copper and copper alloy · Royal Tomb, Arslantepe · Arslantepe VIB1 · Hauptmann et al. 2002`.
+  `copper and copper alloy · Royal Tomb · Arslantepe VIB1 · Hauptmann et al. 2002`. It leaves out what the title
+  already says (type, site) and features that only stand for "unspecified context".
   It is built from values that are already on the page (the `short` text of a link: the
   citation for a publication, the AAT label without "(AAT)"), never from computed ones.
   Defined per kind in `makeView`. Kinds whose key facts are short anyway have no summary line.
@@ -44,7 +47,7 @@ where published (publication). "Name in the publication" (planning#108), right a
 calls the object, exactly as printed (`:object_name_as_reported`); a find without a recorded name has no such line.
 It is a name, not a number: find numbers come only from `E42_Identifier` (`numberOf()`). Labels are plain English ("Found in (feature)"), not property names.
 Features, finds and analyses show the map of their site beside the facts (`record.map.side`, planning#66):
-`.entity-with-map`, facts in `col-lg-7`, the map in `col-lg-5`, one zoom level further out than on a site page
+`.entity-with-map` over the full page width, facts in `col-lg-7`, the map in `col-lg-5`, one zoom level further out than on a site page
 (`data-focus-zoom`). The site comes from the same relations as the facts (feature → site, find → context → site,
 analysis → sampled find → site); on phones the map follows the facts.
 
@@ -56,6 +59,14 @@ analysis → sampled find → site); on phones the map follows the facts.
 A long value list can run on in consecutive side-by-side tables on wide screens (`table.split` = 2 or 3,
 `.entity-table-split`; the composition from 6 and 12 elements on, planning#66): the same head, the rows cut in
 order, read down then across. Layout only: values, order and table structure stay as they are.
+
+A find's page shows the results of its analyses, exactly as on the analysis pages (`resultSections()`): one analysis as
+the same element table, several as one table with a row per analysis (`resultsTables()`, "not detected" as "n.d."). If an analysis sampled
+a part of the find (blade, inlay), the table names the sampled object of each row. `npm run check` compares the values on both kinds of pages with the data.
+
+## Search results
+`public/js/search.js`: the filter "Kind" is open from the start. Matching sections are listed below a result only for
+blog posts; records are short, and their sections repeat their name. All text of a record stays searchable.
 
 ## Results of an analysis run
 Only on run pages (`/id/run/<uuid>/`, planning#52): each result file of the run (`data/analyses/results/`) as a value
