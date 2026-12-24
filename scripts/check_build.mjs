@@ -15,9 +15,12 @@
 //   occurs in the released data (website#20), so the picture can't drift from what is published
 // - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
 //   description /data/void.ttl parses and names the dump, each released file and the right counts (website#19)
+// - visitor statistics (docs/statistics.md): the script is on the pages only if a website id is set, and
+//   then the privacy policy must not say that there is no web analytics
 import { Parser } from "n3";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, extname, basename } from "node:path";
+import metadata from "../_data/metadata.js";
 
 const SITE = process.argv[2] || "_site";
 const errors = [];
@@ -76,11 +79,21 @@ function* htmlFiles(dir) {
   }
 }
 
+// Visitor statistics: what the pages do and what the privacy policy says must agree
+const stats = metadata.statistics;
+if (existsSync(join(SITE, "index.html"))) {
+  const loaded = readFileSync(join(SITE, "index.html"), "utf8").includes(`src="${stats.script}"`);
+  if (loaded !== Boolean(stats.websiteId)) errors.push(`index.html: the statistics script is ${loaded ? "" : "not "}on the page, but websiteId is ${stats.websiteId ? "set" : "empty"}`);
+  const policy = existsSync(join(SITE, "privacy/index.html")) ? readFileSync(join(SITE, "privacy/index.html"), "utf8") : "";
+  if (stats.websiteId && (/no web analytics/i.test(policy) || !/Umami/.test(policy))) errors.push("/privacy/: statistics are on, but the privacy policy doesn't describe them (docs/statistics.md)");
+}
+
 let links = 0;
 for (const file of htmlFiles(SITE)) {
   const html = readFileSync(file, "utf8");
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (url.startsWith("//")) continue; // protocol-relative = external
+    if (url === stats.script) continue;  // served by the reverse proxy, not part of the build
     links++;
     let path;
     try { path = decodeURIComponent(url); } catch { errors.push(`${file}: bad URL ${url}`); continue; }

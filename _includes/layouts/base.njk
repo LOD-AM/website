@@ -68,6 +68,12 @@
 		<link rel="stylesheet" href="/css/theme.css?v={{ assetVersion }}">
 		<!-- Per-page CSS bundle (e.g. syntax highlighting on posts) -->
 		<style>{% getBundle "css" %}</style>
+		{%- if metadata.statistics.websiteId %}
+
+		{#- Visitor statistics (docs/statistics.md): no cookies; search terms and queries (?q=, ?query=)
+		    are cut off in the browser; browsers that send "Do Not Track" are not counted. #}
+		<script defer eleventy:ignore src="{{ metadata.statistics.script }}" data-website-id="{{ metadata.statistics.websiteId }}" data-domains="{{ metadata.statistics.domains }}" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
+		{%- endif %}
 
 	</head>
 	<body class="d-flex flex-column min-vh-100">
