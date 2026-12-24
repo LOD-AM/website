@@ -54,9 +54,9 @@
 					<li>your IP address, date and time, the requested address, HTTP method, status code, amount of data transferred, referrer and user agent. The reverse proxy stores these in its log files, as described in section 3;</li>
 					<li>the text of your query. The triplestore software (Apache Jena Fuseki) writes it, with date and time, to its own log. This log does not contain your IP address.</li>
 				</ul>
-				<p class="card-text"><strong>Purpose:</strong> answering your query, and ensuring the technical operation and security of the endpoint, in particular detecting and defending against misuse and overload, and analysing errors.</p>
+				<p class="card-text"><strong>Purpose:</strong> answering your query, and ensuring the technical operation and security of the endpoint, in particular detecting and defending against misuse and overload, and analysing errors. The proxy log files of triple.lod-am.net are also used for statistics on how the endpoint is used.</p>
 				<p class="card-text"><strong>Legal basis:</strong> Art. 6(1)(f) GDPR. The legitimate interest lies in the purposes above. Without this data, queries cannot be answered.</p>
-				<p class="card-text"><strong>Storage period:</strong> the proxy log files as described in section 3. The triplestore log is limited in size: older entries are deleted automatically once it exceeds 50 MB, and the whole log when the software is updated or restarted.</p>
+				<p class="card-text"><strong>Storage period:</strong> the proxy log files as described in section 3. The statistics made from them contain only shortened IP addresses and are kept for one year. The triplestore log is limited in size: older entries are deleted automatically once it exceeds 50 MB, and the whole log when the software is updated or restarted.</p>
 				<p class="card-text"><strong>Recipients:</strong> none.</p>
 				<p class="card-text">The query editor does not store anything on your device; your query is lost when you leave the page. If you open an example query, the query is part of the page address (lod-am.net/query/?query=…) and therefore appears in the log files described in section 3. The same applies to search terms entered in the search field of the navigation bar (lod-am.net/search/?q=…). The search itself runs in your browser on files from lod-am.net and contacts no other server.</p>
 			</div>
@@ -65,7 +65,13 @@
 		<div class="card mb-4">
 			<div class="card-body">
 				<h2 class="card-title">5. Cookies and storage on your device</h2>
-				<p class="card-text">This website itself does not set cookies. There is no tracking, no web analytics and no advertising.</p>
+				<p class="card-text">This website itself does not set cookies. There is no advertising.</p>
+				<p class="card-text" id="statistics">To see how the website is used, the controller runs the statistics software Umami on the same hardware (section 2). It records the page, referrer, browser, operating system, device type, screen size, language, and country, region and city derived from your IP address. The IP address itself is not stored. Visits are linked by a pseudonym that changes daily. Search terms and queries are not recorded, and no cookies are set. If your browser sends "Do Not Track", nothing is recorded. The script reads the key "umami.disabled" in your browser's local storage, which switches the statistics off if it is set; it stores nothing there.</p>
+				<ul>
+					<li><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (legitimate interest in improving the website).</li>
+					<li><strong>Storage period:</strong> one year; older data is deleted automatically.</li>
+					<li><strong>Recipients:</strong> none.</li>
+				</ul>
 				<p class="card-text">If you switch between light and dark mode with the button in the navigation bar, your choice is stored in your browser's local storage (key "lodam-theme"), so that the following pages use it. Each page reads this value when it loads. It is not sent to the server or to anyone else. This storage is strictly necessary for the function you requested (§ 25(2) no. 2 TDDDG). You can remove it at any time by deleting the website data for lod-am.net in your browser.</p>
 				<p class="card-text">Only if you load the comments and sign in with GitHub there (see section 6), giscus stores a login token in your browser's local storage. This happens on the basis of your consent (§ 25(1) TDDDG, Art. 6(1)(a) GDPR), which you give by signing in. You can remove it at any time by signing out in the comment area or deleting the website data in your browser.</p>
 			</div>
@@ -128,7 +134,7 @@
 				<p class="card-text">To exercise your rights, an informal email to <a href="mailto:info@lod-am.net">info@lod-am.net</a> is sufficient.</p>
 
 				<h3 class="h4">Right to object (Art. 21 GDPR)</h3>
-				<p class="card-text"><strong>Where processing is based on Art. 6(1)(f) GDPR (server log files, email contact), you have the right to object to it at any time on grounds relating to your particular situation. The controller will then no longer process the data, unless there are compelling legitimate grounds for the processing which override your interests, rights and freedoms, or the processing serves the establishment, exercise or defence of legal claims.</strong></p>
+				<p class="card-text"><strong>Where processing is based on Art. 6(1)(f) GDPR (server log files, visitor statistics, email contact), you have the right to object to it at any time on grounds relating to your particular situation. The controller will then no longer process the data, unless there are compelling legitimate grounds for the processing which override your interests, rights and freedoms, or the processing serves the establishment, exercise or defence of legal claims.</strong></p>
 
 				<h3 class="h4">Right to lodge a complaint</h3>
 				<p class="card-text">You have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), in particular in the EU member state of your habitual residence, place of work or the place of the alleged infringement. The authority responsible for the controller is:</p>
@@ -146,7 +152,7 @@
 				<h2 class="card-title">11. Further information</h2>
 				<p class="card-text">You are not obliged to provide personal data. Visiting the website technically requires the log data described in section 3; queries, comments and emails are voluntary. No automated decision-making or profiling within the meaning of Art. 22 GDPR takes place.</p>
 				<p class="card-text">This privacy policy is updated when the website or the legal situation changes. The current version is always available on this page.</p>
-				<p class="text-muted small mb-0">Last updated: 23 November 2026</p>
+				<p class="text-muted small mb-0">Last updated: 24 December 2026</p>
 			</div>
 		</div>
 	</div>
