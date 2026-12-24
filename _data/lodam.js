@@ -368,28 +368,29 @@ function featuresTable(features, withSite) {
 	const keep = head.map((_, i) => (i === 1 ? withSite : i !== 3 || rows.some((r) => r[3].text !== "")));
 	return { head: head.filter((_, i) => keep[i]), rows: rows.map((r) => r.filter((_, i) => keep[i])), count: rows.length, noun: ["feature", "features"] };
 }
-// Sites with their type, region and the numbers of their released features and finds (counts of records, like
+// Sites with their type, region and the numbers of their released features and finds, on region pages also analyses (counts of records, like
 // on the kind tiles, not values from the data). The numbers are collected once for all sites.
 let siteCounts = null;
 function countsOf(site) {
 	if (!siteCounts) {
 		siteCounts = new Map();
-		const add = (s, key) => { if (!siteCounts.has(s)) siteCounts.set(s, { features: 0, finds: 0 }); siteCounts.get(s)[key]++; };
-		for (const x of subs(P("crm", "E25_Human-Made_Feature"), P("rdf", "type"))) if (kindOf(x) === "feature") for (const s of new Set(siteOfFeature(x))) add(s, "features");
-		for (const x of subs(P("crm", "E22_Human-Made_Object"), P("rdf", "type"))) if (kindOf(x) === "find") for (const s of contextOf(x).sites) add(s, "finds");
+		const add = (s, key, x) => { if (!siteCounts.has(s)) siteCounts.set(s, { features: [], finds: [] }); siteCounts.get(s)[key].push(x); };
+		for (const x of subs(P("crm", "E25_Human-Made_Feature"), P("rdf", "type"))) if (kindOf(x) === "feature") for (const s of new Set(siteOfFeature(x))) add(s, "features", x);
+		for (const x of subs(P("crm", "E22_Human-Made_Object"), P("rdf", "type"))) if (kindOf(x) === "find") for (const s of contextOf(x).sites) add(s, "finds", x);
 	}
-	return siteCounts.get(site) || { features: 0, finds: 0 };
+	return siteCounts.get(site) || { features: [], finds: [] };
 }
 function sitesTable(sites, self) {
+	const inRegion = self && kindOf(self) === "region";
 	const rows = sites.map((s) => {
 		const places = iris(s, P("crm", "P53_has_former_or_current_location"));
 		const regions = [...new Set([s, ...places].flatMap((x) => iris(x, P("crm", "P89_falls_within"))).filter((x) => kindOf(x) === "region"))];
 		const n = countsOf(s);
-		return { sort: [labelOf(s) || s], cells: [link(s), cell(iris(s, P("crm", "P2_has_type")).map(link)), cell(regions.map(link)), { text: String(n.features) }, { text: String(n.finds) }] };
+		return { sort: [labelOf(s) || s], cells: [link(s), cell(iris(s, P("crm", "P2_has_type")).map(link)), cell(regions.map(link)), { text: String(n.features.length) }, { text: String(n.finds.length) }, ...(inRegion ? [{ text: String(new Set(n.finds.flatMap(analysesOf)).size) }] : [])] };
 	}).sort(bySort).map((r) => r.cells);
-	const keep = [0, 1, 2, 3, 4].filter((i) => i !== 2 || !self || kindOf(self) !== "region");
-	const head = ["Site", "Type", "Region", "Features", "Finds"];
-	return { head: keep.map((i) => head[i]), rows: rows.map((r) => keep.map((i) => r[i])), count: rows.length, noun: ["site", "sites"], counts: [keep.length - 2, keep.length - 1] };
+	const keep = inRegion ? [0, 1, 3, 4, 5] : [0, 1, 2, 3, 4];   // the region's page: no region column, but the analyses
+	const head = ["Site", "Type", "Region", "Features", "Finds", "Analyses"];
+	return { head: keep.map((i) => head[i]), rows: rows.map((r) => keep.map((i) => r[i])), count: rows.length, noun: ["site", "sites"], counts: keep.map((_, i) => i).filter((i) => keep[i] > 2) };
 }
 // Phases and cultures: the records dated to some phases. Features and sites witnessed a phase themselves; a find
 // is dated by its context, as on its page (contextOf), its analyses with it. `sites`: every site with such a
@@ -534,11 +535,16 @@ function makeView(iri, kind) {
 		table(`Sites ${what}`, withFilters(sitesTable(iriList.filter((x) => kindOf(x) === "site")), SITE_FILTERS), null, true);
 	};
 
+	// "Released records" of a phase, culture or region: how many of each kind, without the kinds it has none of
+	const recordCounts = (...numbers) => {
+		const names = [["site", "sites"], ["feature", "features"], ["find", "finds"], ["analysis", "analyses"]];
+		const total = numbers.flatMap((x, i) => (x ? [`${x.toLocaleString("en")} ${names[i][x === 1 ? 0 : 1]}`] : []));
+		fact("Released records", total.length ? [{ text: total.join(", ") }] : []);
+	};
 	// Phases and cultures: how many records are dated to them, and their sites with these numbers
 	const datedRecords = (phases, what) => {
-		const d = datedTo(phases), n = (x, one, many) => (x ? [`${x.toLocaleString("en")} ${x === 1 ? one : many}`] : []);
-		const total = [...n(d.sites.size, "site", "sites"), ...n(d.features.size, "feature", "features"), ...n(d.finds.size, "find", "finds"), ...n(d.analyses.size, "analysis", "analyses")];
-		fact("Released records", total.length ? [{ text: total.join(", ") }] : []);
+		const d = datedTo(phases);
+		recordCounts(d.sites.size, d.features.size, d.finds.size, d.analyses.size);
 		table(kind === "culture" ? "Sites of this culture" : "Sites dated to this phase", withFilters(datedSitesTable(d, kind === "culture"), SITE_FILTERS),
 			`Features, finds and analyses: the numbers of released records dated to ${what}, finds and analyses by their context. A site can have more records of other ${kind === "culture" ? "cultures" : "phases"}.`, true);
 	};
@@ -676,7 +682,9 @@ function makeView(iri, kind) {
 		if (kind === "feature") summary = [short(get("Type")), short(get("Dated to (phase)"))];   // the site is in the title
 		if (kind === "region") {
 			const within = subs(iri, P("crm", "P89_falls_within")).flatMap((x) => (kindOf(x) === "site" ? [x] : subs(x, P("crm", "P53_has_former_or_current_location")).filter((s) => kindOf(s) === "site")));
-			table("Sites in this region", withFilters(sitesTable([...new Set(within)], iri), SITE_FILTERS), null, true);
+			const sites = [...new Set(within)], finds = new Set(sites.flatMap((s) => countsOf(s).finds));
+			recordCounts(sites.length, new Set(sites.flatMap((s) => countsOf(s).features)).size, finds.size, new Set([...finds].flatMap(analysesOf)).size);
+			table("Sites in this region", withFilters(sitesTable(sites, iri), SITE_FILTERS), "Features, finds and analyses: the numbers of released records of the site.", true);
 		} else {
 			const parts = featuresBelow(iri);
 			table(kind === "site" ? "Features" : "Parts of this feature", withFilters(featuresTable(parts), FEATURE_FILTERS));
