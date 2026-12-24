@@ -15,6 +15,8 @@ npm run check:queries   # example SPARQL queries (queries/*.rq) against the rele
 Both must pass before a PR (CI `build.yml` runs them). Eleventy doesn't clean
 `_site/`, so stale files can make `check` fail locally: build into a fresh folder
 instead (`npx @11ty/eleventy --output=/tmp/site-x && node scripts/check_build.mjs /tmp/site-x`).
+`npm run build` lets Node use up to 12 GB of heap: with 153 publications (23,000 records, 2026-12-24) the build
+peaks at about 7 GB, and CI's default of about 4 GB stopped it. GitHub's runner has 16 GB.
 
 **Browser checks** (Playwright; preinstalled in Claude cloud sessions):
 ```bash
