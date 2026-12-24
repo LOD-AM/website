@@ -1,7 +1,7 @@
 {#- Value table (docs/components.md). Set `t` = {head, rows, numeric?, filters?} and `tid` = id of its heading.
     `filters`: indices of the columns a visitor can filter by (public/js/table-filter.js adds the form);
     `noun` = [singular, plural] for its "n of m shown" line. `counts`: indices of right-aligned columns with
-    numbers of records. `rowsFile`: the page has only the first rows, table-filter.js reads all from this file. -#}
+    numbers of records; `nowrap`: columns that must not wrap (dates). `rowsFile`: the page has only the first rows, table-filter.js reads all from this file. -#}
 {%- if t.rowsFile %}
 <noscript><p class="small">The first {{ t.rows.length }} of {{ t.count | count }} {{ t.noun[1] }}; the full list needs JavaScript. All records are in the <a href="/data/lod-am.ttl">data download</a>.</p></noscript>
 {%- endif %}
@@ -10,7 +10,7 @@
     <thead><tr>{% for h in t.head %}<th scope="col"{% if loop.index0 in (t.numeric or []) or loop.index0 in (t.counts or []) %} class="text-end"{% endif %}{% if loop.index0 in (t.filters or []) %} data-filter{% endif %}>{% if h.text %}{% set v = h %}{% include "lodam/value.njk" %}{% else %}{{ h }}{% endif %}</th>{% endfor %}</tr></thead>
     <tbody>
       {%- for row in t.rows %}
-      <tr>{% for cellv in row %}{% if loop.first and (not t.numeric or t.head.length > 3) %}<th scope="row">{% include "lodam/cell.njk" %}</th>{% else %}<td{% if loop.index0 in (t.numeric or []) or loop.index0 in (t.counts or []) %} class="text-end entity-num"{% endif %}>{% include "lodam/cell.njk" %}</td>{% endif %}{% endfor %}</tr>
+      <tr>{% for cellv in row %}{% if loop.first and (not t.numeric or t.head.length > 3) %}<th scope="row">{% include "lodam/cell.njk" %}</th>{% else %}<td{% if loop.index0 in (t.numeric or []) or loop.index0 in (t.counts or []) %} class="text-end entity-num"{% elif loop.index0 in (t.nowrap or []) %} class="text-nowrap"{% endif %}>{% include "lodam/cell.njk" %}</td>{% endif %}{% endfor %}</tr>
       {%- endfor %}
     </tbody>
   </table>

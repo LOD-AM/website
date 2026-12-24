@@ -405,7 +405,7 @@ function paged(t) {
 		return ids.get(k);
 	};
 	const rows = t.rows.map((r) => r.map((c) => (c.multi || [c]).filter((v) => v.text !== "").map(idOf)));
-	const classes = t.head.map((_, i) => ((t.counts || []).includes(i) ? "text-end entity-num" : ""));
+	const classes = t.head.map((_, i) => ((t.counts || []).includes(i) ? "text-end entity-num" : (t.nowrap || []).includes(i) ? "text-nowrap" : ""));
 	const json = JSON.stringify({ classes, values, rows });
 	const path = `/data/rows/${createHash("sha256").update(json).digest("hex").slice(0, 16)}.json`;
 	tableFiles.set(path, { path, json });
@@ -414,11 +414,19 @@ function paged(t) {
 
 // One short item of the summary line: the values of a fact, joined
 const short = (values) => (values || []).map((v) => v.short || v.text).filter(Boolean).join(", ");
-// Feature and site for the summary line, without the site if a feature's label already names it
-// ("Arslantepe, unspecified context, Arslantepe VIC")
-function shortContext(c) {
-	const f = short(c.features.map(link));
-	return [f, ...c.sites.map((x) => link(x).text).filter((t) => !f.includes(t))].filter(Boolean).join(", ");
+// Feature and site for the summary line, without a site that the title or the feature's label already names
+// and without features that only stand for "somewhere on the site" ("Arslantepe, unspecified context,
+// Arslantepe VIC": site and phase have their own place)
+function shortContext(c, title) {
+	const f = short(c.features.map(link).filter((x) => !x.text.includes("unspecified context")));
+	return [f, ...c.sites.map((x) => link(x).text).filter((t) => !f.includes(t) && !title.includes(t))].filter(Boolean).join(", ");
+}
+// The title of a record's page: its label; a feature is named with its site, because many features share
+// a label (59 are called "kurgan 1"). Only for the page: the label in the data stays as it is.
+function titleOf(iri) {
+	const label = labelOf(iri) || iri.slice(ID.length);
+	if (kindOf(iri) !== "feature") return label;
+	return [label, ...[...new Set(siteOfFeature(iri))].map((s) => labelOf(s)).filter((s) => s && !label.includes(s))].join(", ");
 }
 // Drop summary items that an earlier item already contains (a phase named in a feature's label)
 const dedupe = (items) => items.filter(Boolean).filter((x, i, a) => !a.slice(0, i).some((y) => y.includes(x)));
@@ -485,6 +493,14 @@ function makeView(iri, kind) {
 		table(`Sites ${what}`, withFilters(sitesTable(iriList.filter((x) => kindOf(x) === "site")), SITE_FILTERS), null, true);
 	};
 
+	// Results of one analysis: composition and lead isotope ratios, a row per value
+	const resultSections = ({ elementRows, ratioRows }) => {
+		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “≤ x” = at most x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
+			// on wide screens the rows run on in two or three side-by-side tables (planning#66; layout only)
+			split: elementRows.length >= 12 ? 3 : elementRows.length >= 6 ? 2 : 1 } });
+		if (ratioRows.length) sections.push({ heading: "Lead isotope ratios", caption: "Ratios as reported (dimensionless).", table: { head: ["Ratio", "Value"], numeric: [1], rows: ratioRows.map((r) => r.cells) } });
+	};
+
 	// Names: every label with its language
 	const names = [...use(P("rdfs", "label")), ...use(P("skos", "prefLabel")), ...use(P("foaf", "name"))];
 	if (names.length > 1) techFact("Names", names.map((l) => ({ text: l.value, lang: l.language || undefined, note: LANG_NAMES[l.language] || l.language })));
@@ -505,7 +521,8 @@ function makeView(iri, kind) {
 	techFact("Identifiers", ids);
 	techFact("Identifier", use(P("dcterms", "identifier")).map(lit));
 	const notes = use(P("crm", "P3_has_note")).map(lit);  // shown after the kind's own facts
-	let summary = [];                               // items of the line under the title (values only)
+	const title = titleOf(iri);
+	let summary = [];                               // items of the line under the title (values only; nothing the title says already)
 
 	if (kind === "find") {
 		fact("Material", use(P("crm", "P45_consists_of")).map(val));
@@ -515,10 +532,22 @@ function makeView(iri, kind) {
 		fact("Found in (feature)", c.features.map(link));
 		fact(c.withoutFeature ? "Found at (site)" : "Site", c.sites.map(link));
 		fact("Dated by its context to", c.phases.map(link));
-		summary = [short(get("Type")), short(get("Material")), shortContext(c), short(get("Dated by its context to"))];
+		const type = short(get("Type"));
+		summary = [title.toLowerCase().startsWith(type.toLowerCase()) ? "" : type, short(get("Material")), shortContext(c, title), short(get("Dated by its context to"))];
 		fact("Parts", use(P("crm", "P46_is_composed_of")).map(val));
 		fact("Part of", use(P("crm", "P46i_forms_part_of")).map(val));
-		list("Analyses", analysesOf(iri).map(link));
+		// The results on the find's page: one analysis as on its own page, several side by side (one row each)
+		const analyses = analysesOf(iri);
+		// an analysis of a part (blade, inlay) must say so: then the table keeps the sampled object of each row
+		const ofPart = analyses.some((a) => objsOfAnalysis(a).some((o) => o !== iri));
+		if (analyses.length === 1 && !ofPart) resultSections(resultsOf(analyses[0]));
+		else if (analyses.length) {
+			const { composition, ratios } = resultsTables(analyses);
+			const noObject = (t) => (ofPart ? { ...t, head: t.head.map((h, i) => (i === 1 ? "Sampled object" : h)) } : { ...t, head: t.head.filter((_, i) => i !== 1), rows: t.rows.map((r) => r.filter((_, i) => i !== 1)), numeric: t.numeric.map((i) => i - 1) });
+			table("Composition", noObject(composition), `${composition.units.length === 1 ? `In ${composition.units[0]}, one` : "One"} row per analysis, as reported; “< x” = below x; “≤ x” = at most x; “n.d.” = not detected (looked for, not found); empty = not analysed. Copper is not given for copper-base objects.`, true);
+			table("Lead isotope ratios", noObject(ratios), "One row per analysis, ratios as reported (dimensionless); empty = not reported.", true);
+		}
+		list("Analyses", analyses.map(link));
 	}
 
 	if (kind === "analysis") {
@@ -535,13 +564,12 @@ function makeView(iri, kind) {
 		techFact("Sample", samples.map((s) => ({ text: labelOf(s) || curie(s) })));
 		// Results (has output): element mass fractions and lead isotope ratios
 		used.add(P("afx", "AFX_0000395"));
-		const { elementRows, ratioRows } = resultsOf(iri);
-		if (elementRows.length) sections.push({ heading: "Composition", caption: "Mass fractions as reported in the publication; “< x” = below x; “≤ x” = at most x; “not detected” = looked for, not found. Copper is not given for copper-base objects; other elements not listed were not analysed.", table: { head: ["Element", "Value", "Unit"], numeric: [1], rows: elementRows.map((r) => r.cells),
-			// on wide screens the rows run on in two or three side-by-side tables (planning#66; layout only)
-			split: elementRows.length >= 12 ? 3 : elementRows.length >= 6 ? 2 : 1 } });
-		summary = [[elementRows.length && "Chemical composition", ratioRows.length && "Lead isotope ratios"].filter(Boolean).join(", "),
-			ctx.map(shortContext).join("; "), short(get("Dated by its context to")), short(get("Carried out by"))];
-		if (ratioRows.length) sections.push({ heading: "Lead isotope ratios", caption: "Ratios as reported (dimensionless).", table: { head: ["Ratio", "Value"], numeric: [1], rows: ratioRows.map((r) => r.cells) } });
+		const results = resultsOf(iri);
+		resultSections(results);
+		// "Chemical analysis …" in the title says what was measured; an analysis with both kinds of results names them
+		const both = results.elementRows.length && results.ratioRows.length;
+		summary = [both ? "Chemical composition, lead isotope ratios" : "", ctx.map((x) => shortContext(x, title)).filter(Boolean).join("; "),
+			short(get("Dated by its context to")), short(get("Carried out by"))];
 		list("Used in analysis runs", runsOf(iri).map(link));
 	}
 
@@ -595,7 +623,7 @@ function makeView(iri, kind) {
 		fact("Part of", use(P("crm", "P46i_forms_part_of")).map(val));
 		fact("Dated to (phase)", use(P("crm", "P8i_witnessed")).map(val));
 		if (kind === "site") summary = [short(get("Type")), short(get("Region")), short(get("Location"))];
-		if (kind === "feature") summary = [short(get("Type")), short([...new Set(siteOfFeature(iri))].map(link)), short(get("Dated to (phase)"))];
+		if (kind === "feature") summary = [short(get("Type")), short(get("Dated to (phase)"))];   // the site is in the title
 		if (kind === "region") {
 			const within = subs(iri, P("crm", "P89_falls_within")).flatMap((x) => (kindOf(x) === "site" ? [x] : subs(x, P("crm", "P53_has_former_or_current_location")).filter((s) => kindOf(s) === "site")));
 			table("Sites in this region", withFilters(sitesTable([...new Set(within)], iri), SITE_FILTERS), null, true);
@@ -693,8 +721,8 @@ function makeView(iri, kind) {
 	if (other.length) sections.push({ heading: "Other statements", tech: true, table: { head: ["Property", "Value"], rows: other } });
 
 	const label = labelOf(iri) || iri.slice(ID.length);
-	const description = `${KINDS[kind].singular}: ${label}${summary.length ? ". " + summary.join(" · ") : ""}`;
-	return { iri, kind, kindLabel: KINDS[kind].singular, path: pathOf(iri), label, summary, description, facts, tech, sections };
+	const description = `${KINDS[kind].singular}: ${title}${summary.length ? ". " + summary.join(" · ") : ""}`;
+	return { iri, kind, kindLabel: KINDS[kind].singular, path: pathOf(iri), label, title, summary, description, facts, tech, sections };
 }
 
 // --- Per-record files and citation (planning#13) -------------------------------------------
@@ -762,7 +790,7 @@ function citeOf(iri, kind) {
 	const author = metadata.author.name.split(" ");
 	const family = author.pop(), given = author.join(" ");
 	const yearOf = (rel.date || new Date().toISOString()).slice(0, 4);
-	const label = labelOf(iri) || iri;
+	const label = titleOf(iri);
 	const pubs = iris(iri, P("crm", "P70i_is_documented_in")).filter(isPublication);
 	const source = pubs.map((p) => citation(p) + (first(p, P("prism", "doi")) ? ` (https://doi.org/${first(p, P("prism", "doi"))})` : ""));
 	if (runRelease) source.push(`${labelOf(runRelease) || "LOD-AM data release"} (${runRelease})`);
@@ -1137,7 +1165,7 @@ const listTables = {
 };
 // The released publications as a table (/data/publications/): citation, title, numbers of records, release, download
 const publicationsTable = paged({ count: releasedPublications.length,
-	head: ["Publication", "Title", "Year", "Finds", "Analyses", "Released", "Download"], filters: [2, 5], counts: [3, 4], noun: ["publication", "publications"],
+	head: ["Publication", "Title", "Year", "Finds", "Analyses", "Released", "Download"], filters: [2, 5], counts: [3, 4], nowrap: [5], noun: ["publication", "publications"],
 	rows: datasets.filter((d) => d.publication).sort((a, b) => collator.compare(a.publication.citation, b.publication.citation)).map((d) => [
 		{ text: d.publication.citation, href: d.publication.path }, { text: d.publication.title || "" }, { text: d.publication.year || "" }, { text: String(d.finds) },
 		d.analyses ? { text: String(d.analyses), href: `${d.publication.path}analyses/` } : { text: "0" }, { text: d.released || "–" }, { text: "Turtle", href: d.file, title: `${d.key}.ttl, ${d.triples} triples` },
