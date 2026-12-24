@@ -16,7 +16,7 @@ numberOfLatestPostsToShow: 3
 			<h1 class="display-5 mb-4">Welcome to Linked Open Data for Ancient Metallurgy</h1>
 			{#- DRAFT by Claude in the owner's voice (planning#16): the owner reviews and rewrites. -#}
 			<p class="lead">Hi, I'm Fabian. LOD-AM (Linked Open Data for Ancient Metallurgy) is my side project on copper-based metallurgy in Eurasia. Archaeometallurgical data is scattered across decades of publications; I bring it together and publish it as Linked Open Data that anyone can browse, cite and reuse.</p>
-			<p>What started as a sandbox for experiments now has a working data model, its own controlled vocabularies and a first dataset online: the finds and analyses from Arslantepe published by Hauptmann et al. (2002). More publications follow one by one. The blog is my research diary: how LOD-AM is built, including the detours and the Research Data Management (RDM) chaos along the way.</p>
+			<p>What started as a sandbox for experiments now has a working data model, its own controlled vocabularies and data from {{ nPubs }} publication{% if nPubs != 1 %}s{% endif %} online. It began with a single one, the finds and analyses from Arslantepe published by Hauptmann et al. (2002), and more will follow. The blog is my research diary: how LOD-AM is built, including the detours and the Research Data Management (RDM) chaos along the way.</p>
 			<div class="d-flex flex-wrap gap-2">
 				{%- if nFinds %}<a class="btn btn-primary btn-lg" href="/data/">Explore the data</a>{% endif %}
 				<a class="btn btn-outline-secondary btn-lg" href="/blog/">Read the blog</a>
