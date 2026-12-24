@@ -380,6 +380,9 @@ function countsOf(site) {
 	}
 	return siteCounts.get(site) || { features: [], finds: [] };
 }
+// The sites of a region: they or their places fall within it
+const sitesInRegion = (region) => [...new Set(subs(region, P("crm", "P89_falls_within"))
+	.flatMap((x) => (kindOf(x) === "site" ? [x] : subs(x, P("crm", "P53_has_former_or_current_location")).filter((s) => kindOf(s) === "site"))))];
 function sitesTable(sites, self) {
 	const inRegion = self && kindOf(self) === "region";
 	const rows = sites.map((s) => {
@@ -681,8 +684,7 @@ function makeView(iri, kind) {
 		if (kind === "site") summary = [short(get("Type")), short(get("Region")), short(get("Location"))];
 		if (kind === "feature") summary = [short(get("Type")), short(get("Dated to (phase)"))];   // the site is in the title
 		if (kind === "region") {
-			const within = subs(iri, P("crm", "P89_falls_within")).flatMap((x) => (kindOf(x) === "site" ? [x] : subs(x, P("crm", "P53_has_former_or_current_location")).filter((s) => kindOf(s) === "site")));
-			const sites = [...new Set(within)], finds = new Set(sites.flatMap((s) => countsOf(s).finds));
+			const sites = sitesInRegion(iri), finds = new Set(sites.flatMap((s) => countsOf(s).finds));
 			recordCounts(sites.length, new Set(sites.flatMap((s) => countsOf(s).features)).size, finds.size, new Set([...finds].flatMap(analysesOf)).size);
 			table("Sites in this region", withFilters(sitesTable(sites, iri), SITE_FILTERS), "Features, finds and analyses: the numbers of released records of the site.", true);
 		} else {
@@ -1137,7 +1139,7 @@ if (siteMapData) {
 	};
 	for (const r of byKind.feature) siteMap(r, siteOfFeature(r.iri));
 	for (const r of byKind.find) siteMap(r, contextOf(r.iri).sites);
-	// Phases and cultures: the same sites as in the page's list (datedTo); a culture: those of its phases
+	// Phases, cultures, regions: the same sites as in the page's list; a culture: those of its phases
 	const sitesMap = (r, siteIris) => {
 		const all = [...new Set(siteIris)], shown = all.map((i) => onMap.get(i)).filter(Boolean);
 		if (!shown.length) return;
@@ -1146,6 +1148,7 @@ if (siteMapData) {
 			dots, box: `0 0 ${canvas.width} ${canvas.height}` };
 	};
 	for (const r of byKind.period) sitesMap(r, datedTo([r.iri]).sites.keys());
+	for (const r of byKind.region) sitesMap(r, sitesInRegion(r.iri));
 	for (const r of byKind.culture) sitesMap(r, datedTo(iris(r.iri, P("crm", "P9_consists_of"))).sites.keys());
 	for (const r of byKind.analysis) siteMap(r, findsOfAnalysis(r.iri).flatMap((f) => contextOf(f).sites));
 }

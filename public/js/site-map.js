@@ -25,7 +25,7 @@
 		const bounds = L.latLngBounds([south, west], [north, east]);
 		const minNative = Number(fig.dataset.minZoom), maxZoom = Number(fig.dataset.maxZoom);
 		const here = frame.querySelector("a.site-map__marker--current")?.getAttribute("href");
-		// Phases and cultures: only the sites dated to them (data-only, their ids)
+		// Phases, cultures and regions: only their sites (data-only, their ids)
 		const only = fig.dataset.only && new Set(fig.dataset.only.split(" "));
 		const sites = released.filter((x) => !only || only.has(x[3].split("/").at(-2))).map(([lat, lon, label, href]) => ({ lat, lon, label, href, current: href === here }));
 

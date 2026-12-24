@@ -2,7 +2,7 @@
     Optional `currentIri`: the site of the page, highlighted. One fixed scale everywhere (owner).
     Optional `mapSide` ({site, kind}): the small map beside the facts of a feature, find or analysis
     (planning#66), with a one-line caption naming the site. With `mapSide.sites` ({sites, count, missing, dots,
-    box}; phases and cultures) the map shows only those sites and opens zoomed to them.
+    box}; phases, cultures and regions) the map shows only those sites and opens zoomed to them.
     Optional `mapShortCaption`: one line with the sources link instead of the full caption, and
     `mapEager`: load the image at once (both for the home page, where the map is in the first screen).
     Only the extent is shown (`m.crop`); the canvas inside the frame is the whole image, so the
@@ -20,7 +20,7 @@
   <div class="site-map__frame" style="aspect-ratio: {{ c.ratio | round(4) }}">
     <div class="site-map__canvas" style="width: {{ (10000 / c.width) | round(3) }}%; height: {{ (10000 / c.height) | round(3) }}%; left: {{ (-100 * c.left / c.width) | round(3) }}%; top: {{ (-100 * c.top / c.height) | round(3) }}%">
     <img src="{{ m.overview.src }}?v={{ m.tiles.version }}" width="{{ m.overview.width }}" height="{{ m.overview.height }}" loading="{{ 'eager' if mapEager else 'lazy' }}" decoding="async"
-      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; {% if mapSide and mapSide.sites.sites %}the sites dated to this {{ mapSide.kind }} are marked{% else %}{% if m.sites.length == 1 %}the one released site is{% else %}the {{ m.sites.length }} released sites are{% endif %} marked{% if cur %}, {{ cur.label }} highlighted{% endif %}{% endif %}." eventy:ignore>
+      alt="Relief map of the LOD-AM area ({{ m.extent.west }}–{{ m.extent.east }}° E, {{ m.extent.south }}–{{ m.extent.north }}° N) with rivers and natural lakes; {% if mapSide and mapSide.sites.sites %}the sites {{ "in" if mapSide.kind == "region" else "dated to" }} this {{ mapSide.kind }} are marked{% else %}{% if m.sites.length == 1 %}the one released site is{% else %}the {{ m.sites.length }} released sites are{% endif %} marked{% if cur %}, {{ cur.label }} highlighted{% endif %}{% endif %}." eventy:ignore>
     {%- if mapSide and mapSide.sites.sites %}
     <svg class="site-map__sites" viewBox="{{ mapSide.sites.box }}" fill="none" stroke-linecap="round" aria-hidden="true"><path stroke="#F5F0E6" stroke-width="16" d="{{ mapSide.sites.dots }}"/><path stroke="#2B2219" stroke-width="11" d="{{ mapSide.sites.dots }}"/></svg>
     {%- else %}
@@ -35,7 +35,7 @@
   </div>
   {%- if mapSide and mapSide.sites.sites %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
-    {% if mapSide.sites.count == 1 %}The released site{% else %}The {{ mapSide.sites.count }} released sites{% endif %} dated to {{ "a phase of this culture" if mapSide.kind == "culture" else "this phase" }}, directly or through a feature{% if mapSide.sites.missing %}; {{ mapSide.sites.missing }} more without coordinates{% endif %} (<a href="/data/#map-sources">map sources</a>).
+    {% if mapSide.sites.count == 1 %}The released site{% else %}The {{ mapSide.sites.count }} released sites{% endif %} {% if mapSide.kind == "region" %}in this region{% else %}dated to {{ "a phase of this culture" if mapSide.kind == "culture" else "this phase" }}, directly or through a feature{% endif %}{% if mapSide.sites.missing %}; {{ mapSide.sites.missing }} more without coordinates{% endif %} (<a href="/data/#map-sources">map sources</a>).
   </figcaption>
   {%- elif mapSide %}
   <figcaption id="{{ mapId }}-cap" class="small text-body-secondary mt-2">
