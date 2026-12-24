@@ -1,0 +1,277 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Sichel (Romanovo)"@de,
+        "Chemical analysis of Sickle (Romanovo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/as>,
+        <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/fe>,
+        <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/pb>,
+        <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/8ecae216-2e05-4bf0-a0f0-448f57ce9c7d> ;
+    crm:P3_has_note "mean of 3 readings (one mean per object); as printed: 1: Cu 82,5, Sn 16,67, Fe 0,61, As 0,16, Pb 0,06 | 2: Cu 85,13, Sn 14,54, Fe 0,27, Pb 0,06 | 3: Cu 85,72, Sn 14,01, Fe 0,21, Pb 0,06; no mean of As: not detected in every one of the readings" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d47cd4a5-6574-4eeb-ae3f-143d970f569b> .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sample> .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Sichel (Burla 3)"@de,
+        "Chemical analysis of Sickle (Burla 3)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/as>,
+        <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/fe>,
+        <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/pb>,
+        <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/8ecae216-2e05-4bf0-a0f0-448f57ce9c7d> ;
+    crm:P3_has_note "mean of 3 readings (one mean per object); as printed: 1: Cu 95,34, Sn 4,66 | 2: Cu 95,25, Sn 4,75 | 3: Cu 95,73, Sn 4,27" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d47cd4a5-6574-4eeb-ae3f-143d970f569b> .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sample> .
+
+<https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1> a crm:E27_Site ;
+    rdfs:label "Burla 3"@en,
+        "Бурла-III"@ru ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b> .
+
+<https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c> a crm:E27_Site ;
+    rdfs:label "Romanovo"@en,
+        "Романово"@ru ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b> .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/as> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.3633 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.06 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 15.0733 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/as> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 4.56 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/b002f6dc-fb53-4e65-939d-36ecee0df1cc> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/2726c230-db65-4850-a326-cc0f01a6c26d> ;
+    skos:prefLabel "nach Molodin et al. 2014"@de,
+        "after Molodin et al. 2014"@en .
+
+<https://w3id.org/lod-am/id/culture/40eab853-b1ee-4e94-8c6c-3991c160e3f2> a crm:E4_Period ;
+    rdfs:label "Sargary-Alekseevka"@de,
+        "Sargary-Alekseevka"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b> .
+
+<https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sichel (Romanovo)"@de,
+        "Sickle (Romanovo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570/drawing_number>,
+        <https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570/object_name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
+    crm:P3_has_note "found while digging the foundation of a house; museum of the Romanovskiy district" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d47cd4a5-6574-4eeb-ae3f-143d970f569b> .
+
+<https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/505372ba-b8db-40d7-b1c9-5fd701575570/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "серп" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sichel (Burla 3)"@de,
+        "Sickle (Burla 3)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42/drawing_number>,
+        <https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42/object_name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
+    crm:P3_has_note "from the floor of a dwelling" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d47cd4a5-6574-4eeb-ae3f-143d970f569b> .
+
+<https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 1: 2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/e9e6608c-3ef0-4177-b28f-0f6ab047fe42/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "серп" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1700" ;
+    crm:P80_end_is_qualified_by "-900" .
+
+<https://w3id.org/lod-am/id/pub/2726c230-db65-4850-a326-cc0f01a6c26d> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "167" ;
+    prism:issueIdentifier "3" ;
+    prism:publicationName "Вестник Новосибирского государственного университета. Серия: История. Филология" ;
+    prism:startingPage "136" ;
+    prism:volume "13" ;
+    dc:creator "Молодин, Вячеслав Иванович; Епимахов, Андрей Владимирович; Марченко, Жанна Валерьевна" ;
+    dcterms:identifier "molodin2014radiouglerodnaya" ;
+    dcterms:publisher "Федеральное государственное автономное образовательное учреждение высшего …" ;
+    dcterms:title "Радиоуглеродная хронология культур эпохи бронзы Урала и юга Западной Сибири: принципы и подходы, достижения и проблемы" ;
+    fabio:hasPublicationYear "2014"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((80.43053106607941 49.987966948859835,80.29788653862661 49.97339254547817,80.16352571821912 49.97522428961071,80.03228844768982 49.993399621702565,79.90891245573246 50.02726622040313,79.79787503116111 50.075603264917966,79.70324017092881 50.13666199210574,79.62851504169232 50.20822467506159,79.57652000886048 50.28768063108328,78.02683642716325 53.31193275316319,77.99610548244729 53.39384192587791,77.99143594703332 53.477889023011265,78.01314080590899 53.561130454181416,78.060602846221 53.640634922738236,78.13227604391699 53.7135880707826,78.22572283883436 53.77739503787299,78.33768854671224 53.82977681920332,78.4642120795904 53.868856288627114,79.30469710923391 54.06784947679217,79.34355637561585 54.07397398841564,79.43322955376559 54.09026574845356,79.45521108992803 54.091571608218835,79.47291647937868 54.09436211029427,79.51603935850254 54.09518524049348,79.583517901842 54.099193946441744,79.6186284708214 54.09714346309307,79.64663295654839 54.09767801315984,82.59596654320046 53.92047732153029,84.62394013992692 55.88256311278795,84.62640446325851 55.88518556274031,84.62775173574819 55.88625087184706,84.64337421462226 55.901365784522696,84.68996587774706 55.935444552076795,84.72543895002937 55.96349365664621,84.73513328530557 55.968481569430836,84.74352496323655 55.97461953537622,84.8060996688327 56.00499507155233,84.85185999611325 56.02853959677954,84.86039400554269 56.03135108191114,84.86822201156217 56.035151017967834,84.94762450461616 56.06008871727415,84.9999465040949 56.07732592855293,85.00621819142994 56.07849105814292,85.0122405973729 56.08038249684629,85.11281251556548 56.09829373556306,85.16289807994701 56.10759843619226,85.16617972896597 56.10779810732054,85.16946522562846 56.10838323402472,85.33316485538445 56.11795827631039,87.86124023860995 56.09678732402613,87.98011429767494 56.089693551187416,87.9877475931086 56.08857495133439,87.99463833798573 56.08812763058154,88.02802323983946 56.08267286973601,88.0953455228545 56.07280731474198,88.12136518801861 56.06742172398145,88.12302104308061 56.06715117373698,88.12411287065868 56.06685300435551,91.27540935591537 55.414592757052354,91.42615768661177 55.36977374137055,91.55515342392557 55.3075336842053,91.65633610553931 55.23085919339092,91.72505871020007 55.14340591291881,92.43863207283603 53.84141734469938,92.46865620828717 53.75636779237474,92.46867378303375 53.75441035103507,92.46930326633122 53.75258723747347,92.46893984490745 53.724776893266224,92.46943803267517 53.669289701620954,92.46816432732162 53.665431434825344,92.46811564853778 53.661706355219266,92.45662133218579 53.63046576970504,92.44112297293483 53.58351864436136,92.43733139820125 53.57803735084536,92.43531749133965 53.57256372130524,92.41284284392538 53.54263544973555,92.3849560157731 53.50232083085724,92.37759520127382 53.49569807171925,92.37245510663307 53.48885328588272,92.34070318766558 53.46250515261133,92.30321043025829 53.4287717251826,92.29148420684348 53.42166263636812,92.2822799171983 53.414024803502386,92.2435145362752 53.39258075412795,92.19908350568359 53.36564419225109,90.91104272326598 52.702818237741326,90.78444198399123 52.64845677881127,90.64238637969312 52.61056971825814,90.49086666555336 52.59075403890353,90.33623965457618 52.589848012631336,90.18498398699577 52.6078977675054,90.04345256132697 52.64415412202573,89.64274696356202 52.776878710041096,87.57573144030802 52.453673006818505,85.29848370093866 50.94351759372637,85.28182026004936 50.93343170580281,85.26839573307724 50.92292961230463,85.23665484805458 50.906094417758474,85.20206990049923 50.88516117190591,85.17969055048663 50.87588086098282,85.16079711580937 50.86585988493853,85.12702876446903 50.85404297258422,85.0903903013513 50.83884966584005,85.06229690956405 50.83139067759254,85.03788327991998 50.82284736083873,85.00402761948816 50.81591978133486,84.96728803705216 50.80616517015499,84.93387483090058 50.80156504673039,84.9043179591925 50.795517089726104,84.87209324988984 50.79305934103045,84.83696735029488 50.78822342457263,84.79902551940862 50.78748653298437,84.7651364835028 50.78490184764207,83.4909796390608 50.74957621319614,83.275956923457 50.743614769844704,82.12408798067693 51.09007788984598,81.76619481185156 50.701757046686424,81.60005325643844 50.69715081953441,80.77158905391077 50.12201032814868,80.67176150411035 50.063645861135825,80.55667761576301 50.01841872835989,80.43053106607941 49.987966948859835)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (79.576 53.65)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Бурла-III" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (81.228 52.6175)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "с. Романово" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300036973 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolche und andere Klingen"@de,
+        "daggers and other blades"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Zufallsfund"@de,
+        "stray find"@en .
+
+<https://w3id.org/lod-am/id/analysis/64fa5be5-c315-4e5f-b26b-fcdb7da8c543/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Sichel (Romanovo)"@de,
+        "Sample from Sickle (Romanovo)"@en .
+
+<https://w3id.org/lod-am/id/analysis/f9a5f8a0-77fb-4b40-a70a-94ce433c08a9/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Sichel (Burla 3)"@de,
+        "Sample from Sickle (Burla 3)"@en .
+
+<https://w3id.org/lod-am/id/lab/8ecae216-2e05-4bf0-a0f0-448f57ce9c7d> a crm:E74_Group ;
+    rdfs:label "Altai State University"@en,
+        "Алтайский государственный университет"@ru ;
+    dcterms:identifier "04m4wwh75" ;
+    owl:sameAs ror:04m4wwh75 .
+
+<https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Südsibirien"@de,
+        "Southern Siberia"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b/geometry> .
+
+<https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/032e6bdd-8403-4b65-a56c-0360a609d5d1/geometry> .
+
+<https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/db5a3aa5-4b6e-4cd1-b68a-44d84b71c00c/geometry> .
+
+<https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> ;
+    skos:closeMatch aat:300264860 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Sichel"@de,
+        "sickle"@en .
+
+<https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b> a crm:E4_Period ;
+    rdfs:label "Sargary-Alekseevka"@de,
+        "Sargary-Alekseevka"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/8729b0fd-b3f1-42ad-94f9-141f36ab531b/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/40eab853-b1ee-4e94-8c6c-3991c160e3f2> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b002f6dc-fb53-4e65-939d-36ecee0df1cc> .
+
+<https://w3id.org/lod-am/id/pub/d47cd4a5-6574-4eeb-ae3f-143d970f569b> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.14258/tpai(2020)3(31).-13" ;
+    prism:endingPage "180" ;
+    prism:publicationName "Теория и практика археологических исследований" ;
+    prism:startingPage "172" ;
+    prism:volume "3 (31)" ;
+    dc:creator "Фролов, Я. В.; Тишкин, А. А.; Папин, Д. В.; Удодов, В. С." ;
+    dcterms:identifier "frolov2020bronzovye" ;
+    dcterms:title "Бронзовые серпы с крюком из Кулундинской степи: комплексная характеристика и рентгенофлюоресцентный анализ" ;
+    fabio:hasPublicationYear "2020"^^xsd:gYear .
+
