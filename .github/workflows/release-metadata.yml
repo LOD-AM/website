@@ -1,0 +1,79 @@
+name: release metadata
+
+# After a GitHub release of the website: wait for its Zenodo archive, put version, DOI and date into
+# _data/metadata.js and CITATION.cff (scripts/release_metadata.mjs) and open a pull request. The owner
+# merges it; the record pages then cite the new release. By hand (e.g. if Zenodo was late):
+# Actions → release metadata → Run workflow, with the tag.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag of the release, e.g. 1.0.0
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-metadata
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write        # the branch release-metadata
+      pull-requests: write   # open/update the pull request
+      actions: write         # start the checks on the branch (see the last step)
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 7.0.1
+        with:
+          ref: main          # not the tag: main may have moved on
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # 7.1.0
+        with:
+          node-version-file: .nvmrc
+
+      - name: Version, DOI and date from Zenodo
+        run: node scripts/release_metadata.mjs "$TAG"
+
+      - name: Commit
+        id: commit
+        run: |
+          if git diff --quiet; then echo "already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --quiet -c release-metadata
+          git add _data/metadata.js CITATION.cff
+          git commit --quiet -m "Cite release $TAG" -m "Version, date and Zenodo DOI, added by .github/workflows/release-metadata.yml."
+          git push --quiet --force origin release-metadata   # only this workflow writes the branch
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Needs: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
+      - name: Pull request
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            printf 'Release %s is archived on Zenodo. This puts its version, DOI and date into `_data/metadata.js` and `CITATION.cff`, so that the record pages cite it.\n' "$TAG"
+            printf '\n---\n_Opened by `.github/workflows/release-metadata.yml`._\n'
+          } > "$RUNNER_TEMP/pr.md"
+          n=$(gh pr list --head release-metadata --base main --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh pr edit "$n" --title "Cite release $TAG" --body-file "$RUNNER_TEMP/pr.md"; echo "updated #$n"
+          else gh pr create --base main --head release-metadata --title "Cite release $TAG" --body-file "$RUNNER_TEMP/pr.md"; fi
+
+      # Pushes and pull requests made with this workflow's token start no checks by themselves
+      - name: Start the required checks
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run build.yml --ref release-metadata
+          gh workflow run shared-rules.yml --ref release-metadata

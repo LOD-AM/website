@@ -118,7 +118,7 @@ analysis number stays visible while the table scrolls sideways.
 
 ## Cite and download
 `record.cite` (`citeOf()` in `_data/lodam.js`): author, year, label, kind, the project, the release
-version and DOI from `_data/metadata.js` → `release` (set them at each release; each release gets a
+version and DOI from `_data/metadata.js` → `release` (set by a pull request after each GitHub release, `.github/workflows/release-metadata.yml`; each release gets a
 Zenodo DOI), the IRI and the publication the values come from. Shown as text and BibTeX.
 Downloads: `/id/<kind>/<uuid>.ttl` and `.jsonld` (`content/id/entity-ttl.11ty.js`,
 `entity-jsonld.11ty.js`) hold the record and its helper nodes (IRIs that continue the record's IRI),
