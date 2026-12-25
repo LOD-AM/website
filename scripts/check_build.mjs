@@ -17,6 +17,7 @@
 //   occurs in the released data (website#20), so the picture can't drift from what is published
 // - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
 //   description /data/void.ttl parses and names the dump, each released file and the right counts (website#19)
+// - every find page cites all publications its data come from, also those of its analyses
 // - visitor statistics (docs/statistics.md): the script is on the pages only if a website id is set, and
 //   then the privacy policy must not say that there is no web analytics
 import { Parser } from "n3";
@@ -287,6 +288,29 @@ if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
     if (ids.length !== shown.size || ids.some((x) => !shown.has(x))) errors.push(`${iri}: map shows ${shown.size} sites, the data has ${ids.length}`);
   }
   if (!want.size) errors.push("no phase with sites found in the released data");
+}
+
+// Every find page names all publications its data come from: the one that documents the find and those of its
+// analyses, as links and in "Data from …" of the citation (docs/components.md, "Cite and download")
+{
+  const DOC = "http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in", FROM = "http://www.cidoc-crm.org/extensions/crmsci/O3_sampled_from";
+  const docs = new Map(), sampled = [], pubsOf = new Map();
+  for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl")))
+    for (const q of parsed.get(join("data/published", f)) || []) {
+      const s = q.subject.value, o = q.object.value;
+      if (q.predicate.value === DOC) docs.set(s, (docs.get(s) || new Set()).add(o));
+      if (q.predicate.value === FROM) sampled.push([s.replace(/\/sampling$/, ""), o.match(/^.*\/id\/find\/[0-9a-f-]{36}/)?.[0]]);
+    }
+  for (const [s, pubs] of docs) if (/\/id\/find\/[0-9a-f-]{36}$/.test(s)) pubsOf.set(s, new Set(pubs));
+  for (const [a, find] of sampled) for (const p of docs.get(a) || []) if (pubsOf.has(find)) pubsOf.get(find).add(p);
+  for (const [find, pubs] of pubsOf) {
+    const page = join(SITE, new URL(find).pathname.replace("/lod-am/", "/"), "index.html");
+    if (!existsSync(page)) continue;
+    const html = readFileSync(page, "utf8"), cited = html.match(/\. Data from ([^<]*)\.<\/p>/)?.[1].split("; ").length || 0;
+    const unlinked = [...pubs].filter((p) => !html.includes(`href="${new URL(p).pathname.replace("/lod-am/", "/")}/"`));
+    if (cited !== pubs.size || unlinked.length) errors.push(`${find}: the page cites ${cited} of ${pubs.size} publications its data come from${unlinked.length ? `, no link to ${unlinked.join(", ")}` : ""}`);
+  }
+  if (!pubsOf.size) errors.push("no find with a publication found in the released data");
 }
 
 // Data model page (website#20): the diagram and the vocabulary list name only what the released

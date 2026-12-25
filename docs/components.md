@@ -143,7 +143,10 @@ analysis number stays visible while the table scrolls sideways.
 ## Cite and download
 `record.cite` (`citeOf()` in `_data/lodam.js`): author, year, label, kind, the project, the release
 version and DOI from `_data/metadata.js` → `release` (set by a pull request after each GitHub release, `.github/workflows/release-metadata.yml`; each release gets a
-Zenodo DOI), the IRI and the publication the values come from. Shown as text and BibTeX.
+Zenodo DOI), the IRI and the publications the values come from (`publicationsOf()`). Shown as text and BibTeX.
+A find analysed again later has analyses from another publication than the one that documents it (124 finds on
+2026-12-25). Its page then names both: in the citation, as the key fact "Analyses published in", and per row in the
+column "Published in" of its result tables. `npm run check` fails if a find's citation misses one.
 Downloads: `/id/<kind>/<uuid>.ttl` and `.jsonld` (`content/id/entity-ttl.11ty.js`,
 `entity-jsonld.11ty.js`) hold the record and its helper nodes (IRIs that continue the record's IRI),
 the same data as the page. They are also linked in the page head (`rel="alternate"`). `npm run check`

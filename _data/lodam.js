@@ -301,6 +301,12 @@ function analysesOf(find) {
 		.flatMap((st) => iris(st, P("crmsci", "O5_removed")))
 		.flatMap((smp) => subs(smp, P("afx", "AFX_0000399"))))];
 }
+// The publications a record's page shows data from: its own, and for a find also those of its analyses (an
+// object analysed again later is documented in one publication, the new analysis in another)
+function publicationsOf(iri, kind) {
+	const from = kind === "find" ? [iri, ...analysesOf(iri)] : [iri];
+	return [...new Set(from.flatMap((x) => iris(x, P("crm", "P70i_is_documented_in"))).filter(isPublication))];
+}
 // All features below a feature or site (graves in a kurgan in a site)
 function featuresBelow(x, seen = new Set()) {
 	return subs(x, P("crm", "P46i_forms_part_of")).filter((f) => kindOf(f) === "feature" && !seen.has(f) && seen.add(f))
@@ -615,7 +621,7 @@ function makeView(iri, kind) {
 		const ofPart = analyses.some((a) => objsOfAnalysis(a).some((o) => o !== iri));
 		if (analyses.length === 1 && !ofPart) resultSections(resultsOf(analyses[0]));
 		else if (analyses.length) {
-			const { composition, ratios } = resultsTables(analyses);
+			const { composition, ratios } = resultsTables(analyses, publicationsOf(iri, kind).length > 1);
 			const noObject = (t) => (ofPart ? { ...t, head: t.head.map((h, i) => (i === 1 ? "Sampled object" : h)) } : { ...t, head: t.head.filter((_, i) => i !== 1), rows: t.rows.map((r) => r.filter((_, i) => i !== 1)), numeric: t.numeric.map((i) => i - 1) });
 			table("Composition", noObject(composition), `${composition.units.length === 1 ? `In ${composition.units[0]}, one` : "One"} row per analysis, as reported; “< x” = below x; “≤ x” = at most x; “n.d.” = not detected (looked for, not found); empty = not analysed. Copper is not given for copper-base objects.`, true);
 			table("Lead isotope ratios", noObject(ratios), "One row per analysis, ratios as reported (dimensionless); empty = not reported.", true);
@@ -785,6 +791,11 @@ function makeView(iri, kind) {
 
 	fact("Note (from the source)", notes);
 	fact("Documented in", use(P("crm", "P70i_is_documented_in")).map(val));
+	if (kind === "find") {
+		const own = iris(iri, P("crm", "P70i_is_documented_in"));
+		const ofAnalyses = [...new Set(analysesOf(iri).flatMap((a) => publicationsOf(a)))];
+		if (ofAnalyses.some((p) => !own.includes(p))) fact("Analyses published in", ofAnalyses.map(link));
+	}
 	if (kind === "find" || kind === "analysis") summary.push(short(get("Documented in")));
 	// Other kinds (labs, regions, cultures, chronology systems): no summary line;
 	// their key facts are short enough
@@ -857,7 +868,7 @@ function jsonldOf(iri) {
 	return JSON.stringify({ "@context": context, "@graph": [...nodes.values()] }, null, 1) + "\n";
 }
 // "Cite this record": the LOD-AM release (version, DOI from _data/metadata.js, set at each
-// release) and the publication the values come from
+// release) and the publications the values come from
 function citeOf(iri, kind) {
 	// A run is cited by its own archive (the Zenodo version DOI of its release in LOD-AM/analyses,
 	// planning#54), with the data release it read; the other records by the website release
@@ -871,7 +882,7 @@ function citeOf(iri, kind) {
 	const family = author.pop(), given = author.join(" ");
 	const yearOf = (rel.date || new Date().toISOString()).slice(0, 4);
 	const label = titleOf(iri);
-	const pubs = iris(iri, P("crm", "P70i_is_documented_in")).filter(isPublication);
+	const pubs = publicationsOf(iri, kind);
 	const source = pubs.map((p) => citation(p) + (first(p, P("prism", "doi")) ? ` (https://doi.org/${first(p, P("prism", "doi"))})` : ""));
 	if (runRelease) source.push(`${labelOf(runRelease) || "LOD-AM data release"} (${runRelease})`);
 	const project = "LOD-AM – Linked Open Data for Ancient Metallurgy";
@@ -939,7 +950,8 @@ const typology = {
 // All analyses of a publication as published (planning#10): one row per analysis, one column
 // per element or ratio that occurs; an empty cell = not analysed. Values exactly as on the
 // analysis pages, nothing computed.
-function resultsTables(analyses) {
+// `withSource`: with the publication of each analysis (a find whose data come from more than one)
+function resultsTables(analyses, withSource) {
 	const num = (a) => first(a, P("dcterms", "identifier")) || labelOf(a) || a;
 	const rows = analyses.map((a) => ({ a, r: resultsOf(a) })).sort((x, y) => collator.compare(num(x.a), num(y.a)));
 	const object = (a) => objsOfAnalysis(a).map((f) => ({ ...link(f), text: numberOf(f) || link(f).text, title: labelOf(f) || undefined }));
@@ -950,14 +962,15 @@ function resultsTables(analyses) {
 		const order = [...cols.values()].sort((a, b) => (typeof a.sort === "number" ? a.sort - b.sort : collator.compare(a.sort, b.sort)));
 		const units = [...new Set(order.map((c) => c.unit).filter(Boolean))];
 		return {
-			head: ["Analysis", "Object", ...order.map(headOf)],
-			numeric: order.map((_, i) => i + 2),
+			head: ["Analysis", "Object", ...(withSource ? ["Published in"] : []), ...order.map(headOf)],
+			numeric: order.map((_, i) => i + (withSource ? 3 : 2)),
 			units,
 			count: withData.length,
 			rows: withData.map((x) => [
 				// without a number only the kind ("Chemical analysis"): the object is in the next column
 				{ ...link(x.a), text: first(x.a, P("dcterms", "identifier")) || num(x.a).split(" of ")[0], title: labelOf(x.a) || undefined },
 				cell(object(x.a)),
+				...(withSource ? [cell(publicationsOf(x.a).map((p) => ({ ...link(p), text: citation(p), title: pubTitle(p) || undefined })))] : []),
 				...order.map((c) => {
 					const v = pick(x.r).find((y) => y.key === c.key)?.shown || { text: "" };
 					// "not detected" as "n.d." in these dense tables (explained in the caption)
