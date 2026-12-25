@@ -167,8 +167,8 @@ icon carries meaning). External fetches (link previews, Crossref) are cached in
   public endpoint `triple.lod-am.net` on "Run" only; `privacy.md` section 4 covers it (text approved by the owner on
   website#57). Its storage period relies on the capped Fuseki log (LOD-AM/triplestore#22).
 - Anything else that contacts another server: update `privacy.md` with the owner (it covers lod-am.net only).
-- **Visitor statistics** (2026-12-24, `docs/statistics.md`): Umami, served from `/stats/` on lod-am.net itself; off until the
-  owner sets `statistics.websiteId` in `_data/metadata.js`, together with the text in `privacy.md` (`npm run check` compares them).
+- **Visitor statistics** (2026-12-24, `docs/statistics.md`): Umami, served from `/stats/` on lod-am.net itself; on since
+  2026-12-25 (`statistics.websiteId` in `_data/metadata.js`); `privacy.md` describes it (`npm run check` compares them).
 - **Base IRI on w3id.org** (planning#53, 2026-11-30): records are `https://w3id.org/lod-am/id/<kind>/<uuid>`; w3id
   forwards to `lod-am.net/id/…`, where pages and nginx content negotiation stay. Code and data must switch in the
   same merge (the old data with the new code, or the reverse, stops the build at the posts' `about:` IRIs).

@@ -152,7 +152,7 @@
 				<h2 class="card-title">11. Further information</h2>
 				<p class="card-text">You are not obliged to provide personal data. Visiting the website technically requires the log data described in section 3; queries, comments and emails are voluntary. No automated decision-making or profiling within the meaning of Art. 22 GDPR takes place.</p>
 				<p class="card-text">This privacy policy is updated when the website or the legal situation changes. The current version is always available on this page.</p>
-				<p class="text-muted small mb-0">Last updated: 24 December 2026</p>
+				<p class="text-muted small mb-0">Last updated: 25 December 2026</p>
 			</div>
 		</div>
 	</div>

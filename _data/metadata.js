@@ -14,7 +14,7 @@ export default {
 	// Visitor statistics with the self-hosted Umami (docs/statistics.md): its script is served from
 	// lod-am.net itself (/stats/, a rule in the reverse proxy). Off while websiteId is empty; the id
 	// is public. Set it only together with the text in content/privacy.md (npm run check compares them).
-	statistics: { script: "/stats/script.js", websiteId: "", domains: "lod-am.net" },
+	statistics: { script: "/stats/script.js", websiteId: "f49f4b18-d706-425d-bb53-758589f06239", domains: "lod-am.net" },
 	author: {
 		name: "Fabian Fricke",
 		email: "info@lod-am.net",
