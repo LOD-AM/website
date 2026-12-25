@@ -253,12 +253,16 @@ journal pages.
 
 ## English titles of publications
 Titles in Cyrillic or Georgian script are shown as published, with an English title in square brackets behind them in lists,
-links and the analyses page, and as the fact "English title" on the publication's page. The English titles are not in the
-released data: `_data/englishTitles.json` holds them by the publication's uuid, with its citation key and where the title
-comes from: `publisher` (the publisher's own title, registered with the DOI, read from OpenAlex; titles in capitals set in
-sentence case) or `translation` (translated for LOD-AM; the page says so). The downloads and the SPARQL endpoint have only the
-title as published. `npm run check` warns, without failing, about a publication in these scripts without an English
-title, so a data release is never held up; add the line when it does.
+links and the analyses page, and as the fact "English title" on the publication's page, which says where it comes from.
+`englishTitle()` in `_data/lodam.js` takes it from the data: `dcterms:alternative` is the publisher's own title,
+`rdfs:label` a translation made for LOD-AM (knowledge-graph `CONVENTIONS.md`, "Literature"; source: Zotero). Only
+publications without one in the data use `_data/englishTitles.json`, by the publication's uuid, with its citation key and
+`from`: `publisher` or `translation`. These are mostly translations the owner has not checked yet, which the pipeline
+leaves out. A correction belongs in Zotero; the data then replaces the entry here.
+
+`npm run check` warns, without failing (a data release is never held up), about a publication in these scripts without an
+English title, and names the entries of the file that the data has replaced: delete those. When the file is empty,
+remove it with its fallback.
 
 ## Typology tree
 `/data/types/` (`content/data/kinds.njk`, `typology` in `_data/lodam.js`) shows the released concepts of `:typology`

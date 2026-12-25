@@ -11,6 +11,8 @@
 //   released files are downloadable under /data/; so has every analysis run in data/analyses/runs/
 //   (/id/run/<uuid>, planning#52)
 // - the search index (Pagefind, planning#17) exists and holds every post and record page
+// - the sitemap lists every page under /id/ (a paginated template without `addAllPagesToCollections`
+//   puts only its first page there)
 // - every property drawn in the data model diagram and every namespace in its vocabulary list
 //   occurs in the released data (website#20), so the picture can't drift from what is published
 // - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
@@ -342,24 +344,49 @@ let indexed = 0;
   }
 }
 
-// English titles (docs/components.md): a new publication in Cyrillic or Georgian script may lack one. Only a
-// warning, as for a title whose publication is no longer in the data, so a data release is never held up.
+// Sitemap: every record and publication page, and the publications' analyses pages
+if (existsSync(join(SITE, "sitemap.xml")) && existsSync(join(SITE, "id"))) {
+  const listed = new Set([...readFileSync(join(SITE, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]*)<\/loc>/g)].map(([, url]) => new URL(url).pathname));
+  const missing = [];
+  for (const kind of readdirSync(join(SITE, "id")))
+    for (const e of readdirSync(join(SITE, "id", kind)))
+      for (const path of [`${kind}/${e}`, `${kind}/${e}/analyses`])
+        if (existsSync(join(SITE, "id", path, "index.html")) && !listed.has(`/id/${path}/`)) missing.push(`/id/${path}/`);
+  if (missing.length) errors.push(`sitemap.xml: ${missing.length} pages under /id/ missing, e.g. ${missing[0]}`);
+}
+
+// English titles (docs/components.md): each publication page shows the one in the data (dcterms:alternative, else
+// rdfs:label @en), otherwise the one in _data/englishTitles.json. A publication in Cyrillic or Georgian script
+// without one, and an entry of the file that the data has replaced, are only warnings, so a data release is never held up.
 {
-  const english = JSON.parse(readFileSync("_data/englishTitles.json", "utf8"));
-  const D = "http://purl.org/dc/terms/", titles = new Map(), keyed = new Set();
+  const list = JSON.parse(readFileSync("_data/englishTitles.json", "utf8"));
+  const D = "http://purl.org/dc/terms/", LABEL = "http://www.w3.org/2000/01/rdf-schema#label";
+  const pubs = new Map();   // uuid → {title, key, own, ours}
   for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl")))
     for (const q of new Parser().parse(readFileSync(join("data/published", f), "utf8"))) {
-      if (!q.subject.value.includes("/id/pub/")) continue;
-      if (q.predicate.value === D + "title") titles.set(q.subject.value.split("/id/pub/")[1], q.object.value);
-      if (q.predicate.value === D + "identifier") keyed.add(q.subject.value.split("/id/pub/")[1]);
+      const id = q.subject.value.split("/id/pub/")[1];
+      if (!id) continue;
+      const p = pubs.get(id) || pubs.set(id, {}).get(id), en = q.object.language === "en";
+      if (q.predicate.value === D + "title") p.title = q.object.value;
+      if (q.predicate.value === D + "identifier") p.key = q.object.value;
+      if (q.predicate.value === D + "alternative" && en) p.own = q.object.value;
+      if (q.predicate.value === LABEL && en) p.ours = q.object.value;
     }
-  for (const [id, t] of titles)
-    if (keyed.has(id) && /[\u0400-\u04FF\u10A0-\u10FF]/.test(t) && !english[id]) console.warn(`warning: no English title for pub/${id} (${t}): add it to _data/englishTitles.json`);
-  for (const [id, e] of Object.entries(english)) {
-    if (!titles.has(id)) console.warn(`warning: _data/englishTitles.json: pub/${id} (${e.key}) is not in the released data`);
-    if (!e.title || !["publisher", "translation"].includes(e.from)) errors.push(`_data/englishTitles.json: pub/${id}: title missing or unknown "from"`);
+  const plain = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  for (const [id, p] of pubs) {
+    if (!p.key) continue;     // the book of a chapter: no page
+    const inData = p.own || p.ours, want = inData || list[id]?.title;
+    if (!want && /[\u0400-\u04FF\u10A0-\u10FF]/.test(p.title)) console.warn(`warning: no English title for pub/${id} (${p.title}): add it in Zotero ("Extra") or to _data/englishTitles.json`);
+    if (inData && list[id]) console.warn(`warning: _data/englishTitles.json: pub/${id} (${p.key}) now has its English title in the data: delete the entry${list[id].title === inData ? "" : ` (it differs: "${list[id].title}", data "${inData}")`}`);
     const page = join(SITE, "id/pub", id, "index.html");
-    if (existsSync(page) && !readFileSync(page, "utf8").includes("<dt>English title</dt>")) errors.push(`/id/pub/${id}/: the English title is not shown`);
+    if (!want || !existsSync(page)) continue;
+    const shown = plain(readFileSync(page, "utf8")).split("<dt>English title</dt><dd>")[1] || "";
+    if (!shown.startsWith(want + " <span")) errors.push(`/id/pub/${id}/: the English title "${want}" is not shown`);
+    else if (inData && !shown.slice(want.length, want.length + 200).includes(p.own ? "the publisher's own" : "translated for LOD-AM")) errors.push(`/id/pub/${id}/: wrong source of the English title`);
+  }
+  for (const [id, e] of Object.entries(list)) {
+    if (!pubs.has(id)) console.warn(`warning: _data/englishTitles.json: pub/${id} (${e.key}) is not in the released data`);
+    if (!e.title || !["publisher", "translation"].includes(e.from)) errors.push(`_data/englishTitles.json: pub/${id}: title missing or unknown "from"`);
   }
 }
 
