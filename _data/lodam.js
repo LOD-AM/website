@@ -10,7 +10,7 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
-import { Parser, Writer, Store, DataFactory } from "n3";
+import { Parser, Writer, DataFactory } from "n3";
 import metadata from "./metadata.js";
 import dataReleases from "./dataReleases.js";
 
@@ -99,6 +99,7 @@ function readTsv(file) {
 }
 
 const quads = [], seenQuads = new Set();
+const publishedQuads = [];   // those of data/published: the full dump and its description (dumpOf, voidOf)
 const datasets = [];
 // data/analyses/runs: the analysis runs live in the triplestore (LOD-AM/planning#52), with their archive links
 for (const sub of ["published", "vocab", "analyses/runs"]) {
@@ -111,11 +112,15 @@ for (const sub of ["published", "vocab", "analyses/runs"]) {
 		// have no blank nodes, so equal terms are equal triples.)
 		for (const x of q) {
 			const k = [x.subject.value, x.predicate.value, x.object.termType, x.object.value, x.object.language || "", x.object.datatype?.value || ""].join("\u0000");
-			if (!seenQuads.has(k)) { seenQuads.add(k); quads.push(x); }
+			if (seenQuads.has(k)) continue;
+			seenQuads.add(k);
+			quads.push(x);
+			if (sub === "published") publishedQuads.push(x);   // read first, so none is missed as a repeat of another folder's
 		}
 		if (sub === "published") datasets.push({ key: f.replace(/\.ttl$/, ""), file: `/data/${f}`, source: join(dir, f), triples: q.length });
 	}
 }
+seenQuads.clear();   // only needed while reading, and large
 // ChEBI elements and Wikidata items verified in knowledge-graph (tools/*.tsv, copied)
 const elements = new Map(readTsv("data/vocab/chebi.tsv").map(([id, label, symbol], i) => [NS.chebi + id.replace(/^CHEBI_/, ""), { label, symbol, order: i }]));
 const wikidata = new Map(readTsv("data/vocab/wikidata.tsv").map(([id, label]) => [NS.wd + id, label]));
@@ -1195,8 +1200,6 @@ const publicationRedirects = publications.filter((p) => p.path !== p.legacyPath)
 // in it (the SPARQL endpoint has them too). /data/void.ttl describes it: one void:Dataset for all
 // released data, one subset per publication. Both are built from the files as released, nothing
 // is changed; npm run check compares them with data/published.
-const dumpStore = new Store();
-for (const d of datasets) dumpStore.addQuads(new Parser().parse(readFileSync(d.source, "utf8")));
 const DUMP_PATH = "/data/lod-am.ttl", VOID_PATH = "/data/void.ttl";
 const abs = (path) => new URL(path.replace(/^\//, ""), metadata.url).href;
 const serialize = (quads, prefixes, header) => {
@@ -1207,7 +1210,7 @@ const serialize = (quads, prefixes, header) => {
 	return `${header}\n\n${text}`;
 };
 function dumpOf() {
-	const qs = dumpStore.getQuads(null, null, null, null);
+	const qs = publishedQuads;
 	return serialize(qs, usedPrefixes(qs),
 		`# LOD-AM: all released data (${datasets.map((d) => d.key).join(", ")}) · ${metadata.url} · CC BY 4.0\n` +
 		`# ${qs.length} triples. Description: ${abs(VOID_PATH)}`);
@@ -1219,14 +1222,14 @@ function voidOf() {
 	const add = (s, p, o) => qs.push(Q(N(s), N(p), o));
 	const dateLit = (d) => L(d, N(XSD + "date"));
 	const intLit = (n) => L(String(n), N(XSD + "integer"));
-	const all = dumpStore.getQuads(null, null, null, null);
+	const all = publishedQuads, subjects = new Set(all.map((q) => q.subject.value));
 	const ds = abs("/data/") + "#dataset";
 	const me = abs("/about/") + "#me";
 	const dates = dataReleases.map((r) => r.date).sort();
 	// vocabularies = namespaces of the properties and classes used
 	const used = new Set([...all.map((q) => q.predicate.value), ...all.filter((q) => q.predicate.value === NS.rdf + "type").map((q) => q.object.value)]);
 	const vocabularies = Object.values(NS).filter((ns) => [...used].some((t) => t.startsWith(ns))).sort();
-	const entities = records.filter((r) => dumpStore.countQuads(N(r.iri), null, null, null) > 0).length;
+	const entities = records.filter((r) => subjects.has(r.iri)).length;
 
 	add(ds, NS.rdf + "type", N(V + "Dataset"));
 	add(ds, DC + "title", L("LOD-AM: archaeometallurgical data on copper-base objects (released publications)", "en"));
@@ -1259,7 +1262,7 @@ function voidOf() {
 	return serialize(qs, { void: V, dcterms: DC, foaf: FOAF, xsd: XSD },
 		`# VoID description of the LOD-AM data · ${metadata.url} · CC BY 4.0`);
 }
-const dump = { path: DUMP_PATH, voidPath: VOID_PATH, triples: dumpStore.size };
+const dump = { path: DUMP_PATH, voidPath: VOID_PATH, triples: publishedQuads.length };
 
 // Filterable tables for the lists of sites, features, finds and analyses (planning#63)
 const listTables = {
