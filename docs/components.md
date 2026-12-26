@@ -1,9 +1,13 @@
 # Components of the data pages
 
-The record pages (`/id/<kind>/<uuid>/`, `content/id/entity.njk`) and publication pages
+The record pages (`/id/<kind>/<uuid>/`, `_includes/lodam/record.njk`) and publication pages
 (`/id/pub/<uuid>/`, `content/data/publication.njk`; in data released before LOD-AM/planning#70, whose
 publications had no uuid, `/data/publications/<citation key>/`) are built from a few
 components. New kinds of pages use them too, so every record looks the same.
+Record pages are no Eleventy pages: `_config/recordPages.js` writes them after Eleventy's build, one at a time, into
+the layout Eleventy rendered once (`content/id/record-layout.njk`). So Eleventy's HTML plugins don't run on them:
+in `record.njk` and what it includes, every heading needs its own `id`, and images need no processing. Eleventy still
+builds a few records of every kind itself (`content/id/record-samples.njk`), and the build stops if the two differ.
 The data comes from `_data/lodam.js`. Nothing on these pages is calculated from the
 data: values appear exactly as reported.
 
@@ -72,7 +76,7 @@ blog posts; records are short, and their sections repeat their name. All text of
 ## Results of an analysis run
 Only on run pages (`/id/run/<uuid>/`, planning#52): each result file of the run (`data/analyses/results/`) as a value
 table, cells exactly as in the file (a ChEBI or MaRDI IRI is shown by its name). The section has `computed: true`, so
-`entity.njk` puts it in a `.computed-box` (dashed ochre frame) with the label "Computed by this analysis run, not
+`section.njk` puts it in a `.computed-box` (dashed ochre frame) with the label "Computed by this analysis run, not
 reported data" (`.computed-label`, ochre: AA in both modes). Solid ochre (`.data-box`) means data; the dash and the
 label mean interpretation. Record pages never show these values; analyses list "Used in analysis runs".
 The result table and "Records used" take the full page width (`.entity-wide`, below). "Records used" is

@@ -816,7 +816,7 @@ function makeView(iri, kind) {
 
 	const label = labelOf(iri) || iri.slice(ID.length);
 	const description = `${KINDS[kind].singular}: ${title}${summary.length ? ". " + summary.join(" · ") : ""}`;
-	// Results of a find or an analysis: on phones they come before the map (content/id/entity.njk)
+	// Results of a find or an analysis: on phones they come before the map (_includes/lodam/record.njk)
 	if (kind === "find" || kind === "analysis") for (const s of sections) if (["Composition", "Lead isotope ratios"].includes(s.heading)) s.results = true;
 	return { iri, kind, kindLabel: KINDS[kind].singular, path: pathOf(iri), label, title, summary, description, facts, tech, sections };
 }
@@ -1185,6 +1185,17 @@ if (siteMapData) {
 	for (const r of byKind.analysis) siteMap(r, findsOfAnalysis(r.iri).flatMap((f) => contextOf(f).sites));
 }
 
+// Records whose pages Eleventy also builds itself, to compare (_config/recordPages.js): one for every combination of
+// facts, sections and map that occurs in a kind, up to 12 per kind
+const recordSamples = Object.values(byKind).flatMap((list) => {
+	const shapes = new Map();
+	for (const r of list) {
+		const shape = [...r.facts.map((f) => f.label), "|", ...r.sections.map((x) => x.heading), "|", r.map ? (r.map.sites ? "sites" : r.map.side ? "side" : "map") : ""].join();
+		if (!shapes.has(shape)) shapes.set(shape, r);
+	}
+	return [...shapes.values()].slice(0, 12);
+});
+
 const releasedPublications = publications.filter((p) => p.released);
 // Turtle and JSON-LD downloads: every record, and every publication with a pub/<uuid> IRI
 const downloads = [...records, ...publications.filter((p) => p.files)];
@@ -1279,4 +1290,4 @@ const publicationsTable = paged({ count: releasedPublications.length,
 		d.analyses ? { text: String(d.analyses), href: `${d.publication.path}analyses/` } : { text: "0" }, { text: d.released || "–" }, { text: "Turtle", href: d.file, title: `${d.key}.ttl, ${d.triples} triples` },
 	]),
 });
-export default { ID, KINDS, listTables, publicationsTable, tableFiles: [...tableFiles.values()], findsCaption: FINDS_CAPTION, records, byKind, typology, publications, releasedPublications, downloads, publicationRedirects, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };
+export default { ID, KINDS, recordSamples, listTables, publicationsTable, tableFiles: [...tableFiles.values()], findsCaption: FINDS_CAPTION, records, byKind, typology, publications, releasedPublications, downloads, publicationRedirects, datasets, siteCoords, dataReleases, maps, mapSources: siteMapData ? siteMapData.sources : [], turtleOf, jsonldOf, dump, dumpOf, voidOf };

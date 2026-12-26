@@ -11,8 +11,8 @@
 //   released files are downloadable under /data/; so has every analysis run in data/analyses/runs/
 //   (/id/run/<uuid>, planning#52)
 // - the search index (Pagefind, planning#17) exists and holds every post and record page
-// - the sitemap lists every page under /id/ (a paginated template without `addAllPagesToCollections`
-//   puts only its first page there)
+// - the sitemap lists every page under /id/ (record pages from `lodam.records`; a paginated template without
+//   `addAllPagesToCollections` puts only its first page there)
 // - every property drawn in the data model diagram and every namespace in its vocabulary list
 //   occurs in the released data (website#20), so the picture can't drift from what is published
 // - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
