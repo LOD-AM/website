@@ -4,6 +4,11 @@
 // Versions and DOIs of the whole website release are in _data/metadata.js -> release.
 export default [
 	{
+		date: "2026-12-26",
+		publications: ["hauptmann2002chemical"],
+		changes: "Data release 3e8d5e7b077d. Updated: hauptmann2002chemical.",
+	},
+	{
 		date: "2026-12-25",
 		publications: ["Abesadze1969","ankushev2021mineralnye","artemyev2024tsvetnoy","bogdanov2023deponirovanie","borzunov2022izdeliya","chernykh1970drevneyshaya","chernykh1976drevnyaya","degtyareva2019metallicheskie","degtyareva2020tsvetnoy","degtyareva2022metallicheskie","degtyareva2025metalla","degtyareva2025tsvetnoi","erlikh2020drevneishie","frolov2020bronzovye","goshko2019sostav","goshko2020novi","hoshko2023metal","kiyashko2020poselenie","kupriyanova2018kinzhal","kuzminykh2017rezultaty","kuzminykh2024analiticheskoe","kuzminykh2026rezultaty","loboda2018metody","lunkov2009rentgeno","lunkov2013rezultaty","lyganov2022metallicheskie","novichikhin2022klad","potemkina2008metall","rezepkin2019dolmeny","tishkin2017rentgenoflyuorestsentnyi","tishkin2025izobrazheniya","tuvshinjargal2026monkhkhairkhany","usmanova2024novye"],
 		changes: "Data release df2ea9c013e4. Updated: Abesadze1969, ankushev2021mineralnye, artemyev2024tsvetnoy, bogdanov2023deponirovanie, borzunov2022izdeliya, chernykh1970drevneyshaya, chernykh1976drevnyaya, degtyareva2019metallicheskie, degtyareva2020tsvetnoy, degtyareva2022metallicheskie, degtyareva2025metalla, degtyareva2025tsvetnoi, erlikh2020drevneishie, frolov2020bronzovye, goshko2019sostav, goshko2020novi, hoshko2023metal, kiyashko2020poselenie, kupriyanova2018kinzhal, kuzminykh2017rezultaty, kuzminykh2024analiticheskoe, kuzminykh2026rezultaty, loboda2018metody, lunkov2009rentgeno, lunkov2013rezultaty, lyganov2022metallicheskie, novichikhin2022klad, potemkina2008metall, rezepkin2019dolmeny, tishkin2017rentgenoflyuorestsentnyi, tishkin2025izobrazheniya, tuvshinjargal2026monkhkhairkhany, usmanova2024novye.",
