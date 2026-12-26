@@ -36,12 +36,20 @@ jobs:
       # Example SPARQL queries against the released data (LOD-AM/planning#24)
       - run: npm run check:queries
 
+      # One archive instead of 78,500 single files, which took most of a minute to upload. Hidden files
+      # (.gitkeep) stay out of the site.
+      - name: Pack built site
+        if: github.event_name != 'pull_request'
+        run: tar -czf site.tgz --exclude='.[^.]*' _site
+
       - name: Upload built site
         if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # 7.0.2
         with:
           name: site
-          path: _site/
+          path: site.tgz
+          compression-level: 0   # already compressed
+          if-no-files-found: error
           retention-days: 7
 
   deploy:
@@ -58,7 +66,6 @@ jobs:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # 8.0.2
         with:
           name: site
-          path: site
 
       - name: Publish to the deploy branch
         env:
@@ -73,7 +80,7 @@ jobs:
           git -C out config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Replace the content completely (keep only .git), so deleted pages disappear.
           find out -mindepth 1 -maxdepth 1 ! -name .git -exec rm -r {} +
-          cp -a site/. out/
+          tar -xzf site.tgz -C out --strip-components=1
           cd out
           git add -A
           if git diff --cached --quiet; then echo "site unchanged, nothing to deploy"; exit 0; fi
