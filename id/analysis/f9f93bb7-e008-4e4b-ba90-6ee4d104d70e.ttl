@@ -17,9 +17,10 @@
 
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e> a afp:AFP_0002680, crm:E7_Activity;
     rdfs:label "Chemische Analyse TR-8/201 von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/201, Arslantepe)"@de, "Chemical analysis TR-8/201 of Casting residue, sprue, slag (no. TR-8/201, Arslantepe)"@en;
-    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ag>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/as>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/au>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/bi>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/co>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/fe>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ni>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/p>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/pb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/se>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sn>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/te>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/zn>;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ag>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/as>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/bi>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/co>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/fe>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ni>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/pb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sb>, <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sample>;
     dcterms:identifier "TR-8/201";
+    crm:P3_has_note "Au: not reported in Table 8; Se: not reported in Table 8; Sn: not reported in Table 8";
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sampling> a crmsci:S2_Sample_Taking;
     crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e91cbfd1-17b1-4162-8af2-049ff228ec1b>;
@@ -32,18 +33,14 @@
     afx:AFX_0002816 chebi:27563;
     qudt:numericValue 0.45;
     qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/au> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:29287;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/bi> a afr:AFR_0002099;
+<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/bi> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:33301;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/co> a afr:AFR_0002099;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/co> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:27638;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/fe> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:18248;
     qudt:numericValue 0.021;
@@ -51,10 +48,6 @@
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/ni> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:28112;
     qudt:numericValue 0.32;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/p> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:28659;
-    qudt:numericValue 0.0001;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/pb> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:25016;
@@ -64,21 +57,9 @@
     afx:AFX_0002816 chebi:30513;
     qudt:numericValue 0.097;
     qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/se> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:27568;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sn> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:27007;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/te> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:30452;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/zn> a afr:AFR_0002099;
+<https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/zn> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:27363;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/f9f93bb7-e008-4e4b-ba90-6ee4d104d70e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
     rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/201, Arslantepe) (TR-8/201)"@de, "Sample from Casting residue, sprue, slag (no. TR-8/201, Arslantepe) (TR-8/201)"@en.

@@ -17,9 +17,10 @@
 
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47> a afp:AFP_0002680, crm:E7_Activity;
     rdfs:label "Chemische Analyse TR-8/205 von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/205, Arslantepe)"@de, "Chemical analysis TR-8/205 of Casting residue, sprue, slag (no. TR-8/205, Arslantepe)"@en;
-    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ag>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/as>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/au>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/bi>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/co>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/fe>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ni>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/p>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/pb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/se>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sn>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/te>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/zn>;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ag>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/as>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/bi>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/co>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/fe>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/ni>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/pb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sb>, <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sample>;
     dcterms:identifier "TR-8/205";
+    crm:P3_has_note "Au: not reported in Table 8; Se: not reported in Table 8; Sn: not reported in Table 8";
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sampling> a crmsci:S2_Sample_Taking;
     crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4ac34d32-6bfa-4bd1-8a4a-ec421ab335e1>;
@@ -32,14 +33,10 @@
     afx:AFX_0002816 chebi:27563;
     qudt:numericValue 1.31;
     qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/au> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:29287;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/bi> a afr:AFR_0002099;
+<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/bi> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:33301;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/co> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:27638;
     qudt:numericValue 0.004;
@@ -52,29 +49,13 @@
     afx:AFX_0002816 chebi:28112;
     qudt:numericValue 1.21;
     qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/p> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:28659;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/pb> a afr:AFR_0002099;
+<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/pb> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:25016;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sb> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:30513;
     qudt:numericValue 0.065;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/se> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:27568;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/sn> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:27007;
-    qudt:numericValue 0.0001;
-    qudt:unit unit:PERCENT.
-<https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/te> a afr:AFR_0002099;
-    afx:AFX_0002816 chebi:30452;
-    qudt:numericValue 0.0001;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/a9d7be1a-a05a-4cd1-bd03-f3f453801a47/zn> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:27363;
