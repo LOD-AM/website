@@ -68,7 +68,7 @@ remote images). Network errors there are warnings, not build failures.
   (`data-pagefind-body`; filters `kind`, `topic`) into `_site/pagefind/`. `qa.mjs` answers the editor's
   query with `scripts/qa-query-result.json`, so the checks stay offline.
 - **Data model, dump, VoID** (website#20, #19): `/data/model/` (diagram + vocabularies from `_data/dataModel.js`),
-  `/data/lod-am.ttl` (all of `data/published` in one file) and `/data/void.ttl` (VoID: dump, endpoint, a subset per
+  `/data/lod-am.ttl` (all of `data/published` in one file, stored only as `.gz`; nginx serves it without) and `/data/void.ttl` (VoID: dump, endpoint, a subset per
   publication), both built by `dumpOf`/`voidOf` in `_data/lodam.js`. `npm run check` compares them with `data/published`
   and fails if the diagram names a property the released data and the published runs (`data/analyses/runs/`) don't use.
 - `_config/filters.js`: date/tag filters; `_config/shortcodes.js`: shortcodes + cached fetches;

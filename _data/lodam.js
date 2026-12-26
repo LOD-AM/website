@@ -1208,7 +1208,7 @@ const publicationRedirects = publications.filter((p) => p.path !== p.legacyPath)
 
 // Full dump and VoID description (website#19). The dump /data/lod-am.ttl is the union of all
 // released files (data/published/*.ttl), each triple once; the vocabularies in data/vocab are not
-// in it (the SPARQL endpoint has them too). /data/void.ttl describes it: one void:Dataset for all
+// in it (the SPARQL endpoint has them too). Stored as .gz (content/data/dump.11ty.js). /data/void.ttl describes it: one void:Dataset for all
 // released data, one subset per publication. Both are built from the files as released, nothing
 // is changed; npm run check compares them with data/published.
 const DUMP_PATH = "/data/lod-am.ttl", VOID_PATH = "/data/void.ttl";

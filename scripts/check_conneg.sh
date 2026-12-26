@@ -33,6 +33,9 @@ if curl -sL -H 'Accept: text/turtle' "$BASE$REC" | grep -q "$REC"; then echo "ok
 # documents keep working as before
 check "HTML page" "200" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE$REC/")"
 check "dump type" "text/turtle; charset=utf-8" "$(hdr "$BASE/data/lod-am.ttl" | field content-type)"
+# stored as .gz only: compressed for clients that accept gzip, readable text for the others
+check "dump, gzip accepted" "gzip" "$(hdr -r 0-99 -H 'Accept-Encoding: gzip' "$BASE/data/lod-am.ttl" | field content-encoding)"
+check "dump, no gzip" "# LOD-AM: all released data" "$(curl -s -H 'Accept-Encoding: identity' "$BASE/data/lod-am.ttl" 2>/dev/null | head -c 27)"
 check "VoID type" "text/turtle; charset=utf-8" "$(hdr "$BASE/data/void.ttl" | field content-type)"
 check "CORS on Turtle" "*" "$(hdr "$BASE$REC.ttl" | field access-control-allow-origin)"
 # an unknown record: redirected, then the site's 404
