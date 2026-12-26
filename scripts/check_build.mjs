@@ -92,6 +92,7 @@ if (existsSync(join(SITE, "index.html"))) {
 }
 
 let links = 0;
+const linkOk = new Map();   // path → exists; a million links lead to far fewer addresses
 for (const file of htmlFiles(SITE)) {
   const html = readFileSync(file, "utf8");
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
@@ -100,19 +101,32 @@ for (const file of htmlFiles(SITE)) {
     links++;
     let path;
     try { path = decodeURIComponent(url); } catch { errors.push(`${file}: bad URL ${url}`); continue; }
-    const target = join(SITE, path);
-    const ok = existsSync(target) && (statSync(target).isFile() || existsSync(join(target, "index.html")));
-    if (!ok) errors.push(`${file}: broken internal link ${url}`);
+    if (!linkOk.has(path)) {
+      const target = join(SITE, path);
+      linkOk.set(path, existsSync(target) && (statSync(target).isFile() || existsSync(join(target, "index.html"))));
+    }
+    if (!linkOk.get(path)) errors.push(`${file}: broken internal link ${url}`);
   }
 }
 
-// Triples of a record in a released file: the record and its helper nodes (<record>/...)
-const parsed = new Map();
-function ownCount(path, iri) {
+// Triples of a record in a released file: the record and its helper nodes (<record>/...). Counted once per
+// file for all its records: searching the file again for each record took most of the check's time.
+const parsed = new Map(), indexes = new Map();
+function indexOf(path) {
   if (!parsed.has(path)) parsed.set(path, new Parser().parse(readFileSync(path, "utf8")));
-  return parsed.get(path).filter((q) => q.subject.value === iri || q.subject.value.startsWith(iri + "/")).length;
+  if (!indexes.has(path)) {
+    const triples = new Map(), subjects = new Set();   // record → number of triples; every subject
+    for (const { subject: { value } } of parsed.get(path)) {
+      subjects.add(value);
+      const record = value.match(/^https:\/\/w3id\.org\/lod-am\/id\/[^/]+\/[^/]+/)?.[0];
+      if (record) triples.set(record, (triples.get(record) || 0) + 1);
+    }
+    indexes.set(path, { triples, subjects });
+  }
+  return indexes.get(path);
 }
-const ownQuadsHave = (path, subject) => parsed.get(path).some((q) => q.subject.value === subject);
+const ownCount = (path, iri) => indexOf(path).triples.get(iri) || 0;
+const ownQuadsHave = (path, subject) => indexOf(path).subjects.has(subject);
 // Every measurement of an analysis is on its page as reported: the number, "< x", "≤ x" or "not detected";
 // a find's page shows those of all its analyses (which its list of analyses names).
 // (When the data moved to another property for upper limits, the pages showed "–" for 4,261 values.)
