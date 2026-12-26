@@ -1,0 +1,13 @@
+---
+# A few record pages of every kind built by Eleventy itself: _config/recordPages.js compares its own with them
+pagination:
+  data: lodam.recordSamples
+  size: 1
+  alias: record
+permalink: "{{ record.path }}"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ record.title | safe }} · {{ record.kindLabel }} · LOD-AM"
+  description: "{{ record.description | safe }}"
+---
+{% include "lodam/record.njk" %}

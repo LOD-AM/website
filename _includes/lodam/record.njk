@@ -1,19 +1,10 @@
----
-pagination:
-  data: lodam.records
-  size: 1
-  alias: record
-  addAllPagesToCollections: true
-permalink: "{{ record.path }}"
-eleventyComputed:
-  title: "{{ record.title | safe }} · {{ record.kindLabel }} · LOD-AM"
-  description: "{{ record.description | safe }}"
----
+{#- The content of a record page /id/<kind>/<uuid>/. Set `record`; needs `lodam`, `collections.blog` and `assetVersion`.
+    _config/recordPages.js fills it in for every record and puts it into the layout. -#}
 <div class="entity entity--sections" data-pagefind-body data-pagefind-filter="kind:{{ record.kindLabel }}">
   <nav aria-label="Breadcrumb" class="small mb-2" data-pagefind-ignore>
     <a href="/data/">Data</a> › <a href="/data/{{ lodam.KINDS[record.kind].slug }}/">{{ lodam.KINDS[record.kind].plural }}</a>
   </nav>
-  {%- set entity = { kindLabel: record.kindLabel, label: record.title, summary: record.summary, icon: "/img/" + record.kind + "-logo.svg" } %}
+  {%- set entity = { kindLabel: record.kindLabel, label: record.title, summary: record.summary, icon: "/img/" + record.kind + "-logo.svg", id: record.title | slugify } %}
   {% include "lodam/header.njk" %}
 
   {%- set facts = record.facts %}

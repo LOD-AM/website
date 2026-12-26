@@ -9,6 +9,7 @@ import pluginFilters from "./_config/filters.js";
 import pluginShortcodes from "./_config/shortcodes.js";
 import pluginCharts from "./_config/charts.js";
 import pluginUpdates from "./_config/updates.js";
+import pluginRecordPages, { writeRecordPages } from "./_config/recordPages.js";
 import metadata from "./_data/metadata.js";
 import * as pagefind from "pagefind";
 import path from "node:path";
@@ -102,6 +103,7 @@ export default async function(eleventyConfig) {
   // <output>/pagefind/. Only blog posts and record pages are indexed (data-pagefind-body);
   // the search runs in the visitor's browser against these files, with no other host.
   eleventyConfig.on("eleventy.after", async ({ directories }) => {
+    await writeRecordPages(directories.output);   // before the search index, which reads them
     await writePostCards(directories.output);   // preview images of the posts (planning#66)
     const { index, errors } = await pagefind.createIndex({ forceLanguage: metadata.language });
     if (!index) throw new Error(`Pagefind: ${errors.join("; ")}`);
@@ -117,6 +119,7 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPlugin(pluginShortcodes);
   eleventyConfig.addPlugin(pluginCharts);
   eleventyConfig.addPlugin(pluginUpdates);
+  eleventyConfig.addPlugin(pluginRecordPages);
   eleventyConfig.addPlugin(IdAttributePlugin);
 
 };

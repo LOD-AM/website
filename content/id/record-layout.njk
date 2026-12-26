@@ -1,0 +1,13 @@
+---
+# The layout of the record pages, rendered once with placeholders; _config/recordPages.js fills them in for every
+# record and removes this page
+permalink: /id/record-layout/
+eleventyExcludeFromCollections: true
+title: "@@TITLE@@"
+description: "@@DESCRIPTION@@"
+record:
+  files:
+    ttl: "@@TTL@@"
+    jsonld: "@@JSONLD@@"
+---
+{{ lodam | keepForRecordPages(collections.blog, assetVersion) }}@@CONTENT@@

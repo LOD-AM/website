@@ -15,8 +15,8 @@ npm run check:queries   # example SPARQL queries (queries/*.rq) against the rele
 Both must pass before a PR (CI `build.yml` runs them). Eleventy doesn't clean
 `_site/`, so stale files can make `check` fail locally: build into a fresh folder
 instead (`npx @11ty/eleventy --output=/tmp/site-x && node scripts/check_build.mjs /tmp/site-x`).
-`npm run build` lets Node use up to 12 GB of heap: with 153 publications (23,000 records, 2026-12-24) the build
-peaks at about 7 GB, and CI's default of about 4 GB stopped it. GitHub's runner has 16 GB.
+`npm run build` lets Node use up to 12 GB of heap (GitHub's runner has 16 GB). With 153 publications (18,000 record
+pages, 2026-12-26) the build needs 2–4 GB; before the record pages were written one at a time it was 7 GB.
 
 **Browser checks** (Playwright; preinstalled in Claude cloud sessions):
 ```bash
@@ -47,7 +47,7 @@ remote images). Network errors there are warnings, not build failures.
 - **LOD-AM data** (website#18): `data/published/*.ttl` (publications the owner released, exported
   by LOD-AM/pipeline; updated by "Data release" pull requests from the triplestore, `data-release.yml`, website#21),
   `data/vocab/` (copied from knowledge-graph); see `data/README.md`. `_data/lodam.js`
-  reads them (n3) and builds one view per record; pages: `content/id/entity.njk` (`/id/<kind>/<uuid>/`),
+  reads them (n3) and builds one view per record; pages: `_includes/lodam/record.njk` (`/id/<kind>/<uuid>/`, written by `_config/recordPages.js` after Eleventy's build, one at a time; `docs/components.md`),
   `content/data/` (overview, lists, publications). Nothing on these pages may be computed from the data
   (values as reported). **The one exception** (rule wording proposed by Claude, the owner adjusts it; planning#52):
   results of a documented analysis run appear only on that run's page (`/id/run/<uuid>/`), exactly as in its result
