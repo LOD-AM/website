@@ -20,7 +20,7 @@ Source of the entity pages `/id/<kind>/<uuid>/` and the Data pages (website#18).
   Loaded by the triplestore's `scripts/update_analyses.sh` and handed over with the release (below); never edited
   here. Shown on the run pages (`/id/run/<uuid>/`, planning#52).
 - `vocab/`: copied unchanged from `LOD-AM/knowledge-graph` (commit a151281 for `topics.ttl` and `wikidata.tsv`,
-  91ebbb4 for `finds.ttl`, otherwise a63f587):
+  91ebbb4 for `finds.ttl`, 4c40eea for `measured-material.ttl`, otherwise a63f587):
   `data/vocab/*.ttl` (local concepts such as `:not_detected`; `topics.ttl` = the blog's topics) and `tools/chebi.tsv`,
   `tools/wikidata.tsv` (verified element and nuclide ids), `tools/mardi.tsv` (verified MaRDI methods and software of
   analysis runs, knowledge-graph 17710f6; planning#52). Copy again when they change there.
