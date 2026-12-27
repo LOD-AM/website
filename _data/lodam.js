@@ -269,6 +269,12 @@ function contextOf(find) {
 	const phases = [...new Set([...features, ...atSite].flatMap((c) => iris(c, P("crm", "P8i_witnessed"))))];
 	return { features, sites, phases, withoutFeature: features.length === 0 };
 }
+// What an analysis measured instead of the metal (planning#128): the type of its sample, :measured_surface or
+// :measured_corrosion (data/vocab/measured-material.ttl); null = metal, or the publication doesn't say
+const MEASURED = { measured_surface: "surface", measured_corrosion: "corrosion" };
+const measuredOf = (a) => iris(a, P("afx", "AFX_0000399")).flatMap((s) => iris(s, P("crm", "P2_has_type")))
+	.map((t) => MEASURED[t.startsWith(ID) ? t.slice(ID.length) : ""]).filter(Boolean)[0] || null;
+const measuredCell = (a) => (measuredOf(a) ? { text: measuredOf(a), note: true, title: "Not the composition of the metal" } : { text: "" });
 // Results of an analysis (has output): element mass fractions and lead isotope ratios, each value
 // as reported: the number, an upper limit ("< x" or "≤ x", CONVENTIONS "chemical composition"), "not detected".
 // "–" means a measurement without any of them; `npm run check` fails on it.
@@ -365,7 +371,7 @@ function analysesTable(analyses, self) {
 		const sort = [short(ctx.flatMap((c) => c.sites).map(link)), short(ctx.flatMap((c) => c.features).map(link)), finds.map((f) => numberOf(f) || labelOf(f) || f).join(" "), numberOf(a) || ""];
 		return { sort, cells: [
 			{ ...link(a), text: numberOf(a) || (labelOf(a) || link(a).text).split(" of ")[0], title: labelOf(a) || undefined },
-			cell([elementRows.length && { text: "chemical composition" }, ratioRows.length && { text: "lead isotope ratios" }].filter(Boolean)),
+			cell([elementRows.length && { text: measuredOf(a) ? `composition of the ${measuredOf(a)}` : "chemical composition" }, ratioRows.length && { text: "lead isotope ratios" }].filter(Boolean)),
 			cell(finds.map((f) => ({ ...link(f), text: numberOf(f) || link(f).text, title: labelOf(f) || undefined }))),
 			cell([...new Set(finds.flatMap((f) => iris(f, P("crm", "P2_has_type"))))].map(link)),
 			cell([...new Set(finds.flatMap((f) => iris(f, P("crm", "P45_consists_of"))))].map((m) => ({ ...link(m), text: link(m).short || link(m).text }))),
@@ -628,7 +634,7 @@ function makeView(iri, kind) {
 		else if (analyses.length) {
 			const { composition, ratios } = resultsTables(analyses, publicationsOf(iri, kind).length > 1);
 			const noObject = (t) => (ofPart ? { ...t, head: t.head.map((h, i) => (i === 1 ? "Sampled object" : h)) } : { ...t, head: t.head.filter((_, i) => i !== 1), rows: t.rows.map((r) => r.filter((_, i) => i !== 1)), numeric: t.numeric.map((i) => i - 1) });
-			table("Composition", noObject(composition), `${composition.units.length === 1 ? `In ${composition.units[0]}, one` : "One"} row per analysis, as reported; “< x” = below x; “≤ x” = at most x; “n.d.” = not detected (looked for, not found); empty = not analysed. Copper is not given for copper-base objects.`, true);
+			table("Composition", noObject(composition), `${composition.units.length === 1 ? `In ${composition.units[0]}, one` : "One"} row per analysis, as reported; “< x” = below x; “≤ x” = at most x; “n.d.” = not detected (looked for, not found); empty = not analysed. Copper is not given for copper-base objects.${composition.withMeasured ? " “Measured on”: a surface or corrosion measurement doesn’t give the composition of the metal; empty = metal, or the publication doesn’t say." : ""}`, true);
 			table("Lead isotope ratios", noObject(ratios), "One row per analysis, ratios as reported (dimensionless); empty = not reported.", true);
 		}
 		list("Analyses", analyses.map(link));
@@ -638,6 +644,8 @@ function makeView(iri, kind) {
 		const samples = use(P("afx", "AFX_0000399")).map((o) => o.value);
 		const objects = [...new Set(samples.flatMap((s) => subs(s, P("crmsci", "O5_removed"))).flatMap((st) => iris(st, P("crmsci", "O3_sampled_from"))))];
 		fact("Sampled object", objects.map(link));
+		const measured = measuredOf(iri);
+		if (measured) fact("Measured on", [{ text: `${measured}: not the composition of the metal` }]);
 		// The object's context, as on its own page (a sample of a part: the part's whole)
 		const finds = objects.flatMap((o) => (kindOf(o) === "find" ? [o] : iris(o, P("crm", "P46i_forms_part_of"))));
 		const ctx = finds.map(contextOf);
@@ -652,7 +660,7 @@ function makeView(iri, kind) {
 		resultSections(results);
 		// "Chemical analysis …" in the title says what was measured; an analysis with both kinds of results names them
 		const both = results.elementRows.length && results.ratioRows.length;
-		summary = [both ? "Chemical composition, lead isotope ratios" : "", ctx.map((x) => shortContext(x, title)).filter(Boolean).join("; "),
+		summary = [measured ? `Measured on the ${measured}` : "", both ? "Chemical composition, lead isotope ratios" : "", ctx.map((x) => shortContext(x, title)).filter(Boolean).join("; "),
 			short(get("Dated by its context to")), short(get("Carried out by"))];
 		list("Used in analysis runs", runsOf(iri).map(link));
 	}
@@ -962,13 +970,16 @@ function resultsTables(analyses, withSource) {
 	const object = (a) => objsOfAnalysis(a).map((f) => ({ ...link(f), text: numberOf(f) || link(f).text, title: labelOf(f) || undefined }));
 	const build = (pick, headOf) => {
 		const withData = rows.filter((x) => pick(x.r).length);
+		const withMeasured = withData.some((x) => measuredOf(x.a));   // only then a column says what was measured (planning#128)
+		const extra = (withSource ? 1 : 0) + (withMeasured ? 1 : 0);
 		const cols = new Map();
 		for (const x of withData) for (const c of pick(x.r)) if (!cols.has(c.key)) cols.set(c.key, c);
 		const order = [...cols.values()].sort((a, b) => (typeof a.sort === "number" ? a.sort - b.sort : collator.compare(a.sort, b.sort)));
 		const units = [...new Set(order.map((c) => c.unit).filter(Boolean))];
 		return {
-			head: ["Analysis", "Object", ...(withSource ? ["Published in"] : []), ...order.map(headOf)],
-			numeric: order.map((_, i) => i + (withSource ? 3 : 2)),
+			head: ["Analysis", "Object", ...(withSource ? ["Published in"] : []), ...(withMeasured ? ["Measured on"] : []), ...order.map(headOf)],
+			numeric: order.map((_, i) => i + 2 + extra),
+			withMeasured,
 			units,
 			count: withData.length,
 			rows: withData.map((x) => [
@@ -976,6 +987,7 @@ function resultsTables(analyses, withSource) {
 				{ ...link(x.a), text: first(x.a, P("dcterms", "identifier")) || num(x.a).split(" of ")[0], title: labelOf(x.a) || undefined },
 				cell(object(x.a)),
 				...(withSource ? [cell(publicationsOf(x.a).map((p) => ({ ...link(p), text: citation(p), title: pubTitle(p) || undefined })))] : []),
+				...(withMeasured ? [measuredCell(x.a)] : []),
 				...order.map((c) => {
 					const v = pick(x.r).find((y) => y.key === c.key)?.shown || { text: "" };
 					// "not detected" as "n.d." in these dense tables (explained in the caption)
@@ -996,6 +1008,14 @@ function resultsTables(analyses, withSource) {
 // on a log scale; they are counted next to the chart instead. The values themselves are not
 // changed; the binning is only for drawing.
 const BINS_PER_DECADE = 4;
+// Surface and corrosion measurements don't give the composition of the metal: they are left out of the charts and
+// shown, with the others, only in a second set the reader opens (planning#128, owner 2026-12-27).
+function histogramSetsOf(analyses) {
+	const metal = analyses.filter((a) => !measuredOf(a));
+	const other = analyses.filter((a) => measuredOf(a) && resultsOf(a).elementRows.length);
+	return { metal: histogramsOf(metal), all: other.length ? histogramsOf(analyses) : null, other: other.length,
+		kinds: [...new Set(other.map(measuredOf))].sort().reverse() };
+}
 // Elements left out of the histograms (owner, 2026-11-19: "We can ignore P and Te for the
 // histograms"). Their values stay in the tables and on the analysis pages.
 const HISTOGRAM_EXCLUDE = new Set([NS.chebi + "28659", NS.chebi + "30452"]);   // phosphorus, tellurium
@@ -1094,7 +1114,7 @@ const publications = [...out.keys()].filter(isPublication).map((iri) => {
 		findsTable: paged(withFilters(findsTable(docs.filter((x) => kindOf(x) === "find")), FIND_FILTERS)), findsCaption: FINDS_CAPTION,
 		analyses: sortLinks(docs.filter((x) => kindOf(x) === "analysis").map(link)),
 		results: resultsTables(docs.filter((x) => kindOf(x) === "analysis")),
-		histograms: histogramsOf(docs.filter((x) => kindOf(x) === "analysis")),
+		histograms: histogramSetsOf(docs.filter((x) => kindOf(x) === "analysis")),
 		isotopePlots: isotopePlotsOf(docs.filter((x) => kindOf(x) === "analysis")),
 		other: sortLinks(docs.filter((x) => !["find", "analysis"].includes(kindOf(x))).map(link)),
 		// chronology systems that name this publication as their source (dcterms:source)

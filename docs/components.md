@@ -165,6 +165,9 @@ are counted next to the chart, not plotted. Each bar has a native tooltip (`<tit
 text alternative, and a table view sits in a `<details>`. There is one mark colour per mode
 (`--lodam-chart-bar`), checked with the dataviz palette validator (lightness band for marks, 3:1 on the
 chart surface). Text uses text colours, never the mark colour.
+Surface and corrosion measurements (planning#128; `measuredOf()`: the type of the analysis's sample) are left out of
+the charts; a `<details>` shows the charts with them (`histogramSetsOf()`, `_includes/lodam/histograms.njk`). Tables get a
+column "Measured on" when one of their analyses is such a measurement, the analysis page a key fact and its summary line.
 
 Lead isotope diagrams (owner, 2026-11-19) appear on the same page and come from `isotopePlotsOf()` and
 `scatterSvg()`. There are two scatterplots with a shared Y axis. With ²⁰⁴Pb-based ratios, Y is
