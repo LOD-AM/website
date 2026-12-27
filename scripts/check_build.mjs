@@ -15,7 +15,7 @@
 //   `addAllPagesToCollections` puts only its first page there)
 // - every property drawn in the data model diagram and every namespace in its vocabulary list
 //   occurs in the released data (website#20), so the picture can't drift from what is published
-// - the full dump /data/lod-am.ttl holds exactly the triples of data/published/*.ttl, and the VoID
+// - the full dump /data/lod-am.ttl (stored as .gz) holds exactly the triples of data/published/*.ttl, and the VoID
 //   description /data/void.ttl parses and names the dump, each released file and the right counts (website#19)
 // - every find page cites all publications its data come from, also those of its analyses
 // - visitor statistics (docs/statistics.md): the script is on the pages only if a website id is set, and
@@ -23,6 +23,7 @@
 import { Parser } from "n3";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, extname, basename } from "node:path";
+import { gunzipSync } from "node:zlib";
 import metadata from "../_data/metadata.js";
 
 const SITE = process.argv[2] || "_site";
@@ -102,7 +103,7 @@ for (const file of htmlFiles(SITE)) {
     let path;
     try { path = decodeURIComponent(url); } catch { errors.push(`${file}: bad URL ${url}`); continue; }
     if (!linkOk.has(path)) {
-      const target = join(SITE, path);
+      const target = join(SITE, path === "/data/lod-am.ttl" ? `${path}.gz` : path);   // stored compressed, served without .gz
       linkOk.set(path, existsSync(target) && (statSync(target).isFile() || existsSync(join(target, "index.html"))));
     }
     if (!linkOk.get(path)) errors.push(`${file}: broken internal link ${url}`);
@@ -348,11 +349,11 @@ if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
   const files = existsSync("data/published") ? readdirSync("data/published").filter((f) => f.endsWith(".ttl")) : [];
   const key = (q) => [q.subject, q.predicate, q.object].map((t) => t.termType === "BlankNode" ? "_" : t.termType + t.value + (t.language || "") + (t.datatype?.value || "")).join(" ");
   const want = new Set(files.flatMap((f) => new Parser().parse(readFileSync(join("data/published", f), "utf8")).map(key)));
-  const dumpFile = join(SITE, "data", "lod-am.ttl"), voidFile = join(SITE, "data", "void.ttl");
-  if (!existsSync(dumpFile) || !existsSync(voidFile)) errors.push("missing /data/lod-am.ttl or /data/void.ttl");
+  const dumpFile = join(SITE, "data", "lod-am.ttl.gz"), voidFile = join(SITE, "data", "void.ttl");
+  if (!existsSync(dumpFile) || !existsSync(voidFile)) errors.push("missing /data/lod-am.ttl.gz or /data/void.ttl");
   else {
     try {
-      const got = new Parser().parse(readFileSync(dumpFile, "utf8"));
+      const got = new Parser().parse(gunzipSync(readFileSync(dumpFile)).toString("utf8"));
       const gotKeys = new Set(got.map(key));
       const missing = [...want].filter((k) => !gotKeys.has(k)).length, extra = [...gotKeys].filter((k) => !want.has(k)).length;
       if (missing || extra) errors.push(`/data/lod-am.ttl: ${missing} triples of data/published missing, ${extra} not in data/published`);

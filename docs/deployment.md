@@ -65,6 +65,10 @@ port 8080. Its config is [`docs/nginx/lod-am.conf`](nginx/lod-am.conf), tested w
 - serves the site's own 404 page and never `.git/`;
 - serves RDF with its media type: `.ttl` as `text/turtle`, `.jsonld` as `application/ld+json`
   (both readable from other sites' scripts, CORS `*`);
+- serves `/data/lod-am.ttl` (all released data) from `lod-am.ttl.gz`, the only form the site holds, because GitHub
+  refuses files over 100 MB: compressed to clients that accept gzip, unpacked to the others. Without the block
+  `location = /data/lod-am.ttl` the address gives 404. Needs nginx's `gzip_static` and `gunzip` modules, which the
+  Debian/Ubuntu packages have (`nginx -V`);
 - keeps redirects relative (`absolute_redirect off`). Without it, nginx behind the proxy redirects
   to `http://lod-am.net:8080/…`, which visitors can't reach;
 - does **content negotiation for record IRIs** (website#19). A record's IRI is
