@@ -177,8 +177,8 @@ Ratios are plotted as reported and never converted. Each point links to its anal
 
 ## Site maps
 One relief map of the whole area of the research database, `public/img/maps/overview.webp`
-(2304 px wide), made offline by `scripts/map/build_maps.py`. It is drawn in Web Mercator at zoom 5
-(about 3.4 km per pixel at 45° N). The area is 15–116° E, 23–67° N (2026-12-23, before that 21–62° E, 30–53° N). It combines a Copernicus GLO-90 hillshade with an earthy tint,
+(2560 px wide), made offline by `scripts/map/build_maps.py`. It is drawn in Web Mercator at zoom 5
+(about 3.4 km per pixel at 45° N). The area is 15–123° E, 23–67° N (since 2026-12-28). It combines a Copernicus GLO-90 hillshade with an earthy tint,
 HydroRIVERS rivers and Natural Earth natural lakes and sea. There are no borders, places, roads or
 modern reservoirs. The owner chose this scale (2026-11-19): **every site page and `/data/sites/` show
 the whole area**, with all released sites; on a site page that site is highlighted
