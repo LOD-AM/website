@@ -17,7 +17,7 @@ Needs: copernicus-dem-90m.s3.amazonaws.com, data.hydrosheds.org, raw.githubuserc
 Writes public/img/maps/overview.webp, the tiles public/img/maps/tiles/{z}/{x}/{y}.webp and _data/siteMaps.json.
 
 Zoomable map (owner, 2026-12-12, planning#64): standard Web Mercator tiles, served from the site itself,
-from zoom 5 (the whole area in about 2300 px) to 8 (about 0.45 km per pixel). Zoom 8, 7 and 5 are drawn
+from zoom 5 (the whole area in about 2500 px) to 8 (about 0.45 km per pixel). Zoom 8, 7 and 5 are drawn
 separately (LEVELS: the smaller the scale, the fewer rivers); 6 is scaled down from 7. The
 overview image is the canvas of zoom 5: the map without JavaScript, and the zoomable map further out than zoom 5. The maps are drawn in blocks, because
 zoom 8 in one piece doesn't fit in memory.
@@ -38,11 +38,11 @@ OUT_DIR = ROOT / "public" / "img" / "maps"
 OUT_JSON = ROOT / "_data" / "siteMaps.json"
 TILE_DIR = OUT_DIR / "tiles"
 
-# Bounding box of all sites in the research database (ingest export of 2026-12-23: 21.0–109.8° E,
+# Bounding box of all sites in the research database (ingest export of 2026-12-28: 21.0–118.6° E,
 # 27.3–63.9° N) with a margin of 3–6 degrees: room for new sites, and a site
 # page opens zoomed to its site without a blank strip at the edge. West, south, east, north.
 # Widen it when the database grows beyond it; npm run check fails for a released site outside.
-EXTENT = (15, 23, 116, 67)
+EXTENT = (15, 23, 123, 67)
 ZOOM, TILE = 5, 256                  # zoom of the overview image and of siteMaps.json "canvas"
 DEM_PPD = 240                        # DEM as downloaded: 240 px per degree = 15"
 # Per drawn zoom: DEM sampling (a divisor of DEM_PPD), vertical exaggeration of the hillshade,
