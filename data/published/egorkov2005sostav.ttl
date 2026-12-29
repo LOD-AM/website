@@ -4573,6 +4573,11 @@
     skos:prefLabel "Frühbronzezeit des nordwestlichen Schwarzmeergebiets, nach Ivanova"@de,
         "Early Bronze Age of the north-western Black Sea region, after Ivanova"@en .
 
+<https://w3id.org/lod-am/id/chronology/7579a302-78b8-4e70-b60c-e3b77990a2ad> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038> ;
+    skos:prefLabel "Oltenien, nach Preda-Bălănică et al. 2023"@de,
+        "Oltenia, after Preda-Bălănică et al. 2023"@en .
+
 <https://w3id.org/lod-am/id/chronology/bf8e5ecd-040a-41fb-81f9-2dcfe7f4e889> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/6bbd2065-78ca-4d63-baa1-d1752e45e70e> ;
     skos:prefLabel "Egorlyk-Kalaus-Zwischenstromland, nach Gak & Kalmykov 2014"@de,
@@ -5970,6 +5975,18 @@
     crm:P190_has_symbolic_content "1892/82" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
+<https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626> a crm:E4_Period ;
+    rdfs:label "Yamnaya (Oltenien)"@de,
+        "Yamnaya (Oltenia)"@en ;
+    crm:P3_has_note "radiocarbon dates of two graves in mounds of Oltenia, 2906–2701 and 2893–2674 cal BC, rounded" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7579a302-78b8-4e70-b60c-e3b77990a2ad> .
+
+<https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3000" ;
+    crm:P80_end_is_qualified_by "-2650" .
+
 <https://w3id.org/lod-am/id/period/47f5f125-6be7-45ce-ba7a-601a45685247/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2600" ;
     crm:P80_end_is_qualified_by "-2400" .
@@ -6119,6 +6136,22 @@
     dcterms:identifier "gak2010latun" ;
     dcterms:title "Латунь Ергенинского могильника и ее историко-металлургический контекст" ;
     fabio:hasPublicationYear "2010"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "59" ;
+    prism:startingPage "9" ;
+    dc:creator "Preda-Bălănică, B. E.; Bâsceanu, M. C.; Olariu, B.; Ionescu, L.; Căminescu, M. M.; Boicea, M." ;
+    dcterms:identifier "preda2023oltenia" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038/book> ;
+    dcterms:title "Interdisciplinary approaches to Early Bronze Age burial mounds in Oltenia" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Diaconu, V.; Gafincu, A." ;
+    dcterms:title "The Bronze Age in Eastern Europe: multidisciplinary approaches 1" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -6837,13 +6870,6 @@
     skos:prefLabel "Flachbeil, quer"@de,
         "flat adze, blade transverse to the haft"@en .
 
-<https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> a crm:E4_Period ;
-    rdfs:label "Yamnaya"@de,
-        "Yamnaya"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/ae8cbaef-40f2-4b28-a551-fe795684b2f2>,
-        <https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a>,
-        <https://w3id.org/lod-am/id/period/e9c9ae3e-b275-4887-a64d-4e0beb9d73c9> .
-
 <https://w3id.org/lod-am/id/feature/062a75a8-f319-425f-8986-5ee20844c533> a crm:E25_Human-Made_Feature ;
     rdfs:label "Kurgan 4"@de,
         "kurgan 4"@en ;
@@ -6874,6 +6900,14 @@
     crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14> ;
     crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a8bc8822-c3b8-4462-9d37-543f14d8ad48/location> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/fa617072-d2e7-4555-941a-c8cea01f5dc1> .
+
+<https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> a crm:E4_Period ;
+    rdfs:label "Yamnaya"@de,
+        "Yamnaya"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626>,
+        <https://w3id.org/lod-am/id/period/ae8cbaef-40f2-4b28-a551-fe795684b2f2>,
+        <https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a>,
+        <https://w3id.org/lod-am/id/period/e9c9ae3e-b275-4887-a64d-4e0beb9d73c9> .
 
 <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> a crm:E55_Type,
         skos:Concept ;

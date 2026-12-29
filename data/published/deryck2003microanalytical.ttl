@@ -2321,20 +2321,15 @@
     qudt:unit unit:PERCENT ;
     crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
 
+<https://w3id.org/lod-am/id/chronology/50ee6831-d105-4509-b44c-3e0d75d1f801> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/4ad9a21d-3833-4958-9ede-aac05dc209fb> ;
+    skos:prefLabel "Frühbronzezeit am Oberen Tigris, nach Gökce et al. 2024"@de,
+        "Early Bronze Age of the Upper Tigris, after Gökce et al. 2024"@en .
+
 <https://w3id.org/lod-am/id/chronology/83070ad2-1af8-4fb0-8952-669a2fc670d4> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4> ;
     skos:prefLabel "Tepe Gawra Stufen"@de,
         "Tepe Gawra periods"@en .
-
-<https://w3id.org/lod-am/id/culture/9771b353-e3e8-427e-92a0-157f1b12cbc9> a crm:E4_Period ;
-    rdfs:label "Mittani"@de,
-        "Mittani"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/4538c096-ccfa-497b-ab7b-6469c3ed14b5> .
-
-<https://w3id.org/lod-am/id/culture/f2df3b6a-f81d-493e-a4a8-609f4a0f4d41> a crm:E4_Period ;
-    rdfs:label "Akkadzeit"@de,
-        "Akkadian"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/5b952aa9-4f79-4c57-9b8e-bccd64ffc145> .
 
 <https://w3id.org/lod-am/id/feature/341cb3de-be6c-4a3c-bb3d-0482201e27da> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
@@ -3114,6 +3109,30 @@
     crm:P190_has_symbolic_content "8501-M1" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
+<https://w3id.org/lod-am/id/period/14c32794-f89c-45db-8523-117c2d9580df> a crm:E4_Period ;
+    rdfs:label "Mittani (Mesopotamien)"@de,
+        "Mittani (Mesopotamia)"@en ;
+    crm:P3_has_note "rounded, after Webster et al. 2023" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/14c32794-f89c-45db-8523-117c2d9580df/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/9771b353-e3e8-427e-92a0-157f1b12cbc9> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> .
+
+<https://w3id.org/lod-am/id/period/14c32794-f89c-45db-8523-117c2d9580df/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1500" ;
+    crm:P80_end_is_qualified_by "-1350" .
+
+<https://w3id.org/lod-am/id/period/18243a42-941b-4599-9925-d41a4b074766> a crm:E4_Period ;
+    rdfs:label "Arslantepe VID3"@de,
+        "Arslantepe VID3"@en ;
+    crm:P3_has_note "Early Bronze Age III, 2500–2000 BC by calibrated radiocarbon dates (Hauptmann et al. 2002, Table 1); VI D3 is the last of three subphases, which the table does not date singly" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/18243a42-941b-4599-9925-d41a4b074766/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> .
+
+<https://w3id.org/lod-am/id/period/18243a42-941b-4599-9925-d41a4b074766/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2500" ;
+    crm:P80_end_is_qualified_by "-2000" .
+
 <https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad> a crm:E4_Period ;
     rdfs:label "Tell al-Raqa'i, 3. Jt. v. Chr."@de,
         "Tell al-Raqa'i, 3rd millennium BC"@en ;
@@ -3137,6 +3156,18 @@
     crm:P79_beginning_is_qualified_by "-3050" ;
     crm:P80_end_is_qualified_by "-2400" .
 
+<https://w3id.org/lod-am/id/period/3ff82bb8-efa0-4971-bf07-8d597395d742> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit I (Oberer Tigris)"@de,
+        "Early Bronze Age I (Upper Tigris)"@en ;
+    crm:P3_has_note "3200–3000 BC in Gökce et al. 2024 (Ninevite 5 pottery, seal of Jemdet Nasr style); the comparable graves of Başur Höyük are dated about 3100–2850 BC by radiocarbon" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/3ff82bb8-efa0-4971-bf07-8d597395d742/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/50ee6831-d105-4509-b44c-3e0d75d1f801> .
+
+<https://w3id.org/lod-am/id/period/3ff82bb8-efa0-4971-bf07-8d597395d742/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3200" ;
+    crm:P80_end_is_qualified_by "-2850" .
+
 <https://w3id.org/lod-am/id/period/4538c096-ccfa-497b-ab7b-6469c3ed14b5/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-1525" ;
     crm:P80_end_is_qualified_by "-1370" .
@@ -3156,9 +3187,33 @@
     crm:P79_beginning_is_qualified_by "-2600" ;
     crm:P80_end_is_qualified_by "-2500" .
 
+<https://w3id.org/lod-am/id/period/59db8e4f-e23e-46de-994b-7349f7d24e2d> a crm:E4_Period ;
+    rdfs:label "Kurban Höyük IV"@de,
+        "Kurban Höyük IV"@en ;
+    crm:P3_has_note "printed: Early Bronze Age II; Kurban Höyük periods after Algaze 1990 and Keskin 2001 (thesis, Bilkent University), rounded" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/59db8e4f-e23e-46de-994b-7349f7d24e2d/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/203b7e9f-1d4b-4bee-8a1f-b6f072a9b7bc> .
+
+<https://w3id.org/lod-am/id/period/59db8e4f-e23e-46de-994b-7349f7d24e2d/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2500" ;
+    crm:P80_end_is_qualified_by "-2100" .
+
 <https://w3id.org/lod-am/id/period/5b952aa9-4f79-4c57-9b8e-bccd64ffc145/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2335" ;
     crm:P80_end_is_qualified_by "-2200" .
+
+<https://w3id.org/lod-am/id/period/72a2c2f9-ed30-4bbc-997b-84557f6bb905> a crm:E4_Period ;
+    rdfs:label "Tilbeş Höyük, späte Frühbronzezeit"@de,
+        "Tilbeş Höyük, late Early Bronze Age"@en ;
+    crm:P3_has_note "last quarter of the 3rd millennium BC (Özbal & Turan 2002, p. 62)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/72a2c2f9-ed30-4bbc-997b-84557f6bb905/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/203b7e9f-1d4b-4bee-8a1f-b6f072a9b7bc> .
+
+<https://w3id.org/lod-am/id/period/72a2c2f9-ed30-4bbc-997b-84557f6bb905/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2250" ;
+    crm:P80_end_is_qualified_by "-2000" .
 
 <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce> a crm:E4_Period ;
     rdfs:label "Arslantepe VIB"@de,
@@ -3172,6 +3227,18 @@
     crm:P79_beginning_is_qualified_by "-3000" ;
     crm:P80_end_is_qualified_by "-2750" .
 
+<https://w3id.org/lod-am/id/period/79a9ddf5-bf81-4913-bc10-abc103c8a88f> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit I (mittlerer Euphrat)"@de,
+        "Early Bronze Age I (middle Euphrates)"@en ;
+    crm:P3_has_note "Kurban Höyük V, Hacınebi and Tilbeş; radiocarbon dates of a building at Tilbeş 3025–2875 BC, rounded" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/79a9ddf5-bf81-4913-bc10-abc103c8a88f/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/203b7e9f-1d4b-4bee-8a1f-b6f072a9b7bc> .
+
+<https://w3id.org/lod-am/id/period/79a9ddf5-bf81-4913-bc10-abc103c8a88f/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3100" ;
+    crm:P80_end_is_qualified_by "-2850" .
+
 <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43> a crm:E4_Period ;
     rdfs:label "Arslantepe VIB2"@de,
         "Arslantepe VIB2"@en ;
@@ -3182,6 +3249,18 @@
 <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2900" ;
     crm:P80_end_is_qualified_by "-2750" .
+
+<https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d> a crm:E4_Period ;
+    rdfs:label "Tell Halawa B, Schicht 1"@de,
+        "Tell Halawa B, level 1"@en ;
+    crm:P3_has_note "Early Middle Euphrates 3 (Finkbeiner et al. 2015, ARCANE IV, table 2, rounded medians)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> .
+
+<https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2630" ;
+    crm:P80_end_is_qualified_by "-2525" .
 
 <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d> a crm:E4_Period ;
     rdfs:label "Frühbronzezeit IV (Selenkahiye)"@de,
@@ -3210,13 +3289,58 @@
     crm:P79_beginning_is_qualified_by "-2750" ;
     crm:P80_end_is_qualified_by "-2500" .
 
+<https://w3id.org/lod-am/id/period/daa3fe24-2d7d-45b8-9903-cbcf8cd85ca9> a crm:E4_Period ;
+    rdfs:label "Tell Halawa B, Bauperiode I und Schicht 2"@de,
+        "Tell Halawa B, building period I and level 2"@en ;
+    crm:P3_has_note "Early Middle Euphrates 2 (Finkbeiner et al. 2015, ARCANE IV, table 2, rounded medians)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/daa3fe24-2d7d-45b8-9903-cbcf8cd85ca9/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> .
+
+<https://w3id.org/lod-am/id/period/daa3fe24-2d7d-45b8-9903-cbcf8cd85ca9/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3150" ;
+    crm:P80_end_is_qualified_by "-2630" .
+
+<https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096> a crm:E4_Period ;
+    rdfs:label "Tell Ahmar, Hypogäum"@de,
+        "Tell Ahmar, hypogeum"@en ;
+    crm:P3_has_note "Early Middle Euphrates 4 and 5 (Finkbeiner et al. 2015, ARCANE IV, table 2, rounded medians): pottery of phase 4, weapons probably of 4 and 5" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> .
+
+<https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2525" ;
+    crm:P80_end_is_qualified_by "-2075" .
+
 <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2700" ;
     crm:P80_end_is_qualified_by "-2600" .
 
+<https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e> a crm:E4_Period ;
+    rdfs:label "Akkadzeit (Mesopotamien)"@de,
+        "Akkadian (Mesopotamia)"@en ;
+    crm:P3_has_note "from Sargon to the end of Shudurul, lower Middle Chronology (Sallaberger & Schrakamp 2015, ARCANE III, table 39); early and late Akkadian are not separated, the printed phase is in the remarks of the find" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/f2df3b6a-f81d-493e-a4a8-609f4a0f4d41> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> .
+
+<https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2335" ;
+    crm:P80_end_is_qualified_by "-2135" .
+
 <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2500" ;
     crm:P80_end_is_qualified_by "-2335" .
+
+<https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce> a fabio:Book,
+        crm:E31_Document ;
+    prism:isbn "3-89646-633-X" ;
+    dc:contributor "Hauptmann, Harald; Pernicka, Ernst" ;
+    dcterms:identifier "hauptmann2004metallindustrie" ;
+    dcterms:publisher "Leidorf" ;
+    dcterms:title "Die Metallindustrie Mesopotamiens von den Anfängen bis zum 2. Jahrtausend v. Chr." ;
+    fabio:hasPublicationYear "2004"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4> a fabio:Book,
         crm:E31_Document ;
@@ -3225,6 +3349,34 @@
     dcterms:identifier "rothman2002tepe" ;
     dcterms:publisher "UPenn Museum of Archaeology" ;
     dcterms:title "Tepe Gawra: the evolution of a small, prehistoric center in northern Iraq" ;
+    fabio:hasPublicationYear "2002"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/4ad9a21d-3833-4958-9ede-aac05dc209fb> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.58488/collan.1460312" ;
+    prism:endingPage "92" ;
+    prism:publicationName "Colloquium Anatolicum" ;
+    prism:startingPage "73" ;
+    prism:volume "23" ;
+    dc:creator "Gökce, Bilcan; Kaçmaz Levent, Esra; Aydın, Mahmut" ;
+    dcterms:identifier "gokce2024rescue" ;
+    dcterms:title "Rescue Excavations of a Stone Cist Grave at Açıkköy, Mardin: An Archaeological and Archaeometric Evaluation" ;
+    fabio:hasPublicationYear "2024"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/5d91e01f-b9ae-4bfb-8660-1253b99ff9dc> a fabio:BookChapter,
+        crm:E31_Document ;
+    rdfs:label "Tilbeş Höyük and Surtepe: metallurgy of south-eastern Anatolia in the 3rd millennium BC"@en ;
+    prism:endingPage "70" ;
+    prism:startingPage "59" ;
+    dc:creator "Özbal, H.; Turan, Ü." ;
+    dcterms:identifier "ozbal2002tilbes" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/5d91e01f-b9ae-4bfb-8660-1253b99ff9dc/book> ;
+    dcterms:title "Tilbeş Höyük ve Surtepe: M.Ö. 3. Binyılda Güneydoğu Anadolu Metalurjisi" ;
+    fabio:hasPublicationYear "2002"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/5d91e01f-b9ae-4bfb-8660-1253b99ff9dc/book> a fabio:Book,
+        crm:E31_Document ;
+    dcterms:title "17. Arkeometri Sonuçları Toplantısı" ;
     fabio:hasPublicationYear "2002"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/61d7f488-ecdb-4391-8f9c-81d2d028a042> a fabio:JournalArticle,
@@ -3257,7 +3409,7 @@
     geo:hasGeometry <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470/geometry> .
 
 <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470/geometry> a geo:Geometry ;
-    geo:asWKT "MULTIPOLYGON(((35.70011545711419 35.15844443998423,35.679134761379785 35.16034533527838,35.63906762119107 35.170329943259155,35.6085326965723 35.176274837800754,35.59591550778992 35.18108331706679,35.580843114583736 35.18483931105057,35.53648608235999 35.203732194316814,35.50627660419468 35.21524519074583,35.4987382503169 35.219810036962976,35.48944923464257 35.22376648490359,35.44040096520919 35.25513614920974,35.41537725495512 35.27028924376383,35.41221478744349 35.27316310397895,35.40809865699278 35.27579564600277,35.33960857866343 35.33914324921299,34.20316610786041 36.58271269439267,34.147058963841225 36.6564526196697,34.10917133087703 36.73727945622223,34.09094098883488 36.822260985018886,34.09094098902424 36.8222609925616,34.09094098883488 36.822260993444296,34.093101042782365 36.90830332139534,34.115643484075164 36.99226262889974,34.157809206700634 37.071060352354856,34.218106337634424 37.141797562793144,34.29435762363189 37.20186409609408,34.383776252241596 37.24903797899537,34.48306795501174 37.28157091133501,34.58855567112452 37.298256026653966,34.79040218225979 37.31405303540081,36.32432820188199 37.49384383205661,37.996360052685496 38.69803200423583,37.99636115453904 38.69803262190027,38.08793318176583 38.749986236278254,38.09096072369107 38.75106216502508,38.09350578947642 38.75248884885704,38.126230728714326 38.763596429865096,38.191173259623255 38.786675725749994,38.1976816071072 38.78784846633416,38.20342656139802 38.78979843313804,38.24300782832429 38.79601580824073,38.30199066463504 38.80664393866577,38.312047858358895 38.80686052841167,38.321260958791974 38.80830771051824,38.361876257649044 38.80793362301807,38.415980339812265 38.80909879788985,38.4292528841075 38.80731305011892,38.44177999742949 38.80719766905221,38.480168258177606 38.80046266682169,38.528606237696216 38.79394560332355,38.544370217108195 38.789198797915546,38.55963169888079 38.786521257652545,38.59359289241639 38.77437700354223,38.63539205606543 38.76179055624526,38.6525701488372 38.75328720326908,38.66959213741784 38.74720027482914,38.69768257456912 38.73095603503598,38.73210857819976 38.713914768329616,41.27036561659676 37.10407699436648,43.27691717706977 36.96330827280624,43.276928716665985 36.96330747160404,43.379249599705794 36.94745515859807,43.38048791140563 36.947066564747146,43.38175713896232 36.946867515343776,43.4132913267668 36.9367725446711,43.47651991280497 36.91693082005521,43.47878325624816 36.9158067563175,43.48118952168423 36.91503644381862,43.5147354720397 36.89795149790189,43.56539956175365 36.87278975489614,43.56835886076094 36.87064111657521,43.57163983290942 36.86897011810543,43.60191192518448 36.84627946882426,43.64285298060392 36.81655367215513,43.64608394283924 36.81317003748602,43.64986429249205 36.810336451113706,43.67455424742873 36.7833544275739,43.70625515476252 36.75015555947068,43.70926449555491 36.74542188640826,43.71308018650383 36.74125196940078,43.73094214258501 36.71132309172786,43.75348047662443 36.67587044210304,43.75573640842722 36.66977867486731,43.75906448787558 36.664202259706336,43.76947446829714 36.63268133757423,43.78297148444081 36.596234898624886,43.783936909520094 36.588889758227516,43.78622889446129 36.581949737599835,43.78902752403737 36.550159380137465,43.79378566533293 36.51395852250872,43.81287225759201 35.453377902005265,43.80447388765997 35.36790360713887,43.77620904667503 35.28569615972246,43.7291669337278 35.20974925405137,43.6651055081068 35.14282020553471,43.586382393292986 35.08733268898354,43.49586726544078 35.04529211319781,41.13649779002609 34.14294792785473,41.13024950979285 34.141045367208726,41.12439658999919 34.13825566764488,41.07876959995154 34.12537006986807,41.0385667675229 34.11312856917006,41.03270016302628 34.11235951989746,41.027004677791105 34.11075104798626,40.977931825071245 34.105179974985255,40.93514191317806 34.099570673960294,40.92992432724939 34.099729848079285,40.924688736063096 34.09913546933247,40.873735044088924 34.101444027733606,40.8300414566193 34.10277699826557,40.825661994051494 34.10362207291998,40.82111927457241 34.10382788986496,40.76993802138126 34.11437474318893,40.727144941464196 34.122632228362576,40.72370777712877 34.12390134863256,40.720011942782826 34.12466294434048,40.670268164770135 34.14363310674646,40.630257115754766 34.15840657358518,40.62777956419916 34.1598364528821,40.625000805197836 34.160896153444625,40.57826441373115 34.18841333087996,40.542973511934214 34.2087809110156,40.54138901072346 34.21012461358105,40.539513465280265 34.21122888618595,40.49706185363783 34.24771531675679,40.46855157363893 34.271892853584276,40.46771750696222 34.27293627836937,40.46665153378807 34.273852463991176,40.42883100475122 34.32158363636309,40.4097912822737 34.34540249747944,40.409501273681514 34.345978607800205,40.40908002272922 34.346510245043994,40.368929307812884 34.42657596283657,39.69213591118003 36.20983692052825,38.277084277729784 35.688880910326915,38.18115492204928 35.66107981103074,35.94004473297132 35.16812117170372,35.914036696179245 35.16436484029189,35.88282213264448 35.157477077704414,35.85381355539261 35.15566683370014,35.82996283800153 35.15222208315449,35.80747342167276 35.15277503557798,35.78095513228666 35.15112019487525,35.746010708847486 35.15428623335715,35.717926691742804 35.15497674150962,35.70011545711419 35.15844443998423)))"^^geo:wktLiteral .
+    geo:asWKT "MULTIPOLYGON(((35.50627660419468 35.21524519074583,35.4987382503169 35.219810036962976,35.48944923464257 35.22376648490359,35.44040096520919 35.25513614920974,35.41537725495512 35.27028924376383,35.41221478744349 35.27316310397895,35.40809865699278 35.27579564600277,35.33960857866343 35.33914324921299,34.20316610786041 36.58271269439267,34.147058963841225 36.6564526196697,34.10917133087703 36.73727945622223,34.09094098883488 36.822260985018886,34.09094098902424 36.8222609925616,34.09094098883488 36.822260993444296,34.093101042782365 36.90830332139534,34.115643484075164 36.99226262889974,34.157809206700634 37.071060352354856,34.218106337634424 37.141797562793144,34.29435762363189 37.20186409609408,34.383776252241596 37.24903797899537,34.48306795501174 37.28157091133501,34.58855567112452 37.298256026653966,34.79040218225979 37.31405303540081,36.32432820188199 37.49384383205661,37.996360052685496 38.69803200423583,37.99636115453904 38.69803262190027,38.08793318176583 38.749986236278254,38.09096072369107 38.75106216502508,38.09350578947642 38.75248884885704,38.126230728714326 38.763596429865096,38.191173259623255 38.786675725749994,38.1976816071072 38.78784846633416,38.20342656139802 38.78979843313804,38.24300782832429 38.79601580824073,38.30199066463504 38.80664393866577,38.312047858358895 38.80686052841167,38.321260958791974 38.80830771051824,38.361876257649044 38.80793362301807,38.415980339812265 38.80909879788985,38.4292528841075 38.80731305011892,38.44177999742949 38.80719766905221,38.480168258177606 38.80046266682169,38.528606237696216 38.79394560332355,38.544370217108195 38.789198797915546,38.55963169888079 38.786521257652545,38.59359289241639 38.77437700354223,38.63539205606543 38.76179055624526,38.6525701488372 38.75328720326908,38.66959213741784 38.74720027482914,38.69768257456912 38.73095603503598,38.73210857819976 38.713914768329616,41.27036561659676 37.10407699436648,43.27691717706977 36.96330827280624,43.276928716665985 36.96330747160404,43.379249599705794 36.94745515859807,43.38048791140563 36.947066564747146,43.38175713896232 36.946867515343776,43.4132913267668 36.9367725446711,43.47651991280497 36.91693082005521,43.47878325624816 36.9158067563175,43.48118952168423 36.91503644381862,43.5147354720397 36.89795149790189,43.56539956175365 36.87278975489614,43.56835886076094 36.87064111657521,43.57163983290942 36.86897011810543,43.60191192518448 36.84627946882426,43.64285298060392 36.81655367215513,43.64608394283924 36.81317003748602,43.64986429249205 36.810336451113706,43.67455424742873 36.7833544275739,43.70625515476252 36.75015555947068,43.70926449555491 36.74542188640826,43.71308018650383 36.74125196940078,43.73094214258501 36.71132309172786,43.75348047662443 36.67587044210304,43.75573640842722 36.66977867486731,43.75906448787558 36.664202259706336,43.76947446829714 36.63268133757423,43.78297148444081 36.596234898624886,43.783936909520094 36.588889758227516,43.78622889446129 36.581949737599835,43.78902752403737 36.550159380137465,43.79378566533293 36.51395852250872,43.804102578097165 35.9406808209344,43.8300289681465 35.943024702110435,43.938277224128846 35.93536953784128,44.04255688509833 35.910594460960695,44.11448791868655 35.88000512951686,44.13386016808165 35.91835656615661,44.34296323896041 36.236378200165376,44.34407298592868 36.246195474208335,44.375065387347234 36.33092223850683,44.42597252723879 36.4091084645449,44.49487962898819 36.47772619824153,44.579154552476375 36.53411038200009,44.67554617688155 36.576065629646436,44.780311048844176 36.6019550944526,44.86191036766669 36.60854889384664,44.87262908593983 36.61022735135204,44.88214473942259 36.610183973528045,44.889363236048474 36.61076727887133,44.897648595511725 36.61011329803089,44.9822312495327 36.609727721624,45.08956898725453 36.59190152674093,45.1904506535596 36.55744538106219,45.28094919705889 36.50770443292616,45.35756085975859 36.44461731017722,45.41734368646248 36.37063732416547,45.45802996576937 36.28863367161296,45.478108474212824 36.201777158656725,45.47687423940985 36.11341545835389,45.45444529172037 36.02694311051748,45.41174739849832 35.945671415920565,45.10742463055844 35.49131540003795,45.04677048204899 35.418185330828386,44.96996206651393 35.35609789763512,44.879949872365344 35.30741192626475,44.79172764319169 35.277847780431976,44.7636257350717 35.2012352974308,44.71314086979725 35.12317881424164,44.645192826864964 35.05467681067041,44.562406335791806 34.99833551061797,44.46795063114981 34.956293693812,44.36541968873398 34.930144377307094,44.25869954777593 34.9208768788489,44.151827001244854 34.928841042922606,44.096827511011064 34.942135837500636,44.02146510007845 34.93127984702199,43.914177371440296 34.93323362470496,43.74261823825245 34.950108396549176,43.63776273078614 34.96902040260833,43.53932987245489 35.00432570855991,43.478897830055956 35.03880212868813,42.54724295843178 34.682489408312335,42.574447220964124 34.62943493598608,42.58461267987954 34.60242625163774,42.62461625456684 34.576582031976585,42.69424000764284 34.509609032645244,42.74663225297715 34.43265237416315,42.779811011290434 34.348693728783246,42.79255200322892 34.260977399301325,42.78442768489312 34.17288302308451,42.7558141004568 34.08779451376931,42.70786678674569 34.008970405532374,42.64246809673484 33.93942047093928,42.562149141318656 33.88179303694906,42.46999010828358 33.83827686736032,42.36950305418622 33.810520847778406,42.26450143703197 33.79957402631064,42.15896072046784 33.805847848346446,42.056874379235474 33.82910169180568,41.96210960413994 33.868452073148234,41.89937322361881 33.908823198515,41.8734506588647 33.91743179298023,41.78450063648272 33.96541284632304,41.70838347084943 34.02687734845357,41.64801761157677 34.09948896893471,41.605740687027314 34.180482914793245,41.557740018065175 34.30405261241255,41.13649779002609 34.14294792785473,41.13024950979285 34.141045367208726,41.12439658999919 34.13825566764488,41.07876959995154 34.12537006986807,41.0385667675229 34.11312856917006,41.03270016302628 34.11235951989746,41.027004677791105 34.11075104798626,40.977931825071245 34.105179974985255,40.93514191317806 34.099570673960294,40.92992432724939 34.099729848079285,40.924688736063096 34.09913546933247,40.873735044088924 34.101444027733606,40.8300414566193 34.10277699826557,40.825661994051494 34.10362207291998,40.82111927457241 34.10382788986496,40.76993802138126 34.11437474318893,40.727144941464196 34.122632228362576,40.72370777712877 34.12390134863256,40.720011942782826 34.12466294434048,40.670268164770135 34.14363310674646,40.630257115754766 34.15840657358518,40.62777956419916 34.1598364528821,40.625000805197836 34.160896153444625,40.57826441373115 34.18841333087996,40.542973511934214 34.2087809110156,40.54138901072346 34.21012461358105,40.539513465280265 34.21122888618595,40.49706185363783 34.24771531675679,40.46855157363893 34.271892853584276,40.46771750696222 34.27293627836937,40.46665153378807 34.273852463991176,40.42883100475122 34.32158363636309,40.4097912822737 34.34540249747944,40.409501273681514 34.345978607800205,40.40908002272922 34.346510245043994,40.368929307812884 34.42657596283657,39.69213591118003 36.20983692052825,38.277084277729784 35.688880910326915,38.18115492204928 35.66107981103074,35.94004473297132 35.16812117170372,35.914036696179245 35.16436484029189,35.88282213264448 35.157477077704414,35.85381355539261 35.15566683370014,35.82996283800153 35.15222208315449,35.80747342167276 35.15277503557798,35.78095513228666 35.15112019487525,35.746010708847486 35.15428623335715,35.717926691742804 35.15497674150962,35.70011545711419 35.15844443998423,35.679134761379785 35.16034533527838,35.63906762119107 35.170329943259155,35.6085326965723 35.176274837800754,35.59591550778992 35.18108331706679,35.580843114583736 35.18483931105057,35.53648608235999 35.203732194316814,35.50627660419468 35.21524519074583)))"^^geo:wktLiteral .
 
 <https://w3id.org/lod-am/id/site/6ccfc80c-525d-4865-b2df-d919bc4871c7/geometry> a geo:Geometry ;
     geo:asWKT "POINT (40.58712 36.73796)"^^geo:wktLiteral .
@@ -3396,12 +3548,14 @@
 <https://w3id.org/lod-am/id/analysis/19eea6ae-8216-4591-a309-c4dc727b715d/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Ohrring, unbestimmt (Nr. 35111-M3, Tell Beydar)"@de,
-        "Sample from Earring, unspecified (no. 35111-M3, Tell Beydar)"@en .
+        "Sample from Earring, unspecified (no. 35111-M3, Tell Beydar)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_corrosion> .
 
 <https://w3id.org/lod-am/id/analysis/28e5e0a6-901b-4626-bfa4-535c06983ba2/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Blechstück (Nr. 9612-M2, Tell Beydar)"@de,
-        "Sample from Piece of sheet metal (no. 9612-M2, Tell Beydar)"@en .
+        "Sample from Piece of sheet metal (no. 9612-M2, Tell Beydar)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_corrosion> .
 
 <https://w3id.org/lod-am/id/analysis/2cc68b70-9c25-4ec3-b16b-c28a9c6c06e8/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -3446,7 +3600,8 @@
 <https://w3id.org/lod-am/id/analysis/4288424d-b1e5-4dba-b399-ad6e08042d0d/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Lochhalsnadel (Nr. 8503-M2, Tell Beydar)"@de,
-        "Sample from Pin with perforated neck (no. 8503-M2, Tell Beydar)"@en .
+        "Sample from Pin with perforated neck (no. 8503-M2, Tell Beydar)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_corrosion> .
 
 <https://w3id.org/lod-am/id/analysis/58473027-949d-4e6c-a938-1be04513e419/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -3578,6 +3733,18 @@
     skos:prefLabel "Anatolien, Syrien und Mesopotamien, nach Yener et al. 1991"@de,
         "Anatolia, Syria and Mesopotamia, after Yener et al. 1991"@en .
 
+<https://w3id.org/lod-am/id/culture/9771b353-e3e8-427e-92a0-157f1b12cbc9> a crm:E4_Period ;
+    rdfs:label "Mittani"@de,
+        "Mittani"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/14c32794-f89c-45db-8523-117c2d9580df>,
+        <https://w3id.org/lod-am/id/period/4538c096-ccfa-497b-ab7b-6469c3ed14b5> .
+
+<https://w3id.org/lod-am/id/culture/f2df3b6a-f81d-493e-a4a8-609f4a0f4d41> a crm:E4_Period ;
+    rdfs:label "Akkadzeit"@de,
+        "Akkadian"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/5b952aa9-4f79-4c57-9b8e-bccd64ffc145>,
+        <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e> .
+
 <https://w3id.org/lod-am/id/feature/a8fdf08b-a868-4974-b2f2-f7f3a6070f66> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Tell Beydar, unbestimmter Kontext, Frühdynastisch IIIa (Tell Beydar)"@de,
@@ -3601,6 +3768,11 @@
     skos:inScheme <https://w3id.org/lod-am/id/typology> ;
     skos:prefLabel "Ring, unbestimmt"@de,
         "ring, unspecified"@en .
+
+<https://w3id.org/lod-am/id/chronology/203b7e9f-1d4b-4bee-8a1f-b6f072a9b7bc> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/5d91e01f-b9ae-4bfb-8660-1253b99ff9dc> ;
+    skos:prefLabel "Mittlerer Euphrat in der Südosttürkei"@de,
+        "Middle Euphrates in south-eastern Turkey"@en .
 
 <https://w3id.org/lod-am/id/feature/7f1c983b-4f7e-44be-89a0-9a15824c138a> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
@@ -3657,6 +3829,11 @@
     crm:P4_has_time-span <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854/time_span> ;
     crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
     skos:inScheme <https://w3id.org/lod-am/id/chronology/7a6f2b91-a230-4794-91be-ab99f594c5ce> .
+
+<https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce> ;
+    skos:prefLabel "Mesopotamien, nach Hauptmann & Pernicka 2004"@de,
+        "Mesopotamia, after Hauptmann & Pernicka 2004"@en .
 
 <https://w3id.org/lod-am/id/chronology/bffcc2eb-7e52-46f8-86cd-2f552b07a4d1> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/b7336a24-915a-4eed-be86-2bdaf31867b2> ;
@@ -3726,21 +3903,6 @@
     crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/6ccfc80c-525d-4865-b2df-d919bc4871c7> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854> .
 
-<https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> a crm:E4_Period ;
-    rdfs:label "Nordmesopotamische Frühbronzezeit"@de,
-        "Northern Mesopotamian Early Bronze Age"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad>,
-        <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a>,
-        <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f>,
-        <https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822>,
-        <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce>,
-        <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43>,
-        <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d>,
-        <https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60>,
-        <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f>,
-        <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062>,
-        <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854> .
-
 <https://w3id.org/lod-am/id/feature/b1f7203a-8028-407f-9b1c-dbe4bf210f1d> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Tell Beydar, unbestimmter Kontext, Frühdynastisch II (Tell Beydar)"@de,
@@ -3748,6 +3910,29 @@
     crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
     crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/6ccfc80c-525d-4865-b2df-d919bc4871c7> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062> .
+
+<https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> a crm:E4_Period ;
+    rdfs:label "Nordmesopotamische Frühbronzezeit"@de,
+        "Northern Mesopotamian Early Bronze Age"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/18243a42-941b-4599-9925-d41a4b074766>,
+        <https://w3id.org/lod-am/id/period/1a0f7d04-43b9-4bce-a961-93888233cfad>,
+        <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a>,
+        <https://w3id.org/lod-am/id/period/3ff82bb8-efa0-4971-bf07-8d597395d742>,
+        <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f>,
+        <https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822>,
+        <https://w3id.org/lod-am/id/period/59db8e4f-e23e-46de-994b-7349f7d24e2d>,
+        <https://w3id.org/lod-am/id/period/72a2c2f9-ed30-4bbc-997b-84557f6bb905>,
+        <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce>,
+        <https://w3id.org/lod-am/id/period/79a9ddf5-bf81-4913-bc10-abc103c8a88f>,
+        <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43>,
+        <https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d>,
+        <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d>,
+        <https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60>,
+        <https://w3id.org/lod-am/id/period/da6081e3-c22c-43dc-99cf-9a2b834fca3f>,
+        <https://w3id.org/lod-am/id/period/daa3fe24-2d7d-45b8-9903-cbcf8cd85ca9>,
+        <https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096>,
+        <https://w3id.org/lod-am/id/period/eb2b15ba-63ad-4324-8607-9d1261ca5062>,
+        <https://w3id.org/lod-am/id/period/fd91fef2-0de3-4d9b-a862-ad6b13be5854> .
 
 <https://w3id.org/lod-am/id/type/fb62f141-6314-4bd5-bbe5-2e3eb5760502> a crm:E55_Type,
         skos:Concept ;

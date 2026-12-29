@@ -1898,8 +1898,8 @@
 
 <https://w3id.org/lod-am/id/analysis/d552526d-3dba-4d8d-90ca-ec88eb6161e0> a afp:AFP_0002680,
         crm:E7_Activity ;
-    rdfs:label "Chemische Analyse 88 von Lanzenspitze, unbestimmt (Nr. Geo-1/8, Sachkhere-Modinakhe)"@de,
-        "Chemical analysis 88 of Spearhead, unspecified (no. Geo-1/8, Sachkhere-Modinakhe)"@en ;
+    rdfs:label "Chemische Analyse 88 von Lanzenspitze, unbestimmt (Nr. Geo-1/8, Zarzis-Gora)"@de,
+        "Chemical analysis 88 of Spearhead, unspecified (no. Geo-1/8, Zarzis-Gora)"@en ;
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d552526d-3dba-4d8d-90ca-ec88eb6161e0/as>,
         <https://w3id.org/lod-am/id/analysis/d552526d-3dba-4d8d-90ca-ec88eb6161e0/au>,
         <https://w3id.org/lod-am/id/analysis/d552526d-3dba-4d8d-90ca-ec88eb6161e0/bi>,
@@ -2287,13 +2287,6 @@
     rdfs:label "Zarzis-Gora"@en ;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/name_as_reported> ;
     crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/location> ;
-    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
-
-<https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d> a crm:E27_Site ;
-    rdfs:label "Sachkhere-Modinakhe"@en,
-        "საჩხერე-მოდინახე"@ka ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/name_as_reported> ;
-    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/location> ;
     crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
 
 <https://w3id.org/lod-am/id/site/381c7250-5e3e-4e7c-817f-c62681ddbade> a crm:E27_Site ;
@@ -7964,11 +7957,6 @@
         "Early Kurgan culture (Martkopi–Bedeni)"@en ;
     crm:P9_consists_of <https://w3id.org/lod-am/id/period/0873a3ac-a577-4150-85a2-c060dfe69c55> .
 
-<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
-    rdfs:label "Kura-Arax"@de,
-        "Kura-Arax"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
-
 <https://w3id.org/lod-am/id/feature/06b11a3a-05ea-4ca2-811b-aebba1d65cd1> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Kurgan 7"@de,
@@ -8332,12 +8320,17 @@
 <https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514> a crm:E22_Human-Made_Object ;
     rdfs:label "Sichel (Nr. Geo-1/6, Khicaanat-Gora)"@de,
         "Sickle (no. Geo-1/6, Khicaanat-Gora)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514/old_identifier> ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514/old_identifier> ;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/aa375702-2835-4c47-898d-846b34795589> ;
     crm:P3_has_note "Sichel" ;
     crm:P45_consists_of aat:300241441 ;
     crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/6a9959ce-1b96-4ba0-afd7-0d4674d641a6/location> ;
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a505651d-10f6-4abe-bba4-ba2eb4cf95af> .
+
+<https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "ნამგალი" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
 
 <https://w3id.org/lod-am/id/find/2847ba9d-33cb-48d0-83da-a5165d615514/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "Geo-1/6" ;
@@ -9002,14 +8995,19 @@
     crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
 
 <https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4> a crm:E22_Human-Made_Object ;
-    rdfs:label "Lanzenspitze, unbestimmt (Nr. Geo-1/8, Sachkhere-Modinakhe)"@de,
-        "Spearhead, unspecified (no. Geo-1/8, Sachkhere-Modinakhe)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4/old_identifier> ;
+    rdfs:label "Lanzenspitze, unbestimmt (Nr. Geo-1/8, Zarzis-Gora)"@de,
+        "Spearhead, unspecified (no. Geo-1/8, Zarzis-Gora)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4/old_identifier> ;
     crm:P2_has_type <https://w3id.org/lod-am/id/type/a1540470-f7ef-43ed-842b-874d8a0556ea> ;
     crm:P3_has_note "Lanze" ;
     crm:P45_consists_of aat:300241441 ;
-    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/location> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/location> ;
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a505651d-10f6-4abe-bba4-ba2eb4cf95af> .
+
+<https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "ხიშტი" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
 
 <https://w3id.org/lod-am/id/find/9c3b0f06-2fa7-4caf-9ceb-cb92aa48cbf4/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "Geo-1/8" ;
@@ -9571,6 +9569,30 @@
     crm:P79_beginning_is_qualified_by "-3000" ;
     crm:P80_end_is_qualified_by "-2000" .
 
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IV"@de,
+        "Pulur Höyük IV"@en ;
+    crm:P3_has_note "Late Chalcolithic, Karaz culture; radiocarbon date 3346–3091 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3346" ;
+    crm:P80_end_is_qualified_by "-3091" .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IIIa"@de,
+        "Pulur Höyük IIIa"@en ;
+    crm:P3_has_note "Early Bronze Age I, Karaz culture; radiocarbon date 3026–2902 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3026" ;
+    crm:P80_end_is_qualified_by "-2902" .
+
 <https://w3id.org/lod-am/id/period/df8be2b3-f262-47fc-b7d8-18997342da1a/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2500" ;
     crm:P80_end_is_qualified_by "-2000" .
@@ -9587,6 +9609,18 @@
     dcterms:identifier "rezepkin2019dolmeny" ;
     dcterms:title "Дольмены могильника Шушук. Спектральный анализ металла, хронология" ;
     fabio:hasPublicationYear "2019"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.48146/odusobiad.1811808" ;
+    prism:issueIdentifier "3" ;
+    prism:pageRange "article 5" ;
+    prism:publicationName "ODÜSOBİAD" ;
+    prism:volume "16" ;
+    dc:creator "Akarsu, R.; Durukan, A." ;
+    dcterms:identifier "akarsu2026pulur" ;
+    dcterms:title "Evaluation of metal artifacts belonging to the Karaz culture and the Late Bronze Age / Early Iron Age found in the Pulur Höyük excavations" ;
+    fabio:hasPublicationYear "2026"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -9638,13 +9672,6 @@
 
 <https://w3id.org/lod-am/id/site/337a07df-6ba6-4064-a22e-8b3439f5ca7b/name_as_reported> a crm:E41_Appellation ;
     crm:P190_has_symbolic_content "ხოვლე" ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
-
-<https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/geometry> a geo:Geometry ;
-    geo:asWKT "POINT (43.4042 42.335)"^^geo:wktLiteral .
-
-<https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/name_as_reported> a crm:E41_Appellation ;
-    crm:P190_has_symbolic_content "Sachkhere - Modinache" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
 
 <https://w3id.org/lod-am/id/site/381c7250-5e3e-4e7c-817f-c62681ddbade/geometry> a geo:Geometry ;
@@ -10411,8 +10438,8 @@
 
 <https://w3id.org/lod-am/id/analysis/d552526d-3dba-4d8d-90ca-ec88eb6161e0/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
-    rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. Geo-1/8, Sachkhere-Modinakhe) (88)"@de,
-        "Sample from Spearhead, unspecified (no. Geo-1/8, Sachkhere-Modinakhe) (88)"@en .
+    rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. Geo-1/8, Zarzis-Gora) (88)"@de,
+        "Sample from Spearhead, unspecified (no. Geo-1/8, Zarzis-Gora) (88)"@en .
 
 <https://w3id.org/lod-am/id/analysis/d6f85446-6124-44d2-99e2-1744be925a84/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -10494,6 +10521,11 @@
     rdfs:label "Probe von Schaftröhrenaxt (Sachkhere) (82)"@de,
         "Sample from Shaft-tube axe (Sachkhere) (82)"@en .
 
+<https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> ;
+    skos:prefLabel "Pulur Höyük, nach Akarsu & Durukan 2026"@de,
+        "Pulur Höyük, after Akarsu & Durukan 2026"@en .
+
 <https://w3id.org/lod-am/id/culture/fc763483-b27a-4753-88ae-780221edcfa6> a crm:E4_Period ;
     rdfs:label "Dolmenkultur (Westkaukasus)"@de,
         "Dolmen culture (Western Caucasus)"@en ;
@@ -10547,11 +10579,6 @@
     dcterms:publisher "Mtsignobari" ;
     dcterms:title "Alte Metallurgie und Bergbau in Georgien in 6. - 3. Jt. v. Chr" ;
     fabio:hasPublicationYear "2010"^^xsd:gYear .
-
-<https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/location> a crm:E53_Place,
-        geo:Feature ;
-    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> ;
-    geo:hasGeometry <https://w3id.org/lod-am/id/site/368b1a89-8fc6-44d1-984c-bad2b177ef9d/geometry> .
 
 <https://w3id.org/lod-am/id/site/381c7250-5e3e-4e7c-817f-c62681ddbade/location> a crm:E53_Place,
         geo:Feature ;
@@ -10685,6 +10712,13 @@
     skos:prefLabel "Kupfer- und Bronzezeit Georgiens, nach Gambashidze et al. 2010"@de,
         "Copper and Bronze Age of Georgia, after Gambashidze et al. 2010"@en .
 
+<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
+    rdfs:label "Kura-Arax"@de,
+        "Kura-Arax"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>,
+        <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc>,
+        <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> .
+
 <https://w3id.org/lod-am/id/feature/cd68f4ef-ee74-4db5-ab5b-04538f8ec17c> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Kurgan 2"@de,
@@ -10815,11 +10849,6 @@
     crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/fc763483-b27a-4753-88ae-780221edcfa6> ;
     skos:inScheme <https://w3id.org/lod-am/id/chronology/b36d1e22-bc37-48c2-b7b7-94b50e791a5e> .
 
-<https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/location> a crm:E53_Place,
-        geo:Feature ;
-    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> ;
-    geo:hasGeometry <https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/geometry> .
-
 <https://w3id.org/lod-am/id/site/7ba14b05-cf5c-4875-b5cb-1af6b3550d92> a crm:E27_Site ;
     rdfs:label "Ozni"@en,
         "ოზნი"@ka ;
@@ -10878,6 +10907,11 @@
     crm:P3_has_note "3rd millennium BC (Gambashidze et al. 2010)" ;
     crm:P4_has_time-span <https://w3id.org/lod-am/id/period/a380cf66-92e5-48f6-a8b4-98b2c7f9b792/time_span> ;
     skos:inScheme <https://w3id.org/lod-am/id/chronology/b36d1e22-bc37-48c2-b7b7-94b50e791a5e> .
+
+<https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/043152d2-9bdc-483c-9efe-ae25039f858d/geometry> .
 
 <https://w3id.org/lod-am/id/site/772bf9b5-d7dc-436a-a7e8-b587e7b75db7/location> a crm:E53_Place,
         geo:Feature ;

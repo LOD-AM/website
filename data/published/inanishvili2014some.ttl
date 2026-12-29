@@ -39,8 +39,8 @@
 
 <https://w3id.org/lod-am/id/analysis/c34d3dd1-d4e6-418b-98fe-7ff81861dd53> a afp:AFP_0002680,
         crm:E7_Activity ;
-    rdfs:label "Chemische Analyse von Haken (Nr. Geo-69/1, Orchosani)"@de,
-        "Chemical analysis of Hook (no. Geo-69/1, Orchosani)"@en ;
+    rdfs:label "Chemische Analyse von Hacke (Nr. Geo-69/1, Orchosani)"@de,
+        "Chemical analysis of Hoe (no. Geo-69/1, Orchosani)"@en ;
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c34d3dd1-d4e6-418b-98fe-7ff81861dd53/ag>,
         <https://w3id.org/lod-am/id/analysis/c34d3dd1-d4e6-418b-98fe-7ff81861dd53/as>,
         <https://w3id.org/lod-am/id/analysis/c34d3dd1-d4e6-418b-98fe-7ff81861dd53/bi>,
@@ -224,20 +224,20 @@
     skos:prefLabel "Kaukasus Stufen"@de,
         "Caucasus periods"@en .
 
-<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
-    rdfs:label "Kura-Arax"@de,
-        "Kura-Arax"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
-
 <https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231> a crm:E22_Human-Made_Object ;
-    rdfs:label "Haken (Nr. Geo-69/1, Orchosani)"@de,
-        "Hook (no. Geo-69/1, Orchosani)"@en ;
-    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231/old_identifier> ;
-    crm:P2_has_type <https://w3id.org/lod-am/id/type/4a3da0df-a0fb-49ec-bc6e-d7f13301e4ab> ;
+    rdfs:label "Hacke (Nr. Geo-69/1, Orchosani)"@de,
+        "Hoe (no. Geo-69/1, Orchosani)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/285371e3-a9c0-44de-a8ab-f6dc06f09c21> ;
     crm:P3_has_note "Hacke" ;
     crm:P45_consists_of aat:300241441 ;
     crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9da4ad71-7648-4762-b888-52395a51c6cb/location> ;
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a505651d-10f6-4abe-bba4-ba2eb4cf95af> .
+
+<https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "თოხი" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
 
 <https://w3id.org/lod-am/id/find/1ee40e7e-cda5-4b22-9794-ab5cb0f44231/old_identifier> a crm:E42_Identifier ;
     crm:P190_has_symbolic_content "Geo-69/1" ;
@@ -273,6 +273,30 @@
     crm:P79_beginning_is_qualified_by "-3600" ;
     crm:P80_end_is_qualified_by "-2500" .
 
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IV"@de,
+        "Pulur Höyük IV"@en ;
+    crm:P3_has_note "Late Chalcolithic, Karaz culture; radiocarbon date 3346–3091 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3346" ;
+    crm:P80_end_is_qualified_by "-3091" .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IIIa"@de,
+        "Pulur Höyük IIIa"@en ;
+    crm:P3_has_note "Early Bronze Age I, Karaz culture; radiocarbon date 3026–2902 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3026" ;
+    crm:P80_end_is_qualified_by "-2902" .
+
 <https://w3id.org/lod-am/id/pub/a505651d-10f6-4abe-bba4-ba2eb4cf95af> a fabio:Book,
         crm:E31_Document ;
     dc:contributor "Gambasidze, Irine" ;
@@ -286,6 +310,18 @@
     dc:contributor "Narimanishvili, Goderdzi; Kvachadze, Marine; Puturidze, Marina; Shanshashvili, Nino" ;
     dcterms:title "Problems of Early Metal Age Archaeology of Caucasus and Anatolia: Proceedings of the international conference, 19–23 November 2014, Georgia" ;
     fabio:hasPublicationYear "2014"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.48146/odusobiad.1811808" ;
+    prism:issueIdentifier "3" ;
+    prism:pageRange "article 5" ;
+    prism:publicationName "ODÜSOBİAD" ;
+    prism:volume "16" ;
+    dc:creator "Akarsu, R.; Durukan, A." ;
+    dcterms:identifier "akarsu2026pulur" ;
+    dcterms:title "Evaluation of metal artifacts belonging to the Karaz culture and the Late Bronze Age / Early Iron Age found in the Pulur Höyük excavations" ;
+    fabio:hasPublicationYear "2026"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -316,28 +352,20 @@
     crm:P190_has_symbolic_content "Samschwilde" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
 
+<https://w3id.org/lod-am/id/type/285371e3-a9c0-44de-a8ab-f6dc06f09c21> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> ;
+    skos:closeMatch aat:300024329 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Hacke"@de,
+        "hoe"@en .
+
 <https://w3id.org/lod-am/id/type/4343f447-9ceb-4727-8bf7-ba1b16d5001a> a crm:E55_Type,
         skos:Concept ;
     skos:broadMatch aat:300037204 ;
     skos:inScheme <https://w3id.org/lod-am/id/typology> ;
     skos:prefLabel "Lanzen und andere Spitzen"@de,
         "spearheads and other points"@en ;
-    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
-
-<https://w3id.org/lod-am/id/type/4a3da0df-a0fb-49ec-bc6e-d7f13301e4ab> a crm:E55_Type,
-        skos:Concept ;
-    skos:broader <https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> ;
-    skos:closeMatch aat:300400821 ;
-    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
-    skos:prefLabel "Haken"@de,
-        "hook"@en .
-
-<https://w3id.org/lod-am/id/type/4c196761-59b7-4876-9473-e1c831020983> a crm:E55_Type,
-        skos:Concept ;
-    skos:broadMatch aat:300024841 ;
-    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
-    skos:prefLabel "Pfrieme, Meißel und andere Geräte"@de,
-        "awls, chisels and other tools"@en ;
     skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
 
 <https://w3id.org/lod-am/id/type/515aead5-bad0-4eda-8531-6d626d25d7cb> a crm:E55_Type,
@@ -362,6 +390,14 @@
     skos:prefLabel "Palmelaspitze oder Pfeilspitze, unbestimmt"@de,
         "Palmela point or arrowhead, unspecified"@en .
 
+<https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024662 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Äxte und Beile"@de,
+        "axes and adzes"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
 <https://w3id.org/lod-am/id/analysis/64676545-07a0-43c8-b4e5-36a318f13809/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Palmelaspitze oder Pfeilspitze, unbestimmt (Orchosani)"@de,
@@ -369,13 +405,18 @@
 
 <https://w3id.org/lod-am/id/analysis/c34d3dd1-d4e6-418b-98fe-7ff81861dd53/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
-    rdfs:label "Probe von Haken (Nr. Geo-69/1, Orchosani)"@de,
-        "Sample from Hook (no. Geo-69/1, Orchosani)"@en .
+    rdfs:label "Probe von Hacke (Nr. Geo-69/1, Orchosani)"@de,
+        "Sample from Hoe (no. Geo-69/1, Orchosani)"@en .
 
 <https://w3id.org/lod-am/id/analysis/f21bbcc1-ae40-4f04-8ef7-67b32f2bdfe8/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Unbekannt (Samshvilde)"@de,
         "Sample from Unknown (Samshvilde)"@en .
+
+<https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> ;
+    skos:prefLabel "Pulur Höyük, nach Akarsu & Durukan 2026"@de,
+        "Pulur Höyük, after Akarsu & Durukan 2026"@en .
 
 <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> a crm:E53_Place,
         geo:Feature ;
@@ -387,6 +428,13 @@
         geo:Feature ;
     crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> ;
     geo:hasGeometry <https://w3id.org/lod-am/id/site/eb689853-1de6-486e-bf85-81511884997e/geometry> .
+
+<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
+    rdfs:label "Kura-Arax"@de,
+        "Kura-Arax"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>,
+        <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc>,
+        <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> .
 
 <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> a crm:E4_Period ;
     rdfs:label "Kura-Arax"@de,

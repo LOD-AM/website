@@ -128,11 +128,6 @@
         "Early Kurgan culture (Martkopi–Bedeni)"@en ;
     crm:P9_consists_of <https://w3id.org/lod-am/id/period/0873a3ac-a577-4150-85a2-c060dfe69c55> .
 
-<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
-    rdfs:label "Kura-Arax"@de,
-        "Kura-Arax"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
-
 <https://w3id.org/lod-am/id/feature/c0ef1039-6b77-44d0-9fd7-f1d9d674d02e> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Kurgan 1"@de,
@@ -163,12 +158,48 @@
     crm:P79_beginning_is_qualified_by "-3600" ;
     crm:P80_end_is_qualified_by "-2500" .
 
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IV"@de,
+        "Pulur Höyük IV"@en ;
+    crm:P3_has_note "Late Chalcolithic, Karaz culture; radiocarbon date 3346–3091 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3346" ;
+    crm:P80_end_is_qualified_by "-3091" .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IIIa"@de,
+        "Pulur Höyük IIIa"@en ;
+    crm:P3_has_note "Early Bronze Age I, Karaz culture; radiocarbon date 3026–2902 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3026" ;
+    crm:P80_end_is_qualified_by "-2902" .
+
 <https://w3id.org/lod-am/id/pub/dd10c14e-340f-4886-bcee-b2822e5e6b94> a fabio:Book,
         crm:E31_Document ;
     dc:creator "Abesadze, Z. N." ;
     dcterms:identifier "Abesadze1969" ;
     dcterms:title "Metallproduktion im Transkaukaus im 3. Jahrtausend v.Chr." ;
     fabio:hasPublicationYear "1969"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.48146/odusobiad.1811808" ;
+    prism:issueIdentifier "3" ;
+    prism:pageRange "article 5" ;
+    prism:publicationName "ODÜSOBİAD" ;
+    prism:volume "16" ;
+    dc:creator "Akarsu, R.; Durukan, A." ;
+    dcterms:identifier "akarsu2026pulur" ;
+    dcterms:title "Evaluation of metal artifacts belonging to the Karaz culture and the Late Bronze Age / Early Iron Age found in the Pulur Höyük excavations" ;
+    fabio:hasPublicationYear "2026"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -237,6 +268,11 @@
     rdfs:label "Probe von Pfriem (Bakurtsikhe) (33)"@de,
         "Sample from Awl (Bakurtsikhe) (33)"@en .
 
+<https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> ;
+    skos:prefLabel "Pulur Höyük, nach Akarsu & Durukan 2026"@de,
+        "Pulur Höyük, after Akarsu & Durukan 2026"@en .
+
 <https://w3id.org/lod-am/id/period/0873a3ac-a577-4150-85a2-c060dfe69c55> a crm:E4_Period ;
     rdfs:label "Frühe Kurganzeit (Martkopi–Bedeni)"@de,
         "Early Kurgan period (Martkopi–Bedeni)"@en ;
@@ -260,4 +296,11 @@
     dcterms:identifier "abesadze1989kakhetis" ;
     dcterms:title "კახეთის ადრეული ხანის ყორღანებში მოპოვებული ლითონის ნივთების ქიმიური შედგენილობის შესწავლისთვის" ;
     fabio:hasPublicationYear "1989"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
+    rdfs:label "Kura-Arax"@de,
+        "Kura-Arax"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>,
+        <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc>,
+        <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> .
 
