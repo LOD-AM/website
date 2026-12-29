@@ -55,6 +55,7 @@ jobs:
           printf '\n---\n_Opened by `.github/workflows/data-release.yml`._\n' >> "$RUNNER_TEMP/pr.md"
 
       - name: Commit
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -63,6 +64,20 @@ jobs:
           git commit --quiet -m "Data release: changelog entry and AAT labels" \
             -m "Added by .github/workflows/data-release.yml (website#21) on top of the triplestore's push."
           git push --quiet origin "HEAD:refs/heads/data-release"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # While a data release pull request is open, the triplestore's push itself starts build.yml, which
+      # must fail on a new publication: its changelog entry only comes with the commit above. Cancelled,
+      # not made to pass: "build" is a required check. The last step builds the complete branch.
+      - name: Cancel the build of the triplestore's commit
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true   # already finished: nothing to cancel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list --workflow build.yml --event pull_request --commit "$GITHUB_SHA" --json databaseId,status \
+            --jq '.[] | select(.status != "completed") | .databaseId' |
+            while read -r id; do gh run cancel "$id"; done
 
       # Needs: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
       - name: Pull request
