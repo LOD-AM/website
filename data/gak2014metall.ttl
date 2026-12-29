@@ -3287,6 +3287,11 @@
     skos:prefLabel "Frühbronzezeit des nordwestlichen Schwarzmeergebiets, nach Ivanova"@de,
         "Early Bronze Age of the north-western Black Sea region, after Ivanova"@en .
 
+<https://w3id.org/lod-am/id/chronology/7579a302-78b8-4e70-b60c-e3b77990a2ad> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038> ;
+    skos:prefLabel "Oltenien, nach Preda-Bălănică et al. 2023"@de,
+        "Oltenia, after Preda-Bălănică et al. 2023"@en .
+
 <https://w3id.org/lod-am/id/chronology/bf8e5ecd-040a-41fb-81f9-2dcfe7f4e889> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/6bbd2065-78ca-4d63-baa1-d1752e45e70e> ;
     skos:prefLabel "Egorlyk-Kalaus-Zwischenstromland, nach Gak & Kalmykov 2014"@de,
@@ -4344,6 +4349,18 @@
     crm:P190_has_symbolic_content "ножи" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
 
+<https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626> a crm:E4_Period ;
+    rdfs:label "Yamnaya (Oltenien)"@de,
+        "Yamnaya (Oltenia)"@en ;
+    crm:P3_has_note "radiocarbon dates of two graves in mounds of Oltenia, 2906–2701 and 2893–2674 cal BC, rounded" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/7579a302-78b8-4e70-b60c-e3b77990a2ad> .
+
+<https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3000" ;
+    crm:P80_end_is_qualified_by "-2650" .
+
 <https://w3id.org/lod-am/id/period/0b077078-a9b2-4ddd-ad77-b9e3ea3aa67f/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-3300" ;
     crm:P80_end_is_qualified_by "-2800" .
@@ -4503,6 +4520,22 @@
     dcterms:identifier "gak2010latun" ;
     dcterms:title "Латунь Ергенинского могильника и ее историко-металлургический контекст" ;
     fabio:hasPublicationYear "2010"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "59" ;
+    prism:startingPage "9" ;
+    dc:creator "Preda-Bălănică, B. E.; Bâsceanu, M. C.; Olariu, B.; Ionescu, L.; Căminescu, M. M.; Boicea, M." ;
+    dcterms:identifier "preda2023oltenia" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038/book> ;
+    dcterms:title "Interdisciplinary approaches to Early Bronze Age burial mounds in Oltenia" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Diaconu, V.; Gafincu, A." ;
+    dcterms:title "The Bronze Age in Eastern Europe: multidisciplinary approaches 1" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -4706,7 +4739,8 @@
 <https://w3id.org/lod-am/id/analysis/1223b83e-c2f4-47ab-90c8-fe5760030a6e/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Ipatovo 5)"@de,
-        "Sample from Bead (Ipatovo 5)"@en .
+        "Sample from Bead (Ipatovo 5)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/14cacc5b-31ca-4705-8cb3-51d9a04f171b/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4716,12 +4750,14 @@
 <https://w3id.org/lod-am/id/analysis/222a4684-c06a-497e-8ea2-cf9607c8a686/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Griffzungen- oder Griffangeldolch (Rasshevatskiy 1)"@de,
-        "Sample from Flange-hilted or tanged dagger (Rasshevatskiy 1)"@en .
+        "Sample from Flange-hilted or tanged dagger (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/2e12ccf4-ce4f-4e57-863b-0be9defb2fee/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Ilinskiy 1)"@de,
-        "Sample from Pendant, unspecified (Ilinskiy 1)"@en .
+        "Sample from Pendant, unspecified (Ilinskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/432a267e-088a-41ea-a51e-b3d78b5a51d4/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4741,7 +4777,8 @@
 <https://w3id.org/lod-am/id/analysis/52b195ec-1933-4531-bcfd-385f9f56b20a/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Rasshevatskiy 1)"@de,
-        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en .
+        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/5ada09c1-fea5-4b7d-b0a5-091bbe7bb7cc/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4766,12 +4803,14 @@
 <https://w3id.org/lod-am/id/analysis/78d3787f-a283-49cb-b38e-21ec5f781899/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Ipatovo 5)"@de,
-        "Sample from Pendant, unspecified (Ipatovo 5)"@en .
+        "Sample from Pendant, unspecified (Ipatovo 5)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/7e42a6f5-a315-4f39-997c-43f5898031d0/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Spirale, Drahtspirale, Drahtring (Zolotarevka 1)"@de,
-        "Sample from Spiral, wire spiral, wire ring (Zolotarevka 1)"@en .
+        "Sample from Spiral, wire spiral, wire ring (Zolotarevka 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/888b118f-91b9-436a-b817-67c6f26f89f0/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4781,17 +4820,20 @@
 <https://w3id.org/lod-am/id/analysis/8c9e5ec2-b245-4760-9e98-7c5da7623999/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Ipatovo 5)"@de,
-        "Sample from Pendant, unspecified (Ipatovo 5)"@en .
+        "Sample from Pendant, unspecified (Ipatovo 5)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/968d6344-5381-4bdb-a27b-fde14618f468/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Krasnogvardeyskoye)"@de,
-        "Sample from Bead (Krasnogvardeyskoye)"@en .
+        "Sample from Bead (Krasnogvardeyskoye)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/982d43dd-8bba-48ea-98fb-39b2459dd50d/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Zolotarevka 1)"@de,
-        "Sample from Pin, special or unspecified form (Zolotarevka 1)"@en .
+        "Sample from Pin, special or unspecified form (Zolotarevka 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/99027a83-fc95-4967-9a8a-7f2d95ed6b93/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4811,12 +4853,14 @@
 <https://w3id.org/lod-am/id/analysis/9f367022-19ea-45e0-bad5-786144701909/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Rasshevatskiy 1)"@de,
-        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en .
+        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/a3193f40-d796-4459-9fbb-750487667fae/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Rasshevatskiy 1)"@de,
-        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en .
+        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/b00e5078-3d54-4c8e-99ab-ea0836ef1fcc/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4831,7 +4875,8 @@
 <https://w3id.org/lod-am/id/analysis/b3821e90-a246-4d47-8417-9e4de7575aad/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Rasshevatskiy 1)"@de,
-        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en .
+        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/b4170287-546c-4590-a327-b3fe97dd239d/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4851,7 +4896,8 @@
 <https://w3id.org/lod-am/id/analysis/c717dfe3-4b9e-418b-9490-72e2a35980b1/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Niet (kein Dolchniet) (Zolotarevka 1)"@de,
-        "Sample from Rivet (not a dagger rivet) (Zolotarevka 1)"@en .
+        "Sample from Rivet (not a dagger rivet) (Zolotarevka 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/ce205542-14dc-42a6-a0b8-3c6f3d2ce7bb/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4861,7 +4907,8 @@
 <https://w3id.org/lod-am/id/analysis/d1c6dad5-e438-4126-94b8-ba70145f90c6/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Yegorlyk–Kalaus interfluve)"@de,
-        "Sample from Bead (Yegorlyk–Kalaus interfluve)"@en .
+        "Sample from Bead (Yegorlyk–Kalaus interfluve)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/d3918170-18c7-4ab9-b71c-9979f6c1d639/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4881,7 +4928,8 @@
 <https://w3id.org/lod-am/id/analysis/e038b8af-96b9-4528-bf4c-809ba081cced/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Anhänger, unbestimmt (Rasshevatskiy 1)"@de,
-        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en .
+        "Sample from Pendant, unspecified (Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/e3b83846-855b-4617-94b5-733635825426/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4891,17 +4939,20 @@
 <https://w3id.org/lod-am/id/analysis/e5f5a1c2-bd92-44bc-be4f-d9bb0fa52864/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Ipatovo 5)"@de,
-        "Sample from Bead (Ipatovo 5)"@en .
+        "Sample from Bead (Ipatovo 5)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/eba40bde-3832-41ae-9cf0-91ad988978a3/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 49520, Rasshevatskiy 1)"@de,
-        "Sample from Pin, special or unspecified form (no. 49520, Rasshevatskiy 1)"@en .
+        "Sample from Pin, special or unspecified form (no. 49520, Rasshevatskiy 1)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/f150334b-e9d4-4e95-a557-6c29eeb61115/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Yegorlyk–Kalaus interfluve)"@de,
-        "Sample from Bead (Yegorlyk–Kalaus interfluve)"@en .
+        "Sample from Bead (Yegorlyk–Kalaus interfluve)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
 
 <https://w3id.org/lod-am/id/analysis/f2007b26-3580-4048-a9f1-8ac5321b02cc/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -5027,13 +5078,6 @@
     skos:prefLabel "Katakombenkulturen Kalmückiens und des unteren Don, nach Gak & Egorkov 2010 und Egorkov et al. 2005"@de,
         "Catacomb cultures of Kalmykia and the lower Don, after Gak & Egorkov 2010 and Egorkov et al. 2005"@en .
 
-<https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> a crm:E4_Period ;
-    rdfs:label "Yamnaya"@de,
-        "Yamnaya"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/ae8cbaef-40f2-4b28-a551-fe795684b2f2>,
-        <https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a>,
-        <https://w3id.org/lod-am/id/period/e9c9ae3e-b275-4887-a64d-4e0beb9d73c9> .
-
 <https://w3id.org/lod-am/id/feature/1a336582-0751-4f8f-9b5e-bad7d92c8f49> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
     rdfs:label "Grab 8"@de,
@@ -5091,6 +5135,14 @@
     skos:inScheme <https://w3id.org/lod-am/id/typology> ;
     skos:prefLabel "Ring, klein, offen, Draht"@de,
         "small open wire ring"@en .
+
+<https://w3id.org/lod-am/id/culture/c85fa030-3db2-4c70-844c-7e28082c350c> a crm:E4_Period ;
+    rdfs:label "Yamnaya"@de,
+        "Yamnaya"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/08f5135f-51e6-419c-8c6d-6074c6c40626>,
+        <https://w3id.org/lod-am/id/period/ae8cbaef-40f2-4b28-a551-fe795684b2f2>,
+        <https://w3id.org/lod-am/id/period/df7d2435-6ed8-4e1e-83ed-1898dcef748a>,
+        <https://w3id.org/lod-am/id/period/e9c9ae3e-b275-4887-a64d-4e0beb9d73c9> .
 
 <https://w3id.org/lod-am/id/feature/9f7ece9e-f041-4aeb-92b1-fdda4968fc97> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;

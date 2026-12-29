@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Akkadzeit bis Neusumerisch (Mesopotamien)",
+     "@language": "de"
+    },
+    {
+     "@value": "Akkadian to Neo-Sumerian (Mesopotamia)",
+     "@language": "en"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "range as printed; Akkadian: from Sargon to the end of Shudurul, lower Middle Chronology (Sallaberger & Schrakamp 2015, ARCANE III, table 39); early and late Akkadian are not separated, the printed phase is in the remarks of the find; Neo-Sumerian: from the end of the Akkadian period to the end of Ur III, lower Middle Chronology (Sallaberger & Schrakamp 2015, ARCANE III, table 39)"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7/time_span"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/80100a12-b4a6-4571-9257-20fceff18bce"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-2335"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-1995"
+    }
+   ]
+  }
+ ]
+}

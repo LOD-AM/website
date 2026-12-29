@@ -21,7 +21,7 @@
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/sample>;
     dcterms:identifier "22-3625";
     crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fc58de92-fd9b-417c-a3a9-09e00de16c76>;
-    crm:P3_has_note "mean of 2 points (one mean per object); as printed: 1: S 0.062, As 0.85, Cu 53.95 | 2: S 0.052, Fe 0.06, As 0.31, Cu 53.98; no mean of Fe: not detected in every one of the points; Si and total as printed: 1: 0.03, 54.89 | 2: 0.04, 54.44; low total: corroded";
+    crm:P3_has_note "point 1 of 2; Si and total as printed: 0.03, 54.89; low total: corroded";
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/68d80ef8-b4ec-435f-994b-39d8d16e99d6>.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/sampling> a crmsci:S2_Sample_Taking;
     crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/da64d59c-576d-4641-b25d-0b8081f7a778>;
@@ -32,7 +32,7 @@
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/as> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:27563;
-    qudt:numericValue 0.58;
+    qudt:numericValue 0.85;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/fe> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:18248;
@@ -48,7 +48,7 @@
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/s> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:26833;
-    qudt:numericValue 0.057;
+    qudt:numericValue 0.062;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/sb> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:30513;
@@ -59,4 +59,5 @@
     qudt:unit unit:PERCENT;
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/d1990299-5629-43a7-83a7-8a5ca420e01f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
-    rdfs:label "Probe von Pfriem (Nr. 945/1180, Sintashta, settlement (SP)) (22-3625)"@de, "Sample from Awl (no. 945/1180, Sintashta, settlement (SP)) (22-3625)"@en.
+    rdfs:label "Probe von Pfriem (Nr. 945/1180, Sintashta, settlement (SP)) (22-3625)"@de, "Sample from Awl (no. 945/1180, Sintashta, settlement (SP)) (22-3625)"@en;
+    crm:P2_has_type :measured_corrosion.

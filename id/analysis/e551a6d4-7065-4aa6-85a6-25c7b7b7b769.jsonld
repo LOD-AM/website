@@ -56,7 +56,7 @@
    ],
    "crm:P3_has_note": [
     {
-     "@value": "mean of 4 areas (one mean per object); as printed: T1: Cu 63.34, Fe 0.33, Pb 0.11, Sn 36.22 | T2: Cu 62.58, Fe 1.12, Sn 36.29 | T3: Cu 68.36, Sn 31.64 | T4: Cu 61.18, Fe 0.99, Sn 37.83; no mean of Fe, Pb: not detected in every one of the areas; surface: the authors think that the tablet may be tinned, so the tin may not be that of the alloy"
+     "@value": "area 1 of 4 (T1); surface: the authors think that the tablet may be tinned, so the tin may not be that of the alloy"
     }
    ],
    "crm:P70i_is_documented_in": [
@@ -106,22 +106,22 @@
   {
    "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/fe",
    "@type": [
-    "afr:AFR_0002099",
-    "crm:E54_Dimension"
+    "afr:AFR_0002099"
    ],
    "afx:AFX_0002816": [
     {
      "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
     }
    ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.33",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
    "qudt:unit": [
     {
      "@id": "http://qudt.org/vocab/unit#PERCENT"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/not_detected"
     }
    ]
   },
@@ -150,22 +150,22 @@
   {
    "@id": "https://w3id.org/lod-am/id/analysis/e551a6d4-7065-4aa6-85a6-25c7b7b7b769/pb",
    "@type": [
-    "afr:AFR_0002099",
-    "crm:E54_Dimension"
+    "afr:AFR_0002099"
    ],
    "afx:AFX_0002816": [
     {
      "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
     }
    ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.11",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
    "qudt:unit": [
     {
      "@id": "http://qudt.org/vocab/unit#PERCENT"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/not_detected"
     }
    ]
   },
@@ -181,7 +181,7 @@
    ],
    "qudt:numericValue": [
     {
-     "@value": "35.495",
+     "@value": "36.22",
      "@type": "http://www.w3.org/2001/XMLSchema#decimal"
     }
    ],
@@ -227,6 +227,11 @@
     {
      "@value": "Sample from Inscribed tablet (Boğazköy)",
      "@language": "en"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/measured_surface"
     }
    ]
   }

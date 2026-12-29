@@ -1,0 +1,41 @@
+# Lead isotope analysis TR-8/209 of Casting residue, sprue, slag (no. TR-8/209, Arslantepe)
+# https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse TR-8/209 von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/209, Arslantepe)"@de, "Lead isotope analysis TR-8/209 of Casting residue, sprue, slag (no. TR-8/209, Arslantepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/sample>;
+    dcterms:identifier "TR-8/209";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>;
+    crm:P3_has_note "Table 9";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/acded39b-b1c9-4a8f-a468-2559a43bd62d>.
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4d54d6aa-456a-4c60-9288-620a9fc6d197>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/sample>.
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.05301.
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8312.
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0692.
+<https://w3id.org/lod-am/id/analysis/ca29a26c-2c96-41af-97e8-9c7abd2939ee/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. TR-8/209, Arslantepe) (TR-8/209)"@de, "Sample from Casting residue, sprue, slag (no. TR-8/209, Arslantepe) (TR-8/209)"@en.

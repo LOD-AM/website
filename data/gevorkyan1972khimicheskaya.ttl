@@ -121,8 +121,8 @@
 
 <https://w3id.org/lod-am/id/analysis/356d6d36-efc5-4bfa-b5d8-e7aed39059cc> a afp:AFP_0000527,
         crm:E7_Activity ;
-    rdfs:label "Chemische Analyse 9583 von Plastik, Luristantrense, Standarte (Nr. 2007/126, Lchashen)"@de,
-        "Chemical analysis 9583 of Figurine, Luristan horse bit, standard (no. 2007/126, Lchashen)"@en ;
+    rdfs:label "Chemische Analyse 9583 von Figurine (Nr. 2007/126, Lchashen)"@de,
+        "Chemical analysis 9583 of Figurine (no. 2007/126, Lchashen)"@en ;
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/356d6d36-efc5-4bfa-b5d8-e7aed39059cc/ag>,
         <https://w3id.org/lod-am/id/analysis/356d6d36-efc5-4bfa-b5d8-e7aed39059cc/as>,
         <https://w3id.org/lod-am/id/analysis/356d6d36-efc5-4bfa-b5d8-e7aed39059cc/au>,
@@ -3535,6 +3535,11 @@
     qudt:unit unit:PERCENT ;
     crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
 
+<https://w3id.org/lod-am/id/chronology/17a12442-ce9d-4b2b-80ac-903f1eb67b8a> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/ff6d6c22-ddcc-4363-b7aa-7f49af702d46> ;
+    skos:prefLabel "Mittelbronzezeit Armeniens, nach Lindsay et al. 2022"@de,
+        "Middle Bronze Age of Armenia, after Lindsay et al. 2022"@en .
+
 <https://w3id.org/lod-am/id/chronology/379790da-4e66-440a-84f8-0e1eca8babef> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> ;
     skos:prefLabel "Kaukasus Stufen"@de,
@@ -3544,16 +3549,6 @@
     rdfs:label "Ltschaschen-Mezamor"@de,
         "Lchashen–Metsamor"@en ;
     crm:P9_consists_of <https://w3id.org/lod-am/id/period/b948a1f4-657e-493d-a257-4d511cec0f6a> .
-
-<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
-    rdfs:label "Kura-Arax"@de,
-        "Kura-Arax"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184> .
-
-<https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> a crm:E4_Period ;
-    rdfs:label "Mittelbronzezeit (Südkaukasus)"@de,
-        "Middle Bronze Age (southern Caucasus)"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7> .
 
 <https://w3id.org/lod-am/id/find/0d3e3ed0-c988-48f4-92bd-97bd1e003982> a crm:E22_Human-Made_Object ;
     rdfs:label "Keulenkopf (Nr. 2009/88, Lchashen)"@de,
@@ -3906,8 +3901,8 @@
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
 <https://w3id.org/lod-am/id/find/6ab077da-cf39-4540-b427-59b269d2d7a2> a crm:E22_Human-Made_Object ;
-    rdfs:label "Plastik, Luristantrense, Standarte (Nr. 2007/126, Lchashen)"@de,
-        "Figurine, Luristan horse bit, standard (no. 2007/126, Lchashen)"@en ;
+    rdfs:label "Figurine (Nr. 2007/126, Lchashen)"@de,
+        "Figurine (no. 2007/126, Lchashen)"@en ;
     crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/6ab077da-cf39-4540-b427-59b269d2d7a2/drawing_number>,
         <https://w3id.org/lod-am/id/find/6ab077da-cf39-4540-b427-59b269d2d7a2/object_name_as_reported>,
         <https://w3id.org/lod-am/id/find/6ab077da-cf39-4540-b427-59b269d2d7a2/old_identifier> ;
@@ -4461,13 +4456,61 @@
     crm:P79_beginning_is_qualified_by "-2000" ;
     crm:P80_end_is_qualified_by "-1500" .
 
+<https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b> a crm:E4_Period ;
+    rdfs:label "Mittelbronzezeit (Armenien)"@de,
+        "Middle Bronze Age (Armenia)"@en ;
+    crm:P3_has_note "c. 2200–1500 BC (Kasakh Valley Archaeological Survey, Lindsay et al. 2022, American Journal of Archaeology 126, 261–303)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/17a12442-ce9d-4b2b-80ac-903f1eb67b8a> .
+
+<https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2200" ;
+    crm:P80_end_is_qualified_by "-1500" .
+
 <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-3600" ;
     crm:P80_end_is_qualified_by "-2500" .
 
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IV"@de,
+        "Pulur Höyük IV"@en ;
+    crm:P3_has_note "Late Chalcolithic, Karaz culture; radiocarbon date 3346–3091 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3346" ;
+    crm:P80_end_is_qualified_by "-3091" .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> a crm:E4_Period ;
+    rdfs:label "Pulur Höyük IIIa"@de,
+        "Pulur Höyük IIIa"@en ;
+    crm:P3_has_note "Early Bronze Age I, Karaz culture; radiocarbon date 3026–2902 cal BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> .
+
+<https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3026" ;
+    crm:P80_end_is_qualified_by "-2902" .
+
 <https://w3id.org/lod-am/id/period/b948a1f4-657e-493d-a257-4d511cec0f6a/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-1500" ;
     crm:P80_end_is_qualified_by "-1150" .
+
+<https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.48146/odusobiad.1811808" ;
+    prism:issueIdentifier "3" ;
+    prism:pageRange "article 5" ;
+    prism:publicationName "ODÜSOBİAD" ;
+    prism:volume "16" ;
+    dc:creator "Akarsu, R.; Durukan, A." ;
+    dcterms:identifier "akarsu2026pulur" ;
+    dcterms:title "Evaluation of metal artifacts belonging to the Karaz culture and the Late Bronze Age / Early Iron Age found in the Pulur Höyük excavations" ;
+    fabio:hasPublicationYear "2026"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -4480,6 +4523,14 @@
     dcterms:publisher "Nature Publishing Group UK London" ;
     dcterms:title "Ancient human genome-wide data from a 3000-year interval in the Caucasus corresponds with eco-geographic regions" ;
     fabio:hasPublicationYear "2019"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/ff6d6c22-ddcc-4363-b7aa-7f49af702d46> a fabio:Book,
+        crm:E31_Document ;
+    dc:creator "Геворкян, Арам Цолакович" ;
+    dcterms:identifier "gevorkyan1980" ;
+    dcterms:publisher "Издательство Академии Наук армянской ССР" ;
+    dcterms:title "Из истории древнейшей металлургии армянского нагорья" ;
+    fabio:hasPublicationYear "1980"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> a crm:E53_Place,
         geo:Feature ;
@@ -4621,9 +4672,10 @@
 <https://w3id.org/lod-am/id/type/c4ad5520-b877-4e7b-add8-5374acc22d8e> a crm:E55_Type,
         skos:Concept ;
     skos:broader <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> ;
+    skos:closeMatch aat:300047455 ;
     skos:inScheme <https://w3id.org/lod-am/id/typology> ;
-    skos:prefLabel "Plastik, Luristantrense, Standarte"@de,
-        "figurine, Luristan horse bit, standard"@en .
+    skos:prefLabel "Figurine"@de,
+        "figurine"@en .
 
 <https://w3id.org/lod-am/id/type/e07c341a-51fe-9d96-191b-353f287af14b> a crm:E55_Type,
         skos:Concept ;
@@ -4663,8 +4715,8 @@
 
 <https://w3id.org/lod-am/id/analysis/356d6d36-efc5-4bfa-b5d8-e7aed39059cc/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
-    rdfs:label "Probe von Plastik, Luristantrense, Standarte (Nr. 2007/126, Lchashen) (9583)"@de,
-        "Sample from Figurine, Luristan horse bit, standard (no. 2007/126, Lchashen) (9583)"@en .
+    rdfs:label "Probe von Figurine (Nr. 2007/126, Lchashen) (9583)"@de,
+        "Sample from Figurine (no. 2007/126, Lchashen) (9583)"@en .
 
 <https://w3id.org/lod-am/id/analysis/3ea1c2aa-e0ac-49e2-bd0d-a1ca876ef45a/sample> a afm:AFM_0001099,
         crmsci:S13_Sample ;
@@ -4846,10 +4898,21 @@
     rdfs:label "Probe von Pferdegeschirr, Rad usw. (Nr. 2009/433, Lchashen) (9591)"@de,
         "Sample from Horse harness, wheel etc. (no. 2009/433, Lchashen) (9591)"@en .
 
+<https://w3id.org/lod-am/id/chronology/26c3cb32-cf74-4eaf-add7-839d4ff03876> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> ;
+    skos:prefLabel "Pulur Höyük, nach Akarsu & Durukan 2026"@de,
+        "Pulur Höyük, after Akarsu & Durukan 2026"@en .
+
 <https://w3id.org/lod-am/id/chronology/eb979876-0d78-41c3-85fc-98a764fdbdd0> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/1eb5a4e9-a232-40f9-a458-c3707ae5c6f2> ;
     skos:prefLabel "Ltschaschen, nach Gevorkjan 1972"@de,
         "Lchashen, after Gevorkyan 1972"@en .
+
+<https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> a crm:E4_Period ;
+    rdfs:label "Mittelbronzezeit (Südkaukasus)"@de,
+        "Middle Bronze Age (southern Caucasus)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7>,
+        <https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b> .
 
 <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7> a crm:E4_Period ;
     rdfs:label "Ltschaschen, Mittelbronzezeit"@de,
@@ -4941,6 +5004,13 @@
     skos:prefLabel "Äxte und Beile"@de,
         "axes and adzes"@en ;
     skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/culture/2f51305f-ae71-4488-a81a-827a738e4849> a crm:E4_Period ;
+    rdfs:label "Kura-Arax"@de,
+        "Kura-Arax"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>,
+        <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc>,
+        <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> .
 
 <https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> a crm:E55_Type,
         skos:Concept ;

@@ -18,7 +18,7 @@
     rdfs:label "Chemische Analyse von Kegelkopfnadel (Nr. 7020, Hüseyindede)"@de, "Chemical analysis of Conical-headed pin (no. 7020, Hüseyindede)"@en;
     afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/ag>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/as>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/au>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/bi>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/co>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/fe>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/ni>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/pb>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/sb>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/sn>, <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/zn>;
     afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/sample>;
-    crm:P3_has_note "mean of 3 readings (one mean per object); as printed: Pin/shaft point 1: Cu 87.14, As 0.47, Ni 12.11, Co 0.06, Fe 0.23 | Pin/shaft point 2: Cu 86.90, As 0.56, Ni 12.36, Co 0.06, Fe 0.21 | Pin/shaft point 3: Cu 89.28, As 0.61, Ni 8.76, Co 0.28, Fe 0.96, Ag 0.06; no mean of Ag: not detected in every one of the readings; point 3 looks like the readings of 7019, and the text says that each pin was measured at two points; kept as printed";
+    crm:P3_has_note "reading 1 of 3 (Pin/shaft point 1); point 3 looks like the readings of 7019, and the text says that each pin was measured at two points; kept as printed";
     crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/925b9077-07c6-4d49-beea-ea60b82eefdb>.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/sampling> a crmsci:S2_Sample_Taking;
     crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a502fd40-9355-4250-8891-559501e12ec1>;
@@ -29,7 +29,7 @@
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/as> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:27563;
-    qudt:numericValue 0.5467;
+    qudt:numericValue 0.47;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/au> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:29287;
@@ -41,15 +41,15 @@
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/co> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:27638;
-    qudt:numericValue 0.1333;
+    qudt:numericValue 0.06;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/fe> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:18248;
-    qudt:numericValue 0.4667;
+    qudt:numericValue 0.23;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/ni> a afr:AFR_0002099;
     afx:AFX_0002816 chebi:28112;
-    qudt:numericValue 11.0767;
+    qudt:numericValue 12.11;
     qudt:unit unit:PERCENT.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/pb> a afr:AFR_0002099, crm:E54_Dimension;
     afx:AFX_0002816 chebi:25016;
@@ -68,4 +68,5 @@
     qudt:unit unit:PERCENT;
     crm:P2_has_type :not_detected.
 <https://w3id.org/lod-am/id/analysis/abc9d3de-cbf3-4243-b0d0-30e597e6c5fa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
-    rdfs:label "Probe von Kegelkopfnadel (Nr. 7020, Hüseyindede)"@de, "Sample from Conical-headed pin (no. 7020, Hüseyindede)"@en.
+    rdfs:label "Probe von Kegelkopfnadel (Nr. 7020, Hüseyindede)"@de, "Sample from Conical-headed pin (no. 7020, Hüseyindede)"@en;
+    crm:P2_has_type :measured_surface.

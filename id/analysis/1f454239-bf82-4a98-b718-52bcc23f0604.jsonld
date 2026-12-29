@@ -73,7 +73,7 @@
    ],
    "crm:P3_has_note": [
     {
-     "@value": "mean of 2 points (one mean per object); as printed: 1: S 0.052, Fe 0.06, Sn 3.55, Cu 80.75 | 2: S 0.110, Cu 67.32; no mean of Fe, Sn: not detected in every one of the points; Si and total as printed: 1: 0.09, 84.50 | 2: 0.03, 67.46; low total: corroded"
+     "@value": "point 1 of 2; Si and total as printed: 0.09, 84.50; low total: corroded"
     }
    ],
    "crm:P70i_is_documented_in": [
@@ -145,22 +145,22 @@
   {
    "@id": "https://w3id.org/lod-am/id/analysis/1f454239-bf82-4a98-b718-52bcc23f0604/fe",
    "@type": [
-    "afr:AFR_0002099",
-    "crm:E54_Dimension"
+    "afr:AFR_0002099"
    ],
    "afx:AFX_0002816": [
     {
      "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
     }
    ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.06",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
    "qudt:unit": [
     {
      "@id": "http://qudt.org/vocab/unit#PERCENT"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/not_detected"
     }
    ]
   },
@@ -220,7 +220,7 @@
    ],
    "qudt:numericValue": [
     {
-     "@value": "0.081",
+     "@value": "0.052",
      "@type": "http://www.w3.org/2001/XMLSchema#decimal"
     }
    ],
@@ -255,22 +255,22 @@
   {
    "@id": "https://w3id.org/lod-am/id/analysis/1f454239-bf82-4a98-b718-52bcc23f0604/sn",
    "@type": [
-    "afr:AFR_0002099",
-    "crm:E54_Dimension"
+    "afr:AFR_0002099"
    ],
    "afx:AFX_0002816": [
     {
      "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
     }
    ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.55",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
    "qudt:unit": [
     {
      "@id": "http://qudt.org/vocab/unit#PERCENT"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/not_detected"
     }
    ]
   },
@@ -288,6 +288,11 @@
     {
      "@value": "Sample from Metal pin, metal rod (Korkino 1) (22-3564)",
      "@language": "en"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/measured_corrosion"
     }
    ]
   }
