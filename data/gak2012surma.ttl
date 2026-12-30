@@ -2283,10 +2283,10 @@
     skos:prefLabel "nach Molodin et al. 2014"@de,
         "after Molodin et al. 2014"@en .
 
-<https://w3id.org/lod-am/id/culture/6fe0a1ec-0e89-48e5-a3c6-d693122ed37e> a crm:E4_Period ;
-    rdfs:label "Protokoban"@de,
-        "Proto-Koban"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/8bf56448-0266-4d9a-82c0-2fc4a5205b96> .
+<https://w3id.org/lod-am/id/chronology/cf079c07-7592-43a6-98a6-c687a8e3500a> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/cfa996b2-431f-4c3d-b5e0-4ec209d7dcbc> ;
+    skos:prefLabel "Koban-Kultur, nach Chshiev et al. 2025"@de,
+        "Koban culture, after Chshiev et al. 2025"@en .
 
 <https://w3id.org/lod-am/id/culture/8355d29c-c5e1-4fd4-b4cc-40b508374f31> a crm:E4_Period ;
     rdfs:label "Lola"@de,
@@ -3167,6 +3167,18 @@
     crm:P79_beginning_is_qualified_by "-2200" ;
     crm:P80_end_is_qualified_by "-1700" .
 
+<https://w3id.org/lod-am/id/period/9074b92d-b4c0-4c48-a627-3afc2414b627> a crm:E4_Period ;
+    rdfs:label "Protokoban (Adaidon)"@de,
+        "Proto-Koban (Adaidon)"@en ;
+    crm:P3_has_note "15th/14th to early 12th century BC (Chshiev et al. 2025); rounded" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/9074b92d-b4c0-4c48-a627-3afc2414b627/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/6fe0a1ec-0e89-48e5-a3c6-d693122ed37e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/cf079c07-7592-43a6-98a6-c687a8e3500a> .
+
+<https://w3id.org/lod-am/id/period/9074b92d-b4c0-4c48-a627-3afc2414b627/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1500" ;
+    crm:P80_end_is_qualified_by "-1150" .
+
 <https://w3id.org/lod-am/id/period/e12cb0b1-8de1-405d-9618-f491aa3c9617/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-1700" ;
     crm:P80_end_is_qualified_by "-1200" .
@@ -3212,6 +3224,19 @@
     dcterms:identifier "mimokhod2023kultury" ;
     dcterms:title "Культуры и культурогенез на востоке посткатакомбного мира" ;
     fabio:hasPublicationYear "2023"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/cfa996b2-431f-4c3d-b5e0-4ec209d7dcbc> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.17746/1563-0110.2025.53.1.083-089" ;
+    prism:endingPage "89" ;
+    prism:issueIdentifier "1" ;
+    prism:publicationName "Archaeology, Ethnology & Anthropology of Eurasia" ;
+    prism:startingPage "83" ;
+    prism:volume "53" ;
+    dc:creator "Chshiev, V. T.; Magkoev, T. T.; Tvauri, I. V.; Totoeva, B. A." ;
+    dcterms:identifier "chshiev2025antimony" ;
+    dcterms:title "Antimony Ornaments, Votive and Ritual Items of the Koban Culture (Adaidon, Elkhotovo)" ;
+    fabio:hasPublicationYear "2025"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/pub/fdfaeb5f-90b1-40ea-8b85-7ca682385b8a> a fabio:JournalArticle,
         crm:E31_Document ;
@@ -3651,6 +3676,12 @@
         crmsci:S13_Sample ;
     rdfs:label "Probe von Perle (Nevinnomysskiy 1)"@de,
         "Sample from Bead (Nevinnomysskiy 1)"@en .
+
+<https://w3id.org/lod-am/id/culture/6fe0a1ec-0e89-48e5-a3c6-d693122ed37e> a crm:E4_Period ;
+    rdfs:label "Protokoban"@de,
+        "Proto-Koban"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/8bf56448-0266-4d9a-82c0-2fc4a5205b96>,
+        <https://w3id.org/lod-am/id/period/9074b92d-b4c0-4c48-a627-3afc2414b627> .
 
 <https://w3id.org/lod-am/id/culture/733a5c9f-761e-4994-ab65-822bff1db1b4> a crm:E4_Period ;
     rdfs:label "Maykop"@de,

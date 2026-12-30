@@ -1,0 +1,62 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/42de24b3-7ffe-420c-9b47-911da1123bb4",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Alalach, Periode 3",
+     "@language": "de"
+    },
+    {
+     "@value": "Alalakh, Period 3",
+     "@language": "en"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "from the destruction of the palace of Level IV about 1400 BC to the Hittite takeover about 1330 BC"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/42de24b3-7ffe-420c-9b47-911da1123bb4/time_span"
+    }
+   ],
+   "crm:P9i_forms_part_of": [
+    {
+     "@id": "https://w3id.org/lod-am/id/culture/1de8ae8e-87ec-40d4-b230-d373d4c3047b"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/509bdc8b-4d05-4671-8f03-4d6ae7cfafb2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/42de24b3-7ffe-420c-9b47-911da1123bb4/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-1400"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-1330"
+    }
+   ]
+  }
+ ]
+}
