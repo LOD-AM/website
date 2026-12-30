@@ -8136,6 +8136,16 @@
     skos:prefLabel "Frühbronzezeit am Oberen Tigris, nach Gökce et al. 2024"@de,
         "Early Bronze Age of the Upper Tigris, after Gökce et al. 2024"@en .
 
+<https://w3id.org/lod-am/id/chronology/58af328e-b7f3-48ee-bd37-82ffe4deeba7> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/f7df08b1-84dc-49e4-b380-0a9d93ec15dd> ;
+    skos:prefLabel "Başur Höyük, nach Wengrow et al. 2025"@de,
+        "Başur Höyük, after Wengrow et al. 2025"@en .
+
+<https://w3id.org/lod-am/id/chronology/5f1e8588-d4b1-4774-916a-322998ec4975> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/2d0ddf3f-6c87-40e3-b77a-ad2ad7a102f0> ;
+    skos:prefLabel "Dscherablus Tahtani, nach Shortland 2002"@de,
+        "Jerablus Tahtani, after Shortland 2002"@en .
+
 <https://w3id.org/lod-am/id/chronology/c3a14de2-c9ad-4ffa-a5b6-73d4fab96cf4> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/2c5c6902-794a-4239-9829-4315091425a6> ;
     skos:prefLabel "Hacınebi, nach Özbal et al. 1999"@de,
@@ -9437,6 +9447,18 @@
     crm:P79_beginning_is_qualified_by "-2500" ;
     crm:P80_end_is_qualified_by "-2100" .
 
+<https://w3id.org/lod-am/id/period/6abbe6d4-dc89-419e-ab3a-b23fc4a9a256> a crm:E4_Period ;
+    rdfs:label "Grab 787 (Dscherablus Tahtani)"@de,
+        "Tomb 787 (Jerablus Tahtani)"@en ;
+    crm:P3_has_note "Area IV, Level 4: about the time of the Bead Level of Nineveh, 2500–2300 BC in the paper" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/6abbe6d4-dc89-419e-ab3a-b23fc4a9a256/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/5f1e8588-d4b1-4774-916a-322998ec4975> .
+
+<https://w3id.org/lod-am/id/period/6abbe6d4-dc89-419e-ab3a-b23fc4a9a256/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2500" ;
+    crm:P80_end_is_qualified_by "-2300" .
+
 <https://w3id.org/lod-am/id/period/6ef10e8d-53f9-4502-a52b-fbcb09998ee4/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2000" ;
     crm:P80_end_is_qualified_by "-1750" .
@@ -9480,6 +9502,18 @@
 <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-2900" ;
     crm:P80_end_is_qualified_by "-2750" .
+
+<https://w3id.org/lod-am/id/period/8474a840-1eb0-4112-8da2-dea41b7ce44f> a crm:E4_Period ;
+    rdfs:label "Başur Höyük, Frühbronzezeit I"@de,
+        "Başur Höyük, Early Bronze Age I"@en ;
+    crm:P3_has_note "graves of the Early Bronze Age I, 3100–2800 cal BC (Wengrow et al. 2025, Cambridge Archaeological Journal 35, https://doi.org/10.1017/S0959774324000398); the thesis has 3100–2900 and 3000–2750 BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/8474a840-1eb0-4112-8da2-dea41b7ce44f/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/8b9eb484-3821-415f-8847-d15ba11c9a73> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/58af328e-b7f3-48ee-bd37-82ffe4deeba7> .
+
+<https://w3id.org/lod-am/id/period/8474a840-1eb0-4112-8da2-dea41b7ce44f/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3100" ;
+    crm:P80_end_is_qualified_by "-2800" .
 
 <https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d> a crm:E4_Period ;
     rdfs:label "Tell Halawa B, Schicht 1"@de,
@@ -9630,6 +9664,18 @@
     dcterms:title "Hacinebi metal production and exchange" ;
     fabio:hasPublicationYear "1999"^^xsd:gYear .
 
+<https://w3id.org/lod-am/id/pub/2d0ddf3f-6c87-40e3-b77a-ad2ad7a102f0> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "5" ;
+    prism:issueIdentifier "1" ;
+    prism:publicationName "Historical Metallurgy" ;
+    prism:startingPage "1" ;
+    prism:volume "36" ;
+    dc:creator "Shortland, A. J." ;
+    dcterms:identifier "shortland2002jerablus" ;
+    dcterms:title "An antimony bead from Jerablus Tahtani" ;
+    fabio:hasPublicationYear "2002"^^xsd:gYear .
+
 <https://w3id.org/lod-am/id/pub/34a00ea9-6ce2-4ddd-870c-8f3490a391e4> a fabio:Book,
         crm:E31_Document ;
     prism:volume "112" ;
@@ -9700,6 +9746,13 @@
     dc:creator "Vignola, C; Marzaioli, F; Balossi Restelli, F; Di Nocera, Gian Maria; Frangipane, M; Masi, A; Passariello, I; Sadori, L; Terrasi, F" ;
     dcterms:identifier "vignola2019changes" ;
     dcterms:title "Changes in the Near Eastern chronology between the 5th and the 3rd millennium BC: New AMS 14C dates from Arslantepe (Turkey)" ;
+    fabio:hasPublicationYear "2019"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/f7df08b1-84dc-49e4-b380-0a9d93ec15dd> a fabio:Thesis,
+        crm:E31_Document ;
+    dc:creator "Öztoprak, H." ;
+    dcterms:identifier "oztoprak2019siirt" ;
+    dcterms:title "Siirt Başur Höyük kazısında ele geçen bazı metal eserlerin arkeometrik karakterizasyonu" ;
     fabio:hasPublicationYear "2019"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470> a crm:E53_Place,
@@ -11334,10 +11387,12 @@
         <https://w3id.org/lod-am/id/period/561b5ede-c714-41f7-afc2-e7aa41cf175f>,
         <https://w3id.org/lod-am/id/period/599dd349-e700-4900-a26c-54ad50120822>,
         <https://w3id.org/lod-am/id/period/59db8e4f-e23e-46de-994b-7349f7d24e2d>,
+        <https://w3id.org/lod-am/id/period/6abbe6d4-dc89-419e-ab3a-b23fc4a9a256>,
         <https://w3id.org/lod-am/id/period/72a2c2f9-ed30-4bbc-997b-84557f6bb905>,
         <https://w3id.org/lod-am/id/period/7341a582-1929-4d10-af8f-e469013a8dce>,
         <https://w3id.org/lod-am/id/period/79a9ddf5-bf81-4913-bc10-abc103c8a88f>,
         <https://w3id.org/lod-am/id/period/7d79372b-75ec-4c49-a8f7-0806fccd4b43>,
+        <https://w3id.org/lod-am/id/period/8474a840-1eb0-4112-8da2-dea41b7ce44f>,
         <https://w3id.org/lod-am/id/period/85c12964-1a96-4592-b3b0-c326c7c93e8d>,
         <https://w3id.org/lod-am/id/period/8c374868-5fc8-4fad-99d9-d377dc34984d>,
         <https://w3id.org/lod-am/id/period/919ada49-1513-4ac5-b8cf-7487536e5a60>,
