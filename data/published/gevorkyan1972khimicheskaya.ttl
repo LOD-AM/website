@@ -3545,10 +3545,15 @@
     skos:prefLabel "Kaukasus Stufen"@de,
         "Caucasus periods"@en .
 
-<https://w3id.org/lod-am/id/culture/07293a95-df69-4c22-a08f-98cb7f960465> a crm:E4_Period ;
-    rdfs:label "Ltschaschen-Mezamor"@de,
-        "Lchashen–Metsamor"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/b948a1f4-657e-493d-a257-4d511cec0f6a> .
+<https://w3id.org/lod-am/id/chronology/5d948029-6953-4670-a452-a9ba16a1e6a8> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/a828a612-3ea5-4ef4-9dee-7db191118e0c> ;
+    skos:prefLabel "Karaschamb, nach Semyan et al. 2026"@de,
+        "Karashamb, after Semyan et al. 2026"@en .
+
+<https://w3id.org/lod-am/id/chronology/ba3a67a2-c05f-4103-a47c-16263cd417ab> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/a8a8d990-e637-468a-aab7-7857923b0b1c> ;
+    skos:prefLabel "Schachtachty, nach Rustambekova 2023"@de,
+        "Shakhtakhty, after Rustambekova 2023"@en .
 
 <https://w3id.org/lod-am/id/find/0d3e3ed0-c988-48f4-92bd-97bd1e003982> a crm:E22_Human-Made_Object ;
     rdfs:label "Keulenkopf (Nr. 2009/88, Lchashen)"@de,
@@ -4500,6 +4505,54 @@
     crm:P79_beginning_is_qualified_by "-1500" ;
     crm:P80_end_is_qualified_by "-1150" .
 
+<https://w3id.org/lod-am/id/period/c737bb2d-2583-49b3-9373-e64f8ef51d57> a crm:E4_Period ;
+    rdfs:label "Mittelbronzezeit (Schachtachty)"@de,
+        "Middle Bronze Age (Shakhtakhty)"@en ;
+    crm:P3_has_note "first half of the 2nd millennium BC, painted pottery (Рустамбекова 2023)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/c737bb2d-2583-49b3-9373-e64f8ef51d57/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ba3a67a2-c05f-4103-a47c-16263cd417ab> .
+
+<https://w3id.org/lod-am/id/period/c737bb2d-2583-49b3-9373-e64f8ef51d57/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2000" ;
+    crm:P80_end_is_qualified_by "-1500" .
+
+<https://w3id.org/lod-am/id/period/dbb9e0cc-41d9-4f61-b06d-6dcd50e69d86> a crm:E4_Period ;
+    rdfs:label "Spätbronzezeit (Karaschamb)"@de,
+        "Late Bronze Age (Karashamb)"@en ;
+    crm:P3_has_note "15th–14th century BC (Semyan et al. 2026, Table 1); the abstract has 15th–13th century BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/dbb9e0cc-41d9-4f61-b06d-6dcd50e69d86/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/07293a95-df69-4c22-a08f-98cb7f960465> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/5d948029-6953-4670-a452-a9ba16a1e6a8> .
+
+<https://w3id.org/lod-am/id/period/dbb9e0cc-41d9-4f61-b06d-6dcd50e69d86/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1500" ;
+    crm:P80_end_is_qualified_by "-1300" .
+
+<https://w3id.org/lod-am/id/pub/a828a612-3ea5-4ef4-9dee-7db191118e0c> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.1515/opar-2025-0093" ;
+    prism:issueIdentifier "1" ;
+    prism:pageRange "20250093" ;
+    prism:publicationName "Open Archaeology" ;
+    prism:volume "12" ;
+    dc:creator "Semyan, I.; Sargsyan, R.; Soghomonyan, H.; Chechushkov, I.; Vardanyan, B." ;
+    dcterms:identifier "semyan2026swords" ;
+    dcterms:title "Late Bronze Age Swords of the Lchashen-type: Typology, Technology, and Experimental Reconstruction of Use" ;
+    fabio:hasPublicationYear "2026"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/a8a8d990-e637-468a-aab7-7857923b0b1c> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.56900/2312-6116_2023_10_66" ;
+    prism:endingPage "74" ;
+    prism:issueIdentifier "10" ;
+    prism:publicationName "Дизайн. Искусство. Промышленность" ;
+    prism:startingPage "66" ;
+    dc:creator "Рустамбекова, А. М." ;
+    dcterms:identifier "rustambekova2023falar" ;
+    dcterms:title "Золотой фалар из археологического памятника Шахтахты Азербайджана и его культурно-исторический контекст (эпоха средней бронзы II тыс. до н.э.)" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
+
 <https://w3id.org/lod-am/id/pub/e773b7c2-2e46-4c64-8f60-b348191b80c6> a fabio:JournalArticle,
         crm:E31_Document ;
     prism:doi "10.48146/odusobiad.1811808" ;
@@ -4908,11 +4961,11 @@
     skos:prefLabel "Ltschaschen, nach Gevorkjan 1972"@de,
         "Lchashen, after Gevorkyan 1972"@en .
 
-<https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> a crm:E4_Period ;
-    rdfs:label "Mittelbronzezeit (Südkaukasus)"@de,
-        "Middle Bronze Age (southern Caucasus)"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7>,
-        <https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b> .
+<https://w3id.org/lod-am/id/culture/07293a95-df69-4c22-a08f-98cb7f960465> a crm:E4_Period ;
+    rdfs:label "Ltschaschen-Mezamor"@de,
+        "Lchashen–Metsamor"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/b948a1f4-657e-493d-a257-4d511cec0f6a>,
+        <https://w3id.org/lod-am/id/period/dbb9e0cc-41d9-4f61-b06d-6dcd50e69d86> .
 
 <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7> a crm:E4_Period ;
     rdfs:label "Ltschaschen, Mittelbronzezeit"@de,
@@ -5011,6 +5064,13 @@
     crm:P9_consists_of <https://w3id.org/lod-am/id/period/7ff04714-4f9b-45e0-a00a-21b478ac6184>,
         <https://w3id.org/lod-am/id/period/aad12235-1831-43b2-af5e-644d6a2a41bc>,
         <https://w3id.org/lod-am/id/period/af43001f-cdc8-498b-927a-873f5b8e18cc> .
+
+<https://w3id.org/lod-am/id/culture/d1c8b0c9-ba14-4065-b892-b5180e326937> a crm:E4_Period ;
+    rdfs:label "Mittelbronzezeit (Südkaukasus)"@de,
+        "Middle Bronze Age (southern Caucasus)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/63f8ec27-2c06-4c03-9636-78becb04d7e7>,
+        <https://w3id.org/lod-am/id/period/7f2c70c5-f2ec-4e6f-850b-f396a348071b>,
+        <https://w3id.org/lod-am/id/period/c737bb2d-2583-49b3-9373-e64f8ef51d57> .
 
 <https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> a crm:E55_Type,
         skos:Concept ;

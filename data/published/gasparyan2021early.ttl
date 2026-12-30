@@ -956,15 +956,15 @@
     qudt:numericValue 0.11 ;
     qudt:unit unit:PERCENT .
 
+<https://w3id.org/lod-am/id/chronology/6132eba3-3264-4c2a-acd9-86a138966cbc> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/007266a8-1947-4235-9bd0-3fab18df6925> ;
+    skos:prefLabel "Ovçular Tepesi, nach Gailhard et al. 2021"@de,
+        "Ovçular Tepesi, after Gailhard et al. 2021"@en .
+
 <https://w3id.org/lod-am/id/chronology/91531ae7-5f41-4d04-a8e8-8b3b9d1305a5> a skos:ConceptScheme ;
     dcterms:source <https://w3id.org/lod-am/id/pub/168c57cd-98c2-489e-a86b-5bcd29eb8c41> ;
     skos:prefLabel "Hort von Dvin, nach Gasparyan & Korenevskiy 2021"@de,
         "Dvin hoard, after Gasparyan & Korenevskiy 2021"@en .
-
-<https://w3id.org/lod-am/id/culture/e5afa0c8-e871-455b-996a-c5d59185f9c2> a crm:E4_Period ;
-    rdfs:label "Spätchalkolithikum (Südkaukasus)"@de,
-        "Late Chalcolithic (Southern Caucasus)"@en ;
-    crm:P9_consists_of <https://w3id.org/lod-am/id/period/cbd88487-37e6-4d74-a7ba-aaa4e3c4edab> .
 
 <https://w3id.org/lod-am/id/feature/2f32c76b-fd5b-40d2-a5bc-48b7fc934e02> a crm:E25_Human-Made_Feature,
         crmarchaeo:A2_Stratigraphic_Volume_Unit ;
@@ -1228,9 +1228,39 @@
     crm:P190_has_symbolic_content "14" ;
     crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
 
+<https://w3id.org/lod-am/id/period/228702cf-adff-4ad1-9199-6f67397252f5> a crm:E4_Period ;
+    rdfs:label "Spätchalkolithikum (Ovçular Tepesi)"@de,
+        "Late Chalcolithic (Ovçular Tepesi)"@en ;
+    crm:P3_has_note "c. 4400–3900 BC; the axes c. 4320–4040 BC (Gailhard et al. 2021)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/228702cf-adff-4ad1-9199-6f67397252f5/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/e5afa0c8-e871-455b-996a-c5d59185f9c2> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/6132eba3-3264-4c2a-acd9-86a138966cbc> .
+
+<https://w3id.org/lod-am/id/period/228702cf-adff-4ad1-9199-6f67397252f5/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4400" ;
+    crm:P80_end_is_qualified_by "-3900" .
+
 <https://w3id.org/lod-am/id/period/cbd88487-37e6-4d74-a7ba-aaa4e3c4edab/time_span> a crm:E52_Time-Span ;
     crm:P79_beginning_is_qualified_by "-4300" ;
     crm:P80_end_is_qualified_by "-3700" .
+
+<https://w3id.org/lod-am/id/pub/007266a8-1947-4235-9bd0-3fab18df6925> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "179" ;
+    prism:isbn "978-2-35668-074-7" ;
+    prism:startingPage "155" ;
+    dc:creator "Gailhard, N.; Bode, M.; Bakhshaliyev, V.; Marro, C." ;
+    dcterms:identifier "gailhard2021invisible" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/007266a8-1947-4235-9bd0-3fab18df6925/book> ;
+    dcterms:publisher "MOM Éditions" ;
+    dcterms:title "The invisible movements of metallurgy: the interactions between nomads and metal" ;
+    fabio:hasPublicationYear "2021"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/007266a8-1947-4235-9bd0-3fab18df6925/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Marro, C.; Stöllner, T." ;
+    dcterms:title "On salt, copper and gold: the origins of early mining and metallurgy in the Caucasus" ;
+    fabio:hasPublicationYear "2021"^^xsd:gYear .
 
 <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e> a crm:E53_Place,
         geo:Feature ;
@@ -1359,6 +1389,12 @@
         crmsci:S13_Sample ;
     rdfs:label "Probe von Flachdolch oder Dolch, unbestimmt (Nr. 14, Dvin) (14)"@de,
         "Sample from Flat dagger or dagger, unspecified (no. 14, Dvin) (14)"@en .
+
+<https://w3id.org/lod-am/id/culture/e5afa0c8-e871-455b-996a-c5d59185f9c2> a crm:E4_Period ;
+    rdfs:label "Spätchalkolithikum (Südkaukasus)"@de,
+        "Late Chalcolithic (Southern Caucasus)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/228702cf-adff-4ad1-9199-6f67397252f5>,
+        <https://w3id.org/lod-am/id/period/cbd88487-37e6-4d74-a7ba-aaa4e3c4edab> .
 
 <https://w3id.org/lod-am/id/site/f8982701-0c15-4d01-b8c2-f8ef8d64a63a> a crm:E27_Site ;
     rdfs:label "Dvin"@en,
