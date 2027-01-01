@@ -1,0 +1,282 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Д-13БрМ von Armring, unbestimmt (Nr. 46, Gonur Depe)"@de,
+        "Chemical analysis Д-13БрМ of Bracelet, unspecified (no. 46, Gonur Depe)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/ag>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/as>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/au>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/bi>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/co>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/fe>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/mn>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/ni>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/p>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/pb>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sb>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/se>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sn>,
+        <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sample> ;
+    dcterms:identifier "Д-13БрМ" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/32774857-6f8a-4f95-a0c0-dd1698a4d235> ;
+    crm:P3_has_note "Mn: <0,0001; P: <0,001; 35 more elements are printed" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c3139ba7-539d-45aa-9ae3-18c05868a6d5> .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sample> .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.025 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.47 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.00089 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.00064 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.02 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.51 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/mn> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.0001 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.074 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/p> a afr:AFR_0002099 ;
+    afx:AFX_0000675 0.001 ;
+    afx:AFX_0002816 chebi:28659 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.064 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0089 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/se> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27568 ;
+    qudt:numericValue 0.0033 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.098 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0036 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/feature/60a8ea73-7c5b-46af-9b94-c252f61786f5> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Grab 7"@de,
+        "grave 7"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797> .
+
+<https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2> a crm:E22_Human-Made_Object ;
+    rdfs:label "Armring, unbestimmt (Nr. 46, Gonur Depe)"@de,
+        "Bracelet, unspecified (no. 46, Gonur Depe)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/8b8d073b-974e-48bb-b198-1590a2ccffc1> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c3139ba7-539d-45aa-9ae3-18c05868a6d5> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/60a8ea73-7c5b-46af-9b94-c252f61786f5> .
+
+<https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "браслет" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/77ab505d-261d-4711-bdb2-64e34a7ac6e2/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "46" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/lab/32774857-6f8a-4f95-a0c0-dd1698a4d235> a crm:E74_Group ;
+    rdfs:label "National Research Tomsk State University"@en,
+        "Национальный исследовательский Томский государственный университет"@ru ;
+    dcterms:identifier "02he2nc27" ;
+    owl:sameAs ror:02he2nc27 .
+
+<https://w3id.org/lod-am/id/period/03bfe341-461b-447b-b1d8-ad668c65abcc> a crm:E4_Period ;
+    rdfs:label "BMAC, Spätbronzezeit I"@de,
+        "BMAC, Late Bronze Age I"@en ;
+    crm:P3_has_note "phase and dates of Berger et al. 2023, Table S1" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/03bfe341-461b-447b-b1d8-ad668c65abcc/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5cd58a32-55a9-4d88-8b2d-ab381fe3fe55> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/e21fb2f9-8147-4a92-ac59-a292e5032bed> .
+
+<https://w3id.org/lod-am/id/period/03bfe341-461b-447b-b1d8-ad668c65abcc/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1950" ;
+    crm:P80_end_is_qualified_by "-1750" .
+
+<https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2300" ;
+    crm:P80_end_is_qualified_by "-1950" .
+
+<https://w3id.org/lod-am/id/period/f4962123-7755-4e39-bb10-818653d7861e> a crm:E4_Period ;
+    rdfs:label "BMAC, Spätbronzezeit II"@de,
+        "BMAC, Late Bronze Age II"@en ;
+    crm:P3_has_note "phase and dates of Berger et al. 2023, Table S1; single sites are dated more narrowly or later (remarks of the finds)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/f4962123-7755-4e39-bb10-818653d7861e/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5cd58a32-55a9-4d88-8b2d-ab381fe3fe55> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/e21fb2f9-8147-4a92-ac59-a292e5032bed> .
+
+<https://w3id.org/lod-am/id/period/f4962123-7755-4e39-bb10-818653d7861e/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1750" ;
+    crm:P80_end_is_qualified_by "-1500" .
+
+<https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.3389/feart.2023.1224873" ;
+    prism:pageRange "1224873" ;
+    prism:publicationName "Frontiers in Earth Science" ;
+    prism:volume "11" ;
+    dc:creator "Berger, Daniel; Kaniuth, Kai; Boroffka, Nikolaus; Brügmann, Gerhard; Kraus, Steffen; Lutz, Joachim; Teufer, Mike; Wittke, Andreas; Pernicka, Ernst" ;
+    dcterms:identifier "berger2023rise" ;
+    dcterms:title "The rise of bronze in Central Asia: new evidence for the origin of Bronze Age tin and copper from multi-analytical research" ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Zentralasien"@de,
+        "Central Asia"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb/geometry> .
+
+<https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((62.71079773400074 35.53559531296391,62.61707187780343 35.57520344771025,58.08959419702499 37.58760788119287,57.52365689917595 39.71394249372678,55.19257473442555 38.87529502654798,52.560325357273754 40.04529534241952,52.492237286913515 40.076883475422065,52.484327302370616 40.08026825918307,52.48280633826578 40.08125878020965,52.46235941430358 40.09074473200993,52.37787805954069 40.149897262914195,52.31010633283875 40.22051995060558,52.26166289556536 40.29994015690412,52.23445677109257 40.385142918774676,52.22960658650302 40.47288211402776,52.240930912817525 40.52824296170321,52.24348049064238 40.54551641807589,52.24540485736175 40.55011458174858,52.24738643949219 40.559801874699446,52.2633204881668 40.59292295185405,52.27868229764345 40.629629112676525,52.285467734490105 40.63895900139903,52.28720208127057 40.64256407595991,52.29685776999791 40.654620154281986,52.33485435082044 40.706864966063655,52.40988398021343 40.774226712075375,52.50090108828813 40.829092218086174,52.60438601299674 40.86932044556392,52.71630791893771 40.893338866153336,52.832287994622824 40.90020813195383,52.854512898158795 40.898178436744,52.855792081907595 40.89822300345766,52.86257926675127 40.89744177349295,52.947779896402224 40.889660803393454,52.96287031091838 40.88589790505565,52.97084983988218 40.88497943189272,61.9715142134675 38.692047545076946,65.2160792345665 40.2223344927527,65.21811986744412 40.22324134308255,68.0776738234071 41.39966498404295,68.07263834890577 41.405373992464504,68.02794724460419 41.48700161073887,66.86111563427656 44.259693420526254,66.83554766794646 44.34597454619878,66.83388262821438 44.434177965299924,66.85629117412418 44.520917191126266,66.90201381992838 44.60284717953408,66.96937434482132 44.6767944728505,67.05583135129027 44.73988285658305,67.15806813144603 44.78964916942048,67.2721187838273 44.82414400274236,67.39352610019853 44.84201245017892,67.51752437711453 44.8425508423806,67.63923830180201 44.8257365047376,67.75388769819781 44.7922289363457,67.85698740052881 44.74334231615165,67.94453192876998 44.680990761590365,68.01315591091439 44.60760915884959,68.06026314187996 44.52605353581271,69.14086737332627 41.83706397923705,69.43948820071147 41.95991691589402,69.53069127823827 41.98788229293121,69.62684784486004 42.004293235405655,70.0186468738078 42.04547584503974,70.14923573741295 42.0482439345779,70.27753643721803 42.02985495470159,70.3974241515481 41.99118833623093,70.50320005314366 41.934089768806814,72.2629571797256 40.70950399021955,72.33851973435343 40.64361099642511,72.39584950006702 40.5678341854836,72.4328331386076 40.48505581004748,72.44814818658217 40.398412790556556,72.44130206642116 40.31117572658087,72.4061319667862 40.140642116985724,72.38351180291917 40.06910819155164,72.34608995138417 40.00137874950194,72.29490139009908 39.939249843202695,70.17968308432289 37.68467125951202,70.09890067624471 37.61247507778587,70.00079591906791 37.55564544624299,69.88985688665726 37.516762031943706,63.12338067970644 35.536914248017744,63.0221180148279 35.51205073392371,62.917061583151025 35.503435511978054,62.81201923654125 35.51137988310852,62.71079773400074 35.53559531296391)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9> a crm:E27_Site ;
+    rdfs:label "Gonur Depe"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797> .
+
+<https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (62.0343 38.1907)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/42d4748b-9cd5-48f6-9829-6836abfb14cb> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/geometry> .
+
+<https://w3id.org/lod-am/id/site/abf1786a-79cd-47cc-a2c7-69d64ade0ce9/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Gonur Depe" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300005907 ;
+    skos:prefLabel "Grab"@de,
+        "grave"@en .
+
+<https://w3id.org/lod-am/id/type/8b8d073b-974e-48bb-b198-1590a2ccffc1> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> ;
+    skos:closeMatch aat:300045991 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Armring, unbestimmt"@de,
+        "bracelet, unspecified"@en .
+
+<https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300209273 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Trachtbestandteile"@de,
+        "elements of dress and jewellery"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/analysis/21c2df83-7ad2-4f30-86af-5b0afc5f8ffd/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. 46, Gonur Depe) (Д-13БрМ)"@de,
+        "Sample from Bracelet, unspecified (no. 46, Gonur Depe) (Д-13БрМ)"@en .
+
+<https://w3id.org/lod-am/id/pub/c3139ba7-539d-45aa-9ae3-18c05868a6d5> a fabio:JournalArticle,
+        crm:E31_Document ;
+    rdfs:label "Reconstruction of the chemical composition of the metal of the Bronze Age site Gonur Depe (Turkmenistan) from ICP-MS analyses"@en ;
+    prism:issueIdentifier "4 (24)" ;
+    prism:publicationName "Вестник Томского государственного университета. История" ;
+    dc:creator "Вертман, Е. Г.; Дубова, Н. А." ;
+    dcterms:identifier "vertman2013rekonstruktsiya" ;
+    dcterms:title "Реконструкция химического состава металла памятника бронзового века Гонур Депе (Туркменистан) по данным анализа методом ИСП-МС" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/chronology/e21fb2f9-8147-4a92-ac59-a292e5032bed> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/0ce6b926-9ebf-48b7-a7ac-8ecc409ad81b> ;
+    skos:prefLabel "Bronzezeit Zentralasiens, nach Berger et al. 2023"@de,
+        "Bronze Age of Central Asia, after Berger et al. 2023"@en .
+
+<https://w3id.org/lod-am/id/culture/5cd58a32-55a9-4d88-8b2d-ab381fe3fe55> a crm:E4_Period ;
+    rdfs:label "Baktrisch-Margianischer Archäologischer Komplex (BMAC)"@de,
+        "Bactria-Margiana Archaeological Complex (BMAC)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/03bfe341-461b-447b-b1d8-ad668c65abcc>,
+        <https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797>,
+        <https://w3id.org/lod-am/id/period/f4962123-7755-4e39-bb10-818653d7861e> .
+
+<https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797> a crm:E4_Period ;
+    rdfs:label "BMAC, Mittelbronzezeit"@de,
+        "BMAC, Middle Bronze Age"@en ;
+    crm:P3_has_note "phase and dates of Berger et al. 2023, Table S1" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/5d2a8de7-21c1-46e1-954e-0006b1407797/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/5cd58a32-55a9-4d88-8b2d-ab381fe3fe55> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/e21fb2f9-8147-4a92-ac59-a292e5032bed> .
+

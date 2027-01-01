@@ -1,0 +1,1913 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse 051.T1.L4.02 von Rohkupfer (Nr. 051.T1.L4.02, Varzaneh 051)"@de,
+        "Lead isotope analysis 051.T1.L4.02 of Raw copper (no. 051.T1.L4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb207_pb206>,
+        <https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb208_pb206> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/sample> ;
+    dcterms:identifier "051.T1.L4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079> ;
+    crm:P3_has_note "Table 3" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/sample> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/ag>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/as>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/fe>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/ni>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/pb>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/s>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sb>,
+        <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 10; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sample> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/1 von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/1 of Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/ag>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/as>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/fe>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/ni>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/pb>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/s>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sb>,
+        <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 14b, spectrum 3; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sample> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/2 von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/2 of Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/ag>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/as>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/fe>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/ni>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/pb>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/s>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sb>,
+        <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 15, spectrum 5; SEM-EDX, spot on the metal; other elements as printed: Ca 0.62" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sample> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T1.L3.F4.05 von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri)"@de,
+        "Chemical analysis 013.T1.L3.F4.05 of Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/ag>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/as>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/fe>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/ni>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/pb>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/s>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sb>,
+        <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sample> ;
+    dcterms:identifier "013.T1.L3.F4.05" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 13c, spectrum 4; SEM-EDX, area on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sample> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/ag>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/as>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/fe>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/ni>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/pb>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/s>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sb>,
+        <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18c, spectrum 1; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/ag>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/as>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/fe>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/ni>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/pb>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/s>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sb>,
+        <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 3; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sample> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/2 von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/2 of Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/ag>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/as>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/fe>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/ni>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/pb>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/s>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sb>,
+        <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 15, spectrum 3; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/ag>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/as>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/fe>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/ni>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/pb>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/s>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sb>,
+        <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 2; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sample> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/ag>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/as>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/fe>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/ni>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/pb>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/s>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sb>,
+        <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 1; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sample> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/2 von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/2 of Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/ag>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/as>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/fe>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/ni>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/pb>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/s>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sb>,
+        <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 15, spectrum 2; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sample> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/1 von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/1 of Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/ag>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/as>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/fe>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/ni>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/pb>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/s>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sb>,
+        <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 14a, spectrum 1; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T1.L4.02 von Rohkupfer (Nr. 051.T1.L4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T1.L4.02 of Raw copper (no. 051.T1.L4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/ag>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/as>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/bi>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/fe>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/ni>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/pb>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/s>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sb>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sn>,
+        <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sample> ;
+    dcterms:identifier "051.T1.L4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/440f007a-9be0-47ba-97ca-138e4e262d31> ;
+    crm:P3_has_note "Table 2; XRF (Spectro Xepos) on powder; iron and silicon show soil in the sample; low total; other elements as printed: Ti 0.029, Ca 1.018, Mg 0.477, Si 3.562" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sample> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T1.L3.F4.05 von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri)"@de,
+        "Chemical analysis 013.T1.L3.F4.05 of Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/ag>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/as>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/fe>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/ni>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/pb>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/s>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sb>,
+        <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sample> ;
+    dcterms:identifier "013.T1.L3.F4.05" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 13e, spectrum 2; SEM-EDX, area on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sample> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/2 von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/2 of Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/ag>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/as>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/fe>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/ni>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/pb>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/s>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sb>,
+        <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 15, spectrum 1; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/ag>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/as>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/fe>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/ni>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/pb>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/s>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sb>,
+        <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 9; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sample> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T1.L3.F4.05 von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri)"@de,
+        "Chemical analysis 013.T1.L3.F4.05 of Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/ag>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/as>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/fe>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/ni>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/pb>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/s>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sb>,
+        <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sample> ;
+    dcterms:identifier "013.T1.L3.F4.05" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 13e, spectrum 1; SEM-EDX, area on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 051.T2.F4.02 von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Chemical analysis 051.T2.F4.02 of Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/ag>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/as>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/fe>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/ni>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/pb>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/s>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sb>,
+        <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sample> ;
+    dcterms:identifier "051.T2.F4.02" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 18b, spectrum 4; SEM-EDX, spot on the metal" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sample> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse 013.T3.L2.F3.29/1 von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri)"@de,
+        "Chemical analysis 013.T3.L2.F3.29/1 of Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/ag>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/as>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/fe>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/ni>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/pb>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/s>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sb>,
+        <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sample> ;
+    dcterms:identifier "013.T3.L2.F3.29/1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> ;
+    crm:P3_has_note "Zn: not reported; Bi: not reported; Fig. 14b, spectrum 1; SEM-EDX, spot on the metal; other elements as printed: Si 0.6, Cl 0.96" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sample> .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.6328 .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb207_pb206> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883438 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 0.841615 .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/pb208_pb206> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883438 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 2.08293 .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 3.67 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 1.77 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.74 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.64 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 6.44 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 2.31 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 2.15 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.4 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/s> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:numericValue 0.67 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 4.46 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 2.16 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 1.41 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 5.49 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 2.24 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 1.43 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 3.7 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 1.62 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 3.97 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 2.16 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.98 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 1.18 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 5.6 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 1.78 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 2.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 3.44 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 2.28 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.99 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 7.29 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.006 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.291 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/bi> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 16.17 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.017 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.021 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/s> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:numericValue 1.33 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.016 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.018 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.002 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.68 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/s> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:numericValue 0.8 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 4.71 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 1.76 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 6.75 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 1.72 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 1.82 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.42 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/s> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:numericValue 0.72 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 5.4 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 1.97 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 1.71 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 1.08 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.46 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/ni> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/pb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 7.03 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/3bdfe9b8-b3af-459a-ad79-6715eb167b26> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/3576df17-a7a6-420a-bdd3-603d8b8f9b15> ;
+    skos:prefLabel "Schahdad, nach Meier 2011"@de,
+        "Shahdad, after Meier 2011"@en .
+
+<https://w3id.org/lod-am/id/chronology/94d14974-33b0-47c6-be27-577fcdd68eb7> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    skos:prefLabel "Varzaneh-Ebene, nach Kakavand et al. 2025"@de,
+        "Varzaneh Plain, after Kakavand et al. 2025"@en .
+
+<https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/f1addb69-cdb3-4e96-be09-e9286778b467> ;
+    skos:prefLabel "Tepe Yahya, nach Beale 1986"@de,
+        "Tepe Yahya, after Beale 1986"@en .
+
+<https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/a3c84f33-3079-4f96-bdca-5915ea1c2752> ;
+    skos:prefLabel "Tepe Hissar Stufen"@de,
+        "Tepe Hissar periods"@en .
+
+<https://w3id.org/lod-am/id/feature/cd305798-a7dc-43d2-bb9d-d50327c8a84a> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Varzaneh 051, unbestimmter Kontext, Frühbronzezeit II (Varzaneh-Ebene)"@de,
+        "Varzaneh 051, unspecified context, Early Bronze Age II (Varzaneh Plain)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> .
+
+<https://w3id.org/lod-am/id/feature/d18a75a5-a981-4943-8d43-5730ebc8c529> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Bestattung, Schnitt 2"@de,
+        "Human burial, trench 2"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> .
+
+<https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Metal (Cu)" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "051.T1.L4.02" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "pin" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "013.T3.L2.F3.29/1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Metal" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "013.T1.L3.F4.05" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "bronze axe" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "051.T2.F4.02" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "metal piece" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "013.T3.L2.F3.29/2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/lab/440f007a-9be0-47ba-97ca-138e4e262d31> a crm:E74_Group ;
+    rdfs:label "Universität Koblenz"@de,
+        "University of Koblenz"@en ;
+    dcterms:identifier "0433e6t24" ;
+    owl:sameAs ror:0433e6t24 .
+
+<https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079> a crm:E74_Group ;
+    rdfs:label "Deutsches Bergbau-Museum Bochum"@de,
+        "German Mining Museum Bochum"@en ;
+    dcterms:identifier "03k7cjr94" ;
+    owl:sameAs ror:03k7cjr94 .
+
+<https://w3id.org/lod-am/id/period/04a734f3-ec6a-4bc0-b79c-ae3d06ee32fe> a crm:E4_Period ;
+    rdfs:label "Tepe Yahya IVC"@de,
+        "Tepe Yahya IVC"@en ;
+    crm:P3_has_note "Beale 1986, ch. 2: Proto-Elamite, 2850–2750 BC (uncalibrated radiocarbon); years corrected to the current chronology, 3100–2800 BC (Encyclopaedia Iranica, Tepe Yahya); before: 2850–2750" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/04a734f3-ec6a-4bc0-b79c-ae3d06ee32fe/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/982cdcb1-893a-4903-879a-d8645f2dc7f5> .
+
+<https://w3id.org/lod-am/id/period/04a734f3-ec6a-4bc0-b79c-ae3d06ee32fe/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3100" ;
+    crm:P80_end_is_qualified_by "-2800" .
+
+<https://w3id.org/lod-am/id/period/0baa610a-de72-4209-8cad-7fed72b41726> a crm:E4_Period ;
+    rdfs:label "Godin VI:1"@de,
+        "Godin VI:1"@en ;
+    crm:P3_has_note "3300–3050 BC (Frame 2007); elsewhere in the thesis 3250–3050" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/0baa610a-de72-4209-8cad-7fed72b41726/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> .
+
+<https://w3id.org/lod-am/id/period/0baa610a-de72-4209-8cad-7fed72b41726/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3300" ;
+    crm:P80_end_is_qualified_by "-3050" .
+
+<https://w3id.org/lod-am/id/period/2304271d-dc7a-48e2-826c-3777432637fa> a crm:E4_Period ;
+    rdfs:label "Frühe Mittlere Banesh-Zeit"@de,
+        "Early Middle Banesh"@en ;
+    crm:P3_has_note "Sumner 2003, p. 52: ABC Building Levels 4B–5, TUV Building Level 3B" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/2304271d-dc7a-48e2-826c-3777432637fa/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ecc2b173-9015-4f92-afc8-a06002ebbdd7> .
+
+<https://w3id.org/lod-am/id/period/2304271d-dc7a-48e2-826c-3777432637fa/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3400" ;
+    crm:P80_end_is_qualified_by "-3300" .
+
+<https://w3id.org/lod-am/id/period/3bc5876f-a175-4b58-900a-4295116faa4f> a crm:E4_Period ;
+    rdfs:label "Späte Mittlere Banesh-Zeit"@de,
+        "Late Middle Banesh"@en ;
+    crm:P3_has_note "Sumner 2003, p. 52: ABC Building Levels 2–4A, TUV Building Levels 2–3A" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/3bc5876f-a175-4b58-900a-4295116faa4f/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ecc2b173-9015-4f92-afc8-a06002ebbdd7> .
+
+<https://w3id.org/lod-am/id/period/3bc5876f-a175-4b58-900a-4295116faa4f/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3300" ;
+    crm:P80_end_is_qualified_by "-2900" .
+
+<https://w3id.org/lod-am/id/period/3f56afea-48c7-4a87-9bfd-445fc2f1b523> a crm:E4_Period ;
+    rdfs:label "Schahr-e Suchte II"@de,
+        "Shahr-i Sokhta II"@en ;
+    crm:P3_has_note "most metal finds date to 2700–2500 BC (Pourzaghan et al. 2026, p. 37; also Hauptmann et al. 2003 for level VII); period II as a whole: 2800–2500 BC after Pourzaghan et al. 2026, 3000–2600 BC in the revised chronology of E. Ascalone" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/3f56afea-48c7-4a87-9bfd-445fc2f1b523/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> .
+
+<https://w3id.org/lod-am/id/period/3f56afea-48c7-4a87-9bfd-445fc2f1b523/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2700" ;
+    crm:P80_end_is_qualified_by "-2500" .
+
+<https://w3id.org/lod-am/id/period/4b2e8dec-16e9-4b08-87fc-7110bc16ea05> a crm:E4_Period ;
+    rdfs:label "Schahdad, Gräberfelder"@de,
+        "Shahdad, cemeteries"@en ;
+    crm:P3_has_note "2500–2000 BC as printed (Takab III2–III1). New radiocarbon dates: Cemetery A was used during most of the 3rd millennium BC, the earliest grave is of the 30th–27th centuries (Eskandari, Nokandeh, Vidale, Marchesi 2025, Zeitschrift für Assyriologie 115)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/4b2e8dec-16e9-4b08-87fc-7110bc16ea05/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/3bdfe9b8-b3af-459a-ad79-6715eb167b26> .
+
+<https://w3id.org/lod-am/id/period/4b2e8dec-16e9-4b08-87fc-7110bc16ea05/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2500" ;
+    crm:P80_end_is_qualified_by "-2000" .
+
+<https://w3id.org/lod-am/id/period/5bccd959-e919-4416-8e71-2a2880a12483> a crm:E4_Period ;
+    rdfs:label "Hissar IIB"@de,
+        "Hissar IIB"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/5bccd959-e919-4416-8e71-2a2880a12483/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b46362cf-88af-4ee6-bfa3-b08f4b1387b4> .
+
+<https://w3id.org/lod-am/id/period/5bccd959-e919-4416-8e71-2a2880a12483/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3400" ;
+    crm:P80_end_is_qualified_by "-2900" .
+
+<https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2700" ;
+    crm:P80_end_is_qualified_by "-2200" .
+
+<https://w3id.org/lod-am/id/period/a41b0a02-a895-4382-86ab-9baf0af23e28> a crm:E4_Period ;
+    rdfs:label "Banesh-Zeit (Tal-e Malyan)"@de,
+        "Banesh (Tal-e Malyan)"@en ;
+    crm:P3_has_note "Sumner 2003, p. 52: the Banesh phases found at Malyan (Early Middle to Late Banesh), for finds without a building level" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/a41b0a02-a895-4382-86ab-9baf0af23e28/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ecc2b173-9015-4f92-afc8-a06002ebbdd7> .
+
+<https://w3id.org/lod-am/id/period/a41b0a02-a895-4382-86ab-9baf0af23e28/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3400" ;
+    crm:P80_end_is_qualified_by "-2600" .
+
+<https://w3id.org/lod-am/id/period/ab6bd14b-e829-4ffe-84aa-8d749e7222a1> a crm:E4_Period ;
+    rdfs:label "Sialk III (Arisman)"@de,
+        "Sialk III (Arisman)"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/ab6bd14b-e829-4ffe-84aa-8d749e7222a1/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> .
+
+<https://w3id.org/lod-am/id/period/ab6bd14b-e829-4ffe-84aa-8d749e7222a1/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4300" ;
+    crm:P80_end_is_qualified_by "-3400" .
+
+<https://w3id.org/lod-am/id/period/f60686fa-2adc-4e09-bc68-81558c07ff89> a crm:E4_Period ;
+    rdfs:label "Godin IV"@de,
+        "Godin IV"@en ;
+    crm:P3_has_note "2950–2700 BC (Frame 2007)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/f60686fa-2adc-4e09-bc68-81558c07ff89/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> .
+
+<https://w3id.org/lod-am/id/period/f60686fa-2adc-4e09-bc68-81558c07ff89/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2950" ;
+    crm:P80_end_is_qualified_by "-2700" .
+
+<https://w3id.org/lod-am/id/period/f836843a-1f42-4b23-956f-c7e17c23eba9> a crm:E4_Period ;
+    rdfs:label "Mittlere Banesh-Zeit"@de,
+        "Middle Banesh"@en ;
+    crm:P3_has_note "Sumner 2003, p. 52: Early and Late Middle Banesh, for ABC finds without a building level" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/f836843a-1f42-4b23-956f-c7e17c23eba9/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ecc2b173-9015-4f92-afc8-a06002ebbdd7> .
+
+<https://w3id.org/lod-am/id/period/f836843a-1f42-4b23-956f-c7e17c23eba9/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-3400" ;
+    crm:P80_end_is_qualified_by "-2900" .
+
+<https://w3id.org/lod-am/id/pub/0f442f0b-b551-48ef-ac0b-1d1722618ad8> a fabio:Book,
+        crm:E31_Document ;
+    prism:isbn "1-931707-45-6" ;
+    dc:creator "Sumner, William M." ;
+    dcterms:identifier "sumner2003early" ;
+    dcterms:publisher "University of Pennsylvania Museum of Archaeology and Anthropology" ;
+    dcterms:title "Early Urban Life in the Land of Anshan: Excavations at Tal-e Malyan in the Highlands of Iran" ;
+    fabio:hasPublicationYear "2003"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/3576df17-a7a6-420a-bdd3-603d8b8f9b15> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.22111/ijas.2011.465" ;
+    prism:endingPage "34" ;
+    prism:issueIdentifier "2" ;
+    prism:publicationName "Iranian Journal of Archaeological Studies" ;
+    prism:startingPage "25" ;
+    prism:volume "1" ;
+    dc:creator "Meier, David Mathias Philip" ;
+    dcterms:identifier "meier2011archaeometallurgical" ;
+    dcterms:title "Archaeometallurgical investigations of Bronze Age metal finds from Shahdad and Tepe Yahya" ;
+    fabio:hasPublicationYear "2011"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4> a fabio:BookChapter,
+        crm:E31_Document ;
+    prism:endingPage "135" ;
+    prism:isbn "978-3-86757-392-4" ;
+    prism:startingPage "105" ;
+    dc:creator "Helwing, Barbara" ;
+    dcterms:identifier "helwing2013early" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4/book> ;
+    dcterms:publisher "Verlag Marie Leidorf" ;
+    dcterms:title "Early metallurgy in Iran: an innovative region as seen from the inside" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Burmeister, Stefan; Hansen, Svend; Kunst, Michael; Müller-Scheeßel, Nils" ;
+    dcterms:title "Metal matters: innovative technologies and social change in prehistory and antiquity" ;
+    fabio:hasPublicationYear "2013"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/a3c84f33-3079-4f96-bdca-5915ea1c2752> a fabio:Book,
+        crm:E31_Document ;
+    prism:volume "142" ;
+    dc:creator "Gursan-Salzmann, Ayşe" ;
+    dcterms:identifier "gursan2016new" ;
+    dcterms:publisher "University of Pennsylvania Press" ;
+    dcterms:title "The new chronology of the Bronze Bge settlement of Tepe Hissar, Iran" ;
+    fabio:hasPublicationYear "2016"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> a fabio:Thesis,
+        crm:E31_Document ;
+    dc:creator "Frame, Lesley" ;
+    dcterms:identifier "frame2009technological" ;
+    dcterms:title "Technological change in southwestern Asia: metallurgical production styles and social values during the Chalcolithic and Early Bronze Age" ;
+    fabio:hasPublicationYear "2009"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/f1addb69-cdb3-4e96-be09-e9286778b467> a fabio:Book,
+        crm:E31_Document ;
+    dc:creator "Beale, Thomas Wight" ;
+    dcterms:identifier "beale1986excavations" ;
+    dcterms:publisher "Peabody Museum of Archaeology and Ethnology, Harvard University" ;
+    dcterms:title "Excavations at Tepe Yahya, Iran 1967–1975: The Early Periods" ;
+    fabio:hasPublicationYear "1986"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((47.85772855125089 31.863691323456187,47.85477362063596 31.870181160541573,47.850803717390846 31.875786313311174,47.838665435449464 31.905559147785528,47.82082522861339 31.944741129031005,47.818939552641936 31.953942885000142,47.81557032108449 31.962206951854903,47.81097207633852 31.992822721061,47.8031843892167 32.03082521859714,47.56594729401036 34.50683683506472,47.56667310069879 34.58990648942482,47.58594887918636 34.67182827525561,47.62317369957171 34.749800403245224,47.67712467742328 34.82114702355896,47.74599209668938 34.88341150745606,47.827436689411996 34.93444321925234,47.91866778852601 34.972474421428,49.47434504096988 35.45236761343041,49.453249316811444 35.49970795239496,49.40219052857864 35.66175101835129,49.385557756988696 35.74905633107188,49.390121497770366 35.83732969748346,49.415775754477025 35.923178244175595,49.461597865283615 36.0032915161559,49.5258740986717 36.074570294582436,49.60615796796067 36.134248774816,49.69936029360955 36.180004957479575,49.80186827804242 36.21005436837724,49.909689045101416 36.22322277718066,50.01861142437065 36.21899443152403,50.12437842967308 36.1975334286671,50.22286206499418 36.15967714130798,50.310231902438034 36.10690199915911,50.383109342612414 36.04126329103901,50.43870052380076 35.965311884409,50.474902350860006 35.88199177156919,50.508302507726874 35.77132139920909,50.9912203885431 35.920291246866036,51.03252370528134 35.930853969726705,54.23810262905745 36.586816792099235,54.24480008960047 36.609780644628295,54.29025378573219 36.69012336262649,54.8673036822136 37.48115257510358,54.932642050257876 37.55249906062296,55.0143296035828 37.61227365925482,55.10922387104315 37.658149039806,55.21364553161052 37.68833440697007,55.323524732119516 37.701648734369535,55.43456636364087 37.69756950549846,55.5424265266591 37.67625452557669,55.6428915405433 37.638535675064276,55.73205063824796 37.58588488063346,55.80645396420207 37.52035396561107,55.86324859533489 37.44449129611597,55.900286882184815 37.36123916868876,55.91620325754765 37.27381663056062,55.91045757100966 37.18559286314567,55.883344791653855 37.099956405956156,55.83597244318394 37.02018539057718,55.252042387545444 36.23362794503104,55.18746071235475 36.16246527501637,55.170515889461825 36.14988986068585,61.7392720845448 30.995832864838498,61.746656280398994 30.99112789633683,61.75335519761017 30.98478280219921,61.77040168027573 30.971407584634765,61.78916683108799 30.950862665783777,61.81418111112789 30.92716958873348,61.825324515758865 30.91127562996218,61.837140260839234 30.89833922853014,61.8493469364739 30.87701219099755,61.86621693994475 30.85295032224947,61.875071067655846 30.832067971323813,61.88502813594476 30.814671361839977,61.89114178721973 30.794165377583237,61.90086093465834 30.771242888306645,61.905635701988615 30.74555089587639,61.91205860568968 30.724007638622634,61.91305331899646 30.70563829975728,61.916871864573125 30.685091530194697,61.915788028677426 30.65513650342527,61.9171361313298 30.630241134802095,61.91713613084714 30.63024113216937,61.9171361313298 30.630241123256134,61.914334289694104 30.614958105261998,61.913709731986046 30.59769659645046,61.90505632321364 30.56435020263701,61.90011279948775 30.537385094725582,61.89503293899521 30.525724531958275,61.89154788720884 30.5122946903334,61.873654768350505 30.47665202277836,61.86178289495752 30.44940073801026,61.855992552406825 30.44146930834215,61.85125836795492 30.43203892541677,61.822195367951196 30.395174984795144,61.80383781860387 30.370029389305344,61.79881550096402 30.365519614453255,61.794372209736295 30.359883677902918,61.750333881639214 30.321985691810678,61.7287851106397 30.302636038420378,61.7257974857836 30.300870449042158,61.72301724108229 30.298477858778714,61.63983771278144 30.250071011536754,61.63983641210638 30.250070242879985,59.701011561187954 29.27521732439647,59.726603079290534 29.23559450002898,60.42855909490061 27.826705473110895,60.45923896706402 27.742663929121345,60.47087573063397 27.654913708957807,60.46306845074458 27.566827668977485,60.43616187134802 27.48178357559712,60.39122643036679 27.403035551233014,60.33001177152176 27.333591256092454,60.25487628793082 27.276099154378464,60.168695810629835 27.232749757257395,60.07475497990682 27.205194197943054,59.97662514604021 27.194482888357097,59.878032869692696 27.20102633980294,59.78272325166542 27.22457950966021,59.694322427223014 27.264250272958623,59.61620361301762 27.31853182666208,59.551361088910916 27.385358033959744,59.502296420778336 27.462179926053313,58.80985461091408 28.827138193684984,57.1190703235262 27.97700157804105,57.031069525556255 27.93929310278903,56.93709686475927 27.917256296464867,56.84057146956443 27.91168996987074,56.74499994692579 27.922794689382496,56.65385424676338 27.950166030703066,52.22072831756 29.5858048809081,52.1371981891037 29.62217175451207,48.06641113403533 31.67962143584617,48.06640943332807 31.679622444313168,47.98290431833496 31.72859599079721,47.98102725442518 31.730251445380905,47.978923314178864 31.731499017114796,47.95700977432472 31.751433381336316,47.912453646773834 31.790729137437953,47.909535157921255 31.794620210162805,47.906035751673656 31.79780355886698,47.88719283854687 31.824408088040304,47.85772855125089 31.863691323456187)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f> a crm:E27_Site ;
+    rdfs:label "Tape Gabri"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> .
+
+<https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (52.552281 32.364914)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/geometry> .
+
+<https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "013 (Tape Gabri)" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (52.565025 32.356528)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/geometry> .
+
+<https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "051" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/30b03c4e-428a-4559-bb1a-ea1b58ab52aa> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024664 ;
+    skos:broader <https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Fensteraxt"@de,
+        "fenestrated axe"@en .
+
+<https://w3id.org/lod-am/id/type/3f8ffd6b-d47c-1613-f4a9-213326a3abb2> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300005907 ;
+    skos:prefLabel "Grab"@de,
+        "grave"@en .
+
+<https://w3id.org/lod-am/id/type/515aead5-bad0-4eda-8531-6d626d25d7cb> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "unbekannt"@de,
+        "unknown"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> ;
+    skos:closeMatch aat:300046006 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Nadel, Sonderform, Form unbestimmt"@de,
+        "pin, special or unspecified form"@en .
+
+<https://w3id.org/lod-am/id/type/5bcf6c8e-e51c-4100-ac01-4612a1988883> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300011020 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Rohkupfer"@de,
+        "raw copper"@en .
+
+<https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/515aead5-bad0-4eda-8531-6d626d25d7cb> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "unbekannt"@de,
+        "unknown"@en .
+
+<https://w3id.org/lod-am/id/type/a686f1e1-9702-490e-9466-d4f0d921f894> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300014669 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Metallstift, Metallstab"@de,
+        "metal pin, metal rod"@en .
+
+<https://w3id.org/lod-am/id/type/b220f040-d41b-47ee-a2f4-80283fd6b9d4> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300024662 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Äxte und Beile"@de,
+        "axes and adzes"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/c1a00170-1b71-487a-b6e1-61b389eabe29> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300209273 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Trachtbestandteile"@de,
+        "elements of dress and jewellery"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/analysis/07d27f53-96af-42d8-9f0a-68ac8ddf5823/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Rohkupfer (Nr. 051.T1.L4.02, Varzaneh 051) (051.T1.L4.02)"@de,
+        "Sample from Raw copper (no. 051.T1.L4.02, Varzaneh 051) (051.T1.L4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/381b8a72-ecd5-4665-bcee-68427788e13c/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/54a2670c-66c2-4bec-b9b3-14f44ee0cee7/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@de,
+        "Sample from Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/6740629e-b060-4bff-b764-94ab8be442cf/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@de,
+        "Sample from Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/6c6fa54c-ffa9-4764-9934-5817700396a2/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@de,
+        "Sample from Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@en .
+
+<https://w3id.org/lod-am/id/analysis/7e8fb43f-f8ed-44be-83c2-ea3e9b57f19f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/84cb9745-878c-422d-acae-b7037ecd4ca9/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/86eb525e-8d5d-40c0-8e6b-eaf1aeb0101f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@de,
+        "Sample from Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/896e5c27-968d-46b9-b7d0-9d3aa894fd7d/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/9145b407-e1a5-461b-9a7e-c7965140c59d/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/a33e322e-ef0f-49a6-ae40-0c697442ec4d/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@de,
+        "Sample from Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/a8c437e7-de5f-47b5-bca5-8ae8a47f125f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@de,
+        "Sample from Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/ad829ad6-7370-49b4-9d13-80c5fd5d4626/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Rohkupfer (Nr. 051.T1.L4.02, Varzaneh 051) (051.T1.L4.02)"@de,
+        "Sample from Raw copper (no. 051.T1.L4.02, Varzaneh 051) (051.T1.L4.02)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_corrosion> .
+
+<https://w3id.org/lod-am/id/analysis/d37c0866-4c64-432e-a1b0-7ed2add793cd/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@de,
+        "Sample from Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@en .
+
+<https://w3id.org/lod-am/id/analysis/dc6efc69-70ea-4c8d-9182-62337ac1237f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@de,
+        "Sample from Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri) (013.T3.L2.F3.29/2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/eabb9330-00dd-43ab-ba42-516fce3188e1/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/ee63b7d1-970a-4b74-ac58-59ba40a0a72f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@de,
+        "Sample from Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri) (013.T1.L3.F4.05)"@en .
+
+<https://w3id.org/lod-am/id/analysis/f00334a2-6364-41cc-a135-17ff7b89ec25/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@de,
+        "Sample from Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051) (051.T2.F4.02)"@en .
+
+<https://w3id.org/lod-am/id/analysis/f45579f0-aa60-43cf-9f2a-85888c122da5/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@de,
+        "Sample from Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri) (013.T3.L2.F3.29/1)"@en .
+
+<https://w3id.org/lod-am/id/chronology/4417c1bf-c5af-4beb-826c-7eb65fde2184> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/55cba695-75ed-4a26-86e6-e232c7b19db4> ;
+    skos:prefLabel "Iran nach Helwing"@de,
+        "Iran after Helwing"@en .
+
+<https://w3id.org/lod-am/id/chronology/91ec6c99-459d-4b34-bab6-bc9a0578fc5e> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/b96ef482-7f34-427d-80e2-4735efe6f493> ;
+    skos:prefLabel "Seh Gabi und Godin Tepe, nach Frame 2009"@de,
+        "Seh Gabi and Godin Tepe, after Frame 2009"@en .
+
+<https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815> a crm:E22_Human-Made_Object ;
+    rdfs:label "Rohkupfer (Nr. 051.T1.L4.02, Varzaneh 051)"@de,
+        "Raw copper (no. 051.T1.L4.02, Varzaneh 051)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/017bc227-4e32-4e16-9c78-e629e04a0815/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5bcf6c8e-e51c-4100-ac01-4612a1988883> ;
+    crm:P3_has_note "corroded, no metal core" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/cd305798-a7dc-43d2-bb9d-d50327c8a84a> .
+
+<https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Iran"@de,
+        "Iran"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5/geometry> .
+
+<https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049> a crm:E27_Site ;
+    rdfs:label "Varzaneh 051"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/de437852-9daf-4886-b80b-5d520ffe9049/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> .
+
+<https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "unbestimmter Kontext"@de,
+        "unspecified context"@en .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Barren und Gussreste"@de,
+        "ingots and casting waste"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/feature/c2de64db-73fd-4278-9a5e-22e3737b4c00> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Tape Gabri, unbestimmter Kontext, Frühbronzezeit II (Varzaneh-Ebene)"@de,
+        "Tape Gabri, unspecified context, Early Bronze Age II (Varzaneh Plain)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/053ddd47-0b52-1f63-e9f1-e011e0b1ed34> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/cd2a147f-5a15-4781-bbf5-b2c7d3fe584f> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> .
+
+<https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c> a crm:E22_Human-Made_Object ;
+    rdfs:label "Nadel, Sonderform, Form unbestimmt (Nr. 013.T3.L2.F3.29/1, Tape Gabri)"@de,
+        "Pin, special or unspecified form (no. 013.T3.L2.F3.29/1, Tape Gabri)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/1f154b3e-2d94-4a13-b4fb-c0f53016493c/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/562f7ec7-48d8-4348-98ac-059f95ee65df> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/c2de64db-73fd-4278-9a5e-22e3737b4c00> .
+
+<https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04> a crm:E22_Human-Made_Object ;
+    rdfs:label "Metallstift, Metallstab (Nr. 013.T1.L3.F4.05, Tape Gabri)"@de,
+        "Metal pin, metal rod (no. 013.T1.L3.F4.05, Tape Gabri)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/92a62c5a-6fc1-4ecc-8254-f8c361c87f04/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/a686f1e1-9702-490e-9466-d4f0d921f894> ;
+    crm:P3_has_note "small rod; F3.005 on the photo" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/c2de64db-73fd-4278-9a5e-22e3737b4c00> .
+
+<https://w3id.org/lod-am/id/chronology/ecc2b173-9015-4f92-afc8-a06002ebbdd7> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/0f442f0b-b551-48ef-ac0b-1d1722618ad8> ;
+    skos:prefLabel "Tal-e Malyan, nach Sumner 2003"@de,
+        "Tal-e Malyan, after Sumner 2003"@en .
+
+<https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61> a crm:E22_Human-Made_Object ;
+    rdfs:label "Unbekannt (Nr. 013.T3.L2.F3.29/2, Tape Gabri)"@de,
+        "Unknown (no. 013.T3.L2.F3.29/2, Tape Gabri)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/b0457e57-4773-44b2-9645-3700db116d61/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/c2de64db-73fd-4278-9a5e-22e3737b4c00> .
+
+<https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49> a crm:E4_Period ;
+    rdfs:label "Frühbronzezeit II (Varzaneh-Ebene)"@de,
+        "Early Bronze Age II (Varzaneh Plain)"@en ;
+    crm:P3_has_note "Early Bronze Age II, 2700–2200 BC by the pottery; radiocarbon dates of site 051 in the second half of the third millennium BC (Kakavand et al. 2025)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/94d14974-33b0-47c6-be27-577fcdd68eb7> .
+
+<https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576> a crm:E22_Human-Made_Object ;
+    rdfs:label "Fensteraxt (Nr. 051.T2.F4.02, Varzaneh 051)"@de,
+        "Fenestrated axe (no. 051.T2.F4.02, Varzaneh 051)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/a816ac5b-d8ca-4311-aa03-45e123333576/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/30b03c4e-428a-4559-bb1a-ea1b58ab52aa> ;
+    crm:P3_has_note "shaft-hole axe, two openings in the blade; 14.5 cm, 417 g" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/d18a75a5-a981-4943-8d43-5730ebc8c529> .
+
+<https://w3id.org/lod-am/id/culture/810226f6-8b92-432f-b7e2-b1b94a20470e> a crm:E4_Period ;
+    rdfs:label "Iranische Frühbronzezeit"@de,
+        "Iranian Early Bronze Age"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/04a734f3-ec6a-4bc0-b79c-ae3d06ee32fe>,
+        <https://w3id.org/lod-am/id/period/0baa610a-de72-4209-8cad-7fed72b41726>,
+        <https://w3id.org/lod-am/id/period/2304271d-dc7a-48e2-826c-3777432637fa>,
+        <https://w3id.org/lod-am/id/period/3bc5876f-a175-4b58-900a-4295116faa4f>,
+        <https://w3id.org/lod-am/id/period/3f56afea-48c7-4a87-9bfd-445fc2f1b523>,
+        <https://w3id.org/lod-am/id/period/4b2e8dec-16e9-4b08-87fc-7110bc16ea05>,
+        <https://w3id.org/lod-am/id/period/5bccd959-e919-4416-8e71-2a2880a12483>,
+        <https://w3id.org/lod-am/id/period/7604ff8d-2b78-4709-a278-c3e4e278fb49>,
+        <https://w3id.org/lod-am/id/period/a41b0a02-a895-4382-86ab-9baf0af23e28>,
+        <https://w3id.org/lod-am/id/period/ab6bd14b-e829-4ffe-84aa-8d749e7222a1>,
+        <https://w3id.org/lod-am/id/period/f60686fa-2adc-4e09-bc68-81558c07ff89>,
+        <https://w3id.org/lod-am/id/period/f836843a-1f42-4b23-956f-c7e17c23eba9> .
+
+<https://w3id.org/lod-am/id/lab/af9be082-fbdb-4a84-9537-ae35ea47a907> a crm:E74_Group ;
+    rdfs:label "Bordeaux Montaigne University"@en,
+        "Université Bordeaux Montaigne"@fr ;
+    dcterms:identifier "03pbgwk21" ;
+    owl:sameAs ror:03pbgwk21 .
+
+<https://w3id.org/lod-am/id/pub/dd10f74e-4a27-4de1-b244-1dfa2a347e43> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.46586/metalla.v29.2025.i1.3-32" ;
+    prism:endingPage "32" ;
+    prism:issueIdentifier "1" ;
+    prism:publicationName "Metalla" ;
+    prism:startingPage "3" ;
+    prism:volume "29" ;
+    dc:creator "Kakavand, Mehran; Rafiei-Alavi, Babak; Emami, Mohammadamin; Kehl, Martin" ;
+    dcterms:identifier "kakavand2025evidence" ;
+    dcterms:title "Evidence of Early Bronze Age Metallurgy from the Ancient Sites of Varzaneh Plain (Isfahan), Considering Mineralogical, Chemical, and Provenance Studies" ;
+    fabio:hasPublicationYear "2025"^^xsd:gYear .
+

@@ -1,0 +1,1000 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_1 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_1, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_1 of Ingot, various or unspecified, raw material (no. 5034_1, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/sample> ;
+    dcterms:identifier "Megiddo 5034_1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/sample> .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_3 von Metallstift, Metallstab (Nr. 5034_3, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_3 of Metal pin, metal rod (no. 5034_3, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/ag>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/as>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/au>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/bi>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/cu>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/ni>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/pb>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sb>,
+        <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sample> ;
+    dcterms:identifier "Megiddo 5034_3" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported; Sn: not reported; also printed: Ca 3 ppm" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sample> .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_5 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_5, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_5 of Ingot, various or unspecified, raw material (no. 5034_5, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/sample> ;
+    dcterms:identifier "Megiddo 5034_5" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/sample> .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_10 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_10, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_10 of Ingot, various or unspecified, raw material (no. 5034_10, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/ag>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/as>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/au>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/bi>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/cu>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/pb>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sb>,
+        <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sample> ;
+    dcterms:identifier "Megiddo 5034_10" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported; Ni: not reported; Sn: not reported; Ag printed with an asterisk that is not explained" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sample> .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_7 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_7, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_7 of Ingot, various or unspecified, raw material (no. 5034_7, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/ag>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/au>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/bi>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/cu>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/fe>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/pb>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sb>,
+        <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sample> ;
+    dcterms:identifier "Megiddo 5034_7" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Co: not reported; Ni: not reported; As: not reported; Sn: not reported; also printed: Al 3 ppm" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sample> .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_7 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_7, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_7 of Ingot, various or unspecified, raw material (no. 5034_7, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/sample> ;
+    dcterms:identifier "Megiddo 5034_7" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/sample> .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_1 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_1, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_1 of Ingot, various or unspecified, raw material (no. 5034_1, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/ag>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/as>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/au>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/bi>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/cu>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/ni>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/pb>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sb>,
+        <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sample> ;
+    dcterms:identifier "Megiddo 5034_1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported; Sn: not reported; Ag printed with an asterisk that is not explained" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sample> .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_10 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_10, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_10 of Ingot, various or unspecified, raw material (no. 5034_10, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/sample> ;
+    dcterms:identifier "Megiddo 5034_10" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_5 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_5, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_5 of Ingot, various or unspecified, raw material (no. 5034_5, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/ag>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/as>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/au>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/bi>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/cu>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/ni>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/pb>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sb>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sn>,
+        <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sample> ;
+    dcterms:identifier "Megiddo 5034_5" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sample> .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_13 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_13, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_13 of Ingot, various or unspecified, raw material (no. 5034_13, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/sample> ;
+    dcterms:identifier "Megiddo 5034_13" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/sample> .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_8 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_8, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_8 of Ingot, various or unspecified, raw material (no. 5034_8, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/sample> ;
+    dcterms:identifier "Megiddo 5034_8" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/sample> .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse Megiddo 5034_3 von Metallstift, Metallstab (Nr. 5034_3, Megiddo)"@de,
+        "Lead isotope analysis Megiddo 5034_3 of Metal pin, metal rod (no. 5034_3, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/sample> ;
+    dcterms:identifier "Megiddo 5034_3" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Table 2" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/sample> .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_13 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_13, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_13 of Ingot, various or unspecified, raw material (no. 5034_13, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/ag>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/au>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/bi>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/cu>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/pb>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sb>,
+        <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sample> ;
+    dcterms:identifier "Megiddo 5034_13" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported; Ni: not reported; As: not reported; Sn: not reported" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sample> .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse Megiddo 5034_8 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_8, Megiddo)"@de,
+        "Chemical analysis Megiddo 5034_8 of Ingot, various or unspecified, raw material (no. 5034_8, Megiddo)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/ag>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/as>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/au>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/bi>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/cu>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/ni>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/pb>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sb>,
+        <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sample> ;
+    dcterms:identifier "Megiddo 5034_8" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Fe: not reported; Co: not reported; Sn: not reported; Ag printed with an asterisk that is not explained; also printed: Al 1 ppm; also printed: Ca 7 ppm" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sample> .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.786 .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.675 .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.822 .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 96.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0003 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.1038 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.0003 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 1.7 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3369 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0011 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.589 .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.672 .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.672 .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 98.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0003 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0054 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.0086 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 1.3 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3517 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0023 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 95.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.141 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 2.6 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.0018 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3469 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.768 .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.688 .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.898 .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 96.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0067 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.0024 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 3.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0001 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.5151 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0072 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.819 .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.672 .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.878 .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 85.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0017 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0006 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.1003 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 4.7 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.4261 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0015 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.0061 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0005 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.855 .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.686 .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 39.018 .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.752 .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.678 .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.784 .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.748 .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.678 .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.778 .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 84.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0006 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.3034 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 2.5 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 1.0979 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0002 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0049 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 97.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0001 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/au> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:numericValue 0.0024 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/bi> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:numericValue 0.0514 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/cu> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:numericValue 2.5 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.4387 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0006 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/aecd08fa-128f-4db5-a3a1-b5adbc24f352> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    skos:prefLabel "Megiddo, nach Eshel & Finkelstein 2025"@de,
+        "Megiddo, after Eshel & Finkelstein 2025"@en .
+
+<https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_7" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Cut ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_5" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Cut ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Cut ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_8" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Cut ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_13" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Rod" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_3" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Cut ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "5034_10" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/period/3231a1ca-2b0d-4020-82ea-0e1d6b193523/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1850" ;
+    crm:P80_end_is_qualified_by "-1400" .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Südliche Levante"@de,
+        "Southern Levant"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((35.20230130417113 33.220198028277224,35.28563579276996 33.17252730230921,35.88853799289821 32.74900249938254,35.957358778469235 32.69034347879762,36.012270010750434 32.622026369716735,36.051447326989546 32.546365583061515,36.07360958419927 32.465917387651054,36.07805694553264 32.38339227919146,36.06468825288482 32.30156310687115,35.97434094219033 31.971706908618355,35.972314459599616 31.86447584266164,35.96691463379549 31.80700136234044,35.884389073627055 31.31775699206012,35.87934936278812 31.299995011633577,35.8767960797008 31.282460476390664,35.8676710380058 31.25883586920901,35.86049491148757 31.23354429538089,35.85118357148346 31.21615004562263,35.844404537810846 31.198599220876858,35.830573353257556 31.177648682420827,35.818342975250715 31.154801460689576,35.8169914816464 31.153184363582618,35.83613029522037 31.125960313206974,35.871051009147315 31.042867416425327,35.88643466851167 30.955506088640945,35.88836133675041 30.923778501772514,35.933630378850154 30.873608206598945,35.97949204115587 30.79460834921418,36.00656245082271 30.709400761898774,36.0138501601189 30.621268718538666,36.00112905492178 30.533598851741964,35.96893878035114 30.44975118778516,35.918556388331865 30.372931541985007,35.85194141489235 30.30607090107524,35.771657305627954 30.251716007808803,35.68077261116858 30.2119348624131,35.607536741225715 30.194232650230624,35.57014546516414 30.177819733422844,35.47217323510762 30.15403877024286,35.370761088575684 30.147244547975443,35.26975423460997 30.157697614542503,35.172984385299 30.185004129774033,35.11391336450193 30.21367436479404,35.03184358237472 30.180733496267745,34.932940778314446 30.159943993269383,34.83128234090658 30.156240688625214,34.77222641487488 30.159095642488047,34.671653568425874 30.17257635976445,34.575985519476696 30.202777400870183,34.48886003794834 30.24855384643718,34.413602696413285 30.30816704287665,34.35310253328658 30.379348442142938,34.30970166909714 30.459383494650428,34.285102963343064 30.545212832302123,34.28029952639259 30.633547314010325,34.295529470216096 30.7209929088903,34.330258649596274 30.80418088576527,34.37362142046736 30.866206842988035,34.282312389142376 30.891126686758177,34.19240375511718 30.933674574621193,34.113758614862206 30.99047900332495,34.049391071111295 31.059379791776884,34.00178757762342 31.13775131868672,33.972809695583564 31.222600110726397,33.96361794906108 31.310677074734834,33.974620308433906 31.398600493862084,34.00544825809096 31.482985377599952,34.05496259618165 31.560574336296433,34.12129004690133 31.62836487909266,34.201890449484225 31.683727952868775,34.29365277597025 31.72451269060749,34.3412212163133 31.73629904939056,34.32193100920086 31.760705257036328,34.28001054631531 31.85021739480272,34.26127766882101 31.94528841640075,34.26665866758195 32.041582931343534,34.410988544994716 32.82232083252124,34.41097979925594 32.82378347365136,34.41992301242707 32.908221664381394,34.44747999137196 32.98974879607242,34.49272139747238 33.06547040392856,34.55407902415389 33.13269131991985,34.6293966452356 33.18901355389602,34.71600424254348 33.23242420115527,34.81081334497502 33.26136981226031,34.91043002216879 33.2748141112258,35.01128100515732 33.27227658703428,35.1097475688474 33.25385028368297,35.20230130417113 33.220198028277224)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6> a crm:E27_Site ;
+    rdfs:label "Megiddo"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3231a1ca-2b0d-4020-82ea-0e1d6b193523> .
+
+<https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (35.18437 32.58527)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/geometry> .
+
+<https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Megiddo" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300195474 ;
+    skos:prefLabel "Hort"@de,
+        "hoard"@en .
+
+<https://w3id.org/lod-am/id/type/a686f1e1-9702-490e-9466-d4f0d921f894> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300014669 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Metallstift, Metallstab"@de,
+        "metal pin, metal rod"@en .
+
+<https://w3id.org/lod-am/id/analysis/10c214a6-e468-4ee9-bf97-3d884af56338/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_1, Megiddo) (Megiddo 5034_1)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_1, Megiddo) (Megiddo 5034_1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/1ad586ce-0b93-4a35-8695-cee3890d1174/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 5034_3, Megiddo) (Megiddo 5034_3)"@de,
+        "Sample from Metal pin, metal rod (no. 5034_3, Megiddo) (Megiddo 5034_3)"@en .
+
+<https://w3id.org/lod-am/id/analysis/20054ab2-a5f8-4b04-9819-ec7c71745565/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_5, Megiddo) (Megiddo 5034_5)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_5, Megiddo) (Megiddo 5034_5)"@en .
+
+<https://w3id.org/lod-am/id/analysis/25a8ce2e-6298-4582-bd05-d2c5affd67c4/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_10, Megiddo) (Megiddo 5034_10)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_10, Megiddo) (Megiddo 5034_10)"@en .
+
+<https://w3id.org/lod-am/id/analysis/2d625827-f968-481c-961a-3daccb52745a/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_7, Megiddo) (Megiddo 5034_7)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_7, Megiddo) (Megiddo 5034_7)"@en .
+
+<https://w3id.org/lod-am/id/analysis/3283e64e-b8a0-42ac-ac7c-dc7c500d2093/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_7, Megiddo) (Megiddo 5034_7)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_7, Megiddo) (Megiddo 5034_7)"@en .
+
+<https://w3id.org/lod-am/id/analysis/49553a19-5bf7-4d6e-8047-f9634d44b41e/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_1, Megiddo) (Megiddo 5034_1)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_1, Megiddo) (Megiddo 5034_1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/78d96d1d-0602-41c6-a1ec-40a32237ce6f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_10, Megiddo) (Megiddo 5034_10)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_10, Megiddo) (Megiddo 5034_10)"@en .
+
+<https://w3id.org/lod-am/id/analysis/87ec1e93-93bb-41e1-938c-dff17e23cb12/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_5, Megiddo) (Megiddo 5034_5)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_5, Megiddo) (Megiddo 5034_5)"@en .
+
+<https://w3id.org/lod-am/id/analysis/b6bcd0f8-d37e-45e4-9c77-da4cebec3e98/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_13, Megiddo) (Megiddo 5034_13)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_13, Megiddo) (Megiddo 5034_13)"@en .
+
+<https://w3id.org/lod-am/id/analysis/bcf47510-8c4f-4389-abf4-c1058e68fcb7/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_8, Megiddo) (Megiddo 5034_8)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_8, Megiddo) (Megiddo 5034_8)"@en .
+
+<https://w3id.org/lod-am/id/analysis/cebefe30-fe62-4aac-9f78-43ebf157da67/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Metallstift, Metallstab (Nr. 5034_3, Megiddo) (Megiddo 5034_3)"@de,
+        "Sample from Metal pin, metal rod (no. 5034_3, Megiddo) (Megiddo 5034_3)"@en .
+
+<https://w3id.org/lod-am/id/analysis/d9976485-75c1-4c3a-a772-3f5be708023a/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_13, Megiddo) (Megiddo 5034_13)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_13, Megiddo) (Megiddo 5034_13)"@en .
+
+<https://w3id.org/lod-am/id/analysis/fd6fa54e-af64-4da8-834f-1983cce3441b/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_8, Megiddo) (Megiddo 5034_8)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. 5034_8, Megiddo) (Megiddo 5034_8)"@en .
+
+<https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_7, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_7, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/43313c79-8812-4973-9a53-5e5bd2a1070a/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_5, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_5, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/48d196e6-7d67-49b3-8ebf-98fd8ea23ea1/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_1, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_1, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/5c8ef1cf-8dd0-4ef5-8078-6adb23b22021/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_8, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_8, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/8be23240-474a-4833-879b-499ff7701945/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_13, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_13, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/b9c6e4fa-284f-4dac-ba3c-a9758802ea46/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898> a crm:E22_Human-Made_Object ;
+    rdfs:label "Metallstift, Metallstab (Nr. 5034_3, Megiddo)"@de,
+        "Metal pin, metal rod (no. 5034_3, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/e1b08d1e-47bc-44ac-8565-a7d6fcde7898/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/a686f1e1-9702-490e-9466-d4f0d921f894> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. 5034_10, Megiddo)"@de,
+        "Ingot, various or unspecified, raw material (no. 5034_10, Megiddo)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/e3bb6ece-7843-484c-a522-626dad934773/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> .
+
+<https://w3id.org/lod-am/id/period/3231a1ca-2b0d-4020-82ea-0e1d6b193523> a crm:E4_Period ;
+    rdfs:label "Mittelbronzezeit I bis Spätbronzezeit I (Megiddo)"@de,
+        "Middle Bronze Age I to Late Bronze Age I (Megiddo)"@en ;
+    crm:P3_has_note "Strata XIIIA to IX, radiocarbon-based years in Table 3 of the paper" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/3231a1ca-2b0d-4020-82ea-0e1d6b193523/time_span> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/aecd08fa-128f-4db5-a3a1-b5adbc24f352> .
+
+<https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Barren und Gussreste"@de,
+        "ingots and casting waste"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300137865 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Barren, verschiedene oder unbestimmt, Rohmaterial"@de,
+        "ingot, various or unspecified, raw material"@en .
+
+<https://w3id.org/lod-am/id/feature/6538a5df-a570-4f01-b83e-69bb365bb7c5> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Hort 5034"@de,
+        "Hoard 5034"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816> ;
+    crm:P3_has_note "placed by the excavators in Stratum XIIIA (Middle Bronze Age I); the authors think that it was buried from a later floor, perhaps at the time of Thutmose III (Late Bronze Age I)" ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/c596ed20-f0de-4bea-aded-b0cd2b34abf6> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3231a1ca-2b0d-4020-82ea-0e1d6b193523> .
+
+<https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> a crm:E74_Group ;
+    rdfs:label "Hebrew University of Jerusalem"@en,
+        "האוניברסיטה העברית בירושלים"@he ;
+    dcterms:identifier "03qxff017" ;
+    owl:sameAs ror:03qxff017 .
+
+<https://w3id.org/lod-am/id/pub/e5f3bb02-056b-4daa-89f0-7b48829c0c94> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.1111/arcm.13021" ;
+    prism:issueIdentifier "2" ;
+    prism:publicationName "Archaeometry" ;
+    prism:volume "67" ;
+    dc:creator "Eshel, T.; Finkelstein, I." ;
+    dcterms:identifier "eshel2025megiddo" ;
+    dcterms:title "Lead isotopes may link the earliest silver hoard from Megiddo to the military campaign of Thutmose III" ;
+    fabio:hasPublicationYear "2025"^^xsd:gYear .
+

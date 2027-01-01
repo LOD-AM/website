@@ -1,0 +1,258 @@
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse von Unbekannt (Ashalim Cave)"@de,
+        "Lead isotope analysis of Unknown (Ashalim Cave)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb204_pb206>,
+        <https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb207_pb206>,
+        <https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb208_pb206> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cd8392b2-77b3-4cd2-b739-7699c80fd91d> .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7ef7d752-8531-493a-86e2-d109302328a2> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Unbekannt (Ashalim Cave)"@de,
+        "Chemical analysis of Unknown (Ashalim Cave)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/ag>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/as>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/au>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/bi>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/co>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/cu>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/fe>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/ni>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/pb>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/s>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sb>,
+        <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> ;
+    crm:P3_has_note "Cu: ≤90 ppm; Ni: ≤49 ppm; Zn: ≤94 ppm; average of five points; also printed: Ti 130 ppm" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cd8392b2-77b3-4cd2-b739-7699c80fd91d> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7ef7d752-8531-493a-86e2-d109302328a2> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sample> .
+
+<https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4> a crm:E27_Site ;
+    rdfs:label "Ashalim Cave"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/name_as_reported> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e604f7b3-c5a6-43ad-9a89-68d7c8feb50d> .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb204_pb206> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883438 ;
+    afx:AFX_0002816 wd:Q18883429 ;
+    qudt:numericValue 0.052515 .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb207_pb206> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883438 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 0.82541 .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/pb208_pb206> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883438 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 2.0631 .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.029 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/as> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/au> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:29287 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/bi> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:33301 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.039 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/cu> a afr:AFR_0002099 ;
+    afx:AFX_0000676 0.009 ;
+    afx:AFX_0002816 chebi:28694 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.005 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/ni> a afr:AFR_0002099 ;
+    afx:AFX_0000676 0.0049 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 99.9 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/s> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:26833 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/zn> a afr:AFR_0002099 ;
+    afx:AFX_0000676 0.0094 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/2082913a-ef91-40eb-a986-0f42dca0c906> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/613967e5-1158-4324-b57e-4ebbea523da8> ;
+    skos:prefLabel "Nahal Mishmar nach Gilead Gošić"@de,
+        "Nahal Mishmar after Gilead and Gošić"@en .
+
+<https://w3id.org/lod-am/id/culture/52d03c65-e5d4-433e-97cd-8b18e5770486> a crm:E4_Period ;
+    rdfs:label "Spätghassulisch"@de,
+        "Late Ghassulian"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/e604f7b3-c5a6-43ad-9a89-68d7c8feb50d> .
+
+<https://w3id.org/lod-am/id/find/7ef7d752-8531-493a-86e2-d109302328a2/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "lead object" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/period/e604f7b3-c5a6-43ad-9a89-68d7c8feb50d/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-4500" ;
+    crm:P80_end_is_qualified_by "-4000" .
+
+<https://w3id.org/lod-am/id/pub/613967e5-1158-4324-b57e-4ebbea523da8> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "239" ;
+    prism:publicationName "Mitekufat Haeven: Journal of the Israel Prehistoric Society/מתקופת האבן" ;
+    prism:startingPage "226" ;
+    prism:volume "44" ;
+    dc:creator "Gilead, Isaac; Gosic-Arama, Milena" ;
+    dcterms:identifier "gilead2014fifty" ;
+    dcterms:publisher "העמותה הישראלית לפרהיסטוריה" ;
+    dcterms:title "Fifty years later: a critical review of the stratigraphy, chronology and context of the Nahal Mishmar Hoard" ;
+    fabio:hasPublicationYear "2014"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Südliche Levante"@de,
+        "Southern Levant"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((35.20230130417113 33.220198028277224,35.28563579276996 33.17252730230921,35.88853799289821 32.74900249938254,35.957358778469235 32.69034347879762,36.012270010750434 32.622026369716735,36.051447326989546 32.546365583061515,36.07360958419927 32.465917387651054,36.07805694553264 32.38339227919146,36.06468825288482 32.30156310687115,35.97434094219033 31.971706908618355,35.972314459599616 31.86447584266164,35.96691463379549 31.80700136234044,35.884389073627055 31.31775699206012,35.87934936278812 31.299995011633577,35.8767960797008 31.282460476390664,35.8676710380058 31.25883586920901,35.86049491148757 31.23354429538089,35.85118357148346 31.21615004562263,35.844404537810846 31.198599220876858,35.830573353257556 31.177648682420827,35.818342975250715 31.154801460689576,35.8169914816464 31.153184363582618,35.83613029522037 31.125960313206974,35.871051009147315 31.042867416425327,35.88643466851167 30.955506088640945,35.88836133675041 30.923778501772514,35.933630378850154 30.873608206598945,35.97949204115587 30.79460834921418,36.00656245082271 30.709400761898774,36.0138501601189 30.621268718538666,36.00112905492178 30.533598851741964,35.96893878035114 30.44975118778516,35.918556388331865 30.372931541985007,35.85194141489235 30.30607090107524,35.771657305627954 30.251716007808803,35.68077261116858 30.2119348624131,35.607536741225715 30.194232650230624,35.57014546516414 30.177819733422844,35.47217323510762 30.15403877024286,35.370761088575684 30.147244547975443,35.26975423460997 30.157697614542503,35.172984385299 30.185004129774033,35.11391336450193 30.21367436479404,35.03184358237472 30.180733496267745,34.932940778314446 30.159943993269383,34.83128234090658 30.156240688625214,34.77222641487488 30.159095642488047,34.671653568425874 30.17257635976445,34.575985519476696 30.202777400870183,34.48886003794834 30.24855384643718,34.413602696413285 30.30816704287665,34.35310253328658 30.379348442142938,34.30970166909714 30.459383494650428,34.285102963343064 30.545212832302123,34.28029952639259 30.633547314010325,34.295529470216096 30.7209929088903,34.330258649596274 30.80418088576527,34.37362142046736 30.866206842988035,34.282312389142376 30.891126686758177,34.19240375511718 30.933674574621193,34.113758614862206 30.99047900332495,34.049391071111295 31.059379791776884,34.00178757762342 31.13775131868672,33.972809695583564 31.222600110726397,33.96361794906108 31.310677074734834,33.974620308433906 31.398600493862084,34.00544825809096 31.482985377599952,34.05496259618165 31.560574336296433,34.12129004690133 31.62836487909266,34.201890449484225 31.683727952868775,34.29365277597025 31.72451269060749,34.3412212163133 31.73629904939056,34.32193100920086 31.760705257036328,34.28001054631531 31.85021739480272,34.26127766882101 31.94528841640075,34.26665866758195 32.041582931343534,34.410988544994716 32.82232083252124,34.41097979925594 32.82378347365136,34.41992301242707 32.908221664381394,34.44747999137196 32.98974879607242,34.49272139747238 33.06547040392856,34.55407902415389 33.13269131991985,34.6293966452356 33.18901355389602,34.71600424254348 33.23242420115527,34.81081334497502 33.26136981226031,34.91043002216879 33.2748141112258,35.01128100515732 33.27227658703428,35.1097475688474 33.25385028368297,35.20230130417113 33.220198028277224)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (34.74269 30.94692)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Ashalim Cave" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/515aead5-bad0-4eda-8531-6d626d25d7cb> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "unbekannt"@de,
+        "unknown"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/515aead5-bad0-4eda-8531-6d626d25d7cb> ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "unbekannt"@de,
+        "unknown"@en .
+
+<https://w3id.org/lod-am/id/analysis/936de1ff-c0e4-483d-8a2c-b7161b72549f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Ashalim Cave)"@de,
+        "Sample from Unknown (Ashalim Cave)"@en .
+
+<https://w3id.org/lod-am/id/analysis/f1cc4d0f-4cef-485f-ae84-8b667f46b88d/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Unbekannt (Ashalim Cave)"@de,
+        "Sample from Unknown (Ashalim Cave)"@en .
+
+<https://w3id.org/lod-am/id/find/7ef7d752-8531-493a-86e2-d109302328a2> a crm:E22_Human-Made_Object ;
+    rdfs:label "Unbekannt (Ashalim Cave)"@de,
+        "Unknown (Ashalim Cave)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/7ef7d752-8531-493a-86e2-d109302328a2/object_name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7c6caebe-7def-5374-b4e9-cc45bc2a0398> ;
+    crm:P3_has_note "biconical, on a wooden shaft, which is dated by radiocarbon to the late 5th millennium BC; the authors discuss a mace head or a spindle whorl" ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cd8392b2-77b3-4cd2-b739-7699c80fd91d> .
+
+<https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87> a crm:E74_Group ;
+    rdfs:label "Hebrew University of Jerusalem"@en,
+        "האוניברסיטה העברית בירושלים"@he ;
+    dcterms:identifier "03qxff017" ;
+    owl:sameAs ror:03qxff017 .
+
+<https://w3id.org/lod-am/id/period/e604f7b3-c5a6-43ad-9a89-68d7c8feb50d> a crm:E4_Period ;
+    rdfs:label "Spätghassulisch"@de,
+        "Late Ghassulian"@en ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/e604f7b3-c5a6-43ad-9a89-68d7c8feb50d/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/52d03c65-e5d4-433e-97cd-8b18e5770486> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/2082913a-ef91-40eb-a986-0f42dca0c906> .
+
+<https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/edc8345e-140c-471b-8850-e44338cf29c4/geometry> .
+
+<https://w3id.org/lod-am/id/pub/cd8392b2-77b3-4cd2-b739-7699c80fd91d> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.1371/journal.pone.0142948" ;
+    prism:issueIdentifier "12" ;
+    prism:pageRange "e0142948" ;
+    prism:publicationName "PLOS ONE" ;
+    prism:volume "10" ;
+    dc:creator "Yahalom-Mack, Naama; Langgut, Dafna; Dvir, Omri; Tirosh, Ofir; Eliyahu-Behar, Adi; Erel, Yigal; Langford, Boaz; Frumkin, Amos; Ullman, Mika; Davidovich, Uri" ;
+    dcterms:identifier "yahalommack2015earliest" ;
+    dcterms:title "The Earliest Lead Object in the Levant" ;
+    fabio:hasPublicationYear "2015"^^xsd:gYear .
+

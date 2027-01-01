@@ -1,0 +1,228 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2> a afp:AFP_0000527,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse von Messer, Form unbestimmt (Sosnovka-2)"@de,
+        "Chemical analysis of Knife, form unspecified (Sosnovka-2)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/fe>,
+        <https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/pb>,
+        <https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sample> ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb> ;
+    crm:P3_has_note "Cu: main component; in the text; XRF, analyst П. В. Хворов" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d1eb4b31-c9ee-4e32-9d7c-7f0d5817fcae> .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sample> .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.43 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.26 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.78 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/chronology/c2e912ba-7545-4aa7-974b-90b5efd36409> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/c3bc4c32-2b90-4be0-aded-ebf931cf526d> ;
+    skos:prefLabel "Kulturen der Wolga-Kama-Region und des Urals (aktuelle Datierungen)"@de,
+        "Cultures of the Volga-Kama region and the Urals (current datings)"@en .
+
+<https://w3id.org/lod-am/id/chronology/ecb308e4-b666-4741-8ae4-db3e1a0a8f92> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/a7f89cb7-4f08-4cb5-a9a9-8ac17ea5582f> ;
+    skos:prefLabel "nach Chernykh 2008"@de,
+        "after Chernykh 2008"@en .
+
+<https://w3id.org/lod-am/id/feature/f849d4ff-cfbb-4b61-b4f2-1673cf27d73a> a crm:E25_Human-Made_Feature,
+        crmarchaeo:A2_Stratigraphic_Volume_Unit ;
+    rdfs:label "Oberfläche"@de,
+        "surface"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5d966399-6e3b-8565-f1e1-da846f334606> ;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd> .
+
+<https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b> a crm:E22_Human-Made_Object ;
+    rdfs:label "Messer, Form unbestimmt (Sosnovka-2)"@de,
+        "Knife, form unspecified (Sosnovka-2)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b/drawing_number>,
+        <https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b/object_name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/afd1c7ec-8331-49ca-ae8c-d25a5a8c961c> ;
+    crm:P3_has_note "with a pierced handle; 167 mm, 99 g; the author compares it with the hoard of Sosnovaya Maza" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/d1eb4b31-c9ee-4e32-9d7c-7f0d5817fcae> ;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/f849d4ff-cfbb-4b61-b4f2-1673cf27d73a> .
+
+<https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "рис. 2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/7187369c-1de3-4c41-b729-9b779df8994b/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "массивный однолезвийный нож" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb> a crm:E74_Group ;
+    rdfs:label "Institute of Mineralogy"@en,
+        "Институт минералогии"@ru ;
+    dcterms:identifier "05tpxpz56" ;
+    owl:sameAs ror:05tpxpz56 .
+
+<https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628> a crm:E4_Period ;
+    rdfs:label "Spätbronzezeit (Eurasische metallurgische Provinz)"@de,
+        "Late Bronze Age (Eurasian metallurgical province)"@en ;
+    crm:P3_has_note "Derived from two statements of Chernykh 2008: the Late Bronze Age begins with the formative phase of the Eurasian metallurgical province (2200–1700 BC) and ends at the beginning of the I millennium BC." ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/74558291-1895-4a1f-8897-927b521597f7> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/ecb308e4-b666-4741-8ae4-db3e1a0a8f92> .
+
+<https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-2200" ;
+    crm:P80_end_is_qualified_by "-1000" .
+
+<https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1400" ;
+    crm:P80_end_is_qualified_by "-1300" .
+
+<https://w3id.org/lod-am/id/pub/a7f89cb7-4f08-4cb5-a9a9-8ac17ea5582f> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.3989/tp.2008.08004" ;
+    prism:endingPage "93" ;
+    prism:issueIdentifier "2" ;
+    prism:publicationName "trabajos de prehistoria" ;
+    prism:startingPage "73" ;
+    prism:volume "65" ;
+    dc:creator "Chernykh, Evgenij Nikolaievitch" ;
+    dcterms:identifier "chernykh2008steppe" ;
+    dcterms:title "The “Steppe Belt” of stockbreeding cultures in Eurasia during the Early Metal Age" ;
+    fabio:hasPublicationYear "2008"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/c3bc4c32-2b90-4be0-aded-ebf931cf526d> a fabio:Book,
+        crm:E31_Document ;
+    dc:creator "Черных, Евгений Николаевич" ;
+    dcterms:identifier "chernykh1970drevneyshaya" ;
+    dcterms:publisher "Наука" ;
+    dcterms:title "Древнейшая металлургия Урала и Поволжья" ;
+    fabio:hasPublicationYear "1970"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Transural"@de,
+        "Transurals"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/geometry> .
+
+<https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((59.26891835104895 55.08188198926859,59.33162229308657 55.13175075707245,59.370555252149835 55.293657906683286,59.77719643505526 55.502401720148164,59.870465616659075 55.45739770944423,60.03704822650776 55.37701868790885,60.277422942696596 56.13533513709056,60.288677968985944 56.17084166500874,60.29385658724481 56.18081630625431,60.31381981484185 56.19596754323686,60.55491013367161 56.37894479664113,60.68204578331626 56.47543532390354,60.682749912919526 56.47596972819431,60.69103086733383 56.47832178304676,60.76360040092648 56.49893384236832,60.78193640151807 56.504141850649525,60.839341434505656 56.51288113751049,60.846089409292894 56.51390844268439,60.93833204306168 56.52795137229111,61.1004479580361 56.53362704244593,61.26152198506745 56.52092986651703,61.310571552604536 56.51115823694475,61.22273353676094 57.010108099485485,61.222433863092974 57.0108699127114,61.23122567606765 57.05597134142462,61.23697484877823 57.05704771752535,61.401823747185055 57.07715841720912,61.57098859635838 57.078005050293356,61.73702581176013 57.05954773495444,61.740061719872315 57.058826814077705,62.044845936926976 56.65072965753823,62.138788982100905 56.620163017126174,63.069604463440974 57.00236724285481,63.14387926642112 57.0792872922278,65.3126109158178 57.944272937295146,65.3479447751144 57.9549284032618,65.38575242394047 57.96895128040352,65.42524970368892 57.978240887430786,65.45866603958473 57.988318094873065,65.49329552834405 57.99424500150947,65.53049984049056 58.002995311448835,65.57791221890373 58.00872731825156,65.61841649718363 58.01565970692782,65.65027200472176 58.01747538781554,65.68480383194702 58.02165017666162,65.73904644670657 58.022535299588625,65.7852943934472 58.02517131199222,65.81278084331599 58.023738486515306,65.84300916942067 58.024231747848646,65.90245609182166 58.01906385660418,65.9524073094955 58.01645997805211,65.97449634046163 58.012801191437354,65.99930230344164 58.01064473802114,66.06188990678186 57.99832548124623,66.1128519861876 57.989884215793,66.1291255309343 57.98509134422628,66.14794721877858 57.98138662966435,66.21135711639839 57.96087256251699,66.26002869289785 57.94653784818509,66.27067427976137 57.941682557204025,66.28351704125244 57.937527728360664,66.345549319446 57.90753318530482,66.38793700838585 57.88820080218153,66.39369926137478 57.884251185217494,66.40110886685422 57.88066840965207,66.46089781060803 57.83819133145546,66.49143571236448 57.81725975919459,66.49353072454127 57.815007265139904,66.496530858674 57.81287581868584,66.5664531513785 57.736603266001694,67.30396177087775 56.662307984102,67.34680241352977 56.5673822000407,67.34713303682824 56.5609826068143,67.34945396330804 56.555535262474365,67.34889865952748 56.526806953982046,67.35185663524527 56.46955194063136,67.34754699714563 56.45687951022514,67.3473330959974 56.44581346243563,66.94732916484725 54.694777260099855,66.91906251237631 54.61861642174333,66.86891460721418 54.546433863438786,66.79847352844112 54.480362571505836,66.70989850953245 54.42234600744342,65.21787534858433 53.57466364125093,65.19688289884887 53.56469443182243,65.17283676608572 53.55035050346931,65.12557161649016 53.530829060348054,65.09558310473912 53.5165876660438,65.07920357684043 53.51167814140648,65.06094440169807 53.504136740352365,64.99062262212475 53.485127291939754,64.95612312278328 53.47478657009235,64.94711304894328 53.47336574392623,64.93714105752032 53.47067010599335,64.8053912407465 53.45101719751352,64.24892017341332 53.39746571974084,63.98309536738841 53.48084112574542,63.90072991363327 53.50121105068711,63.74494425091882 53.447462906582096,63.70603377361595 53.4891371966173,63.463277013268154 53.40750031455944,63.426430269564456 53.39510909107449,63.37268676602868 53.439487278121014,63.352203512654484 53.446719812519234,63.24205882002157 53.50526355026552,63.152641911250306 53.57542861171134,62.964759294095195 53.75508747082787,62.49874232778267 53.7511478246938,62.316369343857566 53.507367437865646,62.314791220262 53.50357335352737,61.9732131152829 52.68236002014926,61.963274734501475 52.6584664195615,61.714449565082774 52.060247318781585,61.71515755622518 52.05448716025766,60.806678636586 51.45713115830313,60.80667863658599 51.45713115830312,60.75997157789111 51.42641966765443,60.64447314352803 51.350475491634874,60.27112753301864 51.10498796691637,60.488623310807384 50.97015083968763,60.772985436144694 50.79385972974993,60.783675724188875 50.690289666273294,60.89984849026538 50.70505527607808,60.91624104632232 50.705048005990804,61.05986142708816 50.61601014166604,61.059863400826046 50.616009020747185,61.159791155677276 50.55910918133194,61.1606011429513 50.55879836705983,61.16129749714439 50.558402895831826,61.19908835169328 50.544029772349305,61.27447769551917 50.51510081904636,61.27624833897538 50.514683253506206,61.2778485114862 50.514074654484936,61.32672541801117 50.50277939522289,61.39986549002195 50.48553099122094,61.40265446006887 50.4852324947225,61.40527836609028 50.48462612044683,61.459439630933495 50.479154919710545,61.53155182925266 50.47143693123065,61.535318095136866 50.47148991575578,61.53898822671045 50.471119170600076,61.59495063379797 50.47232883734039,61.664930887058595 50.47331333248809,61.66953397777641 50.473941008711996,61.67417108535702 50.47404124304971,61.72915151712634 50.48207044049416,61.795342003500636 50.491096157581374,61.80054650182953 50.49249677601532,61.80597078893348 50.49328892461713,61.85756925977891 50.50784256361892,61.91821915393258 50.524164474858104,61.92370458168165 50.52649640324768,61.929642175554136 50.5281711350051,61.97578080371551 50.548634698771345,62.02923859494956 50.571360317761375,62.034614561983986 50.57472885050303,62.04070899801723 50.577431875828125,62.07964040894324 50.6029416424959,62.113935210651455 50.624430457751416,63.61035347298436 50.512317763740086,63.74480762562072 50.49191271161525,63.87025849367673 50.45503064812316,63.98178915866959 50.403125578373654,64.04390466664316 50.359916716808165,64.06026800783314 50.36276354452179,64.19776057097724 50.36869299349588,64.33437607489427 50.35719055565298,64.46472139896126 50.32871162399941,64.58367143645394 50.28438060242217,67.11197975145467 49.05595767038288,67.20925912506216 48.995425590293436,67.2864855995491 48.92352318308854,67.34074328140625 48.84305479860067,67.37004335563499 48.75714346697389,67.37338509704897 48.66910629625773,67.3507747898252 48.5823248278166,67.303204954233 48.50011559229451,67.23259780382018 48.42560567870785,67.14171775967235 48.36161756733241,67.034058215597 48.31056685577714,66.91370771812203 48.274375878549414,66.7852004550215 48.25440561249615,66.6533555827289 48.251407683331934,66.52310958619569 48.26549773797451,66.39934563932549 48.296150911997564,66.28672386899233 48.342219586950584,63.77381794000154 49.552669469176266,63.67121360185182 49.61030263614934,63.6507409868153 49.6273198649834,63.5603526332136 49.61785145764889,63.424737318871244 49.62090839475423,60.8999272494475 49.81026705553876,60.78394688707089 49.82513383726695,60.74895711797703 49.76264940254326,60.68036240347022 49.68854067572365,60.59129933792227 49.624323887952315,60.48508538869953 49.57233891506467,60.365624243054285 49.534472954399,60.23726636375445 49.51209631070789,60.10465913354588 49.50601636889602,59.97259050513941 49.51645080941684,59.84582975171532 49.54302063442185,59.72896873681117 49.58476311477985,59.626267123632985 49.64016432395364,57.74312279425238 50.82445008897208,57.64669439672693 50.89622262216669,57.638788907628246 50.905419422071624,57.78208984481416 51.27797893671759,57.77870325529405 51.39778599206614,57.837467289903536 51.421951435920896,58.56706144789902 51.72198132289106,58.68208167816272 51.778877112438686,58.77626218781682 51.84907033648225,58.845657593350346 51.92969700292135,58.88728642172047 52.0174510917322,58.899270272511544 52.10871487422612,58.88093563593649 52.199704625482674,58.87793664439831 52.20512805748075,58.7967530912975 52.241080773853966,58.60574067383007 52.32567198730383,57.75335108812817 52.70315880382895,57.751281668666245 52.70407526101923,57.743853702216725 52.7073647890183,57.741657865281496 52.708337231089615,57.61536956463532 52.764264907090066,57.94974160023147 53.72759141448314,57.99117721456339 53.80692275375223,58.32395345039647 54.27646192456719,58.60150669902581 54.65794737679663,58.72536282246049 54.72426088582463,58.791333188658996 54.74588694972641,59.16376288631638 55.1127432983101,59.26891835104895 55.08188198926859)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09> a crm:E27_Site ;
+    rdfs:label "Sosnovka-2"@en,
+        "Сосновка-2"@ru ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd> .
+
+<https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (61.233333 54.316667)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/geometry> .
+
+<https://w3id.org/lod-am/id/site/6bb1618f-e8d6-4586-8010-64888cc57b09/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "Сосновка-2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch aat:300036973 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Dolche und andere Klingen"@de,
+        "daggers and other blades"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/4c5ecffa-a383-08e8-a992-7a410bd02d7e> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/26a9cabc-46b3-41eb-b61b-eb2351736d90> ;
+    skos:closeMatch aat:300024668 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Messer"@de,
+        "knives"@en .
+
+<https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Zufallsfund"@de,
+        "stray find"@en .
+
+<https://w3id.org/lod-am/id/type/5d966399-6e3b-8565-f1e1-da846f334606> a crm:E55_Type,
+        skos:Concept ;
+    skos:prefLabel "Oberfläche"@de,
+        "surface"@en .
+
+<https://w3id.org/lod-am/id/type/afd1c7ec-8331-49ca-ae8c-d25a5a8c961c> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/4c5ecffa-a383-08e8-a992-7a410bd02d7e> ;
+    skos:closeMatch aat:300024668 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Messer, Form unbestimmt"@de,
+        "knife, form unspecified"@en .
+
+<https://w3id.org/lod-am/id/analysis/d73e98ab-ef1d-4461-8e7e-08dfcf5d22d2/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Messer, Form unbestimmt (Sosnovka-2)"@de,
+        "Sample from Knife, form unspecified (Sosnovka-2)"@en ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/measured_surface> .
+
+<https://w3id.org/lod-am/id/culture/74558291-1895-4a1f-8897-927b521597f7> a crm:E4_Period ;
+    rdfs:label "Spätbronzezeit (Eurasische metallurgische Provinz)"@de,
+        "Late Bronze Age (Eurasian metallurgical province)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/d595ef30-f968-4c1c-98c6-af4349e8b628>,
+        <https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd> .
+
+<https://w3id.org/lod-am/id/pub/d1eb4b31-c9ee-4e32-9d7c-7f0d5817fcae> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:endingPage "17" ;
+    prism:issueIdentifier "30 (247)" ;
+    prism:publicationName "Вестник Южно-Уральского государственного университета. Серия: Социально-гуманитарные науки" ;
+    prism:startingPage "15" ;
+    dc:creator "Епимахов, Андрей Владимирович" ;
+    dcterms:identifier "epimakhov2011odnolezviynye" ;
+    dcterms:title "Однолезвийные ножи бронзового века из бассейна р. Уй (Южное Зауралье)" ;
+    fabio:hasPublicationYear "2011"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd> a crm:E4_Period ;
+    rdfs:label "Sosnovaja Maza"@de,
+        "Sosnovaya Maza"@en ;
+    crm:P3_has_note "1400–1300 cal BC (Shishlina et al. 2022, Journal of Archaeological Science: Reports, https://doi.org/10.1016/j.jasrep.2022.103539)" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/e52e148d-2f61-47c4-9cc6-6a4dc667e7bd/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/74558291-1895-4a1f-8897-927b521597f7> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/c2e912ba-7545-4aa7-974b-90b5efd36409> .
+
