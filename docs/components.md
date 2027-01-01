@@ -258,7 +258,7 @@ like any other kind). Its old address `/data/publications/<citation key>/` (and 
 (`publicationRedirects`, `content/data/publication-redirects.njk`): published posts link the old addresses.
 Authors and editors are one string each (`dc:creator`, `dc:contributor`, "Family, Given; …", in the
 publication's order, perhaps ending with "et al."), shown as given; the citation ("Hauptmann et al. 2002")
-takes the family names from it. The journal is its name (`prism:publicationName`). There are no person or
+takes the family names from it, for a volume without authors from the editors. The journal is its name (`prism:publicationName`). There are no person or
 journal pages.
 
 ## English titles of publications
