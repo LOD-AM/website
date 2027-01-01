@@ -10,6 +10,7 @@ import pluginShortcodes from "./_config/shortcodes.js";
 import pluginCharts from "./_config/charts.js";
 import pluginUpdates from "./_config/updates.js";
 import pluginRecordPages, { writeRecordPages } from "./_config/recordPages.js";
+import { packageAssets } from "./_config/assets.js";
 import metadata from "./_data/metadata.js";
 import * as pagefind from "pagefind";
 import path from "node:path";
@@ -35,17 +36,8 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "data/published": "data" });
 
   eleventyConfig.addPassthroughCopy("./css/**/*.css");
-  eleventyConfig.addPassthroughCopy({
-    "node_modules/bootstrap/dist/css/bootstrap.min.css": "/css/bootstrap.min.css",
-    "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js": "/js/bootstrap.bundle.min.js",
-    // SPARQL query editor (planning#22), self-hosted like Bootstrap; loaded only on /query/
-    "node_modules/@zazuko/yasgui/build/yasgui.min.js": "/js/yasgui/yasgui.min.js",
-    "node_modules/@zazuko/yasgui/build/yasgui.min.css": "/css/yasgui.min.css",
-    // Zoomable site map (planning#64), self-hosted: the library, clustering and the tiles come from this site
-    "node_modules/leaflet/dist/leaflet.js": "/js/leaflet/leaflet.js",
-    "node_modules/leaflet/dist/leaflet.css": "/css/leaflet.css",
-    "node_modules/leaflet.markercluster/dist/leaflet.markercluster-global.js": "/js/leaflet/leaflet.markercluster.js"
-  });
+  // CSS and JS of npm packages (_config/assets.js)
+  eleventyConfig.addPassthroughCopy(Object.fromEntries(Object.entries(packageAssets).map(([address, source]) => [source, address])));
 
   eleventyConfig.addWatchTarget("css/**/*.css");
   eleventyConfig.addWatchTarget("content/**/*.{svg,webp,png,jpg,jpeg,gif}");

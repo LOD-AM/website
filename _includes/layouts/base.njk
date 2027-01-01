@@ -61,7 +61,7 @@
 		<link rel="icon" type="image/png" href="/img/logo.svg">
 
 		<!-- Bootstrap, then the LOD-AM theme (dark mode + palette) -->
-		<link rel="stylesheet" href="/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/css/bootstrap.min.css?v={{ assetVersion }}">
 		{%- if pageStylesheet %}
 		<link rel="stylesheet" href="{{ pageStylesheet }}?v={{ assetVersion }}">
 		{%- endif %}
@@ -163,7 +163,7 @@
 		</footer>
 
 		<!-- Bootstrap JS Bundle with Popper -->
-		<script src="/js/bootstrap.bundle.min.js"></script>
+		<script src="/js/bootstrap.bundle.min.js?v={{ assetVersion }}"></script>
 		<script src="/js/theme.js?v={{ assetVersion }}"></script>
 		<script type="module" src="{% getBundleFileUrl "js" %}"></script>
 	</body>
