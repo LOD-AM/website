@@ -1,0 +1,1137 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix afm: <http://purl.allotrope.org/ontologies/material#> .
+@prefix afp: <http://purl.allotrope.org/ontologies/process#> .
+@prefix afr: <http://purl.allotrope.org/ontologies/result#> .
+@prefix afx: <http://purl.allotrope.org/ontologies/property#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix qudt: <http://qudt.org/schema/qudt#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ror: <https://ror.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_1 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AM_1, El-Ahwat)"@de,
+        "Chemical analysis AM_1 of Ingot, various or unspecified, raw material (no. AM_1, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/ag>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/as>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/co>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/fe>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/mn>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/ni>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/pb>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sb>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sn>,
+        <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sample> ;
+    dcterms:identifier "AM_1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; also printed (ppm): K 66" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sample> .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_3 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_3, El-Ahwat)"@de,
+        "Lead isotope analysis AM_3 of Casting residue, sprue, slag (no. AM_3, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/sample> ;
+    dcterms:identifier "AM_3" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/sample> .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_7 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_7, El-Ahwat)"@de,
+        "Chemical analysis AM_7 of Casting residue, sprue, slag (no. AM_7, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/ag>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/as>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/co>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/fe>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/mn>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/ni>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/pb>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sb>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sn>,
+        <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sample> ;
+    dcterms:identifier "AM_7" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; the text gives 17 per cent Fe, probably a misprint" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sample> .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_3 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_3, El-Ahwat)"@de,
+        "Chemical analysis AM_3 of Casting residue, sprue, slag (no. AM_3, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/ag>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/as>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/co>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/fe>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/mn>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/ni>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/pb>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sb>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sn>,
+        <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sample> ;
+    dcterms:identifier "AM_3" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; also printed (ppm): Th 8" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sample> .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_1 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AM_1, El-Ahwat)"@de,
+        "Lead isotope analysis AM_1 of Ingot, various or unspecified, raw material (no. AM_1, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/sample> ;
+    dcterms:identifier "AM_1" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/sample> .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_5 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_5, El-Ahwat)"@de,
+        "Lead isotope analysis AM_5 of Casting residue, sprue, slag (no. AM_5, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/sample> ;
+    dcterms:identifier "AM_5" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/sample> .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_5 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_5, El-Ahwat)"@de,
+        "Chemical analysis AM_5 of Casting residue, sprue, slag (no. AM_5, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/ag>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/as>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/co>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/fe>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/mn>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/ni>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/pb>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sb>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sn>,
+        <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sample> ;
+    dcterms:identifier "AM_5" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; also printed (ppm): K 96, SO4 1698" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sample> .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_6 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_6, El-Ahwat)"@de,
+        "Lead isotope analysis AM_6 of Casting residue, sprue, slag (no. AM_6, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/sample> ;
+    dcterms:identifier "AM_6" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/sample> .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_4 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_4, El-Ahwat)"@de,
+        "Chemical analysis AM_4 of Casting residue, sprue, slag (no. AM_4, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/ag>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/as>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/co>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/fe>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/mn>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/ni>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/pb>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sb>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sn>,
+        <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sample> ;
+    dcterms:identifier "AM_4" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sample> .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_2 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_2, El-Ahwat)"@de,
+        "Chemical analysis AM_2 of Casting residue, sprue, slag (no. AM_2, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/ag>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/as>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/co>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/fe>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/mn>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/ni>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/pb>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sb>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sn>,
+        <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sample> ;
+    dcterms:identifier "AM_2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; also printed (ppm): K 81, SO4 6514" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sample> .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_2 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_2, El-Ahwat)"@de,
+        "Lead isotope analysis AM_2 of Casting residue, sprue, slag (no. AM_2, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/sample> ;
+    dcterms:identifier "AM_2" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/sample> .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Chemische Analyse AM_6 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_6, El-Ahwat)"@de,
+        "Chemical analysis AM_6 of Casting residue, sprue, slag (no. AM_6, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/ag>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/as>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/co>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/fe>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/mn>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/ni>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/pb>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sb>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sn>,
+        <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/zn> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sample> ;
+    dcterms:identifier "AM_6" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 3; also printed (ppm): K 113" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sample> .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_4 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_4, El-Ahwat)"@de,
+        "Lead isotope analysis AM_4 of Casting residue, sprue, slag (no. AM_4, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/sample> ;
+    dcterms:identifier "AM_4" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/sample> .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3> a afp:AFP_0001427,
+        crm:E7_Activity ;
+    rdfs:label "Bleiisotopenanalyse AM_7 von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_7, El-Ahwat)"@de,
+        "Lead isotope analysis AM_7 of Casting residue, sprue, slag (no. AM_7, El-Ahwat)"@en ;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb206_pb204>,
+        <https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb207_pb204>,
+        <https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb208_pb204> ;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/sample> ;
+    dcterms:identifier "AM_7" ;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> ;
+    crm:P3_has_note "Table 4; multi-collector ICP mass spectrometry" ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/sampling> a crmsci:S2_Sample_Taking ;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73> ;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/sample> .
+
+<https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff> a crm:E27_Site ;
+    rdfs:label "El-Ahwat"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/name_as_reported> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/86012942-23e0-4166-a0c8-90f4d346071e> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/ag> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0236 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.012 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.7043 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0013 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0326 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.453 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sb> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0124 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.0221 .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6545 .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.2107 .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.0059 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0137 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.0239 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 1.7397 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0101 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0259 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.1629 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0014 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.7551 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0237 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.0057 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0162 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.1129 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 1.227 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0857 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.081 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3165 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.0858 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.1787 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 17.9348 .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6215 .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.0385 .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.1999 .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6567 .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.3011 .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.0052 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0507 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.0085 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.3083 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0001 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0255 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3723 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0282 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 0.5229 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0045 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.1679 .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6625 .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.2917 .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.006 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0056 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.0084 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/fe> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0023 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0281 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.0688 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0008 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0176 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.004 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0114 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.0986 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 1.5644 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0616 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0384 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.1985 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0009 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sn> a afr:AFR_0002099,
+        crm:E54_Dimension ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:unit unit:PERCENT ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0723 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.0051 .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6377 .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.1308 .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/ag> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30512 ;
+    qudt:numericValue 0.0058 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/as> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27563 ;
+    qudt:numericValue 0.0509 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/co> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27638 ;
+    qudt:numericValue 0.0047 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/fe> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18248 ;
+    qudt:numericValue 0.0427 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/mn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:18291 ;
+    qudt:numericValue 0.0002 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/ni> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:28112 ;
+    qudt:numericValue 0.0257 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/pb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:25016 ;
+    qudt:numericValue 0.3483 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sb> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:30513 ;
+    qudt:numericValue 0.0493 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27007 ;
+    qudt:numericValue 1.6273 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/zn> a afr:AFR_0002099 ;
+    afx:AFX_0002816 chebi:27363 ;
+    qudt:numericValue 0.0074 ;
+    qudt:unit unit:PERCENT .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.0923 .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6417 .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.2094 .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb206_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883438 ;
+    qudt:numericValue 18.0640 .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb207_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q18883443 ;
+    qudt:numericValue 15.6494 .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/pb208_pb204> a afr:AFR_0002368 ;
+    afx:AFX_0001550 wd:Q18883429 ;
+    afx:AFX_0002816 wd:Q16670466 ;
+    qudt:numericValue 38.2140 .
+
+<https://w3id.org/lod-am/id/chronology/a58f4867-0673-4bc6-855e-02bc32e1b1a2> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> ;
+    skos:prefLabel "Eisenzeit I der südlichen Levante, nach Eshel et al. 2025"@de,
+        "Iron Age I of the southern Levant, after Eshel et al. 2025"@en .
+
+<https://w3id.org/lod-am/id/chronology/b308a1f6-c830-4f80-9813-88cf4d97681a> a skos:ConceptScheme ;
+    dcterms:source <https://w3id.org/lod-am/id/pub/410014b1-7088-4bb0-85a3-367917f0e333> ;
+    skos:prefLabel "Horvat Haluqim, nach Bruins et al. 2018"@de,
+        "Horvat Haluqim, after Bruins et al. 2018"@en .
+
+<https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3c" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "copper spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_3" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3g" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "bronze spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_7" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3f" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "bronze spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_6" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3e" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "bronze spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_5" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3d" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "copper spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_4" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3a" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "copper ingot" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_1" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/drawing_number> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "fig. 3b" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/drawing_number> .
+
+<https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/object_name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "copper spill" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/object_name_as_reported> .
+
+<https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/old_identifier> a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "AM_2" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/old_identifier> .
+
+<https://w3id.org/lod-am/id/period/86012942-23e0-4166-a0c8-90f4d346071e/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1150" ;
+    crm:P80_end_is_qualified_by "-950" .
+
+<https://w3id.org/lod-am/id/period/a4c3f5d1-9557-4a69-8ff9-7c6f7e45b182> a crm:E4_Period ;
+    rdfs:label "Eisenzeit I (Horvat Haluqim)"@de,
+        "Iron Age I (Horvat Haluqim)"@en ;
+    crm:P3_has_note "12th century BC, radiocarbon dates of the layer; transition from Bronze to Iron" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/a4c3f5d1-9557-4a69-8ff9-7c6f7e45b182/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/07f4538a-d57a-413b-95ba-4a8c9f521c5a> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/b308a1f6-c830-4f80-9813-88cf4d97681a> .
+
+<https://w3id.org/lod-am/id/period/a4c3f5d1-9557-4a69-8ff9-7c6f7e45b182/time_span> a crm:E52_Time-Span ;
+    crm:P79_beginning_is_qualified_by "-1200" ;
+    crm:P80_end_is_qualified_by "-1100" .
+
+<https://w3id.org/lod-am/id/pub/410014b1-7088-4bb0-85a3-367917f0e333> a fabio:BookChapter,
+        crm:E31_Document ;
+    dc:creator "Bruins, H. J.; Segal, I.; van der Plicht, J." ;
+    dcterms:identifier "bruins2018haluqim" ;
+    dcterms:isPartOf <https://w3id.org/lod-am/id/pub/410014b1-7088-4bb0-85a3-367917f0e333/book> ;
+    dcterms:title "Bronze chisel at Horvat Haluqim (central Negev highlands) in a sequence of radiocarbon dated Late Bronze to Iron I layers" ;
+    fabio:hasPublicationYear "2018"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/pub/410014b1-7088-4bb0-85a3-367917f0e333/book> a fabio:Book,
+        crm:E31_Document ;
+    dc:contributor "Ben-Yosef, E." ;
+    dcterms:title "Mining for Ancient Copper. Essays in Memory of Beno Rothenberg" ;
+    fabio:hasPublicationYear "2018"^^xsd:gYear .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> a crm:E53_Place,
+        geo:Feature ;
+    rdfs:label "Südliche Levante"@de,
+        "Southern Levant"@en ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> .
+
+<https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69/geometry> a geo:Geometry ;
+    geo:asWKT "MULTIPOLYGON(((35.20230130417113 33.220198028277224,35.28563579276996 33.17252730230921,35.88853799289821 32.74900249938254,35.957358778469235 32.69034347879762,36.012270010750434 32.622026369716735,36.051447326989546 32.546365583061515,36.07360958419927 32.465917387651054,36.07805694553264 32.38339227919146,36.06468825288482 32.30156310687115,35.97434094219033 31.971706908618355,35.972314459599616 31.86447584266164,35.96691463379549 31.80700136234044,35.884389073627055 31.31775699206012,35.87934936278812 31.299995011633577,35.8767960797008 31.282460476390664,35.8676710380058 31.25883586920901,35.86049491148757 31.23354429538089,35.85118357148346 31.21615004562263,35.844404537810846 31.198599220876858,35.830573353257556 31.177648682420827,35.818342975250715 31.154801460689576,35.8169914816464 31.153184363582618,35.83613029522037 31.125960313206974,35.871051009147315 31.042867416425327,35.88643466851167 30.955506088640945,35.88836133675041 30.923778501772514,35.933630378850154 30.873608206598945,35.97949204115587 30.79460834921418,36.00656245082271 30.709400761898774,36.0138501601189 30.621268718538666,36.00112905492178 30.533598851741964,35.96893878035114 30.44975118778516,35.918556388331865 30.372931541985007,35.85194141489235 30.30607090107524,35.771657305627954 30.251716007808803,35.68077261116858 30.2119348624131,35.607536741225715 30.194232650230624,35.57014546516414 30.177819733422844,35.47217323510762 30.15403877024286,35.370761088575684 30.147244547975443,35.26975423460997 30.157697614542503,35.172984385299 30.185004129774033,35.11391336450193 30.21367436479404,35.03184358237472 30.180733496267745,34.932940778314446 30.159943993269383,34.83128234090658 30.156240688625214,34.77222641487488 30.159095642488047,34.671653568425874 30.17257635976445,34.575985519476696 30.202777400870183,34.48886003794834 30.24855384643718,34.413602696413285 30.30816704287665,34.35310253328658 30.379348442142938,34.30970166909714 30.459383494650428,34.285102963343064 30.545212832302123,34.28029952639259 30.633547314010325,34.295529470216096 30.7209929088903,34.330258649596274 30.80418088576527,34.37362142046736 30.866206842988035,34.282312389142376 30.891126686758177,34.19240375511718 30.933674574621193,34.113758614862206 30.99047900332495,34.049391071111295 31.059379791776884,34.00178757762342 31.13775131868672,33.972809695583564 31.222600110726397,33.96361794906108 31.310677074734834,33.974620308433906 31.398600493862084,34.00544825809096 31.482985377599952,34.05496259618165 31.560574336296433,34.12129004690133 31.62836487909266,34.201890449484225 31.683727952868775,34.29365277597025 31.72451269060749,34.3412212163133 31.73629904939056,34.32193100920086 31.760705257036328,34.28001054631531 31.85021739480272,34.26127766882101 31.94528841640075,34.26665866758195 32.041582931343534,34.410988544994716 32.82232083252124,34.41097979925594 32.82378347365136,34.41992301242707 32.908221664381394,34.44747999137196 32.98974879607242,34.49272139747238 33.06547040392856,34.55407902415389 33.13269131991985,34.6293966452356 33.18901355389602,34.71600424254348 33.23242420115527,34.81081334497502 33.26136981226031,34.91043002216879 33.2748141112258,35.01128100515732 33.27227658703428,35.1097475688474 33.25385028368297,35.20230130417113 33.220198028277224)))"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/geometry> a geo:Geometry ;
+    geo:asWKT "POINT (35.10332 32.48859)"^^geo:wktLiteral .
+
+<https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/name_as_reported> a crm:E41_Appellation ;
+    crm:P190_has_symbolic_content "el-Ahwat" ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/name_as_reported> .
+
+<https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch aat:300444153 ;
+    skos:prefLabel "Siedlung"@de,
+        "settlement"@en .
+
+<https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300137865 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Barren, verschiedene oder unbestimmt, Rohmaterial"@de,
+        "ingot, various or unspecified, raw material"@en .
+
+<https://w3id.org/lod-am/id/analysis/2529fb16-8631-473a-a253-559c603975ac/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AM_1, El-Ahwat) (AM_1)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. AM_1, El-Ahwat) (AM_1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/4ec58b74-533f-4674-8697-29faccc68060/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_3, El-Ahwat) (AM_3)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_3, El-Ahwat) (AM_3)"@en .
+
+<https://w3id.org/lod-am/id/analysis/50e4a982-ba6f-4690-9175-fc7fed2eb74c/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_7, El-Ahwat) (AM_7)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_7, El-Ahwat) (AM_7)"@en .
+
+<https://w3id.org/lod-am/id/analysis/6c357304-17fc-4946-8af6-88a9c733df3f/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_3, El-Ahwat) (AM_3)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_3, El-Ahwat) (AM_3)"@en .
+
+<https://w3id.org/lod-am/id/analysis/840db8d5-9e5f-41f6-99cf-152eb62e5ddf/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AM_1, El-Ahwat) (AM_1)"@de,
+        "Sample from Ingot, various or unspecified, raw material (no. AM_1, El-Ahwat) (AM_1)"@en .
+
+<https://w3id.org/lod-am/id/analysis/8f814d3c-eb31-43fb-885e-05fb9950c3aa/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_5, El-Ahwat) (AM_5)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_5, El-Ahwat) (AM_5)"@en .
+
+<https://w3id.org/lod-am/id/analysis/9821958f-bd7f-4e5c-8a78-c1a973f2ad05/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_5, El-Ahwat) (AM_5)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_5, El-Ahwat) (AM_5)"@en .
+
+<https://w3id.org/lod-am/id/analysis/ab7acba5-196a-4836-bc19-29a47d2d29ef/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_6, El-Ahwat) (AM_6)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_6, El-Ahwat) (AM_6)"@en .
+
+<https://w3id.org/lod-am/id/analysis/c2d73e7b-e718-47ab-a057-fa20cb9c7c3d/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_4, El-Ahwat) (AM_4)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_4, El-Ahwat) (AM_4)"@en .
+
+<https://w3id.org/lod-am/id/analysis/ca165fcc-2f22-43f6-abc4-859263ffdd89/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_2, El-Ahwat) (AM_2)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_2, El-Ahwat) (AM_2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/d14d7c30-3534-431c-9152-5edd6b390ea0/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_2, El-Ahwat) (AM_2)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_2, El-Ahwat) (AM_2)"@en .
+
+<https://w3id.org/lod-am/id/analysis/df3e7d8f-1118-4a01-b20f-c97f73f3331e/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_6, El-Ahwat) (AM_6)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_6, El-Ahwat) (AM_6)"@en .
+
+<https://w3id.org/lod-am/id/analysis/e72e16cd-ce88-4eec-8505-6bbb22d1458b/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_4, El-Ahwat) (AM_4)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_4, El-Ahwat) (AM_4)"@en .
+
+<https://w3id.org/lod-am/id/analysis/f240845e-f5cd-4be9-8fd3-50a748b2ebc3/sample> a afm:AFM_0001099,
+        crmsci:S13_Sample ;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. AM_7, El-Ahwat) (AM_7)"@de,
+        "Sample from Casting residue, sprue, slag (no. AM_7, El-Ahwat) (AM_7)"@en .
+
+<https://w3id.org/lod-am/id/culture/07f4538a-d57a-413b-95ba-4a8c9f521c5a> a crm:E4_Period ;
+    rdfs:label "Eisenzeit I (südliche Levante)"@de,
+        "Iron Age I (southern Levant)"@en ;
+    crm:P9_consists_of <https://w3id.org/lod-am/id/period/86012942-23e0-4166-a0c8-90f4d346071e>,
+        <https://w3id.org/lod-am/id/period/a4c3f5d1-9557-4a69-8ff9-7c6f7e45b182> .
+
+<https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_3, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_3, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/drawing_number>,
+        <https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/0ee564c3-431d-4a20-b8da-17db9d258f55/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area D; locus 7409; basket 74255; fill U430" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_7, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_7, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/drawing_number>,
+        <https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/119080bf-759f-4cdc-bee6-c3f250d55c73/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area D; locus 5429; basket 54249; floor U419" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_6, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_6, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/drawing_number>,
+        <https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/162f4a15-d289-4b5a-8753-1b84f892446e/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area C1; locus 1311; basket 23169; floor U303" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_5, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_5, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/drawing_number>,
+        <https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/3896f842-93c0-46ee-ad46-9eff5d5680d0/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area A3; locus 6105; basket 61080/1; complex 100" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_4, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_4, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/drawing_number>,
+        <https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/c62d07a6-864e-4e96-aaab-2c8ba145cf27/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area D; locus 5408; basket 54057" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718> a crm:E22_Human-Made_Object ;
+    rdfs:label "Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. AM_1, El-Ahwat)"@de,
+        "Ingot, various or unspecified, raw material (no. AM_1, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/drawing_number>,
+        <https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/e538f059-a8bb-48a8-89de-736e69ea9718/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/7d6f1445-f164-4e56-b279-58786c79e403> ;
+    crm:P3_has_note "area D; locus 6408; basket 64028; floor U422" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed> a crm:E22_Human-Made_Object ;
+    rdfs:label "Gussrückstand, Gusszapfen, Schlacke (Nr. AM_2, El-Ahwat)"@de,
+        "Casting residue, sprue, slag (no. AM_2, El-Ahwat)"@en ;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/drawing_number>,
+        <https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/object_name_as_reported>,
+        <https://w3id.org/lod-am/id/find/f8da2b95-a32a-4a82-9b7c-c2240ef6aaed/old_identifier> ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> ;
+    crm:P3_has_note "area A; locus 3130; basket 31131" ;
+    crm:P45_consists_of aat:300241441 ;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> ;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> .
+
+<https://w3id.org/lod-am/id/period/86012942-23e0-4166-a0c8-90f4d346071e> a crm:E4_Period ;
+    rdfs:label "Eisenzeit I (südliche Levante)"@de,
+        "Iron Age I (southern Levant)"@en ;
+    crm:P3_has_note "about 1150–950 BC; transition from Bronze to Iron; el-Ahwat was settled for a short time in the 11th century BC" ;
+    crm:P4_has_time-span <https://w3id.org/lod-am/id/period/86012942-23e0-4166-a0c8-90f4d346071e/time_span> ;
+    crm:P9i_forms_part_of <https://w3id.org/lod-am/id/culture/07f4538a-d57a-413b-95ba-4a8c9f521c5a> ;
+    skos:inScheme <https://w3id.org/lod-am/id/chronology/a58f4867-0673-4bc6-855e-02bc32e1b1a2> .
+
+<https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Barren und Gussreste"@de,
+        "ingots and casting waste"@en ;
+    skos:topConceptOf <https://w3id.org/lod-am/id/typology> .
+
+<https://w3id.org/lod-am/id/type/5efa1ccc-f09a-4dad-a2e9-23d264f15050> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/lod-am/id/type/b007a011-5b1d-4f6b-a57d-9d17b8c53dfd> ;
+    skos:closeMatch aat:300011790 ;
+    skos:inScheme <https://w3id.org/lod-am/id/typology> ;
+    skos:prefLabel "Gussrückstand, Gusszapfen, Schlacke"@de,
+        "casting residue, sprue, slag"@en .
+
+<https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/location> a crm:E53_Place,
+        geo:Feature ;
+    crm:P2_has_type <https://w3id.org/lod-am/id/location_vicinity> ;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69> ;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/8b1f1510-05ca-4468-807d-7296766fbdff/geometry> .
+
+<https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956> a crm:E74_Group ;
+    rdfs:label "Geological Survey of Israel"@en ;
+    dcterms:identifier "058nry849" ;
+    owl:sameAs ror:058nry849 .
+
+<https://w3id.org/lod-am/id/pub/f6e619dd-ab1d-4991-9953-cc8c87ff2ad5> a fabio:JournalArticle,
+        crm:E31_Document ;
+    prism:doi "10.1371/journal.pone.0329175" ;
+    prism:issueIdentifier "8" ;
+    prism:pageRange "e0329175" ;
+    prism:publicationName "PLOS ONE" ;
+    prism:volume "20" ;
+    dc:creator "Eshel, Tzilla; Bornstein, Yoav; Bermatov-Paz, Gal; Bar, Shay" ;
+    dcterms:identifier "eshel2025first" ;
+    dcterms:title "First evidence of bronze production in the Iron Age I southern Levant: A direct link to the Arabah copper polity" ;
+    fabio:hasPublicationYear "2025"^^xsd:gYear .
+
