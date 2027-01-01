@@ -21,13 +21,13 @@ pages, 2026-12-26) the build needs 2–4 GB; before the record pages were writte
 **Browser checks** (Playwright; preinstalled in Claude cloud sessions):
 ```bash
 npm run qa                                  # = node scripts/qa.mjs all _site
-node scripts/qa.mjs audit|overflow|thirdparty [siteDir]
+node scripts/qa.mjs audit|overflow|thirdparty|map [siteDir]
 node scripts/qa.mjs screenshots <outDir> [siteDir]   # before/after: build both
 python3 scripts/qa-pixdiff.py <beforeDir> <afterDir> [diffDir]
 ```
 `audit` = WCAG AA contrast + headings on the key page types; `overflow` = 375 px
 phone; `thirdparty` = no requests to other hosts on load + Giscus only after the
-click. Run `npm run qa` for any template/CSS change, and attach the screenshot
+click; `map` = the zoomable site map loads with all sites. Run `npm run qa` for any template/CSS change, and attach the screenshot
 comparison to visual changes (images go to the owner in chat; PRs can't hold them).
 
 **Deployment** ([docs/deployment.md](docs/deployment.md)): every push to `main`

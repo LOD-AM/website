@@ -3,6 +3,8 @@
 // - required files exist
 // - every non-draft post in content/blog/ has a page, drafts have none
 // - internal links and assets (href/src starting with "/") resolve
+// - every script loaded without type="module" parses as a classic script: a package update can turn a file into
+//   an ES module, which the browser then refuses (leaflet.markercluster 2.0 would have taken the site map down)
 // - every post page has parseable schema.org JSON-LD (BlogPosting), the home page WebSite
 // - every post has its preview card (og:image under /img/og/, planning#66)
 // - code blocks hold no raw HTML tags (only the highlighter's spans): unescaped code loses its
@@ -23,6 +25,7 @@
 import { Parser } from "n3";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, extname, basename } from "node:path";
+import { Script } from "node:vm";
 import { gunzipSync } from "node:zlib";
 import metadata from "../_data/metadata.js";
 
@@ -93,9 +96,11 @@ if (existsSync(join(SITE, "index.html"))) {
 }
 
 let links = 0;
+const classicScripts = new Set();
 const linkOk = new Map();   // path → exists; a million links lead to far fewer addresses
 for (const file of htmlFiles(SITE)) {
   const html = readFileSync(file, "utf8");
+  for (const [tag, url] of html.matchAll(/<script\b[^>]*?\ssrc="(\/[^"#?]*)[^>]*>/g)) if (!/\stype="module"/.test(tag)) classicScripts.add(url);
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (url.startsWith("//")) continue; // protocol-relative = external
     if (url === stats.script) continue;  // served by the reverse proxy, not part of the build
@@ -108,6 +113,11 @@ for (const file of htmlFiles(SITE)) {
     }
     if (!linkOk.get(path)) errors.push(`${file}: broken internal link ${url}`);
   }
+}
+for (const url of classicScripts) {
+  const file = join(SITE, url);
+  if (!existsSync(file)) continue;   // reported as a broken link, or served by the reverse proxy
+  try { new Script(readFileSync(file, "utf8")); } catch (e) { errors.push(`${url}: does not run as a classic script (${e.message}); load it with type="module" or use another build of the package`); }
 }
 
 // Triples of a record in a released file: the record and its helper nodes (<record>/...). Counted once per

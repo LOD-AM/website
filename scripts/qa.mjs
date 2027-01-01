@@ -1,6 +1,6 @@
 // Browser checks on the built site (headless Chromium via Playwright).
 //
-//   node scripts/qa.mjs [audit|overflow|thirdparty|all] [siteDir]   (default: all, _site)
+//   node scripts/qa.mjs [audit|overflow|thirdparty|map|all] [siteDir]   (default: all, _site)
 //   node scripts/qa.mjs screenshots <outDir> [siteDir]
 //
 // audit       (in dark and light mode) WCAG AA contrast of every visible text element (4.5:1, large
@@ -10,6 +10,8 @@
 // thirdparty  requests to other hosts on page load (all pages), that
 //             Giscus loads only after "Load comments" with the expected settings, and that
 //             the query editor contacts only the SPARQL endpoint, only on "Run", and stores nothing
+// map         the zoomable site map replaces the static one, shows every released site (in pins and clusters),
+//             and every cluster has a name for screen readers
 // screenshots full-page PNGs of the key page types, desktop + phone, for
 //             before/after comparison with scripts/qa-pixdiff.py
 //
@@ -213,6 +215,36 @@ async function thirdparty(browser, base, site) {
   return failed + (ok ? 0 : 1) + (qok ? 0 : 1);
 }
 
+async function siteMap(browser, base, site) {
+  const total = JSON.parse(fs.readFileSync(path.join(site, "img/maps/markers.json"), "utf8")).length;
+  let failed = 0;
+  // All sites are in view on the overview maps; a site page opens zoomed to its site
+  for (const [url, all] of [["/", true], ["/data/sites/", true], [KEY_PAGES["entity-site"], false]]) {
+    if (!url) continue;
+    const page = await newPage(browser, { viewport: { width: 1366, height: 900 } });
+    const r = [];
+    page.on("pageerror", (e) => r.push(`JS error: ${e.message}`));
+    await page.goto(base + url, { waitUntil: "load" });
+    try {
+      await page.waitForSelector(".site-map__live .site-map__pin, .site-map__live .site-map__cluster", { timeout: 10000 });
+      const m = await page.evaluate(() => {
+        const clusters = [...document.querySelectorAll(".site-map__live .site-map__cluster")];
+        return {
+          shown: clusters.reduce((n, c) => n + Number(c.textContent), document.querySelectorAll(".site-map__live .site-map__pin").length),
+          unnamed: clusters.filter((c) => c.getAttribute("aria-label") !== `${c.textContent} sites: zoom in`).length,
+        };
+      });
+      if (all && m.shown !== total) r.push(`${m.shown} of ${total} sites on the map`);
+      if (m.unnamed) r.push(`${m.unnamed} clusters without their name`);
+    } catch { r.push("no zoomable map, only the static image"); }
+    console.log(`${r.length ? "FAIL" : "ok  "} map ${url}${r.length ? "" : all ? `: all ${total} sites` : ""}`);
+    r.forEach((f) => console.log(`       ${f}`));
+    failed += r.length ? 1 : 0;
+    await page.context().close();
+  }
+  return failed;
+}
+
 async function screenshots(browser, base, out) {
   fs.mkdirSync(out, { recursive: true });
   // dark: <view>-<page>.png (as before, for comparisons); light: <view>-light-<page>.png
@@ -242,6 +274,7 @@ try {
     if (cmd === "audit" || cmd === "all") failed += await audit(browser, base);
     if (cmd === "overflow" || cmd === "all") failed += await overflow(browser, base, site);
     if (cmd === "thirdparty" || cmd === "all") failed += await thirdparty(browser, base, site);
+    if (cmd === "map" || cmd === "all") failed += await siteMap(browser, base, site);
   }
 } finally {
   await browser.close();
