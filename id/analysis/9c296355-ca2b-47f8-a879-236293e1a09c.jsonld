@@ -1,0 +1,315 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 6433 von Messer, Form unbestimmt (Nr. МИМК ТГУ 6272—559, Askiz)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 6433 of Knife, form unspecified (no. МИМК ТГУ 6272—559, Askiz)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "6433"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: main component; Au: ~0,003; Fe: not reported; Mn: not reported; Appendix 2, no. 192; analysis by Черных"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/cec7b824-6c88-426c-9c8f-43bd7743f13b"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "4.5",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.06",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.002",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.6",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.01",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.15",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c296355-ca2b-47f8-a879-236293e1a09c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Messer, Form unbestimmt (Nr. МИМК ТГУ 6272—559, Askiz) (6433)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Knife, form unspecified (no. МИМК ТГУ 6272—559, Askiz) (6433)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

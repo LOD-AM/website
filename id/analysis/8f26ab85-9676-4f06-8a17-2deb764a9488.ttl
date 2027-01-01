@@ -1,0 +1,55 @@
+# Chemical analysis of Bell (no. M663:4, Anyang (Yinxu))
+# https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Glocke (Nr. M663:4, Anyang (Yinxu))"@de, "Chemical analysis of Bell (no. M663:4, Anyang (Yinxu))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/ag>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/bi>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/fe>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/ni>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/pb>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sn>, <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sample>;
+    crm:P3_has_note "As: not reported; Sb: not reported; Co: not reported; S: not reported; row 384 of the table; first printed in Zhao 2004";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b6cd40e7-bbf4-4aa0-94f0-d690c76a56b0>.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/13adc2b2-e376-44d6-b02f-35502837f380>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sample>.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.044;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.022;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.615;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.022;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 6.31;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 15.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.022;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8f26ab85-9676-4f06-8a17-2deb764a9488/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Glocke (Nr. M663:4, Anyang (Yinxu))"@de, "Sample from Bell (no. M663:4, Anyang (Yinxu))"@en.

@@ -1,0 +1,390 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 6789 von Messer, Form unbestimmt (Nr. ММ 1258, Iudino)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 6789 of Knife, form unspecified (no. ММ 1258, Iudino)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "6789"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: main component; Appendix 2, no. 203; analysis by Черных"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/20577595-c451-475b-abb7-0631f50b8495"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.07",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.008",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.05",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/mn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.7",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.03",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/df699bbd-52ff-4cd7-aa3a-743cd50e620c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Messer, Form unbestimmt (Nr. ММ 1258, Iudino) (6789)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Knife, form unspecified (no. ММ 1258, Iudino) (6789)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse MA-132369 von Nähnadel (Nr. Bo 06/1458, Boğazköy)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis MA-132369 of Sewing needle (no. Bo 06/1458, Boğazköy)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/se"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "MA-132369"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Bi: below the detection limit; Te: below the detection limit; Mn: below the detection limit; Appendix B; EDXRF of a sample freed from corrosion"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/c6d239ce-da2e-4bf6-a9e3-75d3ae3aa077"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.034",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.63",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.019",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.004",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.99",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.079",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.068",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.136",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/se",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27568"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.002",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.097",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.091",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a71b9e9d-563e-46e5-b686-b95cfaf9ac1b/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Nähnadel (Nr. Bo 06/1458, Boğazköy) (MA-132369)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sewing needle (no. Bo 06/1458, Boğazköy) (MA-132369)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

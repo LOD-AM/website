@@ -1,0 +1,71 @@
+# Chemical analysis 1011 of Bowl (no. 1011, Ur)
+# https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1011 von Schale (Nr. 1011, Ur)"@de, "Chemical analysis 1011 of Bowl (no. 1011, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/ag>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/as>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/au>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/co>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/fe>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/ni>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/pb>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sb>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sn>, <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sample>;
+    dcterms:identifier "1011";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9170d67a-403e-4c31-ac80-0af4054d6b7f>;
+    crm:P3_has_note "Bi: not reported; Se: not reported; Te: not reported; corroded sample (P3)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce>.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d6c9450e-0741-4419-bd82-bb2031a80be8>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sample>.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.57;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.25;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 10.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/21fa5e84-ba22-4be1-9529-ca22c1ed3a6f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Schale (Nr. 1011, Ur) (1011)"@de, "Sample from Bowl (no. 1011, Ur) (1011)"@en;
+    crm:P2_has_type :measured_corrosion.

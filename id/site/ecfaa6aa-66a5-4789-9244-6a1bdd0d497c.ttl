@@ -1,0 +1,23 @@
+# Tianshanbeilu
+# https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/geometry> a geo:Geometry;
+    geo:asWKT "POINT (92.84194 42.88972)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/52807df8-69c3-4959-a08b-688b23269cb4>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/geometry>.
+<https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tianshanbeilu";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c> a crm:E27_Site;
+    rdfs:label "Tianshanbeilu"@en, "天山北路"@zh;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ecfaa6aa-66a5-4789-9244-6a1bdd0d497c/location>.

@@ -1,0 +1,91 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Ust-Kenetai",
+     "@language": "en"
+    },
+    {
+     "@value": "Усть-Кенетай",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/25b33e54-4369-4168-bdb6-eb05805a340d"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (72.10581 50.29219)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/edf33934-2d36-4112-8091-d659d48edc77"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/74733ce3-2683-4ef5-af64-a3da528fc5a8/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Усть-Кенетай"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  }
+ ]
+}

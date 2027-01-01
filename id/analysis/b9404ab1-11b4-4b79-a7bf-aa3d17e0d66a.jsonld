@@ -1,0 +1,395 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse KW 0022 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. KW 0022, Uluburun)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis KW 0022 of Ingot, various or unspecified, raw material (no. KW 0022, Uluburun)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/cu"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/te"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "KW 0022"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/4579b05b-d3f7-404d-b29d-1d850890575d"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "printed in ppm with up to 17 digits, here rounded to four significant digits; tin is not given; also (ppm): Nb 0.02420, Cd 0.4369, In 28.69, Ta 0.005939, W 1.399, U 0.03432; Te: printed as 0"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/ef6dc511-f521-48e5-a52d-56c770a601ed"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/08101551-d940-4ba4-8bb0-d90f183e2a2f"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.00007114",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003511",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.000007268",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.004903",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0008867",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.01709",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/mn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.00129",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0008873",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003502",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0009805",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/te",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30452"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.01308",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b9404ab1-11b4-4b79-a7bf-aa3d17e0d66a/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. KW 0022, Uluburun) (KW 0022)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ingot, various or unspecified, raw material (no. KW 0022, Uluburun) (KW 0022)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

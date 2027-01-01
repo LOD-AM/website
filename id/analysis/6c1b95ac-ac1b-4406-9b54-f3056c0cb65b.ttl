@@ -1,0 +1,70 @@
+# Chemical analysis IL-3/20 of Casting residue, sprue, slag (no. SA 814, Jericho)
+# https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse IL-3/20 von Gussrückstand, Gusszapfen, Schlacke (Nr. SA 814, Jericho)"@de, "Chemical analysis IL-3/20 of Casting residue, sprue, slag (no. SA 814, Jericho)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/ag>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/as>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/bi>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/co>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/fe>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/ni>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/pb>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sb>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sn>, <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sample>;
+    dcterms:identifier "IL-3/20";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>;
+    crm:P3_has_note "Fe: <0.025; Zn: <30 µg/g; Sn: <50 µg/g; Bi: <10 µg/g; Au: not analysed; Se: not analysed; S: not reported; Tables 8.5–8.6";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130>.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8ca00b20-0226-4079-a841-44724220978d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sample>.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.73;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0054;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.025;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 1.63;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.43;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0066;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/zn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.003;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6c1b95ac-ac1b-4406-9b54-f3056c0cb65b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. SA 814, Jericho) (IL-3/20)"@de, "Sample from Casting residue, sprue, slag (no. SA 814, Jericho) (IL-3/20)"@en.

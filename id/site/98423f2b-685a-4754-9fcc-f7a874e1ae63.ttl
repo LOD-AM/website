@@ -1,0 +1,23 @@
+# Wadi Dana
+# https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63> a crm:E27_Site;
+    rdfs:label "Wadi Dana"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/f7fd184c-4a1a-4173-9313-5ef1831eb789>.
+<https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/geometry> a geo:Geometry;
+    geo:asWKT "POINT (35.49273 30.63231)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Wadi Dana";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/98423f2b-685a-4754-9fcc-f7a874e1ae63/geometry>.

@@ -1,0 +1,66 @@
+# Chemical analysis B16409.1 of Sewing needle (no. B16409, Ur)
+# https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse B16409.1 von Nähnadel (Nr. B16409, Ur)"@de, "Chemical analysis B16409.1 of Sewing needle (no. B16409, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/ag>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/as>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/co>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/fe>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/ni>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/pb>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/s>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sb>, <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sample>;
+    dcterms:identifier "B16409.1";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "Pb: <0.054; Au: not reported; Mn: not reported; Zn: not reported; Se: not reported; Te: not reported; Bi: not reported; Tables B1–B2; mean of 23 spots, normalised to 100 % from 101.0 %";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/153001e1-b0e9-478e-ad1f-15763af2aec0>.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/89feead3-bc58-47b1-b967-658d8cbb97dd>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sample>.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.049;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 4.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.145;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.196;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 3.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.054;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.661;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.18;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c451adf6-4392-42b0-9681-6b62a96728be/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nähnadel (Nr. B16409, Ur) (B16409.1)"@de, "Sample from Sewing needle (no. B16409, Ur) (B16409.1)"@en.

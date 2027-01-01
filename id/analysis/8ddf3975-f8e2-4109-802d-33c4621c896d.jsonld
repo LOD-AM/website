@@ -1,0 +1,115 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse IS 63 von Perle (Nr. IS 63, Ilgynly-depe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis IS 63 of Bead (no. IS 63, Ilgynly-depe)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/pb"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "IS 63"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Ag: tr.; Table 2; EDXRF on small spots after removal of the outer corrosion"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/3c39330f-ecdd-4510-ad35-a997f721001b"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/b16cfa89-3908-4640-a7b4-1d14a8845aa3"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8ddf3975-f8e2-4109-802d-33c4621c896d/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Perle (Nr. IS 63, Ilgynly-depe) (IS 63)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Bead (no. IS 63, Ilgynly-depe) (IS 63)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse MA-136334 von Blechanhänger, verschiedene Formen (Nr. Bo 07/3594, Boğazköy)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis MA-136334 of Sheet-metal pendant, various forms (no. Bo 07/3594, Boğazköy)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/bi"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/se"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "MA-136334"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Zn: below the detection limit; Te: below the detection limit; Mn: below the detection limit; Appendix B; EDXRF of a sample freed from corrosion"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/11552604-06cb-4062-a848-8aa5a3629dbc"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.037",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.647",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.007",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/bi",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_33301"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.003",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.21",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.19",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "11.44",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.021",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.094",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/se",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27568"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.001",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.08",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/e1ec2d47-dac6-4cd1-ab6e-9a815c8002c1/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Blechanhänger, verschiedene Formen (Nr. Bo 07/3594, Boğazköy) (MA-136334)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sheet-metal pendant, various forms (no. Bo 07/3594, Boğazköy) (MA-136334)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

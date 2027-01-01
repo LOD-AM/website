@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Hrafske",
+     "@language": "en"
+    },
+    {
+     "@value": "Графське",
+     "@language": "uk"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/ae71debe-ec54-4b06-9965-de3905681f05"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (37.040162 50.202194)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Grafskii"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f7bf7f92-ee09-4e8b-bf8b-4e9287951eab/geometry"
+    }
+   ]
+  }
+ ]
+}

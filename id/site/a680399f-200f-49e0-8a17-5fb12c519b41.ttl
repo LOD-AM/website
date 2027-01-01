@@ -1,0 +1,24 @@
+# Melnyky, Motronyn hillfort
+# https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/geometry> a geo:Geometry;
+    geo:asWKT "POINT (32.30855 49.15443)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/geometry>.
+<https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Мельники, Мотронинське городище";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41> a crm:E27_Site;
+    rdfs:label "Melnyky, Motronyn hillfort"@en, "Мельники, Мотронинське городище"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a680399f-200f-49e0-8a17-5fb12c519b41/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/9cf23fa5-3677-482e-a1c8-b91ed1f24af9>, <https://w3id.org/lod-am/id/period/f059e001-3b1a-4f19-8e40-7f4bfb5961d4>.

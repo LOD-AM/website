@@ -1,0 +1,119 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Ring, unbestimmt (Pokrovka 4)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Ring, unspecified (Pokrovka 4)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/cu"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Au: 96,1–96,6; Ag: 3,2–3,7; Cu: <0,2; As: not reported; Sn: not reported; Pb: not reported; Sb: not reported; Zn: not reported; Ni: not reported; Bi: not reported; Fe: not reported; Table 5; XRF on the object; the second part, of gold"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/d74986ad-07f1-44bf-9c8f-bc50776653b2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/9634119b-3e26-4df2-b12d-8fc5986e7ee3"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/cu",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28694"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/f71f41a6-ed37-404b-a6c3-cde914c2fba9/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Ring, unbestimmt (Pokrovka 4)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ring, unspecified (Pokrovka 4)",
+     "@language": "en"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/measured_surface"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+# Tell as-Sulaima
+# https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/geometry> a geo:Geometry;
+    geo:asWKT "POINT (45.1034 34.1677)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/geometry>.
+<https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tall as-Sulaima";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0> a crm:E27_Site;
+    rdfs:label "تل السليمة"@ar, "Tell as-Sulaima"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/419bea7b-5ede-495f-93e6-e0a4f3a4bcb0/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/73cbc13f-338d-4b52-b03e-5cf0b66cc089>, <https://w3id.org/lod-am/id/period/7b511e4f-5ae5-4ce2-a8f2-3c91a0f028e3>, <https://w3id.org/lod-am/id/period/9208c9b8-5745-44eb-9c26-7b4b08bbd126>, <https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a>, <https://w3id.org/lod-am/id/period/cebf9c4c-da4c-4bfa-9cfc-69fddb29b268>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

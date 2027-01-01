@@ -1,0 +1,66 @@
+# Chemical analysis 30-12-754 of Pin, special or unspecified form (no. 30-12-754, Ur)
+# https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 30-12-754 von Nadel, Sonderform, Form unbestimmt (Nr. 30-12-754, Ur)"@de, "Chemical analysis 30-12-754 of Pin, special or unspecified form (no. 30-12-754, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/ag>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/as>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/au>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/cu>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/fe>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/ni>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/pb>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sb>, <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sample>;
+    dcterms:identifier "30-12-754";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "Fe: <0.013; Ni: <0.016; As: <0.036; Sn: <0.02; Sb: <0.03; Au: <0.144; S: not reported; Co: not reported; Mn: not reported; Zn: not reported; Se: not reported; Te: not reported; Bi: not reported; Table B3; mean of 17 spots, normalised to 100 % from 100.41 %; also printed: Cr <0.012";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/153001e1-b0e9-478e-ad1f-15763af2aec0>.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4c273786-2c11-4c3e-b443-e85731cb6125>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sample>.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 93.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.036;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.144;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 5.24;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.013;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.016;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.734;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.03;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.02;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2605fea9-678f-4a4e-9fb2-088f1e94c134/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 30-12-754, Ur) (30-12-754)"@de, "Sample from Pin, special or unspecified form (no. 30-12-754, Ur) (30-12-754)"@en.

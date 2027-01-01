@@ -1,0 +1,52 @@
+# Lead isotope analysis JD-43/3 of Awl (no. AH 86.639.1, Tell Abu Hamid)
+# https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse JD-43/3 von Pfriem (Nr. AH 86.639.1, Tell Abu Hamid)"@de, "Lead isotope analysis JD-43/3 of Awl (no. AH 86.639.1, Tell Abu Hamid)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/sample>;
+    dcterms:identifier "JD-43/3";
+    crm:P3_has_note "Table 8.4; Pb 10 ppm";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130>.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9a78dc19-f93f-4614-902c-7c02f306919c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/sample>.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.05338.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.73.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.64.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8350.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.67.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0640.
+<https://w3id.org/lod-am/id/analysis/6ab678ac-837c-4395-a42a-7b8555ae48d1/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. AH 86.639.1, Tell Abu Hamid) (JD-43/3)"@de, "Sample from Awl (no. AH 86.639.1, Tell Abu Hamid) (JD-43/3)"@en.

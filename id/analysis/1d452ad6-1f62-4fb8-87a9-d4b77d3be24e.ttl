@@ -1,0 +1,53 @@
+# Chemical analysis Ro-04-M64 of Unknown (Resuloğlu)
+# https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Ro-04-M64 von Unbekannt (Resuloğlu)"@de, "Chemical analysis Ro-04-M64 of Unknown (Resuloğlu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/ag>, <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/as>, <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/fe>, <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/pb>, <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sb>, <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sample>;
+    dcterms:identifier "Ro-04-M64";
+    crm:P3_has_note "Fig. 6, no. 9";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/8105914b-7e20-4251-83b6-46491b6cc031>.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9f8f9966-a6b9-44d5-bca5-745b678a0f5e>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sample>.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.42;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 6.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1d452ad6-1f62-4fb8-87a9-d4b77d3be24e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Resuloğlu) (Ro-04-M64)"@de, "Sample from Unknown (Resuloğlu) (Ro-04-M64)"@en.

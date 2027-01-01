@@ -1,0 +1,74 @@
+# Chemical analysis 13A of Sheet-metal spiral (no. 00/159, Çavlum)
+# https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 13A von Blechspirale (Nr. 00/159, Çavlum)"@de, "Chemical analysis 13A of Sheet-metal spiral (no. 00/159, Çavlum)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/ag>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/as>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/bi>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/fe>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/ni>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/p>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/pb>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/s>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sb>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sn>, <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sample>;
+    dcterms:identifier "13A";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/92a307bf-0e88-40e1-9347-fd19e8441924>;
+    crm:P3_has_note "values of 0.05 and 0.01 are probably detection limits; also printed: Mg 0.05, Al 0.18, Si 0.87, Hg 0.01, Sr 0.01";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/8412b9ff-87b2-4dfd-bbdd-f2be048e549f>.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0b777bb3-5049-4bfc-b5f6-01eea8ac6449>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sample>.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.32;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.28;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.64;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 7.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.22;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 16.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4cf9b066-0c1f-468e-b9d3-2845cada35ad/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechspirale (Nr. 00/159, Çavlum) (13A)"@de, "Sample from Sheet-metal spiral (no. 00/159, Çavlum) (13A)"@en.

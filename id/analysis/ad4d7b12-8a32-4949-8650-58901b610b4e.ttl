@@ -1,0 +1,85 @@
+# Chemical analysis 1043 of Cauldron (Lysianka)
+# https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1043 von Kessel (Lysianka)"@de, "Chemical analysis 1043 of Cauldron (Lysianka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/ag>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/as>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/au>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/bi>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/co>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/fe>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/mn>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/ni>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/p>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/pb>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/s>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sb>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sn>, <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sample>;
+    dcterms:identifier "1043";
+    crm:P3_has_note "also printed: Al 0,282, Si 2,174, Cl 0,183, Ca 0,043, Na 0,187";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/729b8cc2-4969-4581-9663-cbaf6b4fba74>.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1062c1f5-6fa6-4db8-b046-0b7cff7c033b>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sample>.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.126;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.108;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.015;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.018;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.048;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.415;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.495;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.315;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.144;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ad4d7b12-8a32-4949-8650-58901b610b4e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Kessel (Lysianka) (1043)"@de, "Sample from Cauldron (Lysianka) (1043)"@en.

@@ -1,0 +1,44 @@
+# Chemical analysis of Ring, unspecified (Tell esh-Shuna)
+# https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Ring, unbestimmt (Tell esh-Shuna)"@de, "Chemical analysis of Ring, unspecified (Tell esh-Shuna)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/ag>, <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/au>, <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/bi>, <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/cu>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/sample>;
+    crm:P3_has_note "Table 2: corroded metal (n=3); also printed: Cl 1.5; the rest to 100 % is bromine, oxygen, calcium and silicon";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c1ed5e3e-a86f-4bf5-8939-7b7e60c9e2fd>.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cbf2c4b1-7319-4db0-a9d6-ac59c4c9f571>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/sample>.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 63.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 22.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.27;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 2.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d3c09346-d536-4a29-a652-51c23c85b741/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Tell esh-Shuna)"@de, "Sample from Ring, unspecified (Tell esh-Shuna)"@en;
+    crm:P2_has_type :measured_corrosion.

@@ -1,0 +1,81 @@
+# Chemical analysis 1839 of Flat axe, unspecified (no. 1839, Nova Ushytsia)
+# https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1839 von Flachbeil, unbestimmt (Nr. 1839, Nova Ushytsia)"@de, "Chemical analysis 1839 of Flat axe, unspecified (no. 1839, Nova Ushytsia)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/as>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/au>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/bi>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/co>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/fe>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/ni>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/p>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/pb>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/s>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sb>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sn>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/te>, <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sample>;
+    dcterms:identifier "1839";
+    crm:P3_has_note "Ag: >0,015; also printed: Ca 0,26; corrected to the printed values; before: Ag 0.015";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5d8f2d25-9ef0-4abc-b26f-5e868a09bdf9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sample>.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.193;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 1.187;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/99d095bc-08b0-47b2-b341-82b5251b666e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachbeil, unbestimmt (Nr. 1839, Nova Ushytsia) (1839)"@de, "Sample from Flat axe, unspecified (no. 1839, Nova Ushytsia) (1839)"@en.

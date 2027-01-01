@@ -1,0 +1,125 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 45618 von Ritualgefäß chinesischer Form (Nr. M261:1, Runlou)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 45618 of Ritual vessel, Chinese form (no. M261:1, Runlou)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "45618"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/09c7f9ab-d8cf-4ebf-8839-48d97aec3b72"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Pb: not reported; Table 1; sampled part: 残片; heavily corroded; the authors call the tin value too high"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/12ece8e1-9db3-4711-9aff-98973dd7c41e"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/fff5cf83-769e-4f30-87dd-32eccb6369f9"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "36.3",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/cac859a8-1c62-4c46-9587-1553d58febca/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Ritualgefäß chinesischer Form (Nr. M261:1, Runlou) (45618)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Ritual vessel, Chinese form (no. M261:1, Runlou) (45618)",
+     "@language": "en"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/measured_corrosion"
+    }
+   ]
+  }
+ ]
+}

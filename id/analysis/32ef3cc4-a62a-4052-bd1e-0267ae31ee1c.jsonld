@@ -1,0 +1,270 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse BAE 166 von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 166, Taldysai)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis BAE 166 of Casting residue, sprue, slag (no. BAE 166, Taldysai)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/s"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "BAE 166"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/7347ef4e-aa85-4785-8eb0-23334049fa36"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Mn: not reported; Co: not reported; Ni: not reported; Sb: not reported; Table S20; SEM-EDS; mean of 3 measurements, standard deviation: O 0.3, Cu 0.3; other elements as printed: O 0.7"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/a9c4b657-519a-4b61-8839-8a0f369de540"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/3b603da3-f3a3-40b2-ab00-ef0b9c3a1ec6"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/as",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/s",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/zn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/32ef3cc4-a62a-4052-bd1e-0267ae31ee1c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 166, Taldysai) (BAE 166)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Casting residue, sprue, slag (no. BAE 166, Taldysai) (BAE 166)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+# Chemical analysis of Vessel, helmet, shield, box (no. 11076, Tepe Bazgir)
+# https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Gefäß, Helm, Schild, Kasten (Nr. 11076, Tepe Bazgir)"@de, "Chemical analysis of Vessel, helmet, shield, box (no. 11076, Tepe Bazgir)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/as>, <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/pb>, <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sn>, <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74536345-37f9-4bd8-8058-3ea15aa437ad>;
+    crm:P3_has_note "Table 2; portable XRF, March 2023; place: Top; unit not printed, the row adds up to 100";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e4d78e28-a84d-4938-8b4d-ed24fd474d0d>.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/52121cc5-cbef-4962-94a9-055e292c5726>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sample>.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/adc56a50-09a5-4036-bc05-0c7b4b1aabdc/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gefäß, Helm, Schild, Kasten (Nr. 11076, Tepe Bazgir)"@de, "Sample from Vessel, helmet, shield, box (no. 11076, Tepe Bazgir)"@en;
+    crm:P2_has_type :measured_surface.

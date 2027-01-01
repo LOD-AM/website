@@ -1,0 +1,56 @@
+# Chemical analysis of Unknown (no. Bo 13/569, Boğazköy)
+# https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Unbekannt (Nr. Bo 13/569, Boğazköy)"@de, "Chemical analysis of Unknown (no. Bo 13/569, Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/ag>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/as>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/bi>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/fe>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/pb>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sn>, <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sample>;
+    crm:P3_has_note "Ni: below the detection limit; Co: below the detection limit; Sb: below the detection limit; Au: below the detection limit; Te: not analysed; Se: not analysed; Mn: not analysed; Appendix C; portable XRF (Niton XL3t) on a small spot where the corrosion was removed if possible, mean of two points";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11>.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8e469c60-7537-49e6-b2af-735d77b77ea1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sample>.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.35;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5263267d-f6e9-484e-805e-09f111031b0c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. Bo 13/569, Boğazköy)"@de, "Sample from Unknown (no. Bo 13/569, Boğazköy)"@en;
+    crm:P2_has_type :measured_surface.

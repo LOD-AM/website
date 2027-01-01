@@ -1,0 +1,220 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse BAE 44 von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 44, Taldysai)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis BAE 44 of Casting residue, sprue, slag (no. BAE 44, Taldysai)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/mn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/s"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "BAE 44"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/7347ef4e-aa85-4785-8eb0-23334049fa36"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Co: not reported; Ni: not reported; Zn: not reported; As: not reported; Sn: not reported; Sb: not reported; Table S19; SEM-EDS; mean of 2 measurements, standard deviation: O 0.1, S 0.0, Cu 0.0; other elements as printed: O 0.9"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/a9c4b657-519a-4b61-8839-8a0f369de540"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/38b6fb18-031f-4756-ab02-2abfeb7493eb"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/ag",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/mn",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18291"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/pb",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/s",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_26833"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/00330f24-3d91-47d4-97f2-6e710da69600/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 44, Taldysai) (BAE 44)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Casting residue, sprue, slag (no. BAE 44, Taldysai) (BAE 44)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Kenzhekol",
+     "@language": "en"
+    },
+    {
+     "@value": "Кенжеколь",
+     "@language": "ru"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/c59ee3bd-6b67-4cfb-a9b9-7e5cc5340a69"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d29bcd0a-b229-4710-b9d9-13fc1fc13ef5"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (77.02228 52.18405)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Kenzhekol"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/caae43fa-33bd-4656-a3b6-cb0a1b8dd0ad/geometry"
+    }
+   ]
+  }
+ ]
+}

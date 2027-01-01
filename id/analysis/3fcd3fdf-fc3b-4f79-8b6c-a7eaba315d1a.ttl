@@ -1,0 +1,59 @@
+# Chemical analysis of Knife, form unspecified (no. МИМК ТГУ, 4494, Biysk)
+# https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Messer, Form unbestimmt (Nr. МИМК ТГУ, 4494, Biysk)"@de, "Chemical analysis of Knife, form unspecified (no. МИМК ТГУ, 4494, Biysk)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/as>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/au>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/bi>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/co>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/ni>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/pb>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sb>, <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sample>;
+    crm:P3_has_note "Zn: +; Ag: +; Fe: +; Mn: +; Appendix 2, no. 215; analysis by Богданова-Березовская";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc>.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3e81c620-9ab9-41e1-b268-1c8623b7543b>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sample>.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 2.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3fcd3fdf-fc3b-4f79-8b6c-a7eaba315d1a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. МИМК ТГУ, 4494, Biysk)"@de, "Sample from Knife, form unspecified (no. МИМК ТГУ, 4494, Biysk)"@en.

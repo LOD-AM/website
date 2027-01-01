@@ -1,0 +1,45 @@
+# Chemical analysis of Pin, special or unspecified form (no. 03, Açıkköy)
+# https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Nadel, Sonderform, Form unbestimmt (Nr. 03, Açıkköy)"@de, "Chemical analysis of Pin, special or unspecified form (no. 03, Açıkköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/as>, <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/fe>, <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/p>, <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/pb>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/fd233f32-e494-40c2-a29f-756286da9f3b>;
+    crm:P3_has_note "Table 1; also printed: Si 0.38";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4ad9a21d-3833-4958-9ede-aac05dc209fb>.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cfbfa1c9-43eb-4af9-9fa9-566f80502b90>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/sample>.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 6.24;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.59;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4e5aa7bb-f96f-4f3c-9be2-5f9c48ad8bca/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. 03, Açıkköy)"@de, "Sample from Pin, special or unspecified form (no. 03, Açıkköy)"@en;
+    crm:P2_has_type :measured_surface.

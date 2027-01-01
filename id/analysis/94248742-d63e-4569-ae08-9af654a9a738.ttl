@@ -1,0 +1,40 @@
+# Lead isotope analysis KW 1760 of Ingot, various or unspecified, raw material (no. KW 1760, Uluburun)
+# https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse KW 1760 von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. KW 1760, Uluburun)"@de, "Lead isotope analysis KW 1760 of Ingot, various or unspecified, raw material (no. KW 1760, Uluburun)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb208_pb204>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/sample>;
+    dcterms:identifier "KW 1760";
+    crm:P3_has_note "MC-ICP-MS; first published in Powell et al. 2021 according to the authors; δ124/116Sn 0.606 ‰ (against NIST SRM 3161a, measured in Pullman)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ef6dc511-f521-48e5-a52d-56c770a601ed>.
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1f28ce23-1d6c-40de-b279-f7730af809c5>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/sample>.
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 19.647.
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.72585.
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.63307.
+<https://w3id.org/lod-am/id/analysis/94248742-d63e-4569-ae08-9af654a9a738/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Barren, verschiedene oder unbestimmt, Rohmaterial (Nr. KW 1760, Uluburun) (KW 1760)"@de, "Sample from Ingot, various or unspecified, raw material (no. KW 1760, Uluburun) (KW 1760)"@en.

@@ -1,0 +1,24 @@
+# Kirovohrad region
+# https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a> a crm:E27_Site;
+    rdfs:label "Kirovohrad region"@en, "Кіровоградська область"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/6214fce7-d4e1-496b-ad9a-fe356113fbc2>.
+<https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (32.2597 48.5132)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/geometry>.
+<https://w3id.org/lod-am/id/site/9b4ada62-1ca0-48d0-b80c-e498caa4341a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Кіровоградська область";
+    crm:P2_has_type :name_as_reported.

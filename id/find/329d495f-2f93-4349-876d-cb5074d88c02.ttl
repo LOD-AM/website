@@ -1,0 +1,37 @@
+# Cauldron (Kirovohrad region)
+# https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/>.
+@prefix aat: <http://vocab.getty.edu/aat/>.
+
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/drawing_number> a crm:E42_Identifier;
+    crm:P190_has_symbolic_content "4.2.6.1.2";
+    crm:P2_has_type :drawing_number.
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/object_name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Фрагмент кованого котла с отогнутым венчиком";
+    crm:P2_has_type :object_name_as_reported.
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/repair> a crm:E22_Human-Made_Object;
+    rdfs:label "Kessel (Kirovohrad region), Reparatur"@de, "Cauldron (Kirovohrad region), repair"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/6c75fbad-9c1b-4bae-a317-9e76d36bf70f>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02>.
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/rivet> a crm:E22_Human-Made_Object;
+    rdfs:label "Kessel (Kirovohrad region), Niet"@de, "Cauldron (Kirovohrad region), rivet"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/3b04d350-1eee-49cf-bb6f-29ce27f2e806>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02>.
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02> a crm:E22_Human-Made_Object;
+    rdfs:label "Kessel (Kirovohrad region)"@de, "Cauldron (Kirovohrad region)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/drawing_number>, <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/object_name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/9df7b246-9d98-4757-a643-019f6448d5cb>;
+    crm:P3_has_note "radiocarbon date of the soot on the inside: 1260–1010 BC";
+    crm:P45_consists_of aat:300241441;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/repair>, <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/rivet>, <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/wall>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/729b8cc2-4969-4581-9663-cbaf6b4fba74>;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/51fa8d88-cdda-46c9-8ca9-71a4de39fb51>.
+<https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02/wall> a crm:E22_Human-Made_Object;
+    rdfs:label "Kessel (Kirovohrad region), Wandung"@de, "Cauldron (Kirovohrad region), wall"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/4f18ed87-3167-4eca-b7d9-431e57052ed8>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/329d495f-2f93-4349-876d-cb5074d88c02>.

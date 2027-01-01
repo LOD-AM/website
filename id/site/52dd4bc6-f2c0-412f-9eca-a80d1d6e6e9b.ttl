@@ -1,0 +1,22 @@
+# Vinnytsia
+# https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b> a crm:E27_Site;
+    rdfs:label "Vinnytsia"@en, "Вінниця"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/691876b2-9697-4129-a83c-5696380f36a4>.
+<https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/geometry> a geo:Geometry;
+    geo:asWKT "POINT (28.46868 49.232559)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Vinnytsia";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/52dd4bc6-f2c0-412f-9eca-a80d1d6e6e9b/geometry>.

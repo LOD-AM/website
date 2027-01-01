@@ -1,0 +1,23 @@
+# Kongtougou
+# https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/geometry> a geo:Geometry;
+    geo:asWKT "POINT (107.70794 34.46293)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/06cabb8e-b7dd-4c80-9fcf-4aa460122aba>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/geometry>.
+<https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kongtougou";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314> a crm:E27_Site;
+    rdfs:label "Kongtougou"@en, "孔头沟"@zh;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/a5b379b9-45f5-4495-b643-753e34a75314/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3bc3dbea-1784-4ba1-a1d8-d85b10a47052>.

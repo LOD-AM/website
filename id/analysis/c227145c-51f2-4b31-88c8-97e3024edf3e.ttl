@@ -1,0 +1,53 @@
+# Chemical analysis 1050 of Knife, form unspecified (no. ММ, 1715, Iudino)
+# https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1050 von Messer, Form unbestimmt (Nr. ММ, 1715, Iudino)"@de, "Chemical analysis 1050 of Knife, form unspecified (no. ММ, 1715, Iudino)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/as>, <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/co>, <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/fe>, <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/pb>, <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sb>, <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sample>;
+    dcterms:identifier "1050";
+    crm:P3_has_note "Zn: сл.; Bi: сл.; Ag: сл.; Au: сл.; Ni: сл.; Mn: not reported; Table 2, no. 49; analysis by Наумов";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc>.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9c5bc3bf-a17c-4cb9-906f-ea7a8b8c672d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sample>.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c227145c-51f2-4b31-88c8-97e3024edf3e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. ММ, 1715, Iudino) (1050)"@de, "Sample from Knife, form unspecified (no. ММ, 1715, Iudino) (1050)"@en.

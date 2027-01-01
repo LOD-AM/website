@@ -1,0 +1,45 @@
+# Chemical analysis 308 of Awl (Altyn-depe)
+# https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 308 von Pfriem (Altyn-depe)"@de, "Chemical analysis 308 of Awl (Altyn-depe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/au>, <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/co>, <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/fe>, <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/sample>;
+    dcterms:identifier "308";
+    crm:P3_has_note "Cu: main component; Sn: 0.01-0.05; Pb: 0.1-0.5; As: 1-2; Sb: 0.1-0.5; Bi: 0.5-1; Ag: 0.1-0.5; Ni: 0.1-0.5; Mn: 0.05-0.1; Table 1, no. 75; measured at ЦНИИЧермет, Moscow";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/63da5f68-23c9-4731-a584-9bdc908e5c12>.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cac4e6ab-ba44-4473-85bf-ea9205fecb35>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/sample>.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f88dbf35-ca7c-49d0-8f3f-eabb533cf9af/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Altyn-depe) (308)"@de, "Sample from Awl (Altyn-depe) (308)"@en.

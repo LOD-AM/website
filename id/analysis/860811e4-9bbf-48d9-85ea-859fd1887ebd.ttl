@@ -1,0 +1,66 @@
+# Chemical analysis 18494 of Awl (no. AT18494, Alalakh)
+# https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 18494 von Pfriem (Nr. AT18494, Alalakh)"@de, "Chemical analysis 18494 of Awl (no. AT18494, Alalakh)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/ag>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/as>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/co>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/fe>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/ni>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/pb>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/s>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sb>, <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sample>;
+    dcterms:identifier "18494";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/96eb8aa9-12fc-4fac-922d-7625bf1acfcb>;
+    crm:P3_has_note "Mn: not analysed; Zn: not analysed; Se: not analysed; Te: not analysed; Bi: not analysed; P: not analysed; Appendix 3; also printed: O 0.5";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5016b055-96d6-4e45-98da-177102cc5b1f>.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d6340b65-5ff4-47d2-937f-51934368afbd>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sample>.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 3.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/860811e4-9bbf-48d9-85ea-859fd1887ebd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. AT18494, Alalakh) (18494)"@de, "Sample from Awl (no. AT18494, Alalakh) (18494)"@en.

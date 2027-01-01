@@ -1,0 +1,24 @@
+# Kirovske (Crimea)
+# https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415> a crm:E27_Site;
+    rdfs:label "Kirovske (Crimea)"@en, "Кіровське"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/9cf23fa5-3677-482e-a1c8-b91ed1f24af9>.
+<https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/geometry> a geo:Geometry;
+    geo:asWKT "POINT (35.19987 45.22967)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/geometry>.
+<https://w3id.org/lod-am/id/site/506b3562-f066-4350-9ecd-b04e376a5415/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Кіровське";
+    crm:P2_has_type :name_as_reported.

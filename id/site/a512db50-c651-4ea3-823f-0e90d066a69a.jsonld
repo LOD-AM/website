@@ -1,0 +1,122 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (44.65 32.55)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Kish"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "كيش",
+     "@language": "ar"
+    },
+    {
+     "@value": "Kish",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/a512db50-c651-4ea3-823f-0e90d066a69a/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/28896162-1f3f-4504-bb0a-b0669c099890"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/4b1b6a5f-3e54-435c-bf84-cc9ed78479b7"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/4e12f372-5f92-4476-bb97-81082e0ffed8"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/73cbc13f-338d-4b52-b03e-5cf0b66cc089"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/858fe7fd-8742-6d79-7268-489e579527aa"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/a4f6696d-96ce-4869-bac8-024d0d707746"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/cc8d3253-d582-45dd-9921-e0e11a579c88"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/cebf9c4c-da4c-4bfa-9cfc-69fddb29b268"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/da89c212-5a05-46a1-8fd8-a6ef7872b666"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+# Solid-hilted dagger (Shemonaikha)
+# https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/>.
+@prefix aat: <http://vocab.getty.edu/aat/>.
+
+<https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/drawing_number> a crm:E42_Identifier;
+    crm:P190_has_symbolic_content "рис. 2";
+    crm:P2_has_type :drawing_number.
+<https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/object_name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "кинжал";
+    crm:P2_has_type :object_name_as_reported.
+<https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/head> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Shemonaikha), Kopf"@de, "Solid-hilted dagger (Shemonaikha), head"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/a8fc9318-e0df-4e24-bccd-d26db3e4496a>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf>.
+<https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/blade> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Shemonaikha), Klinge"@de, "Solid-hilted dagger (Shemonaikha), blade"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf>.
+<https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Shemonaikha)"@de, "Solid-hilted dagger (Shemonaikha)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/drawing_number>, <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/object_name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/6821a050-c293-430d-83b5-da2e2a582e70>;
+    crm:P3_has_note "horse on the pommel; chance find, museum of Ust-Kamenogorsk";
+    crm:P45_consists_of aat:300241441;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/blade>, <https://w3id.org/lod-am/id/find/b6cb4355-3fa6-441f-ad36-e32569177fbf/head>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/fffa2167-74dc-4bee-acfa-9e70765be124>;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/5c34fd92-c12a-4838-bab3-2079b05eea92>.

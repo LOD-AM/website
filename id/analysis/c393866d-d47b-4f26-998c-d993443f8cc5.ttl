@@ -1,0 +1,52 @@
+# Lead isotope analysis IL-3/14 of Casting residue, sprue, slag (no. SA 987, Jericho)
+# https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse IL-3/14 von Gussrückstand, Gusszapfen, Schlacke (Nr. SA 987, Jericho)"@de, "Lead isotope analysis IL-3/14 of Casting residue, sprue, slag (no. SA 987, Jericho)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/sample>;
+    dcterms:identifier "IL-3/14";
+    crm:P3_has_note "Table 8.7; Pb 140 ppm";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130>.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/a55e4ae7-c6c4-471c-82b9-bbbe4e7f4abc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/sample>.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.05504.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.17.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.61.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8590.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.24.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.1050.
+<https://w3id.org/lod-am/id/analysis/c393866d-d47b-4f26-998c-d993443f8cc5/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. SA 987, Jericho) (IL-3/14)"@de, "Sample from Casting residue, sprue, slag (no. SA 987, Jericho) (IL-3/14)"@en.

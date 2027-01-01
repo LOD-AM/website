@@ -1,0 +1,21 @@
+# Verbița
+# https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63> a crm:E27_Site;
+    rdfs:label "Verbița"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/location>.
+<https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/geometry> a geo:Geometry;
+    geo:asWKT "POINT (23.167 44.3)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/aa80be06-a553-4ea1-83b6-1b795e19ba4e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/geometry>.
+<https://w3id.org/lod-am/id/site/408b0370-cc21-439a-93f5-041819913c63/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Verbita";
+    crm:P2_has_type :name_as_reported.

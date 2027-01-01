@@ -1,0 +1,244 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse AAUI102 von Metallstift, Metallstab (Nr. AT21743, Alalakh)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis AAUI102 of Metal pin, metal rod (no. AT21743, Alalakh)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb206_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb207_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb208_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "AAUI102"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/78612772-f462-4c13-8cd8-1233ae1915dd"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Appendix 5; the printed 208/206 and 207/206 are smaller than the ratios of the other columns by the same factor in all rows"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/5016b055-96d6-4e45-98da-177102cc5b1f"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/ae83e6d4-120a-48e9-84b4-d4f341324880"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0530",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb206_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "18.8653",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb207_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "15.6781",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.8304",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb208_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "38.8849",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.0580",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/bfeed40f-d3e3-44d0-9737-4e9c6e7d6134/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Metallstift, Metallstab (Nr. AT21743, Alalakh) (AAUI102)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Metal pin, metal rod (no. AT21743, Alalakh) (AAUI102)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

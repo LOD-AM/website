@@ -1,0 +1,65 @@
+# Chemical analysis 36 of Bead (Atasū 1)
+# https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 36 von Perle (Atasū 1)"@de, "Chemical analysis 36 of Bead (Atasū 1)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/ag>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/as>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/au>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/bi>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/fe>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/p>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/pb>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sb>, <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sample>;
+    dcterms:identifier "36";
+    crm:P3_has_note "Cu: main component; Sn: Сл.; Ni: Сл.; Co: Сл.; Appendix 3, Table 2, no. 36; semi-quantitative; other elements as printed: Cr 0,008";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/de28db88-23b6-4e69-b71f-bf7bf6c8a6d1>.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3ba37ef4-1cc5-4819-b836-e214fab4c26f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sample>.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/66eab569-adb4-41e2-9bae-b0df3000fb1a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Atasū 1) (36)"@de, "Sample from Bead (Atasū 1) (36)"@en.

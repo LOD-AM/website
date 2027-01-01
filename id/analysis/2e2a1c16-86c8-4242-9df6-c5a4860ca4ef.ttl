@@ -1,0 +1,71 @@
+# Chemical analysis 882 of Unknown (no. 882, Tell al-Ubaid)
+# https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 882 von Unbekannt (Nr. 882, Tell al-Ubaid)"@de, "Chemical analysis 882 of Unknown (no. 882, Tell al-Ubaid)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/ag>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/as>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/au>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/co>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/fe>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/ni>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/pb>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sb>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sn>, <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sample>;
+    dcterms:identifier "882";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9170d67a-403e-4c31-ac80-0af4054d6b7f>;
+    crm:P3_has_note "Bi: not reported; Se: not reported; Te: not reported; measured on the surface (O3)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce>.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/28c102de-8f24-4f9b-8338-7957a3c1432f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sample>.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.83;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.6;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.41;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.24;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/2e2a1c16-86c8-4242-9df6-c5a4860ca4ef/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. 882, Tell al-Ubaid) (882)"@de, "Sample from Unknown (no. 882, Tell al-Ubaid) (882)"@en;
+    crm:P2_has_type :measured_surface.

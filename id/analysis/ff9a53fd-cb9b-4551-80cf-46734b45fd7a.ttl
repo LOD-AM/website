@@ -1,0 +1,61 @@
+# Chemical analysis 18-1716 of Bead (no. 18-1716, Petras (Crete))
+# https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 18-1716 von Perle (Nr. 18-1716, Petras (Crete))"@de, "Chemical analysis 18-1716 of Bead (no. 18-1716, Petras (Crete))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/ag>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/as>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/au>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/co>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/fe>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/mn>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/pb>, <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sb>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sample>;
+    dcterms:identifier "18-1716";
+    crm:P3_has_note "Cu: Tr.; Table 1; transportable XRF on the object; Rim2 c4";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5a661463-24f5-44ae-bc0a-22f4f7c0bfb8>.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cf8f121a-c445-42b4-b035-4719c9979098>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sample>.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 98.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/ff9a53fd-cb9b-4551-80cf-46734b45fd7a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 18-1716, Petras (Crete)) (18-1716)"@de, "Sample from Bead (no. 18-1716, Petras (Crete)) (18-1716)"@en.

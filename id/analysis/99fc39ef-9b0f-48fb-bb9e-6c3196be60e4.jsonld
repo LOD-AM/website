@@ -1,0 +1,225 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 621 von Nähnadel (Nr. 621, Pyrgos-Mavroraki)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 621 of Sewing needle (no. 621, Pyrgos-Mavroraki)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "621"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/452900ae-9a62-4aae-b699-f50668cec432"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 5.4; handheld XRF, mean of several spots without corrosion where possible, normalised; standard deviation: Cu 4.6, Sn 0.2, Pb 0.5, As 0.2, Fe 1.6, Zn 0.0"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/c71aab6b-cfa6-4568-86a1-d0da1ed916b4"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/d8cbfd78-0009-46b1-97e3-f051e211ec57"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.7",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.5",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.6",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.6",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.2",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/99fc39ef-9b0f-48fb-bb9e-6c3196be60e4/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Nähnadel (Nr. 621, Pyrgos-Mavroraki) (621)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sewing needle (no. 621, Pyrgos-Mavroraki) (621)",
+     "@language": "en"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/measured_surface"
+    }
+   ]
+  }
+ ]
+}

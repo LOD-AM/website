@@ -1,0 +1,190 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse BT16-1 von Lanzenspitze, unbestimmt (Subutun)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis BT16-1 of Spearhead, unspecified (Subutun)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "BT16-1"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Co: not reported; Ni: not reported; Zn: not reported; Sb: not reported; Se: not reported; Te: not reported; Au: not reported; Table S3; sampling no. 104"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/23d6dae1-8964-4e1f-9499-97a0e116b751"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/51ee320f-a46c-467b-9893-bf69b1ff9bcd"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.7",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/fe",
+   "@type": [
+    "afr:AFR_0002099",
+    "crm:E54_Dimension"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/not_detected"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "7.3",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.8",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/fd29ab0b-8363-4589-a2e9-b61a8dbb6f08/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Lanzenspitze, unbestimmt (Subutun) (BT16-1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Spearhead, unspecified (Subutun) (BT16-1)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

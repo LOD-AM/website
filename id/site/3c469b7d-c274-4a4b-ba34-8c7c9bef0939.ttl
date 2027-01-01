@@ -1,0 +1,23 @@
+# Mohyliv-Podilskyi district
+# https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939> a crm:E27_Site;
+    rdfs:label "Mohyliv-Podilskyi district"@en, "Могилів-Подільський район"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/691876b2-9697-4129-a83c-5696380f36a4>.
+<https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/geometry> a geo:Geometry;
+    geo:asWKT "POINT (27.855383 48.569759)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Mohyliv-Podilskyi district";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3c469b7d-c274-4a4b-ba34-8c7c9bef0939/geometry>.

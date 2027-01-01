@@ -1,0 +1,24 @@
+# Tambar
+# https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61> a crm:E27_Site;
+    rdfs:label "Tambar"@en, "Тамбар"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/14cdb405-3ca5-471e-a19d-4c74d452f3b0>.
+<https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/geometry> a geo:Geometry;
+    geo:asWKT "POINT (88.31053 55.75739)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/geometry>.
+<https://w3id.org/lod-am/id/site/563f6d24-3701-4e7f-8d0a-3cbb1e505b61/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Тамбарское поселение";
+    crm:P2_has_type :name_as_reported.

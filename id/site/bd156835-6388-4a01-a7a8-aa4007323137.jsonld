@@ -1,0 +1,89 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "تل أحمر",
+     "@language": "ar"
+    },
+    {
+     "@value": "Tell Ahmar (Til Barsip)",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (38.086528 36.701389)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Tell el Ahmar (Til Barsip)"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  }
+ ]
+}

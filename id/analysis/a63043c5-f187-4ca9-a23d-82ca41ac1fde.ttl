@@ -1,0 +1,70 @@
+# Chemical analysis SAG-IA-048 of Casting residue, sprue, slag (no. SAG-IA-048, Sagzabad)
+# https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse SAG-IA-048 von Gussrückstand, Gusszapfen, Schlacke (Nr. SAG-IA-048, Sagzabad)"@de, "Chemical analysis SAG-IA-048 of Casting residue, sprue, slag (no. SAG-IA-048, Sagzabad)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/ag>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/as>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/fe>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/mn>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/ni>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/pb>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/s>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sb>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sn>, <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sample>;
+    dcterms:identifier "SAG-IA-048";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/48fc2998-284a-4549-b9f5-280fa6767ba5>;
+    crm:P3_has_note "Bi: not reported; Co: not reported; Table 8, measurement 3 of 3; SEM-EDS on a copper prill; iron and silicon are high, the spot probably also hit the slag; other elements as printed: Al 3.0, Si 12.3, K 1.2, Ca 1.9";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/73657ec5-7888-4243-925b-21039022d1a0>.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cbd7533f-587b-4b43-a25c-a910f69b7121>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sample>.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 9.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 3.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a63043c5-f187-4ca9-a23d-82ca41ac1fde/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. SAG-IA-048, Sagzabad) (SAG-IA-048)"@de, "Sample from Casting residue, sprue, slag (no. SAG-IA-048, Sagzabad) (SAG-IA-048)"@en.

@@ -1,0 +1,24 @@
+# Shortandy-Bulak
+# https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb> a crm:E27_Site;
+    rdfs:label "Shortandy-Bulak"@en, "Шортанды-Булак"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/278c03d3-09eb-4fb9-b50f-4ba0bf8bfc92>.
+<https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/geometry> a geo:Geometry;
+    geo:asWKT "POINT (73.92722 49.09405)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/edf33934-2d36-4112-8091-d659d48edc77>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/geometry>.
+<https://w3id.org/lod-am/id/site/5b23c109-c03e-4bae-ab35-b06b5d493bbb/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Шортанды-Булак";
+    crm:P2_has_type :name_as_reported.

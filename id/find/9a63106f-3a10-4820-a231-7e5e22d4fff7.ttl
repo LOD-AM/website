@@ -1,0 +1,33 @@
+# Solid-hilted dagger (Ablaikit)
+# https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmarchaeo: <http://www.cidoc-crm.org/extensions/crmarchaeo/>.
+@prefix aat: <http://vocab.getty.edu/aat/>.
+
+<https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/drawing_number> a crm:E42_Identifier;
+    crm:P190_has_symbolic_content "рис. 2";
+    crm:P2_has_type :drawing_number.
+<https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/object_name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "кинжал";
+    crm:P2_has_type :object_name_as_reported.
+<https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Ablaikit)"@de, "Solid-hilted dagger (Ablaikit)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/drawing_number>, <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/object_name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/6821a050-c293-430d-83b5-da2e2a582e70>;
+    crm:P3_has_note "ram on the pommel; found by schoolchildren near the ruins of the monastery Ablaikit; earlier published as from Kurchum; chance find, museum of Ust-Kamenogorsk";
+    crm:P45_consists_of aat:300241441;
+    crm:P46_is_composed_of <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/blade>, <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/head>;
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/fffa2167-74dc-4bee-acfa-9e70765be124>;
+    crmarchaeo:AP21i_is_contained_in <https://w3id.org/lod-am/id/feature/f3d357f9-66ea-492b-a148-fe6bd3838413>.
+<https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/blade> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Ablaikit), Klinge"@de, "Solid-hilted dagger (Ablaikit), blade"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/f914cbb9-9c2d-4453-87b5-1098f3f6abed>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7>.
+<https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7/head> a crm:E22_Human-Made_Object;
+    rdfs:label "Vollgriffdolch (Ablaikit), Kopf"@de, "Solid-hilted dagger (Ablaikit), head"@en;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/a8fc9318-e0df-4e24-bccd-d26db3e4496a>;
+    crm:P46i_forms_part_of <https://w3id.org/lod-am/id/find/9a63106f-3a10-4820-a231-7e5e22d4fff7>.

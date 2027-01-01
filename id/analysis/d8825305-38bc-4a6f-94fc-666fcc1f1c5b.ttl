@@ -1,0 +1,74 @@
+# Chemical analysis 01/201 of Tube (no. 36.676, Gözlükule)
+# https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 01/201 von Röhre (Nr. 36.676, Gözlükule)"@de, "Chemical analysis 01/201 of Tube (no. 36.676, Gözlükule)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/ag>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/as>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/au>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/bi>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/co>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/fe>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/ni>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/pb>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sb>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sn>, <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sample>;
+    dcterms:identifier "01/201";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/cac382a5-0665-476d-842d-8916ca88aaff>;
+    crm:P3_has_note "Table 2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f11b6936-2abf-4997-ba26-024f55f8f96e>.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b73b9e43-b6e9-4b00-8193-9a0a3a1c6362>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sample>.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00185;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.11;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.34;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 2.24;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d8825305-38bc-4a6f-94fc-666fcc1f1c5b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Röhre (Nr. 36.676, Gözlükule) (01/201)"@de, "Sample from Tube (no. 36.676, Gözlükule) (01/201)"@en.

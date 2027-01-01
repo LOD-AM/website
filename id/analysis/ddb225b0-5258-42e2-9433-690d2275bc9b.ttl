@@ -1,0 +1,56 @@
+# Chemical analysis of Bracelet, unspecified (no. BT 97/226, Bakla Tepe)
+# https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Armring, unbestimmt (Nr. BT 97/226, Bakla Tepe)"@de, "Chemical analysis of Bracelet, unspecified (no. BT 97/226, Bakla Tepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/ag>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/as>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/cu>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/fe>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/ni>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/pb>, <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Sn: <0,2; As: <0,2; Pb: <0,2; Ni: <0,2; Zn: not analysed; Fe: <0,1; Sb: not analysed; Au: not analysed; Bi: not analysed; Co: not analysed; Table, p. 158–161";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/48169c47-9b04-4e52-8aee-1a313f9bb6c3>.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/635fbcb9-be6c-4d18-a9b8-b2f8977d1bad>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sample>.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 97.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/as> a afr:AFR_0002099;
+    afx:AFX_0000675 0.2;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 1.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.1;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/ni> a afr:AFR_0002099;
+    afx:AFX_0000675 0.2;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.2;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.2;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ddb225b0-5258-42e2-9433-690d2275bc9b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Armring, unbestimmt (Nr. BT 97/226, Bakla Tepe)"@de, "Sample from Bracelet, unspecified (no. BT 97/226, Bakla Tepe)"@en.

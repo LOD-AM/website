@@ -1,0 +1,23 @@
+# Yanova
+# https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab> a crm:E27_Site;
+    rdfs:label "Yanova"@en, "Янова"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/930e1643-f383-460c-bb3c-6456c115481f>.
+<https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/geometry> a geo:Geometry;
+    geo:asWKT "POINT (91.70797 53.70117)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/geometry>.
+<https://w3id.org/lod-am/id/site/ca47f375-c7ed-4167-9fce-1669fb387eab/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Янова";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,23 @@
+# Ras en-Naqab (Faynan)
+# https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8> a crm:E27_Site;
+    rdfs:label "Ras en-Naqab (Faynan)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/a6eacc39-dc47-4be5-b786-7c47ce8de5df>.
+<https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (35.46333 30.65194)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Ras en-Naqab (Faynan)";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/7f2e0d4b-5f20-4e2f-85af-66dd15d932b8/geometry>.

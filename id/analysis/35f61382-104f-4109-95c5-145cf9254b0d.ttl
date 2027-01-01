@@ -1,0 +1,85 @@
+# Chemical analysis 1962 of Hoe (Smila)
+# https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1962 von Hacke (Smila)"@de, "Chemical analysis 1962 of Hoe (Smila)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/ag>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/as>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/au>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/bi>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/co>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/fe>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/ni>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/p>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/pb>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/s>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sb>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sn>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/te>, <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sample>;
+    dcterms:identifier "1962";
+    crm:P3_has_note "Table 14; 2.2.26 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/280c7ea7-5e6a-466e-b6f3-a889ae5464fa>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sample>.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.644;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.655;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 1.069;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.138;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.069;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 5.461;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.103;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 16.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.086;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f61382-104f-4109-95c5-145cf9254b0d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Hacke (Smila) (1962)"@de, "Sample from Hoe (Smila) (1962)"@en.

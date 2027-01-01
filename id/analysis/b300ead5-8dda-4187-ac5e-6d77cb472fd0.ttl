@@ -1,0 +1,41 @@
+# Lead isotope analysis T.71-532 of Unknown (no. T.71–532, Tepecik (Elazığ))
+# https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse T.71-532 von Unbekannt (Nr. T.71–532, Tepecik (Elazığ))"@de, "Lead isotope analysis T.71-532 of Unknown (no. T.71–532, Tepecik (Elazığ))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/sample>;
+    dcterms:identifier "T.71-532";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/c47c9ce7-a6fa-44ba-be18-8c781538affb>;
+    crm:P3_has_note "Table 3, no. 20";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5e8e2d8a-fd4b-40e2-9d97-c30fad74ee67>.
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/02edeccd-7745-4512-9ff0-a3664f306c59>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/sample>.
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.877.
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8307.
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0685.
+<https://w3id.org/lod-am/id/analysis/b300ead5-8dda-4187-ac5e-6d77cb472fd0/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. T.71–532, Tepecik (Elazığ)) (T.71-532)"@de, "Sample from Unknown (no. T.71–532, Tepecik (Elazığ)) (T.71-532)"@en.

@@ -1,0 +1,74 @@
+# Chemical analysis 18 of Bead (no. 00/122d, Çavlum)
+# https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 18 von Perle (Nr. 00/122d, Çavlum)"@de, "Chemical analysis 18 of Bead (no. 00/122d, Çavlum)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/ag>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/as>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/bi>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/fe>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/ni>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/p>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/pb>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/s>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sb>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sn>, <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sample>;
+    dcterms:identifier "18";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/92a307bf-0e88-40e1-9347-fd19e8441924>;
+    crm:P3_has_note "values of 0.05 and 0.01 are probably detection limits; also printed: Mg 0.05, Al 0.09, Si 0.40, Hg 0.01, Sr 0.07";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/8412b9ff-87b2-4dfd-bbdd-f2be048e549f>.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9098d1df-8c9a-4c49-930e-7fe5179f69a0>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sample>.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.33;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.57;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 15.51;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/35f7de08-32fe-4a61-9080-f2f7232e317a/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Perle (Nr. 00/122d, Çavlum) (18)"@de, "Sample from Bead (no. 00/122d, Çavlum) (18)"@en.

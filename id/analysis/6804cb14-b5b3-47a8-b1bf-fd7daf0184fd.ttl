@@ -1,0 +1,40 @@
+# Chemical analysis of Unknown (no. İ/80-424, İkiztepe)
+# https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Unbekannt (Nr. İ/80-424, İkiztepe)"@de, "Chemical analysis of Unknown (no. İ/80-424, İkiztepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/as>, <https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/ni>, <https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/cac382a5-0665-476d-842d-8916ca88aaff>;
+    crm:P3_has_note "Sn: not reported; Pb: not reported; Ag: not reported; Sb: not reported; Fe: not reported; Bi: not reported; zinc perhaps misprinted: in the 16 rows known from Kunç 1986 the factors (lead × 10,000, zinc × 100) are left out";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a202ae2a-cd67-4fe4-8486-111aeab617a0>.
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b9c1c7b2-b4e5-4612-a467-ba9485c37b58>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/sample>.
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 1.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/6804cb14-b5b3-47a8-b1bf-fd7daf0184fd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. İ/80-424, İkiztepe)"@de, "Sample from Unknown (no. İ/80-424, İkiztepe)"@en.

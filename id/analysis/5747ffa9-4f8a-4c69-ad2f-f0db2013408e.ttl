@@ -1,0 +1,77 @@
+# Chemical analysis 1934 of Hoe (Mykulyn)
+# https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1934 von Hacke (Mykulyn)"@de, "Chemical analysis 1934 of Hoe (Mykulyn)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/ag>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/as>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/au>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/bi>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/fe>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/ni>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/p>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/pb>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/s>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sb>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sn>, <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/te>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sample>;
+    dcterms:identifier "1934";
+    crm:P3_has_note "Zn: >0,058; Co: сл.; Table 15; 3.7.14 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/de7d7983-d750-45f9-88e5-d08ad6764280>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sample>.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.197;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.317;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.187;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.176;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.363;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.047;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 14.061;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5747ffa9-4f8a-4c69-ad2f-f0db2013408e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Hacke (Mykulyn) (1934)"@de, "Sample from Hoe (Mykulyn) (1934)"@en.

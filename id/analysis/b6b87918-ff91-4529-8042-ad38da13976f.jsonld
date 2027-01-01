@@ -1,0 +1,239 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f",
+   "@type": [
+    "afp:AFP_0002680",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse JD-5/1 von Perle (Nr. BAM 387/2, Tell Abu Matar)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis JD-5/1 of Bead (no. BAM 387/2, Tell Abu Matar)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb206_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb207_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb208_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "JD-5/1"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table A.21"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/0f1815be-c4ef-4a2e-aa59-183a7db942c2"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.05543",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb206_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "18.042",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb207_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "15.641",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.8669",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb208_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "38.141",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.1140",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b6b87918-ff91-4529-8042-ad38da13976f/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Perle (Nr. BAM 387/2, Tell Abu Matar) (JD-5/1)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Bead (no. BAM 387/2, Tell Abu Matar) (JD-5/1)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

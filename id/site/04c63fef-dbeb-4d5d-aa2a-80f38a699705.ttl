@@ -1,0 +1,24 @@
+# Nesher-Ramla Quarry
+# https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/geometry> a geo:Geometry;
+    geo:asWKT "POINT (34.905 31.9)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/geometry>.
+<https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Nesher-Ramla Quarry";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705> a crm:E27_Site;
+    rdfs:label "Nesher-Ramla Quarry"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/04c63fef-dbeb-4d5d-aa2a-80f38a699705/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/4e3a8c60-4372-4b93-a84b-46f74c765c89>.

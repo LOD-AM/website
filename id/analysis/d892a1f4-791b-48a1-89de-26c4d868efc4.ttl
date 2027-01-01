@@ -1,0 +1,31 @@
+# Chemical analysis of Flat chisel, wedge (no. İ/84-217, İkiztepe)
+# https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Flachmeißel, Keil (Nr. İ/84-217, İkiztepe)"@de, "Chemical analysis of Flat chisel, wedge (no. İ/84-217, İkiztepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/as>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/sample>;
+    crm:P3_has_note "Cu: the rest; Ni: not reported; S: not reported; p. 124; also printed: Si 0.27; Vickers hardness 242 (cutting edge), 92 (handle)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1f6d3b8e-dbb3-4352-a9c5-428c0376ac8b>.
+<https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2f770421-6231-4088-9df5-3c1ba6dad84a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/sample>.
+<https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 5.73;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/d892a1f4-791b-48a1-89de-26c4d868efc4/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Flachmeißel, Keil (Nr. İ/84-217, İkiztepe)"@de, "Sample from Flat chisel, wedge (no. İ/84-217, İkiztepe)"@en.

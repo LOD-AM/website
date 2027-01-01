@@ -1,0 +1,107 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (26.77583 38.36333)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/8feca6e1-98fd-4838-a18c-e801c952cce8"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Liman Tepe"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Liman Tepe",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/bb3554de-4970-458a-9567-f22599952272/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/1ad8fee8-f5a5-43dd-9261-8cc303cddce1"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/57c6be07-9a73-4de8-9f8f-4ebd79a87962"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/8c7bf3fa-61aa-434a-aa21-3bfc7beed6c9"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d2e14542-11e1-4acf-9ad3-f2caa50175ae"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d9c9a9e4-ede4-49ce-8523-56575dc22cdb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/e2633b10-a42a-4172-8a64-400a7c2daf94"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+# Chemical analysis 16 of Awl (Krasna Zoria)
+# https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 16 von Pfriem (Krasna Zoria)"@de, "Chemical analysis 16 of Awl (Krasna Zoria)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/as>, <https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/fe>, <https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sample>;
+    dcterms:identifier "16";
+    crm:P3_has_note "Pb: not reported; Zn: not reported; Bi: not reported; Ag: not reported; Sb: not reported; Ni: not reported; Co: not reported; Mn: not reported; Au: not reported; p. 438; quoted from Бровендер, Коваленко, 2009, с.77, табл.1; laboratory of the Dunafer works";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/76de1288-0c9d-4c59-b2c6-9f108e30b698>.
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fba91f7d-4c26-4e08-a822-46a69f112c41>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sample>.
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.65;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 2.87;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 1.55;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/dc57c168-a3b1-413f-8cbc-68774b8079d1/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Krasna Zoria) (16)"@de, "Sample from Awl (Krasna Zoria) (16)"@en.

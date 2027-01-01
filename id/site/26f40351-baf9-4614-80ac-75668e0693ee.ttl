@@ -1,0 +1,24 @@
+# Sharbaqty
+# https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee> a crm:E27_Site;
+    rdfs:label "Sharbaqty"@en, "Щербакты"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/274db8c6-7fb9-46b5-8e10-550036e9f527>.
+<https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/geometry> a geo:Geometry;
+    geo:asWKT "POINT (78.15556 52.49087)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/geometry>.
+<https://w3id.org/lod-am/id/site/26f40351-baf9-4614-80ac-75668e0693ee/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Scherbakty";
+    crm:P2_has_type :name_as_reported.

@@ -1,0 +1,23 @@
+# Vasa-Argylas
+# https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972> a crm:E27_Site;
+    rdfs:label "Βάσα"@el, "Vasa-Argylas"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7753e6fa-f741-42d4-8ee4-a4de68974a56>.
+<https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/geometry> a geo:Geometry;
+    geo:asWKT "POINT (32.79178 34.83293)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_uncertain;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/geometry>.
+<https://w3id.org/lod-am/id/site/136231da-2fcf-41e6-900c-98e97bb36972/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Vassa Argylas";
+    crm:P2_has_type :name_as_reported.

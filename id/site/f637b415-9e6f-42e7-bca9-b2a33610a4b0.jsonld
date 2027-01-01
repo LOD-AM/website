@@ -1,0 +1,108 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (44.9813 34.3598)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Tall Razūk"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "تل رزوق",
+     "@language": "ar"
+    },
+    {
+     "@value": "Tell Razuk",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f637b415-9e6f-42e7-bca9-b2a33610a4b0/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/28896162-1f3f-4504-bb0a-b0669c099890"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/73cbc13f-338d-4b52-b03e-5cf0b66cc089"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/a28ce56f-3949-48be-99a3-b40b22a31502"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d50183dc-eb28-4e1a-b1f1-5eeafdb61bde"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
+    }
+   ]
+  }
+ ]
+}

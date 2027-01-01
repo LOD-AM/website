@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse B16409-3 von Nähnadel (Nr. B16409, Ur)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis B16409-3 of Sewing needle (no. B16409, Ur)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb206_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb207_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb208_pb204"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "B16409-3"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table B10; laser ablation"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/153001e1-b0e9-478e-ad1f-15763af2aec0"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/89feead3-bc58-47b1-b967-658d8cbb97dd"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb206_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "18.598",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb207_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "15.680",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/pb208_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "38.824",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/a948c146-688d-48d0-a9e8-66bb9b3911ef/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Nähnadel (Nr. B16409, Ur) (B16409-3)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Sewing needle (no. B16409, Ur) (B16409-3)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

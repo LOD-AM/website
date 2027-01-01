@@ -1,0 +1,70 @@
+# Chemical analysis JD-8/5a of Raw copper (Wadi Fidan 4)
+# https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse JD-8/5a von Rohkupfer (Wadi Fidan 4)"@de, "Chemical analysis JD-8/5a of Raw copper (Wadi Fidan 4)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/ag>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/as>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/bi>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/co>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/fe>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/ni>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/pb>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sb>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sn>, <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sample>;
+    dcterms:identifier "JD-8/5a";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>;
+    crm:P3_has_note "Sn: <50 µg/g; Sb: <10 µg/g; Bi: <5 µg/g; Ag: <5 µg/g; Au: not analysed; Se: not analysed; S: not analysed; Table A.17";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130>.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/359e0831-3212-4f47-bd44-af60322672bb>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sample>.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0005;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0005;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.19;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.019;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.001;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3d6428bf-3797-40d3-916c-51d7beb9d86e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Rohkupfer (Wadi Fidan 4) (JD-8/5a)"@de, "Sample from Raw copper (Wadi Fidan 4) (JD-8/5a)"@en.

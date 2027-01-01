@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/period/2a1696a3-4579-4e17-ad04-74b2df31f9d5",
+   "@type": [
+    "crm:E4_Period"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "3. Jahrtausend v. Chr. (Assur)",
+     "@language": "de"
+    },
+    {
+     "@value": "Third millennium BC (Assur)",
+     "@language": "en"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "printed: third millennium BC"
+    }
+   ],
+   "crm:P4_has_time-span": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/2a1696a3-4579-4e17-ad04-74b2df31f9d5/time_span"
+    }
+   ],
+   "skos:inScheme": [
+    {
+     "@id": "https://w3id.org/lod-am/id/chronology/047e1234-cf5d-49bf-97ff-e34d60cd7ed4"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/period/2a1696a3-4579-4e17-ad04-74b2df31f9d5/time_span",
+   "@type": [
+    "crm:E52_Time-Span"
+   ],
+   "crm:P79_beginning_is_qualified_by": [
+    {
+     "@value": "-3000"
+    }
+   ],
+   "crm:P80_end_is_qualified_by": [
+    {
+     "@value": "-2000"
+    }
+   ]
+  }
+ ]
+}

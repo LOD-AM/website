@@ -1,0 +1,24 @@
+# Jericho
+# https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/geometry> a geo:Geometry;
+    geo:asWKT "POINT (35.4442 31.8711)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b116aebf-c72a-41e1-8a3c-29508035fd69>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/geometry>.
+<https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Jericho";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217> a crm:E27_Site;
+    rdfs:label "Jericho"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/fb9dc4dd-33e0-4e4c-a9b6-d5ef0be7b217/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/92a8d147-4a09-4b3c-9c78-6164e4a526a9>, <https://w3id.org/lod-am/id/period/a78a9946-3349-44a7-96fb-2dc176182508>, <https://w3id.org/lod-am/id/period/f7fd184c-4a1a-4173-9313-5ef1831eb789>.

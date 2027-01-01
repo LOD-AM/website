@@ -1,0 +1,24 @@
+# Chervona Husarivka A
+# https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (36.87833 49.39245)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/geometry>.
+<https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Червона Гусаровка А";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a> a crm:E27_Site;
+    rdfs:label "Chervona Husarivka A"@en, "Червона Гусарівка А"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e7e26699-5cf0-4db1-bc15-8870e3fa094a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/2ab3a5f9-bd31-4bca-b64c-318a098d2e20>.

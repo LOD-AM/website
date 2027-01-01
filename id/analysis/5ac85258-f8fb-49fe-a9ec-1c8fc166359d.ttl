@@ -1,0 +1,61 @@
+# Chemical analysis Plenița 2 of Ring, unspecified (Plenița, Mound II)
+# https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Plenița 2 von Ring, unbestimmt (Plenița, Mound II)"@de, "Chemical analysis Plenița 2 of Ring, unspecified (Plenița, Mound II)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/ag>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/as>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/au>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/cu>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/fe>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/ni>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/pb>, <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sample>;
+    dcterms:identifier "Plenița 2";
+    crm:P3_has_note "quoted from Constantinescu et al. 2016, fig. 3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/e20b6025-32e2-4293-ab34-a2f962e6b038>.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/b2e27975-87eb-4031-9bf2-e00d20a9db13>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sample>.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 97.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.6;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/cu> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28694;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/5ac85258-f8fb-49fe-a9ec-1c8fc166359d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Plenița, Mound II) (Plenița 2)"@de, "Sample from Ring, unspecified (Plenița, Mound II) (Plenița 2)"@en.

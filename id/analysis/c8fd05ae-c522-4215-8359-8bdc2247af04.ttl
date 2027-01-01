@@ -1,0 +1,57 @@
+# Chemical analysis 485—62 of Knife, form unspecified (no. ММ, 1407, Minusinsk basin)
+# https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 485—62 von Messer, Form unbestimmt (Nr. ММ, 1407, Minusinsk basin)"@de, "Chemical analysis 485—62 of Knife, form unspecified (no. ММ, 1407, Minusinsk basin)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/as>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/au>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/co>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/mn>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/ni>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sb>, <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sample>;
+    dcterms:identifier "485—62";
+    crm:P3_has_note "Sn: +; Pb: +; Bi: +; Ag: +; Fe: +; Appendix 2, no. 44; analysis by Сидоров";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc>.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9199bf8b-b7df-41b3-bc3d-41051a1d7305>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sample>.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/c8fd05ae-c522-4215-8359-8bdc2247af04/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. ММ, 1407, Minusinsk basin) (485—62)"@de, "Sample from Knife, form unspecified (no. ММ, 1407, Minusinsk basin) (485—62)"@en.

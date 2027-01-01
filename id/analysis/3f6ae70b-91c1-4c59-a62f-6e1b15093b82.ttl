@@ -1,0 +1,68 @@
+# Chemical analysis of Pin shaft (no. ETD 99/70, Boğazköy)
+# https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Nadelschaft (Nr. ETD 99/70, Boğazköy)"@de, "Chemical analysis of Pin shaft (no. ETD 99/70, Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/ag>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/as>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/bi>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/co>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/fe>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/ni>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/pb>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sb>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sn>, <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sample>;
+    crm:P3_has_note "Au: below the detection limit; Te: not analysed; Se: not analysed; Mn: not analysed; Appendix C; portable XRF (Niton XL3t) on a small spot where the corrosion was removed if possible, mean of two points";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11>.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/26c817cf-c461-4e5c-a443-91c5d563ac7a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sample>.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.32;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.36;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3f6ae70b-91c1-4c59-a62f-6e1b15093b82/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadelschaft (Nr. ETD 99/70, Boğazköy)"@de, "Sample from Pin shaft (no. ETD 99/70, Boğazköy)"@en;
+    crm:P2_has_type :measured_surface.

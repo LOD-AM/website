@@ -1,0 +1,370 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse 51 von Meißel, unbestimmt (Nr. 51, Tell Ahmad al-Hattu)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis 51 of Chisel, unspecified (no. 51, Tell Ahmad al-Hattu)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/as"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/au"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/co"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/fe"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/ni"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/se"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/te"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "51"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/9170d67a-403e-4c31-ac80-0af4054d6b7f"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Sn: <66 µg/g; Pb: not determined; Bi: not determined; also printed (µg/g): Ir 0,006, Cr 9"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/9558c20a-2544-4c62-872c-ec915c552de1"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.038",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/as",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27563"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "1.48",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.00176",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/co",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27638"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.00253",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/fe",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_18248"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.27",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/ni",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_28112"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.148",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30513"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0076",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/se",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27568"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0202",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0000675": [
+    {
+     "@value": "0.0066",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/te",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30452"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0063",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.0005",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/5cbc36ec-4a10-4b0f-92ea-af3ab9b6fb2f/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Meißel, unbestimmt (Nr. 51, Tell Ahmad al-Hattu) (51)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Chisel, unspecified (no. 51, Tell Ahmad al-Hattu) (51)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

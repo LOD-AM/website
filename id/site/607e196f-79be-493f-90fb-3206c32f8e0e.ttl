@@ -1,0 +1,24 @@
+# Tell Madhhur
+# https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.99 34.38)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/geometry>.
+<https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tall Maẓhūr";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e> a crm:E27_Site;
+    rdfs:label "تل مظهور"@ar, "Tell Madhhur"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/607e196f-79be-493f-90fb-3206c32f8e0e/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/d50183dc-eb28-4e1a-b1f1-5eeafdb61bde>.

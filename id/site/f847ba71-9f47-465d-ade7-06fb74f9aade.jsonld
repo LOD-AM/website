@@ -7,6 +7,51 @@
  },
  "@graph": [
   {
+   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (46.15 31.617)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Telloh (Lagasch)"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
    "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade",
    "@type": [
     "crm:E27_Site"
@@ -112,51 +157,6 @@
     },
     {
      "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry",
-   "@type": [
-    "geo:Geometry"
-   ],
-   "geo:asWKT": [
-    {
-     "@value": "POINT (46.15 31.617)",
-     "@type": "geo:wktLiteral"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/location",
-   "@type": [
-    "crm:E53_Place",
-    "geo:Feature"
-   ],
-   "crm:P89_falls_within": [
-    {
-     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
-    }
-   ],
-   "geo:hasGeometry": [
-    {
-     "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/geometry"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/f847ba71-9f47-465d-ade7-06fb74f9aade/name_as_reported",
-   "@type": [
-    "crm:E41_Appellation"
-   ],
-   "crm:P190_has_symbolic_content": [
-    {
-     "@value": "Telloh (Lagasch)"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/name_as_reported"
     }
    ]
   }

@@ -1,0 +1,57 @@
+# Chemical analysis 4952 of Knife, form unspecified (Bely Yar)
+# https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 4952 von Messer, Form unbestimmt (Bely Yar)"@de, "Chemical analysis 4952 of Knife, form unspecified (Bely Yar)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/as>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/au>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/bi>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/fe>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/ni>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/pb>, <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sb>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sample>;
+    dcterms:identifier "4952";
+    crm:P3_has_note "Cu: main component; Sn: ?; Zn: not reported; Ag: not reported; Co: not reported; Mn: not reported; Appendix 2, no. 122; analysis by Черных";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc>.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7157c5a4-01ff-4b70-836f-f537fb215a9a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sample>.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/bff802ad-d84f-4c08-9980-d16bfa3badcf/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Bely Yar) (4952)"@de, "Sample from Knife, form unspecified (Bely Yar) (4952)"@en.

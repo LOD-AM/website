@@ -1,0 +1,22 @@
+# Kharkiv
+# https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc> a crm:E27_Site;
+    rdfs:label "Kharkiv"@en, "Харків"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/d0c7f145-02db-41a1-bcef-f873650271a1>.
+<https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/geometry> a geo:Geometry;
+    geo:asWKT "POINT (36.231202 49.992167)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kharkiv";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/6be549a6-f7ed-41a1-8c1b-b7e05ef373dc/geometry>.

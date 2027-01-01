@@ -1,0 +1,71 @@
+# Chemical analysis of Pendant, unspecified (Tell Halula)
+# https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Anhänger, unbestimmt (Tell Halula)"@de, "Chemical analysis of Pendant, unspecified (Tell Halula)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/ag>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/as>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/au>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/co>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/fe>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/ni>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sb>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/se>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sn>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/te>, <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sample>;
+    crm:P3_has_note "Sn: <300 ppm; Au: <0.07 ppm; Te: <47 ppm; Pb: not reported; Bi: not reported; Table 2; drilled sample";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/74eddf31-11b4-4769-be95-59054a1e0712>.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f7350c78-8e79-4c27-a009-be5487a898aa>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sample>.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0043;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/au> a afr:AFR_0002099;
+    afx:AFX_0000675 0.000007;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.00009;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0065;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.00009;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.0003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.03;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/te> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0047;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4d8dfe11-33e3-4a76-8395-6bf975789f84/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Tell Halula)"@de, "Sample from Pendant, unspecified (Tell Halula)"@en.

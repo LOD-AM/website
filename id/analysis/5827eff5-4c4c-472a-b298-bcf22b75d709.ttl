@@ -1,0 +1,78 @@
+# Chemical analysis MA-132436 of Unknown (no. Bo 06/861, Boğazköy)
+# https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse MA-132436 von Unbekannt (Nr. Bo 06/861, Boğazköy)"@de, "Chemical analysis MA-132436 of Unknown (no. Bo 06/861, Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/ag>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/as>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/au>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/bi>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/fe>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/ni>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/pb>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sb>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/se>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sn>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/te>, <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sample>;
+    dcterms:identifier "MA-132436";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/f7ee1bef-f0e3-42bb-9874-31bef532648b>;
+    crm:P3_has_note "Co: below the detection limit; Mn: below the detection limit; Appendix B; EDXRF of a sample freed from corrosion";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11>.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ff061bcc-1119-4527-a5d4-40ebc4754af3>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sample>.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.013;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.012;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.607;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.053;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.089;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.029;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/te> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30452;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/5827eff5-4c4c-472a-b298-bcf22b75d709/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. Bo 06/861, Boğazköy) (MA-132436)"@de, "Sample from Unknown (no. Bo 06/861, Boğazköy) (MA-132436)"@en.

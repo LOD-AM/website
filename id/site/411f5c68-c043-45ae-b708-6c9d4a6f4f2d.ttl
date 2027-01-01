@@ -1,0 +1,23 @@
+# Fedorov
+# https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/geometry> a geo:Geometry;
+    geo:asWKT "POINT (90.3 53.2667)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/53419c4c-3655-4687-bcb0-3dc21c95fe0b>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/geometry>.
+<https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "улус Федоров";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d> a crm:E27_Site;
+    rdfs:label "Fedorov"@en, "Федоров"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/411f5c68-c043-45ae-b708-6c9d4a6f4f2d/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/930e1643-f383-460c-bb3c-6456c115481f>.

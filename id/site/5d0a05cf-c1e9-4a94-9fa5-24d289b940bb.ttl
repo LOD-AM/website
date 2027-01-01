@@ -1,0 +1,23 @@
+# Tell Billa
+# https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.3479 36.4333)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/geometry>.
+<https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tall Billa";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb> a crm:E27_Site;
+    rdfs:label "تل بيلا"@ar, "Tell Billa"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/5d0a05cf-c1e9-4a94-9fa5-24d289b940bb/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/acaaea29-c06c-47b6-beab-77565490b1bf>.

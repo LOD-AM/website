@@ -1,0 +1,35 @@
+# Lead isotope analysis of Mace, sceptre, standard (Peqi'in)
+# https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse von Keule, Zepter, Standarte (Peqi'in)"@de, "Lead isotope analysis of Mace, sceptre, standard (Peqi'in)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956>;
+    crm:P3_has_note "Table 3; laser ablation";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1266941a-5a16-47f1-9242-a043d2d3db54>.
+<https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/6824304d-3767-404c-b433-173c58967243>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/sample>.
+<https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.850.
+<https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.084.
+<https://w3id.org/lod-am/id/analysis/bab8da21-7b5e-46b1-bc8c-c1279662e28b/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Keule, Zepter, Standarte (Peqi'in)"@de, "Sample from Mace, sceptre, standard (Peqi'in)"@en.

@@ -1,0 +1,74 @@
+# Chemical analysis 39832 of Ring, unspecified (Ustinkino)
+# https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 39832 von Ring, unbestimmt (Ustinkino)"@de, "Chemical analysis 39832 of Ring, unspecified (Ustinkino)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/ag>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/as>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/au>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/bi>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/co>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/fe>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/ni>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/pb>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sb>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sn>, <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sample>;
+    dcterms:identifier "39832";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/767ccbdf-9048-4a00-b6de-e426f1c98629>;
+    crm:P3_has_note "Cu: not reported; Table 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/5c91bff6-fc8b-423e-910a-75ab0c0ebbc2>.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/32818797-b19f-493a-b24f-eb3043ddb8fb>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sample>.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.008;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.4;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.35;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 4.7;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/176b2fe2-4705-49b7-a24b-16cc990224d0/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Ustinkino) (39832)"@de, "Sample from Ring, unspecified (Ustinkino) (39832)"@en.

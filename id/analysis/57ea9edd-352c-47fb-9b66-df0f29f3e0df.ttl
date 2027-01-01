@@ -1,0 +1,81 @@
+# Chemical analysis 1956 of Hoe (Babyn)
+# https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1956 von Hacke (Babyn)"@de, "Chemical analysis 1956 of Hoe (Babyn)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/ag>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/as>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/au>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/bi>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/co>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/fe>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/p>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/pb>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/s>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sb>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sn>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/te>, <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sample>;
+    dcterms:identifier "1956";
+    crm:P3_has_note "Ni: >0,074; Table 13; 2.2.25 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/6802f908-a5f9-45f7-b4a3-5b1a7cbef0a2>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sample>.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.051;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.051;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.142;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/57ea9edd-352c-47fb-9b66-df0f29f3e0df/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Hacke (Babyn) (1956)"@de, "Sample from Hoe (Babyn) (1956)"@en.

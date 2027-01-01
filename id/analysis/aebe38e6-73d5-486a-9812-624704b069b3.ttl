@@ -1,0 +1,41 @@
+# Lead isotope analysis Q30b-1 of Awl (no. Q30b-1, Camel Site (Mitzpe Ramon))
+# https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse Q30b-1 von Pfriem (Nr. Q30b-1, Camel Site (Mitzpe Ramon))"@de, "Lead isotope analysis Q30b-1 of Awl (no. Q30b-1, Camel Site (Mitzpe Ramon))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/sample>;
+    dcterms:identifier "Q30b-1";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956>;
+    crm:P3_has_note "Table 4; laser ablation; 204/206 doesn't fit the other two ratios";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1266941a-5a16-47f1-9242-a043d2d3db54>.
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/79971c9d-dc44-44e2-8ce4-6e1cbf96b3b7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/sample>.
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.05923.
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8638.
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.109.
+<https://w3id.org/lod-am/id/analysis/aebe38e6-73d5-486a-9812-624704b069b3/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. Q30b-1, Camel Site (Mitzpe Ramon)) (Q30b-1)"@de, "Sample from Awl (no. Q30b-1, Camel Site (Mitzpe Ramon)) (Q30b-1)"@en.

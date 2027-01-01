@@ -1,0 +1,85 @@
+# Chemical analysis 1864 of Tube (Kovsharivka)
+# https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1864 von Röhre (Kovsharivka)"@de, "Chemical analysis 1864 of Tube (Kovsharivka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/ag>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/as>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/au>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/bi>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/co>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/fe>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/ni>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/p>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/pb>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/s>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sb>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sn>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/te>, <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sample>;
+    dcterms:identifier "1864";
+    crm:P3_has_note "also printed: Cl 0,319, Ca 0,03; Table 17; 2.7.3, 7 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/52541c36-730e-4d44-ad24-be279df74716>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sample>.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.055;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.816;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.228;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.119;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.008;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.032;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/65b0f737-af9f-478a-bc86-e8ea112291cb/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Röhre (Kovsharivka) (1864)"@de, "Sample from Tube (Kovsharivka) (1864)"@en.

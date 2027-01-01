@@ -1,0 +1,73 @@
+# Chemical analysis 1923 of Hoe (Popivtsi)
+# https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1923 von Hacke (Popivtsi)"@de, "Chemical analysis 1923 of Hoe (Popivtsi)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/ag>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/as>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/au>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/bi>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/p>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/pb>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/s>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sb>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sn>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/te>, <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sample>;
+    dcterms:identifier "1923";
+    crm:P3_has_note "Fe: сл.; Ni: >0,06; Co: сл; Table 15; 3.7.8 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/816a34cb-ae41-4ae3-be03-4d7a4c60fd66>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sample>.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.273;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.057;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.387;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.207;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/b7249050-8604-4615-be6d-7a4f35fce9cc/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Hacke (Popivtsi) (1923)"@de, "Sample from Hoe (Popivtsi) (1923)"@en.

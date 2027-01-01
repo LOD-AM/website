@@ -1,0 +1,77 @@
+# Chemical analysis 1831 of Single-bladed shaft-hole axe (Vyrivka)
+# https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1831 von Schaftlochaxt, einschneidig (Vyrivka)"@de, "Chemical analysis 1831 of Single-bladed shaft-hole axe (Vyrivka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/ag>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/as>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/au>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/bi>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/fe>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/p>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/pb>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/s>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sb>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sn>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/te>, <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sample>;
+    dcterms:identifier "1831";
+    crm:P3_has_note "Ni: >0,05; Co: >0,084; also printed: Ca 0,038; Table 12; 3.1.7 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2b4a2852-bd00-4754-9c0a-bac5a804d3cc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sample>.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.038;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.381;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.974;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.053;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.024;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/715c5145-8579-4a19-98b6-53b41ecb8b5e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Schaftlochaxt, einschneidig (Vyrivka) (1831)"@de, "Sample from Single-bladed shaft-hole axe (Vyrivka) (1831)"@en.

@@ -1,0 +1,102 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (22.94769 39.36923)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/location_vicinity"
+    }
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/fe6cf407-2d10-4168-970c-2fe5c61315c3"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Kastro Palaia, Volos"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Κάστρο Παλαιά (Βόλος)",
+     "@language": "el"
+    },
+    {
+     "@value": "Kastro Palaia (Volos)",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/764e57da-962a-4cac-aeab-f1ce96809ffa/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/76807bcf-febc-43a6-ae65-33e993c41cac"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/9e7e516a-3f46-4602-868c-bd29e368c749"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/d0d16505-cc60-4b2c-b48b-3624eb86feab"
+    }
+   ]
+  }
+ ]
+}

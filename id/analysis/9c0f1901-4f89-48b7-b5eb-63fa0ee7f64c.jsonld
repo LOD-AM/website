@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse 4709_10, KZ-266 von Pferdegeschirr, Rad usw. (Nr. KZ-266, Izmailovka)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis 4709_10, KZ-266 of Horse harness, wheel etc. (no. KZ-266, Izmailovka)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb206_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "4709_10, KZ-266"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 3; MC-ICP-MS"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/0f347ba4-2476-407b-bb19-9e9e01b1f739"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/3d32c05f-40c9-4d0c-81a5-a0791b5c8120"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb206_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "18.017",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.86186",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.10091",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/9c0f1901-4f89-48b7-b5eb-63fa0ee7f64c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Pferdegeschirr, Rad usw. (Nr. KZ-266, Izmailovka) (4709_10, KZ-266)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Horse harness, wheel etc. (no. KZ-266, Izmailovka) (4709_10, KZ-266)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

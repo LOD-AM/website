@@ -1,0 +1,24 @@
+# Pyrgos-Mavroraki
+# https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/geometry> a geo:Geometry;
+    geo:asWKT "POINT (33.18333 34.74167)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/e34304a0-c29b-4008-8c2a-97d1a14ef768>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/geometry>.
+<https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Pyrgos-Mavroraki";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082> a crm:E27_Site;
+    rdfs:label "Πύργος-Μαυροράχη"@el, "Pyrgos-Mavroraki"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f2cc56e1-81b6-42e7-a62f-d0e80aa2f082/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/417a37fd-55d4-47dc-ba26-11b4747e95c9>, <https://w3id.org/lod-am/id/period/4f2842cb-0db9-433f-a261-79a6706a5538>, <https://w3id.org/lod-am/id/period/7753e6fa-f741-42d4-8ee4-a4de68974a56>, <https://w3id.org/lod-am/id/period/aeb6b2a0-bdc3-4d02-b1d9-e869e14fe01c>, <https://w3id.org/lod-am/id/period/b3833245-a713-4a5c-b566-7346a4934b23>, <https://w3id.org/lod-am/id/period/f2d390e9-cb72-46fc-bb9d-735464e3b2be>.

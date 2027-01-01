@@ -1,0 +1,41 @@
+# Chemical analysis Table 5, no. 13 of Sewing needle (Begazy)
+# https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d> a afp:AFP_0001185, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Table 5, no. 13 von Nähnadel (Begazy)"@de, "Chemical analysis Table 5, no. 13 of Sewing needle (Begazy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/pb>, <https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sn>, <https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sample>;
+    dcterms:identifier "Table 5, no. 13";
+    crm:P3_has_note "As: not reported; Sb: not reported; Bi: not reported; Ni: not reported; Co: not reported; Fe: not reported; Ag: not reported; Au: not reported; P: not reported; wet-chemical analysis, 1953; corroded sample";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/de28db88-23b6-4e69-b71f-bf7bf6c8a6d1>.
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/2fceb7b4-582d-41f7-8365-91496b08a7d9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sample>.
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.32;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 9.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7262c3a4-c3ff-4fdf-9c45-deb3325e143d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nähnadel (Begazy) (Table 5, no. 13)"@de, "Sample from Sewing needle (Begazy) (Table 5, no. 13)"@en.

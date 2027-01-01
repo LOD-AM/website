@@ -1,0 +1,70 @@
+# Chemical analysis JD-46/12 of Chisel, unspecified (no. 3108, Bab edh-Dhra)
+# https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse JD-46/12 von Meißel, unbestimmt (Nr. 3108, Bab edh-Dhra)"@de, "Chemical analysis JD-46/12 of Chisel, unspecified (no. 3108, Bab edh-Dhra)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/ag>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/as>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/bi>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/co>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/fe>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/ni>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/pb>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sb>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sn>, <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sample>;
+    dcterms:identifier "JD-46/12";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/74524672-34d8-47bd-a09b-08dc6557b079>;
+    crm:P3_has_note "Fe: <0.025; Sn: <50 µg/g; Bi: <5 µg/g; Co: <20 µg/g; Au: not analysed; Se: not analysed; S: not reported; Tables 8.5–8.6";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1516b1fd-a50f-4a06-9cee-2cf3b4ed2130>.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/19141d4e-9219-4f2a-a665-5b0c06c900d5>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sample>.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.011;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/bi> a afr:AFR_0002099;
+    afx:AFX_0000675 0.0005;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/co> a afr:AFR_0002099;
+    afx:AFX_0000675 0.002;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/fe> a afr:AFR_0002099;
+    afx:AFX_0000675 0.025;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0265;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.796;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sn> a afr:AFR_0002099;
+    afx:AFX_0000675 0.005;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.0035;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/4ce2da8b-16ba-4d00-b737-7973c94aaab5/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Meißel, unbestimmt (Nr. 3108, Bab edh-Dhra) (JD-46/12)"@de, "Sample from Chisel, unspecified (no. 3108, Bab edh-Dhra) (JD-46/12)"@en.

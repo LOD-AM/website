@@ -1,0 +1,51 @@
+# Chemical analysis of Ritual vessel, Chinese form (no. M1080:8, Anyang (Yinxu))
+# https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Ritualgefäß chinesischer Form (Nr. M1080:8, Anyang (Yinxu))"@de, "Chemical analysis of Ritual vessel, Chinese form (no. M1080:8, Anyang (Yinxu))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/ag>, <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/bi>, <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/fe>, <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/ni>, <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/pb>, <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sample>;
+    crm:P3_has_note "As: not reported; Sb: not reported; Zn: not reported; Co: not reported; S: not reported; row 450 of the table; first printed in Zhao 2004";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b6cd40e7-bbf4-4aa0-94f0-d690c76a56b0>.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e32cbd27-73d5-488b-8688-0e1a3c19def5>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sample>.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.225;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.025;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 18.89;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 13.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/c6daa969-e4b4-4412-bf92-609cbd1ce9dd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ritualgefäß chinesischer Form (Nr. M1080:8, Anyang (Yinxu))"@de, "Sample from Ritual vessel, Chinese form (no. M1080:8, Anyang (Yinxu))"@en.

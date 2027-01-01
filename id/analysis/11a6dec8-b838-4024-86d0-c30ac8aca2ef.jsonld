@@ -1,0 +1,139 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef",
+   "@type": [
+    "afp:AFP_0001185",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse von Blechstück (Nr. 551, Altyn-depe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis of Piece of sheet metal (no. 551, Altyn-depe)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/ag"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/au"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/sample"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/c5dc0343-037c-4c08-a409-f5ec5e066559"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Cu: not reported; Sn: not reported; Pb: not reported; As: not reported; Sb: not reported; Bi: not reported; Fe: not reported; Ni: not reported; Co: not reported; Mn: not reported; Zn: not reported; p. 90; microchemical analysis, 1966"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/63da5f68-23c9-4731-a584-9bdc908e5c12"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/d7e04d8e-4ea6-44f2-a77a-eb4439571575"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/ag",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_30512"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "16.3",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/au",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_29287"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "81.76",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/11a6dec8-b838-4024-86d0-c30ac8aca2ef/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Blechstück (Nr. 551, Altyn-depe)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Piece of sheet metal (no. 551, Altyn-depe)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

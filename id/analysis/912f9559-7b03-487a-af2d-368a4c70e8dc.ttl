@@ -1,0 +1,64 @@
+# Chemical analysis of Ring, unspecified (no. Bo 07/1225, Boğazköy)
+# https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Ring, unbestimmt (Nr. Bo 07/1225, Boğazköy)"@de, "Chemical analysis of Ring, unspecified (no. Bo 07/1225, Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/ag>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/as>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/bi>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/co>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/fe>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/ni>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/pb>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sb>, <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sample>;
+    crm:P3_has_note "Zn: below the detection limit; Au: below the detection limit; Te: not analysed; Se: not analysed; Mn: not analysed; Appendix C; portable XRF (Niton XL3t) on a small spot where the corrosion was removed if possible, mean of two points";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11>.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/65d2cdd4-8440-4180-a14f-1d57aa22cbcb>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sample>.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.32;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.66;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 7.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 16.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/912f9559-7b03-487a-af2d-368a4c70e8dc/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ring, unbestimmt (Nr. Bo 07/1225, Boğazköy)"@de, "Sample from Ring, unspecified (no. Bo 07/1225, Boğazköy)"@en;
+    crm:P2_has_type :measured_surface.

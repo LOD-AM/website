@@ -1,0 +1,48 @@
+# Lead isotope analysis BT15-1 of Dagger-axe (ge) (no. 65YSM1:14, Subutun)
+# https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse BT15-1 von Dolchaxt (Ge) (Nr. 65YSM1:14, Subutun)"@de, "Lead isotope analysis BT15-1 of Dagger-axe (ge) (no. 65YSM1:14, Subutun)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/sample>;
+    dcterms:identifier "BT15-1";
+    crm:P3_has_note "Table S5; sampling no. 110";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/23d6dae1-8964-4e1f-9499-97a0e116b751>.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/42171574-cb1f-44a8-bb1f-803fd88fbe3c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/sample>.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.560.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.625.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8419.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.414.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0698.
+<https://w3id.org/lod-am/id/analysis/d6c262ec-1509-424b-b5f2-17e1af7f1c37/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Dolchaxt (Ge) (Nr. 65YSM1:14, Subutun) (BT15-1)"@de, "Sample from Dagger-axe (ge) (no. 65YSM1:14, Subutun) (BT15-1)"@en.

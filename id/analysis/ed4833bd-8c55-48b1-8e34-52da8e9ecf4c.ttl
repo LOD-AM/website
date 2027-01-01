@@ -1,0 +1,34 @@
+# Chemical analysis 25092n of Sickle (no. 295У/9300, Arkaim)
+# https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 25092n von Sichel (Nr. 295У/9300, Arkaim)"@de, "Chemical analysis 25092n of Sickle (no. 295У/9300, Arkaim)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/fe>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/sample>;
+    dcterms:identifier "25092n";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb>;
+    crm:P3_has_note "As: not reported; Sn: not reported; Ni: not reported; Pb: not reported; Sb: not reported; Co: not reported; Zn: not reported; Se: not reported; Ag: not reported; Te: not reported; Au: not reported; Bi: not reported; Table 2; SEM-EDS, raster";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/eeec769c-f9e7-45ce-9d32-9c9bbb7c0e2f>.
+<https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/ff76b80e-9b7f-446b-94d1-7f3483d4f770>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/sample>.
+<https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.38;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/ed4833bd-8c55-48b1-8e34-52da8e9ecf4c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. 295У/9300, Arkaim) (25092n)"@de, "Sample from Sickle (no. 295У/9300, Arkaim) (25092n)"@en.

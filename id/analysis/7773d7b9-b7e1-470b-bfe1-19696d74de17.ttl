@@ -1,0 +1,74 @@
+# Chemical analysis 3 of Unknown (no. 00/155, Çavlum)
+# https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 3 von Unbekannt (Nr. 00/155, Çavlum)"@de, "Chemical analysis 3 of Unknown (no. 00/155, Çavlum)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/ag>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/as>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/bi>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/fe>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/ni>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/p>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/pb>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/s>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sb>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sn>, <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sample>;
+    dcterms:identifier "3";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/92a307bf-0e88-40e1-9347-fd19e8441924>;
+    crm:P3_has_note "values of 0.05 and 0.01 are probably detection limits; also printed: Mg 0.10, Al 0.40, Si 2.18, Hg 0.01, Sr 0.01";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/8412b9ff-87b2-4dfd-bbdd-f2be048e549f>.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/fba23004-4103-4f8d-ba6d-fbe7484fe8a4>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sample>.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.16;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.17;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 11.13;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/7773d7b9-b7e1-470b-bfe1-19696d74de17/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. 00/155, Çavlum) (3)"@de, "Sample from Unknown (no. 00/155, Çavlum) (3)"@en.

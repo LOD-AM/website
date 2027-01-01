@@ -1,0 +1,41 @@
+# Lead isotope analysis SAN903 of Pendant, unspecified (no. SAN903, Selenkahiye)
+# https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse SAN903 von Anhänger, unbestimmt (Nr. SAN903, Selenkahiye)"@de, "Lead isotope analysis SAN903 of Pendant, unspecified (no. SAN903, Selenkahiye)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb204_pb206>, <https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/sample>;
+    dcterms:identifier "SAN903";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192>;
+    crm:P3_has_note "Table 1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/da3e4bae-3063-4ec5-a553-72fe24d8f448>.
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4e71c6b8-bf11-4e0d-8ada-9371a6c6a073>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/sample>.
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb204_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883429;
+    qudt:numericValue 0.053267.
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.83590.
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.07608.
+<https://w3id.org/lod-am/id/analysis/63bd9d20-1dc6-4a85-ab48-fda5c10038ef/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Nr. SAN903, Selenkahiye) (SAN903)"@de, "Sample from Pendant, unspecified (no. SAN903, Selenkahiye) (SAN903)"@en.

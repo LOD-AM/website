@@ -1,0 +1,112 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (45.23 32.1271)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Nippur"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "نفر",
+     "@language": "ar"
+    },
+    {
+     "@value": "Nippur",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/d9d32baf-31d3-4ff9-b9e8-d0822f6372c5/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/9208c9b8-5745-44eb-9c26-7b4b08bbd126"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/9b050e0a-a675-4c79-9332-e83561db0580"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/a28ce56f-3949-48be-99a3-b40b22a31502"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/b737fcdc-d332-4e9c-8456-24caa1602db9"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/effe4346-3586-4aef-8873-e936d847fb7e"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
+    }
+   ]
+  }
+ ]
+}

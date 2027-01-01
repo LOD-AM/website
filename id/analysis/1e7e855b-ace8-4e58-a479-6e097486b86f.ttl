@@ -1,0 +1,49 @@
+# Chemical analysis of Knife, form unspecified (Toora-Dash)
+# https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Messer, Form unbestimmt (Toora-Dash)"@de, "Chemical analysis of Knife, form unspecified (Toora-Dash)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/ag>, <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/pb>, <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sb>, <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sn>, <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d>;
+    crm:P3_has_note "Cu: main component; As: 2–4; Pb: <0,5; Ni: Сл.; Ag: <0,4; Bi: not reported; Au: not reported; Fe: not reported; Table 5; XRF on the object";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/20f80bbe-b508-46aa-bc91-70c3082dd4c4>.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/4b42b279-8c25-43de-87b6-dd4b9551cd3a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sample>.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/ag> a afr:AFR_0002099;
+    afx:AFX_0000675 0.4;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/pb> a afr:AFR_0002099;
+    afx:AFX_0000675 0.5;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e7e855b-ace8-4e58-a479-6e097486b86f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Toora-Dash)"@de, "Sample from Knife, form unspecified (Toora-Dash)"@en;
+    crm:P2_has_type :measured_surface.

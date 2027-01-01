@@ -1,0 +1,66 @@
+# Chemical analysis B17516 of Knife, form unspecified (no. B17516, Ur)
+# https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse B17516 von Messer, Form unbestimmt (Nr. B17516, Ur)"@de, "Chemical analysis B17516 of Knife, form unspecified (no. B17516, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/au>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/bi>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/co>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/mn>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/pb>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/se>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sn>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/te>, <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sample>;
+    dcterms:identifier "B17516";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "S: not reported; Fe: not reported; Ni: not reported; Cu: not reported; As: not reported; Ag: not reported; Sb: not reported; Table B4; laser ablation; also printed (ppm): Ge 3.1, Cd 0.9, In 0.7, Pt 0.2";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/153001e1-b0e9-478e-ad1f-15763af2aec0>.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/bd6ad40e-536e-4216-a49d-bcec357dcbce>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sample>.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00048;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.00126;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.1782;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.3181;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/se> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27568;
+    qudt:numericValue 0.0052;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.0052;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/te> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30452;
+    qudt:numericValue 0.00102;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.00169;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/36a0c0d0-338e-4187-8b5a-2da54196b88f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. B17516, Ur) (B17516)"@de, "Sample from Knife, form unspecified (no. B17516, Ur) (B17516)"@en.

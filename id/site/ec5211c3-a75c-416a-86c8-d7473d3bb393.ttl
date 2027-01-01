@@ -1,0 +1,22 @@
+# Kyiv (Corded Ware)
+# https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393> a crm:E27_Site;
+    rdfs:label "Kyiv (Corded Ware)"@en, "Київ (культура шнурової кераміки)"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/691876b2-9697-4129-a83c-5696380f36a4>.
+<https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/geometry> a geo:Geometry;
+    geo:asWKT "POINT (30.52355 50.450441)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kyiv (Corded Ware)";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/554707c7-2517-4444-9743-03db73b2e3b8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/ec5211c3-a75c-416a-86c8-d7473d3bb393/geometry>.

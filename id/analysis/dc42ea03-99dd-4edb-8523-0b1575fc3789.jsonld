@@ -1,0 +1,169 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse AAN297 von Niet (kein Dolchniet) (Nr. AAN297, Karataş-Semayük)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis AAN297 of Rivet (not a dagger rivet) (no. AAN297, Karataş-Semayük)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb204_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb207_pb206"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb208_pb206"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "AAN297"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/59b6e384-35cd-4b33-bf46-9564184e7192"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 1"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/da3e4bae-3063-4ec5-a553-72fe24d8f448"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/5b8d2f0c-5c53-45d2-bb19-3bca7de064e9"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb204_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.053099",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb207_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.83348",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/pb208_pb206",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "2.06808",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/dc42ea03-99dd-4edb-8523-0b1575fc3789/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Niet (kein Dolchniet) (Nr. AAN297, Karataş-Semayük) (AAN297)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Rivet (not a dagger rivet) (no. AAN297, Karataş-Semayük) (AAN297)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# Tepe Gawra
+# https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/geometry> a geo:Geometry;
+    geo:asWKT "POINT (43.233 36.517)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/geometry>.
+<https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tepe Gawra";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3> a crm:E27_Site;
+    rdfs:label "تبه گورا"@ar, "Tepe Gawra"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/e22a12fc-76c6-43ca-af46-28d7ca6f24e3/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/14c32794-f89c-45db-8523-117c2d9580df>, <https://w3id.org/lod-am/id/period/28896162-1f3f-4504-bb0a-b0669c099890>, <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/9bdb28ba-45e9-40bb-9d5e-444dca69a887>, <https://w3id.org/lod-am/id/period/cc8d3253-d582-45dd-9921-e0e11a579c88>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

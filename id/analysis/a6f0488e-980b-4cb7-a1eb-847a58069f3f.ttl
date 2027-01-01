@@ -1,0 +1,62 @@
+# Chemical analysis Kt-62 of Pin, special or unspecified form (Kültepe (Kanesh))
+# https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Kt-62 von Nadel, Sonderform, Form unbestimmt (Kültepe (Kanesh))"@de, "Chemical analysis Kt-62 of Pin, special or unspecified form (Kültepe (Kanesh))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/ag>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/as>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/au>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/fe>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/ni>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/pb>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sb>, <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sample>;
+    dcterms:identifier "Kt-62";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0a11c76f-61aa-4bcd-88ef-4295036f0b53>;
+    crm:P3_has_note "Zn: not reported; Table 5.3; also printed: Mg 0.11, Si 0.04";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/4d76f468-338f-417c-944f-0be26e0c2dbe>.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d1a1ef5b-c080-4718-a0a6-d02c65e937c1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sample>.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.79;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 1.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.23;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a6f0488e-980b-4cb7-a1eb-847a58069f3f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Kültepe (Kanesh)) (Kt-62)"@de, "Sample from Pin, special or unspecified form (Kültepe (Kanesh)) (Kt-62)"@en.

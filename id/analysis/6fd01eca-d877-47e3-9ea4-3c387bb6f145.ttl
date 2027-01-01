@@ -1,0 +1,48 @@
+# Lead isotope analysis HYH05 of Dagger-axe (ge) (Huayuanhu)
+# https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse HYH05 von Dolchaxt (Ge) (Huayuanhu)"@de, "Lead isotope analysis HYH05 of Dagger-axe (ge) (Huayuanhu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb208_pb204>, <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/sample>;
+    dcterms:identifier "HYH05";
+    crm:P3_has_note "measured on the corrosion crust; Pb 0.35 % on the surface by portable X-ray fluorescence";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f0cf549f-64ce-4d61-80b2-79023b6ec6b6>.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/f302eda7-ce4e-4791-9a78-94bb6075786f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/sample>.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 19.239.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.716.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8169.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 39.446.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.0502.
+<https://w3id.org/lod-am/id/analysis/6fd01eca-d877-47e3-9ea4-3c387bb6f145/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Dolchaxt (Ge) (Huayuanhu) (HYH05)"@de, "Sample from Dagger-axe (ge) (Huayuanhu) (HYH05)"@en.

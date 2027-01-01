@@ -1,0 +1,22 @@
+# Ur
+# https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/geometry> a geo:Geometry;
+    geo:asWKT "POINT (46.1044 30.9622)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/geometry>.
+<https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Ur";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3> a crm:E27_Site;
+    rdfs:label "أور"@ar, "Ur"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/18c109d1-0476-4bbd-8860-6273a05d33f3/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/055ea7e0-1eca-4f8b-85d0-9ceefaba71ca>, <https://w3id.org/lod-am/id/period/28896162-1f3f-4504-bb0a-b0669c099890>, <https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7>, <https://w3id.org/lod-am/id/period/4e12f372-5f92-4476-bb97-81082e0ffed8>, <https://w3id.org/lod-am/id/period/61660d33-6269-4a02-ba48-cea7e5a04095>, <https://w3id.org/lod-am/id/period/73cbc13f-338d-4b52-b03e-5cf0b66cc089>, <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/858fe7fd-8742-6d79-7268-489e579527aa>, <https://w3id.org/lod-am/id/period/8e7796c4-0a1f-4768-bdc4-196880aa3b56>, <https://w3id.org/lod-am/id/period/9208c9b8-5745-44eb-9c26-7b4b08bbd126>, <https://w3id.org/lod-am/id/period/9a187312-d3a5-470b-b219-721480f2c4f9>, <https://w3id.org/lod-am/id/period/9b050e0a-a675-4c79-9332-e83561db0580>, <https://w3id.org/lod-am/id/period/9bdb28ba-45e9-40bb-9d5e-444dca69a887>, <https://w3id.org/lod-am/id/period/a28ce56f-3949-48be-99a3-b40b22a31502>, <https://w3id.org/lod-am/id/period/a4f6696d-96ce-4869-bac8-024d0d707746>, <https://w3id.org/lod-am/id/period/b548fca5-f1ae-1530-54b9-a5f1c97a3468>, <https://w3id.org/lod-am/id/period/b737fcdc-d332-4e9c-8456-24caa1602db9>, <https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a>, <https://w3id.org/lod-am/id/period/cc8d3253-d582-45dd-9921-e0e11a579c88>, <https://w3id.org/lod-am/id/period/d7379b39-30de-4a9c-8e86-b86b31611491>, <https://w3id.org/lod-am/id/period/da89c212-5a05-46a1-8fd8-a6ef7872b666>, <https://w3id.org/lod-am/id/period/effe4346-3586-4aef-8873-e936d847fb7e>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

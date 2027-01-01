@@ -1,0 +1,23 @@
+# Tell Uqair
+# https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.6643 32.7817)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/geometry>.
+<https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tall al-ʿUqair";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7> a crm:E27_Site;
+    rdfs:label "تل العقير"@ar, "Tell Uqair"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/9cda3081-0478-4365-8bf5-ca0176ea2ef7/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3ed49d71-8725-475a-b30c-55960055a1b7>, <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/8e7796c4-0a1f-4768-bdc4-196880aa3b56>, <https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a>, <https://w3id.org/lod-am/id/period/cebf9c4c-da4c-4bfa-9cfc-69fddb29b268>, <https://w3id.org/lod-am/id/period/d50183dc-eb28-4e1a-b1f1-5eeafdb61bde>, <https://w3id.org/lod-am/id/period/da89c212-5a05-46a1-8fd8-a6ef7872b666>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

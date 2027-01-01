@@ -1,0 +1,145 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse T0214⑤:5 von Gefäß, unbestimmt (Nr. T0214⑤:5, Panlongcheng)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis T0214⑤:5 of Vessel, unspecified (no. T0214⑤:5, Panlongcheng)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "T0214⑤:5"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/09c7f9ab-d8cf-4ebf-8839-48d97aec3b72"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 7; also printed: O 0.9"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/1d57fd3f-1868-4916-9093-520935b97be6"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/e9f7bd30-ebd0-4baf-8310-c891c998a450"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "15.7",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "5.1",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/8469ef31-d679-4d44-92ee-7d82af6aac0d/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Gefäß, unbestimmt (Nr. T0214⑤:5, Panlongcheng) (T0214⑤:5)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Vessel, unspecified (no. T0214⑤:5, Panlongcheng) (T0214⑤:5)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

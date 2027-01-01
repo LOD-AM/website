@@ -1,0 +1,77 @@
+# Chemical analysis 1920 of Hoe (Viazivok)
+# https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1920 von Hacke (Viazivok)"@de, "Chemical analysis 1920 of Hoe (Viazivok)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/ag>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/as>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/au>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/bi>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/fe>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/p>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/pb>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/s>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sb>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sn>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/te>, <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sample>;
+    dcterms:identifier "1920";
+    crm:P3_has_note "Ni: >0,104; Co: сл; Table 16; 3.7.2 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/cc9f580c-fa47-48b8-85dd-2ccd346c1e9c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sample>.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.244;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.096;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.116;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.147;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 5.851;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/1e35d546-2067-477f-91fb-e47639e9040f/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Hacke (Viazivok) (1920)"@de, "Sample from Hoe (Viazivok) (1920)"@en.

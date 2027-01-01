@@ -1,0 +1,24 @@
+# Aibas-Darasy
+# https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5> a crm:E27_Site;
+    rdfs:label "Aibas-Darasy"@en, "Айбас-Дарасы"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/b8ddbac0-2b8d-42e3-a0d4-e307573734bf>.
+<https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/geometry> a geo:Geometry;
+    geo:asWKT "POINT (66.6964 48.69991)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/3fce27ca-02f4-48bd-818c-1334d23f021f>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/geometry>.
+<https://w3id.org/lod-am/id/site/6459e0fb-841d-4d91-bca3-07f29f7681d5/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Айбас-Дарасы";
+    crm:P2_has_type :name_as_reported.

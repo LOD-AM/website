@@ -1,0 +1,22 @@
+# Tell Ahmar (Til Barsip)
+# https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137> a crm:E27_Site;
+    rdfs:label "تل أحمر"@ar, "Tell Ahmar (Til Barsip)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/28287aff-a17e-4bf6-8f13-75ddb84a299a>, <https://w3id.org/lod-am/id/period/e7fc645d-683a-4ce1-ade3-f31f1ab31096>.
+<https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/geometry> a geo:Geometry;
+    geo:asWKT "POINT (38.086528 36.701389)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/geometry>.
+<https://w3id.org/lod-am/id/site/bd156835-6388-4a01-a7a8-aa4007323137/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tell el Ahmar (Til Barsip)";
+    crm:P2_has_type :name_as_reported.

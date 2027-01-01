@@ -1,0 +1,38 @@
+# Chemical analysis 45626 of Ritual vessel, Chinese form (Runlou)
+# https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 45626 von Ritualgefäß chinesischer Form (Runlou)"@de, "Chemical analysis 45626 of Ritual vessel, Chinese form (Runlou)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/pb>, <https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sample>;
+    dcterms:identifier "45626";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/09c7f9ab-d8cf-4ebf-8839-48d97aec3b72>;
+    crm:P3_has_note "Table 1; sampled part: 足部残片; partly corroded; the authors call the tin value too high";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/12ece8e1-9db3-4711-9aff-98973dd7c41e>.
+<https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/92f69b49-3a88-4ee5-be68-9004c9465ccc>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sample>.
+<https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 28.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 28.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/930dc95a-4126-4ae8-90f3-531312854afd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Ritualgefäß chinesischer Form (Runlou) (45626)"@de, "Sample from Ritual vessel, Chinese form (Runlou) (45626)"@en.

@@ -1,0 +1,164 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e",
+   "@type": [
+    "afp:AFP_0001427",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Bleiisotopenanalyse KW 0205 von Fellbarren, Keftiubarren (Nr. KW 0205, Uluburun)",
+     "@language": "de"
+    },
+    {
+     "@value": "Lead isotope analysis KW 0205 of Oxhide ingot (no. KW 0205, Uluburun)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb206_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb207_pb204"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb208_pb204"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "KW 0205"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "MC-ICP-MS; first published in Powell et al. 2021 according to the authors; δ124/116Sn 1.129 ‰ (against NIST SRM 3161a, measured in Pullman)"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/ef6dc511-f521-48e5-a52d-56c770a601ed"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/cdee3482-da34-4f48-b913-fb1e34d6f994"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb206_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883438"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "18.97994",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb207_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883443"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "15.72673",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/pb208_pb204",
+   "@type": [
+    "afr:AFR_0002368"
+   ],
+   "afx:AFX_0001550": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q18883429"
+    }
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://www.wikidata.org/entity/Q16670466"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "39.0765",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/4e9426a6-b1c1-4be7-b1d2-f6033f45e93e/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Fellbarren, Keftiubarren (Nr. KW 0205, Uluburun) (KW 0205)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Oxhide ingot (no. KW 0205, Uluburun) (KW 0205)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

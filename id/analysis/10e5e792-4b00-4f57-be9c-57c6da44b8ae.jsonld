@@ -1,0 +1,165 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae",
+   "@type": [
+    "afp:AFP_0001185",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse Table 5, no. 20 von Flachdolch oder Dolch, unbestimmt (Bylkyldak)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis Table 5, no. 20 of Flat dagger or dagger, unspecified (Bylkyldak)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "Table 5, no. 20"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "As: not reported; Sb: not reported; Bi: not reported; Ni: not reported; Co: not reported; Fe: not reported; Ag: not reported; Au: not reported; P: not reported; wet-chemical analysis, 1953; corroded sample"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/de28db88-23b6-4e69-b71f-bf7bf6c8a6d1"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/21ec5fa0-c6ea-4449-ac77-40ce0cf062bf"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.04",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.21",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "3.0",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/10e5e792-4b00-4f57-be9c-57c6da44b8ae/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Flachdolch oder Dolch, unbestimmt (Bylkyldak) (Table 5, no. 20)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Flat dagger or dagger, unspecified (Bylkyldak) (Table 5, no. 20)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

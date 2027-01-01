@@ -1,0 +1,74 @@
+# Chemical analysis 01/161 of Unknown (no. M-37, 68, 342, Yumuktepe (Mersin))
+# https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 01/161 von Unbekannt (Nr. M-37, 68, 342, Yumuktepe (Mersin))"@de, "Chemical analysis 01/161 of Unknown (no. M-37, 68, 342, Yumuktepe (Mersin))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/ag>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/as>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/au>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/bi>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/co>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/fe>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/ni>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/pb>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sb>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sn>, <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sample>;
+    dcterms:identifier "01/161";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/cac382a5-0665-476d-842d-8916ca88aaff>;
+    crm:P3_has_note "Table 3";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/f11b6936-2abf-4997-ba26-024f55f8f96e>.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7e2c5d76-f290-421a-8947-e393e1fa6c9c>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sample>.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.88;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 0.00398;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.54;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.12;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.14;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/fff4c1e6-7df9-4b53-938d-d6933c02c829/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Unbekannt (Nr. M-37, 68, 342, Yumuktepe (Mersin)) (01/161)"@de, "Sample from Unknown (no. M-37, 68, 342, Yumuktepe (Mersin)) (01/161)"@en.

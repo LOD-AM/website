@@ -1,0 +1,41 @@
+# Lead isotope analysis 4680_10, KZ-237 of Spearhead, unspecified (no. 270, Predgornoye, hoard)
+# https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 4680_10, KZ-237 von Lanzenspitze, unbestimmt (Nr. 270, Predgornoye, hoard)"@de, "Lead isotope analysis 4680_10, KZ-237 of Spearhead, unspecified (no. 270, Predgornoye, hoard)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/sample>;
+    dcterms:identifier "4680_10, KZ-237";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "Table 4; MC-ICP-MS";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0f347ba4-2476-407b-bb19-9e9e01b1f739>.
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/03b3bf44-58bb-456f-ae7d-4dea35bce76d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/sample>.
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 17.692.
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.87634.
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.12216.
+<https://w3id.org/lod-am/id/analysis/6357126c-fcaf-4c5b-bba6-07a6bd8c89f4/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. 270, Predgornoye, hoard) (4680_10, KZ-237)"@de, "Sample from Spearhead, unspecified (no. 270, Predgornoye, hoard) (4680_10, KZ-237)"@en.

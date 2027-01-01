@@ -1,0 +1,22 @@
+# Hamrin Kheit Qassem
+# https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.656 33.774)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/geometry>.
+<https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Hamrin Kheit Qassem";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c> a crm:E27_Site;
+    rdfs:label "خيط قاسم"@ar, "Hamrin Kheit Qassem"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/5d34cb78-f13e-4be3-b097-f331ab78662c/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/73cbc13f-338d-4b52-b03e-5cf0b66cc089>, <https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a>, <https://w3id.org/lod-am/id/period/fb5f0a02-556d-ef1c-c22a-d26ed4acda6a>.

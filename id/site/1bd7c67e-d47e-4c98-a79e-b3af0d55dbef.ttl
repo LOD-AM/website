@@ -1,0 +1,24 @@
+# Açıkköy
+# https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef> a crm:E27_Site;
+    rdfs:label "Açıkköy"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/591e62c3-0e4b-4815-ba66-307bd88cfe14>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3ff82bb8-efa0-4971-bf07-8d597395d742>.
+<https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/geometry> a geo:Geometry;
+    geo:asWKT "POINT (41.13406 37.1648)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/geometry>.
+<https://w3id.org/lod-am/id/site/1bd7c67e-d47e-4c98-a79e-b3af0d55dbef/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Açıkköy";
+    crm:P2_has_type :name_as_reported.

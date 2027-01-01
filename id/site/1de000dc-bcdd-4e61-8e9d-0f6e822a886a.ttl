@@ -1,0 +1,22 @@
+# Sosulivka
+# https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a> a crm:E27_Site;
+    rdfs:label "Sosulivka"@en, "Сосулівка"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/ae71debe-ec54-4b06-9965-de3905681f05>.
+<https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (25.827804 48.91842)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Sosulivka";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/1de000dc-bcdd-4e61-8e9d-0f6e822a886a/geometry>.

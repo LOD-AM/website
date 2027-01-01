@@ -1,0 +1,73 @@
+# Chemical analysis 1915 of Socketed axe (Velyka Kamianka)
+# https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1915 von Tüllenbeil (Velyka Kamianka)"@de, "Chemical analysis 1915 of Socketed axe (Velyka Kamianka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/ag>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/as>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/au>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/bi>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/co>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/p>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/s>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sb>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sn>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/te>, <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sample>;
+    dcterms:identifier "1915";
+    crm:P3_has_note "Pb: >0,027; Fe: сл.; Ni: >0,05; Table 14; 3.6.5 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/0ceb6434-c687-4e85-8b85-15533e9a71a3>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sample>.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.052;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.121;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 18.214;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/db843fed-99fd-43eb-bb17-cdd80d66f53e/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenbeil (Velyka Kamianka) (1915)"@de, "Sample from Socketed axe (Velyka Kamianka) (1915)"@en.

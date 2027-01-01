@@ -1,0 +1,23 @@
+# Fara (Shuruppak)
+# https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/geometry> a geo:Geometry;
+    geo:asWKT "POINT (45.5113 31.7772)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/geometry>.
+<https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Fara";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64> a crm:E27_Site;
+    rdfs:label "تل فارة"@ar, "Fara (Shuruppak)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c6c967e2-a278-4a8c-bc74-725b363dbc64/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/18781333-4d06-4a9c-9bfd-1fe3a4b28c15>, <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/cebf9c4c-da4c-4bfa-9cfc-69fddb29b268>.

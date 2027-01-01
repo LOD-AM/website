@@ -1,0 +1,57 @@
+# Chemical analysis 616—61 of Knife, form unspecified (no. ММ 1408, Minusinsk basin)
+# https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 616—61 von Messer, Form unbestimmt (Nr. ММ 1408, Minusinsk basin)"@de, "Chemical analysis 616—61 of Knife, form unspecified (no. ММ 1408, Minusinsk basin)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/as>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/au>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/co>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/ni>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/pb>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sb>, <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sample>;
+    dcterms:identifier "616—61";
+    crm:P3_has_note "Sn: сл?; Bi: сл.; Ag: сл.; Fe: сл.; Mn: not reported; Table 2, no. 4; analysis by Наумов";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/98354b74-46aa-4360-a622-c1e4ccc0c8bc>.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/73701f73-7ac5-4404-a530-915ae06786c1>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sample>.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.3;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a5771679-9548-4c0a-88e8-acbdbf62abbe/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Messer, Form unbestimmt (Nr. ММ 1408, Minusinsk basin) (616—61)"@de, "Sample from Knife, form unspecified (no. ММ 1408, Minusinsk basin) (616—61)"@en.

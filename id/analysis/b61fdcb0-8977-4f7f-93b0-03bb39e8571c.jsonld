@@ -1,0 +1,165 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c",
+   "@type": [
+    "afp:AFP_0001185",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse Table 5, no. 14 von Spiegel (Bugulu)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis Table 5, no. 14 of Mirror (Bugulu)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sn"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/zn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "Table 5, no. 14"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "As: not reported; Sb: not reported; Bi: not reported; Ni: not reported; Co: not reported; Fe: not reported; Ag: not reported; Au: not reported; P: not reported; wet-chemical analysis, 1953; corroded sample"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/de28db88-23b6-4e69-b71f-bf7bf6c8a6d1"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/fbd1644c-db4b-4814-b984-8d2ef503a24e"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.41",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "8.8",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/zn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27363"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "0.06",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/b61fdcb0-8977-4f7f-93b0-03bb39e8571c/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Spiegel (Bugulu) (Table 5, no. 14)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Mirror (Bugulu) (Table 5, no. 14)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

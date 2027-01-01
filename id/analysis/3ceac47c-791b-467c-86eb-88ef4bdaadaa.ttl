@@ -1,0 +1,71 @@
+# Chemical analysis 1707A of Figurine (no. 1707A, Ur)
+# https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1707A von Figurine (Nr. 1707A, Ur)"@de, "Chemical analysis 1707A of Figurine (no. 1707A, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/ag>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/as>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/au>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/co>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/fe>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/ni>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/pb>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sb>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sn>, <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sample>;
+    dcterms:identifier "1707A";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9170d67a-403e-4c31-ac80-0af4054d6b7f>;
+    crm:P3_has_note "Bi: not reported; Se: not reported; Te: not reported; corroded sample (P3)";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0e83df9a-fc62-48a8-a813-0397cf3811ce>.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/18c9a21f-3a44-41f6-9e18-caeb870086ff>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sample>.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.41;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.39;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.71;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.07;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 16.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/3ceac47c-791b-467c-86eb-88ef4bdaadaa/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Figurine (Nr. 1707A, Ur) (1707A)"@de, "Sample from Figurine (no. 1707A, Ur) (1707A)"@en;
+    crm:P2_has_type :measured_corrosion.

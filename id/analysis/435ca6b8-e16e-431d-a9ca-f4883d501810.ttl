@@ -1,0 +1,43 @@
+# Chemical analysis of Socketed tool, other form (no. M642:3, Anyang (Yinxu))
+# https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Tüllengerät, andere Form (Nr. M642:3, Anyang (Yinxu))"@de, "Chemical analysis of Socketed tool, other form (no. M642:3, Anyang (Yinxu))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/ag>, <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/bi>, <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/ni>, <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/pb>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/sample>;
+    crm:P3_has_note "Sn: not reported; As: not reported; Sb: not reported; Fe: not reported; Zn: not reported; Co: not reported; S: not reported; row 394 of the table; first printed in Zhao 2004";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b6cd40e7-bbf4-4aa0-94f0-d690c76a56b0>.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/7d688490-340a-498e-b4b7-a3bef511d214>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/sample>.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.071;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.053;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.018;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.96;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/435ca6b8-e16e-431d-a9ca-f4883d501810/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllengerät, andere Form (Nr. M642:3, Anyang (Yinxu))"@de, "Sample from Socketed tool, other form (no. M642:3, Anyang (Yinxu))"@en.

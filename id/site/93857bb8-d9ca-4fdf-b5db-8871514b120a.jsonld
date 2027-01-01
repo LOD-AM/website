@@ -7,6 +7,51 @@
  },
  "@graph": [
   {
+   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (44.556 33.355)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Khafajha"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
    "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a",
    "@type": [
     "crm:E27_Site"
@@ -73,51 +118,6 @@
     },
     {
      "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/geometry",
-   "@type": [
-    "geo:Geometry"
-   ],
-   "geo:asWKT": [
-    {
-     "@value": "POINT (44.556 33.355)",
-     "@type": "geo:wktLiteral"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/location",
-   "@type": [
-    "crm:E53_Place",
-    "geo:Feature"
-   ],
-   "crm:P89_falls_within": [
-    {
-     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
-    }
-   ],
-   "geo:hasGeometry": [
-    {
-     "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/geometry"
-    }
-   ]
-  },
-  {
-   "@id": "https://w3id.org/lod-am/id/site/93857bb8-d9ca-4fdf-b5db-8871514b120a/name_as_reported",
-   "@type": [
-    "crm:E41_Appellation"
-   ],
-   "crm:P190_has_symbolic_content": [
-    {
-     "@value": "Khafajha"
-    }
-   ],
-   "crm:P2_has_type": [
-    {
-     "@id": "https://w3id.org/lod-am/id/name_as_reported"
     }
    ]
   }

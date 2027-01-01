@@ -1,0 +1,24 @@
+# Sloviansk district
+# https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8> a crm:E27_Site;
+    rdfs:label "Sloviansk district"@en, "Слов'янський район"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/5849a258-8062-45cb-bb23-6121eb23ddd9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/9cf23fa5-3677-482e-a1c8-b91ed1f24af9>.
+<https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/geometry> a geo:Geometry;
+    geo:asWKT "POINT (37.59739 48.84974)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Слов'янський район";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/cfb21c5b-29ad-467c-8c99-606fbf616ca6>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/53cc7a67-be56-4551-909c-2735fd54c1c8/geometry>.

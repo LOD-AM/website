@@ -1,0 +1,22 @@
+# Tsageri, surroundings
+# https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5> a crm:E27_Site;
+    rdfs:label "Tsageri, surroundings"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/location>.
+<https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/geometry> a geo:Geometry;
+    geo:asWKT "POINT (42.76911 42.64534)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/285b4201-3303-49f6-bd18-361dc1b9ec1e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/geometry>.
+<https://w3id.org/lod-am/id/site/3bcaec5c-b89e-4801-a754-0a7bfe0446b5/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "area around Tsageri";
+    crm:P2_has_type :name_as_reported.

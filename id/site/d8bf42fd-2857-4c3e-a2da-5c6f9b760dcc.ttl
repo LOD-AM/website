@@ -1,0 +1,23 @@
+# Shahr-i Sokhta
+# https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/geometry> a geo:Geometry;
+    geo:asWKT "POINT (61.39994520422157 30.65046284724969)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8faf9d9d-cce7-4398-95a8-9d4da3170ce5>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/geometry>.
+<https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Shar-I Sokhta";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc> a crm:E27_Site;
+    rdfs:label "Shahr-i Sokhta"@en, "شهر سوخته"@fa;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/d8bf42fd-2857-4c3e-a2da-5c6f9b760dcc/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/3f56afea-48c7-4a87-9bfd-445fc2f1b523>.

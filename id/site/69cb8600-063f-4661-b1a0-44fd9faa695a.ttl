@@ -1,0 +1,22 @@
+# Tell Hariri (Mari)
+# https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/geometry> a geo:Geometry;
+    geo:asWKT "POINT (40.89 34.549)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/geometry>.
+<https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tell Hariri (Mari)";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a> a crm:E27_Site;
+    rdfs:label "تل الحريري (ماري)"@ar, "Tell Hariri (Mari)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/69cb8600-063f-4661-b1a0-44fd9faa695a/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/4e12f372-5f92-4476-bb97-81082e0ffed8>, <https://w3id.org/lod-am/id/period/525dd26e-07ff-4c01-bedc-412e7c7c2cd7>, <https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886>, <https://w3id.org/lod-am/id/period/8c83f6b2-8e29-4696-8d62-342472ba4421>, <https://w3id.org/lod-am/id/period/bf291698-7bde-4cfc-a657-db42b9edc21f>, <https://w3id.org/lod-am/id/period/cebf9c4c-da4c-4bfa-9cfc-69fddb29b268>, <https://w3id.org/lod-am/id/period/da89c212-5a05-46a1-8fd8-a6ef7872b666>, <https://w3id.org/lod-am/id/period/df366099-d051-4491-84e3-317cd0cd9661>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

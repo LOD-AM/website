@@ -1,0 +1,63 @@
+# Chemical analysis 47105 of Awl (no. 47105, Sultana-Malu Roșu)
+# https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 47105 von Pfriem (Nr. 47105, Sultana-Malu Roșu)"@de, "Chemical analysis 47105 of Awl (no. 47105, Sultana-Malu Roșu)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/ag>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/as>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/co>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/fe>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/ni>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/p>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/pb>, <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/s>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/sample>;
+    dcterms:identifier "47105";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/eb7a1593-fbdc-4fde-b7fd-b7909910bb58>;
+    crm:P3_has_note "Table 2; portable XRF (Bruker Tracer S1 Titan); area: middle; other elements as printed: Al 0.71, Si 0.46";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0c7061f5-cd41-49bf-a2fb-318b5e0e1481>.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/6c5260c4-2012-4bfa-860d-10eab0e6b3f9>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/sample>.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.44;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.08;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/45c85afc-759b-4711-88f7-22ef8196e8ba/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 47105, Sultana-Malu Roșu) (47105)"@de, "Sample from Awl (no. 47105, Sultana-Malu Roșu) (47105)"@en;
+    crm:P2_has_type :measured_surface.

@@ -1,0 +1,75 @@
+# Chemical analysis 8-89 of Awl (no. 8-89, Ashqelon, Afridar)
+# https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 8-89 von Pfriem (Nr. 8-89, Ashqelon, Afridar)"@de, "Chemical analysis 8-89 of Awl (no. 8-89, Ashqelon, Afridar)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/ag>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/as>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/co>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/fe>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/mn>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/ni>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/pb>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/s>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sb>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sn>, <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sample>;
+    dcterms:identifier "8-89";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/3a5d05f0-0b79-47c5-8c83-4de88d962956>;
+    crm:P3_has_note "corroded";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/6684d24e-f137-4daa-9d8d-6325940d9347>.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d5da91dd-a600-421d-b5d4-8c45bdfdd1b4>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sample>.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.25;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/mn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18291;
+    qudt:numericValue 0.0004;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 1.2;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8e1ccee3-4f88-4755-890d-ebf5eb839cbe/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 8-89, Ashqelon, Afridar) (8-89)"@de, "Sample from Awl (no. 8-89, Ashqelon, Afridar) (8-89)"@en;
+    crm:P2_has_type :measured_corrosion.

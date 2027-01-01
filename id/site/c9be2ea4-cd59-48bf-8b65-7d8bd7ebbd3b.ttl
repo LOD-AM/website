@@ -1,0 +1,23 @@
+# Tell Yelkhi
+# https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/geometry> a geo:Geometry;
+    geo:asWKT "POINT (45.0013 34.2856)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/geometry>.
+<https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Tall Yalḫī";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b> a crm:E27_Site;
+    rdfs:label "تل يلخي"@ar, "Tell Yelkhi"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/c9be2ea4-cd59-48bf-8b65-7d8bd7ebbd3b/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/9208c9b8-5745-44eb-9c26-7b4b08bbd126>, <https://w3id.org/lod-am/id/period/a28ce56f-3949-48be-99a3-b40b22a31502>, <https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a>, <https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e>.

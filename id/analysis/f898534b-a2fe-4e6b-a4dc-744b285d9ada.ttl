@@ -1,0 +1,81 @@
+# Chemical analysis 1986 of Socketed axe (Kirovske (Crimea))
+# https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1986 von Tüllenbeil (Kirovske (Crimea))"@de, "Chemical analysis 1986 of Socketed axe (Kirovske (Crimea))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/ag>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/as>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/au>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/bi>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/fe>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/ni>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/p>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/pb>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/s>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sb>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sn>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/te>, <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sample>;
+    dcterms:identifier "1986";
+    crm:P3_has_note "Co: >0,058; Table 14; 3.5.1, 4 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/63595271-9699-4f71-969e-e7425ff07c48>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sample>.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.036;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 2.988;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.874;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.041;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.038;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/f898534b-a2fe-4e6b-a4dc-744b285d9ada/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenbeil (Kirovske (Crimea)) (1986)"@de, "Sample from Socketed axe (Kirovske (Crimea)) (1986)"@en.

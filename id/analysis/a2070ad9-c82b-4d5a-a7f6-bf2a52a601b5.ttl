@@ -1,0 +1,36 @@
+# Chemical analysis of Spearhead, unspecified (no. İ/81-278, İkiztepe)
+# https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Lanzenspitze, unbestimmt (Nr. İ/81-278, İkiztepe)"@de, "Chemical analysis of Spearhead, unspecified (no. İ/81-278, İkiztepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/as>, <https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/cac382a5-0665-476d-842d-8916ca88aaff>;
+    crm:P3_has_note "Sn: not reported; Pb: not reported; Ni: not reported; Ag: not reported; Sb: not reported; Fe: not reported; Bi: not reported";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a202ae2a-cd67-4fe4-8486-111aeab617a0>.
+<https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/5d277944-3c26-4d3d-a5c1-4105b46f6c61>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/sample>.
+<https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 3.6;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/a2070ad9-c82b-4d5a-a7f6-bf2a52a601b5/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Lanzenspitze, unbestimmt (Nr. İ/81-278, İkiztepe)"@de, "Sample from Spearhead, unspecified (no. İ/81-278, İkiztepe)"@en.

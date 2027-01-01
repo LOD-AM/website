@@ -1,0 +1,24 @@
+# Kurchum, hoard
+# https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73> a crm:E27_Site;
+    rdfs:label "Kurchum, hoard"@en, "Курчумский клад"@ru;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/24a624fc-7cb3-4a3a-8bc0-407a3fa89816>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/274db8c6-7fb9-46b5-8e10-550036e9f527>.
+<https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/geometry> a geo:Geometry;
+    geo:asWKT "POINT (83.66146 48.56603)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/68ca782c-e343-41d0-a8e5-ba7aa48a96dd>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/geometry>.
+<https://w3id.org/lod-am/id/site/f90a8dde-3947-4bb4-a807-ccc2d4ac6c73/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Kurcumskij hoard (Kystaul-Kurchum)";
+    crm:P2_has_type :name_as_reported.

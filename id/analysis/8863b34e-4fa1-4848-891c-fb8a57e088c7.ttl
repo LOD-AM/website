@@ -1,0 +1,54 @@
+# Chemical analysis 14389 of Awl (no. 14389, Vidra)
+# https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 14389 von Pfriem (Nr. 14389, Vidra)"@de, "Chemical analysis 14389 of Awl (no. 14389, Vidra)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/fe>, <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/ni>, <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/pb>, <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sb>, <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sn>, <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sample>;
+    dcterms:identifier "14389";
+    crm:P3_has_note "Mn: not reported; Ag: not reported; Au: not reported; Plate VI.b; portable XRF (Skyray Genius), Bucharest Municipality Museum";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/c551f508-6981-4c00-89d7-457bf2b2061c>.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/d31a1aec-fb38-4572-9003-f3b876bc9938>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sample>.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.075;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.221;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.09;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.431;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.415;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.025;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/8863b34e-4fa1-4848-891c-fb8a57e088c7/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. 14389, Vidra) (14389)"@de, "Sample from Awl (no. 14389, Vidra) (14389)"@en;
+    crm:P2_has_type :measured_surface.

@@ -1,0 +1,23 @@
+# Aqar Quf (Dur-Kurigalzu)
+# https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd> a crm:E27_Site;
+    rdfs:label "عقرقوف"@ar, "Aqar Quf (Dur-Kurigalzu)"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/effe4346-3586-4aef-8873-e936d847fb7e>.
+<https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/geometry> a geo:Geometry;
+    geo:asWKT "POINT (44.1974 33.3561)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/location> a crm:E53_Place, geo:Feature;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/geometry>.
+<https://w3id.org/lod-am/id/site/d16632ef-6c16-4ceb-8dbd-93086e5281fd/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "ʿAqar Qūf";
+    crm:P2_has_type :name_as_reported.

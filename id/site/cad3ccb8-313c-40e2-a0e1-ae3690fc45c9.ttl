@@ -1,0 +1,24 @@
+# Alalakh
+# https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/geometry> a geo:Geometry;
+    geo:asWKT "POINT (36.38383192027712 36.23807544872566)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/f82ca066-6f79-4f46-b1dd-737f7a550470>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/geometry>.
+<https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Açana";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9> a crm:E27_Site;
+    rdfs:label "Alalakh"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/cad3ccb8-313c-40e2-a0e1-ae3690fc45c9/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/0f655e24-748f-41d0-b626-2d32333787bc>, <https://w3id.org/lod-am/id/period/2b1c904e-6664-43e6-9510-e4c3e9b44ba4>, <https://w3id.org/lod-am/id/period/42de24b3-7ffe-420c-9b47-911da1123bb4>, <https://w3id.org/lod-am/id/period/590e3953-23a4-4792-86be-ffc57d199a1b>, <https://w3id.org/lod-am/id/period/638a31ea-659e-4358-80d7-0b781668738a>, <https://w3id.org/lod-am/id/period/84d0223f-6c85-4ffc-a66b-dab137408244>, <https://w3id.org/lod-am/id/period/8792dc9a-e74b-44f2-a954-5ffefd3a5351>, <https://w3id.org/lod-am/id/period/dd999a05-e8cc-4479-955b-134c204e71ab>.

@@ -1,0 +1,23 @@
+# Polonne district
+# https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea> a crm:E27_Site;
+    rdfs:label "Polonne district"@en, "Полонський район"@uk;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/name_as_reported>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/ae71debe-ec54-4b06-9965-de3905681f05>.
+<https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/geometry> a geo:Geometry;
+    geo:asWKT "POINT (27.45662 50.065076)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Polonsk district";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_area;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/b7ae5164-c0e0-44e6-9626-10999b525e0e>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/bbba188c-ca84-4f20-92dc-ff6375eb76ea/geometry>.

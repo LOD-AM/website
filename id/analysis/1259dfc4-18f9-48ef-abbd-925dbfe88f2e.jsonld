@@ -1,0 +1,145 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "crmsci": "http://www.cidoc-crm.org/extensions/crmsci/",
+  "afx": "http://purl.allotrope.org/ontologies/property#",
+  "afr": "http://purl.allotrope.org/ontologies/result#",
+  "afp": "http://purl.allotrope.org/ontologies/process#",
+  "afm": "http://purl.allotrope.org/ontologies/material#",
+  "qudt": "http://qudt.org/schema/qudt#",
+  "unit": "http://qudt.org/vocab/unit#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "chebi": "http://purl.obolibrary.org/obo/CHEBI_"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e",
+   "@type": [
+    "afp:AFP_0000527",
+    "crm:E7_Activity"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Chemische Analyse T2016G1:2 von Gussstück, Form unbestimmt (Nr. T2016G1:2, Panlongcheng)",
+     "@language": "de"
+    },
+    {
+     "@value": "Chemical analysis T2016G1:2 of Casting, unspecified form (no. T2016G1:2, Panlongcheng)",
+     "@language": "en"
+    }
+   ],
+   "afx:AFX_0000395": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/pb"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sn"
+    }
+   ],
+   "afx:AFX_0000399": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sample"
+    }
+   ],
+   "dcterms:identifier": [
+    {
+     "@value": "T2016G1:2"
+    }
+   ],
+   "crm:P14_carried_out_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/lab/09c7f9ab-d8cf-4ebf-8839-48d97aec3b72"
+    }
+   ],
+   "crm:P3_has_note": [
+    {
+     "@value": "Table 7; also printed: O 1.1"
+    }
+   ],
+   "crm:P70i_is_documented_in": [
+    {
+     "@id": "https://w3id.org/lod-am/id/pub/1d57fd3f-1868-4916-9093-520935b97be6"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sampling",
+   "@type": [
+    "crmsci:S2_Sample_Taking"
+   ],
+   "crmsci:O3_sampled_from": [
+    {
+     "@id": "https://w3id.org/lod-am/id/find/cf5cd598-3b11-421f-9c5f-f1d0bdd548d0"
+    }
+   ],
+   "crmsci:O5_removed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sample"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/pb",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_25016"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "12.8",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sn",
+   "@type": [
+    "afr:AFR_0002099"
+   ],
+   "afx:AFX_0002816": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/CHEBI_27007"
+    }
+   ],
+   "qudt:numericValue": [
+    {
+     "@value": "11.3",
+     "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+    }
+   ],
+   "qudt:unit": [
+    {
+     "@id": "http://qudt.org/vocab/unit#PERCENT"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/analysis/1259dfc4-18f9-48ef-abbd-925dbfe88f2e/sample",
+   "@type": [
+    "afm:AFM_0001099",
+    "crmsci:S13_Sample"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "Probe von Gussstück, Form unbestimmt (Nr. T2016G1:2, Panlongcheng) (T2016G1:2)",
+     "@language": "de"
+    },
+    {
+     "@value": "Sample from Casting, unspecified form (no. T2016G1:2, Panlongcheng) (T2016G1:2)",
+     "@language": "en"
+    }
+   ]
+  }
+ ]
+}

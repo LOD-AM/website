@@ -1,0 +1,53 @@
+# Chemical analysis 10325 of Socketed spearhead (no. 10325, Byblos)
+# https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 10325 von Tüllenlanzenspitze (Nr. 10325, Byblos)"@de, "Chemical analysis 10325 of Socketed spearhead (no. 10325, Byblos)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/fe>, <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/ni>, <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/pb>, <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/s>, <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sb>, <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sample>;
+    dcterms:identifier "10325";
+    crm:P3_has_note "As: traces; Ag: traces; Tables 4–5; mean of 2 measurements on 1 sample, normalised to 100 %";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ff53f505-343a-4630-be39-bd9baba9c2ad>.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/e0225b73-4a73-42c7-854e-44549e9effdf>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sample>.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30513;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 12.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/16bcb3ce-1cd1-416c-b368-336477553942/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Tüllenlanzenspitze (Nr. 10325, Byblos) (10325)"@de, "Sample from Socketed spearhead (no. 10325, Byblos) (10325)"@en.

@@ -1,0 +1,70 @@
+# Chemical analysis Gd67-207 of Pin, special or unspecified form (no. Gd67-207, Godin Tepe)
+# https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse Gd67-207 von Nadel, Sonderform, Form unbestimmt (Nr. Gd67-207, Godin Tepe)"@de, "Chemical analysis Gd67-207 of Pin, special or unspecified form (no. Gd67-207, Godin Tepe)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/ag>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/as>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/fe>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/ni>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/p>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/pb>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/s>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sb>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sn>, <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sample>;
+    dcterms:identifier "Gd67-207";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9457c5ae-5d8d-4e51-a240-9c94f947799d>;
+    crm:P3_has_note "Table 3.6; electron microprobe (Cameca SX50), mean of 4 points; total as printed 99.53";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/7dbeff8c-2140-4e7c-8b47-85376a4458aa>.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/9a4ee730-2517-433a-9876-945dfdd24732>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sample>.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/as> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27563;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.95;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.68;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.21;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 8.43;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/9e1d29c5-6a58-48bf-ae92-da02f8faeb5d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. Gd67-207, Godin Tepe) (Gd67-207)"@de, "Sample from Pin, special or unspecified form (no. Gd67-207, Godin Tepe) (Gd67-207)"@en.

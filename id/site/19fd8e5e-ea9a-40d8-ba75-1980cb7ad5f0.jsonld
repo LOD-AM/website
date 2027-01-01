@@ -1,0 +1,95 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (45.85 31.233)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Larsa (Senkere)"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "لارسا (سنكرة)",
+     "@language": "ar"
+    },
+    {
+     "@value": "Larsa (Senkere)",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/name_as_reported"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/19fd8e5e-ea9a-40d8-ba75-1980cb7ad5f0/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/858fe7fd-8742-6d79-7268-489e579527aa"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/9208c9b8-5745-44eb-9c26-7b4b08bbd126"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/bba965d8-903d-4dcd-aff4-89206706385a"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/fb07cb5f-e6aa-47fd-bc92-2efe3907384e"
+    }
+   ]
+  }
+ ]
+}

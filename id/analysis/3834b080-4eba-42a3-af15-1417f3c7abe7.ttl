@@ -1,0 +1,66 @@
+# Chemical analysis NES 18 of Riveted dagger (no. W211, Nesher-Ramla Quarry)
+# https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Chemische Analyse NES 18 von Nietdolch (Nr. W211, Nesher-Ramla Quarry)"@de, "Chemical analysis NES 18 of Riveted dagger (no. W211, Nesher-Ramla Quarry)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/as>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/bi>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/co>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/fe>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/ni>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/pb>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sb>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sn>, <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sample>;
+    dcterms:identifier "NES 18";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/1feefa74-c90f-4eba-90fd-ca952bc3ea87>;
+    crm:P3_has_note "also printed: Cd 0.000; total 93 %";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/ee28b525-2285-4330-8eab-66fcfb6e2744>.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/3b2aac67-4d3b-4e3b-8a69-0175e02f8ec9/rivet>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sample>.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 1.31;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 1.1;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.06;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.163;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/3834b080-4eba-42a3-af15-1417f3c7abe7/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nietdolch (Nr. W211, Nesher-Ramla Quarry), Niet (NES 18)"@de, "Sample from Riveted dagger (no. W211, Nesher-Ramla Quarry), rivet (NES 18)"@en.

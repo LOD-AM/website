@@ -1,0 +1,38 @@
+# Chemical analysis 13002f of Pendant, unspecified (no. Бе-03-110-414, Bestamak)
+# https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 13002f von Anhänger, unbestimmt (Nr. Бе-03-110-414, Bestamak)"@de, "Chemical analysis 13002f of Pendant, unspecified (no. Бе-03-110-414, Bestamak)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/ag>, <https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/au>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/sample>;
+    dcterms:identifier "13002f";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/0cddf31f-8760-4d6c-a16b-f82a09b2a6fb>;
+    crm:P3_has_note "Sn: not reported; As: not reported; Pb: not reported; Sb: not reported; Fe: not reported; Bi: not reported; Table 2; gold foil";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/20aba6ce-2c43-411c-9dce-300a1a7aeccb>.
+<https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/be7266fc-5b04-492a-8c0b-21f6c5230358/coating>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/sample>.
+<https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 15.61;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/au> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:29287;
+    qudt:numericValue 82.56;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/cab8d6e2-6b7f-4008-ba8d-7e525468b5ce/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Anhänger, unbestimmt (Nr. Бе-03-110-414, Bestamak), Überzug (13002f)"@de, "Sample from Pendant, unspecified (no. Бе-03-110-414, Bestamak), coating (13002f)"@en.

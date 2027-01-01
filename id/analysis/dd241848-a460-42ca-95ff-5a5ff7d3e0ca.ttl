@@ -1,0 +1,50 @@
+# Chemical analysis BAE 55 of Casting residue, sprue, slag (no. BAE 55, Taldysai)
+# https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse BAE 55 von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 55, Taldysai)"@de, "Chemical analysis BAE 55 of Casting residue, sprue, slag (no. BAE 55, Taldysai)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/ag>, <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/fe>, <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/mn>, <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/pb>, <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/s>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/sample>;
+    dcterms:identifier "BAE 55";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/7347ef4e-aa85-4785-8eb0-23334049fa36>;
+    crm:P3_has_note "Co: not reported; Ni: not reported; Zn: not reported; As: not reported; Sn: not reported; Sb: not reported; Table S19; SEM-EDS; mean of 4 measurements, standard deviation: O 0.1, Cu 0.1; other elements as printed: O 1.1";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/a9c4b657-519a-4b61-8839-8a0f369de540>.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/74f24641-039f-433b-8f42-5d3d49540463>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/sample>.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/s> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:26833;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/dd241848-a460-42ca-95ff-5a5ff7d3e0ca/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gussrückstand, Gusszapfen, Schlacke (Nr. BAE 55, Taldysai) (BAE 55)"@de, "Sample from Casting residue, sprue, slag (no. BAE 55, Taldysai) (BAE 55)"@en.

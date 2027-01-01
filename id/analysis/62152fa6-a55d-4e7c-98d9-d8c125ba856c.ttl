@@ -1,0 +1,67 @@
+# Chemical analysis of Vessel, helmet, shield, box (Anyang (Yinxu))
+# https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Gefäß, Helm, Schild, Kasten (Anyang (Yinxu))"@de, "Chemical analysis of Vessel, helmet, shield, box (Anyang (Yinxu))"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/ag>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/as>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/bi>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/co>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/fe>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/ni>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/pb>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sb>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sn>, <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sample>;
+    crm:P3_has_note "S: not reported; row 113 of the table; first printed in Tian et al. 2010; ICP-OES; total 89.4912 % as printed";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/b6cd40e7-bbf4-4aa0-94f0-d690c76a56b0>.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/1686d97a-1a32-4665-9c26-422fa707d029>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sample>.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.0175;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.0203;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.0003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.0471;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.0082;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 1.99;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.0168;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 10.57;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/zn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27363;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/62152fa6-a55d-4e7c-98d9-d8c125ba856c/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Gefäß, Helm, Schild, Kasten (Anyang (Yinxu))"@de, "Sample from Vessel, helmet, shield, box (Anyang (Yinxu))"@en.

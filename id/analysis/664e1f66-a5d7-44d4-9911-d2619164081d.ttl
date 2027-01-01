@@ -1,0 +1,41 @@
+# Lead isotope analysis 4579_06, KZ-171 of Sickle (no. 271, Predgornoye, hoard)
+# https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse 4579_06, KZ-171 von Sichel (Nr. 271, Predgornoye, hoard)"@de, "Lead isotope analysis 4579_06, KZ-171 of Sickle (no. 271, Predgornoye, hoard)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb207_pb206>, <https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb208_pb206>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/sample>;
+    dcterms:identifier "4579_06, KZ-171";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/de7898d0-46d0-4971-bec9-b1f11f5c1319>;
+    crm:P3_has_note "Table 4; TIMS";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/0f347ba4-2476-407b-bb19-9e9e01b1f739>.
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/6fb5e50a-43d6-40e3-8a5a-fdb089cfb1c7>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/sample>.
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 17.780.
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb207_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 0.8715.
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/pb208_pb206> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883438;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 2.11803.
+<https://w3id.org/lod-am/id/analysis/664e1f66-a5d7-44d4-9911-d2619164081d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Sichel (Nr. 271, Predgornoye, hoard) (4579_06, KZ-171)"@de, "Sample from Sickle (no. 271, Predgornoye, hoard) (4579_06, KZ-171)"@en.

@@ -1,0 +1,77 @@
+# Chemical analysis 162 of Piece of sheet metal (Chaglinka)
+# https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 162 von Blechstück (Chaglinka)"@de, "Chemical analysis 162 of Piece of sheet metal (Chaglinka)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/ag>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/as>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/au>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/bi>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/co>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/fe>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/ni>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/p>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/pb>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sb>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sn>, <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sample>;
+    dcterms:identifier "162";
+    crm:P3_has_note "Cu: main component; Appendix 3, Table 2, no. 162; semi-quantitative; other elements as printed: Cr 0,03";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/de28db88-23b6-4e69-b71f-bf7bf6c8a6d1>.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/27dcabd5-a17e-4bfb-9bda-5779af32548d>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sample>.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.8;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/bi> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:33301;
+    qudt:numericValue 0.005;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.001;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.003;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/p> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28659;
+    qudt:numericValue 0.5;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.05;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 20.0;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/026af3a3-cd65-47e7-8e26-224851d7bb94/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Blechstück (Chaglinka) (162)"@de, "Sample from Piece of sheet metal (Chaglinka) (162)"@en.

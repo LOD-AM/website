@@ -1,0 +1,41 @@
+# Lead isotope analysis B17496 of Pin, special or unspecified form (no. B17496, Ur)
+# https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix wd: <http://www.wikidata.org/entity/>.
+
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d> a afp:AFP_0001427, crm:E7_Activity;
+    rdfs:label "Bleiisotopenanalyse B17496 von Nadel, Sonderform, Form unbestimmt (Nr. B17496, Ur)"@de, "Lead isotope analysis B17496 of Pin, special or unspecified form (no. B17496, Ur)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb206_pb204>, <https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb207_pb204>, <https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb208_pb204>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/sample>;
+    dcterms:identifier "B17496";
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/9d51bda2-d154-438b-a7e1-050437c4aa64>;
+    crm:P3_has_note "Table B10; laser ablation";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/153001e1-b0e9-478e-ad1f-15763af2aec0>.
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/c2d4097f-c0d1-4d80-a94a-f3544006b416>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/sample>.
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb206_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883438;
+    qudt:numericValue 18.639.
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb207_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q18883443;
+    qudt:numericValue 15.645.
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/pb208_pb204> a afr:AFR_0002368;
+    afx:AFX_0001550 wd:Q18883429;
+    afx:AFX_0002816 wd:Q16670466;
+    qudt:numericValue 38.768.
+<https://w3id.org/lod-am/id/analysis/bdad2292-6277-4a3f-b4b4-480ed4fde52d/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Nadel, Sonderform, Form unbestimmt (Nr. B17496, Ur) (B17496)"@de, "Sample from Pin, special or unspecified form (no. B17496, Ur) (B17496)"@en.

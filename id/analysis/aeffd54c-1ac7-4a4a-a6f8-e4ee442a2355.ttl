@@ -1,0 +1,77 @@
+# Chemical analysis 1854 of Awl (Piatnytske)
+# https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355> a afp:AFP_0002680, crm:E7_Activity;
+    rdfs:label "Chemische Analyse 1854 von Pfriem (Piatnytske)"@de, "Chemical analysis 1854 of Awl (Piatnytske)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/ag>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/as>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/au>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/bi>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/co>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/fe>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/ni>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/p>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/pb>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/s>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/te>, <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/sample>;
+    dcterms:identifier "1854";
+    crm:P3_has_note "Sn: >0,025; Sb: >0,035; also printed: Cl 0,998, Ca 0,746; Table 17; 2.7.2, 10 in Клочко & Козыменко 2017";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/1ee27129-4ce2-4acb-b5b2-b294769208ce>.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/12ad9190-8b63-4874-9c80-1c5fc5110a4f>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/sample>.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.055;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.03;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/co> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27638;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/p> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28659;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/s> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:26833;
+    qudt:numericValue 0.028;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/te> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30452;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/aeffd54c-1ac7-4a4a-a6f8-e4ee442a2355/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Piatnytske) (1854)"@de, "Sample from Awl (Piatnytske) (1854)"@en.

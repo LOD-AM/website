@@ -1,0 +1,97 @@
+{
+ "@context": {
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+  "geo": "http://www.opengis.net/ont/geosparql#"
+ },
+ "@graph": [
+  {
+   "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/geometry",
+   "@type": [
+    "geo:Geometry"
+   ],
+   "geo:asWKT": [
+    {
+     "@value": "POINT (44.8742 33.3391)",
+     "@type": "geo:wktLiteral"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/location",
+   "@type": [
+    "crm:E53_Place",
+    "geo:Feature"
+   ],
+   "crm:P89_falls_within": [
+    {
+     "@id": "https://w3id.org/lod-am/id/region/17759386-86c2-4557-b467-3a02214ac498"
+    }
+   ],
+   "geo:hasGeometry": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/geometry"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/name_as_reported",
+   "@type": [
+    "crm:E41_Appellation"
+   ],
+   "crm:P190_has_symbolic_content": [
+    {
+     "@value": "Tall Aǧrab"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/name_as_reported"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a",
+   "@type": [
+    "crm:E27_Site"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "تل أجرب",
+     "@language": "ar"
+    },
+    {
+     "@value": "Tell Agrab",
+     "@language": "en"
+    }
+   ],
+   "crm:P1_is_identified_by": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/name_as_reported"
+    }
+   ],
+   "crm:P2_has_type": [
+    {
+     "@id": "https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9"
+    }
+   ],
+   "crm:P53_has_former_or_current_location": [
+    {
+     "@id": "https://w3id.org/lod-am/id/site/6e1dd0b3-3c70-49d1-b1b0-9b113a2c309a/location"
+    }
+   ],
+   "crm:P8i_witnessed": [
+    {
+     "@id": "https://w3id.org/lod-am/id/period/7d01d2c0-cfb9-43d2-82d6-a117a3677886"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/df366099-d051-4491-84e3-317cd0cd9661"
+    },
+    {
+     "@id": "https://w3id.org/lod-am/id/period/df37eb57-2473-437c-afd4-0b4797259584"
+    }
+   ]
+  }
+ ]
+}

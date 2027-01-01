@@ -1,0 +1,60 @@
+# Chemical analysis of Awl (no. ETD 97/221, Boğazköy)
+# https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Pfriem (Nr. ETD 97/221, Boğazköy)"@de, "Chemical analysis of Awl (no. ETD 97/221, Boğazköy)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/ag>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/as>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/co>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/fe>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/ni>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/pb>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sb>, <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sample>;
+    crm:P3_has_note "Zn: below the detection limit; Bi: below the detection limit; Au: below the detection limit; Te: not analysed; Se: not analysed; Mn: not analysed; Appendix C; portable XRF (Niton XL3t) on a small spot where the corrosion was removed if possible, mean of two points";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/930f7847-22e2-428f-a885-0070de78fc11>.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/8130b0a5-a49b-4d8a-8cee-03d5b200439a>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sample>.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/ag> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30512;
+    qudt:numericValue 0.42;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/as> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27563;
+    qudt:numericValue 0.9;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/co> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27638;
+    qudt:numericValue 0.01;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/fe> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:18248;
+    qudt:numericValue 0.58;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/ni> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:28112;
+    qudt:numericValue 0.04;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/pb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:25016;
+    qudt:numericValue 0.15;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sb> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:30513;
+    qudt:numericValue 0.02;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sn> a afr:AFR_0002099;
+    afx:AFX_0002816 chebi:27007;
+    qudt:numericValue 0.44;
+    qudt:unit unit:PERCENT.
+<https://w3id.org/lod-am/id/analysis/61720a68-11bd-4515-9bbb-c17e0d4040cd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Pfriem (Nr. ETD 97/221, Boğazköy)"@de, "Sample from Awl (no. ETD 97/221, Boğazköy)"@en;
+    crm:P2_has_type :measured_surface.

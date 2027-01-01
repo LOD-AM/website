@@ -1,0 +1,64 @@
+# Chemical analysis of Staple (no. 28, Adaidon)
+# https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix crmsci: <http://www.cidoc-crm.org/extensions/crmsci/>.
+@prefix afx: <http://purl.allotrope.org/ontologies/property#>.
+@prefix afr: <http://purl.allotrope.org/ontologies/result#>.
+@prefix afp: <http://purl.allotrope.org/ontologies/process#>.
+@prefix afm: <http://purl.allotrope.org/ontologies/material#>.
+@prefix qudt: <http://qudt.org/schema/qudt#>.
+@prefix unit: <http://qudt.org/vocab/unit#>.
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_>.
+
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd> a afp:AFP_0000527, crm:E7_Activity;
+    rdfs:label "Chemische Analyse von Klammer (Nr. 28, Adaidon)"@de, "Chemical analysis of Staple (no. 28, Adaidon)"@en;
+    afx:AFX_0000395 <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/ag>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/au>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/bi>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/fe>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/mn>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/ni>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/pb>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sn>, <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/zn>;
+    afx:AFX_0000399 <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sample>;
+    crm:P14_carried_out_by <https://w3id.org/lod-am/id/lab/308404a1-6e5f-4bf4-b23d-c23b4713e05d>;
+    crm:P3_has_note "Cu: Trace; As: 1–2; Sb: > 98; Table; XRF (Bruker ArtTAX), 2023";
+    crm:P70i_is_documented_in <https://w3id.org/lod-am/id/pub/cfa996b2-431f-4c3d-b5e0-4ec209d7dcbc>.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sampling> a crmsci:S2_Sample_Taking;
+    crmsci:O3_sampled_from <https://w3id.org/lod-am/id/find/feb9af2c-8008-4fb8-a882-834873c1c234>;
+    crmsci:O5_removed <https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sample>.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/ag> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:30512;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/au> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:29287;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/bi> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:33301;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/fe> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18248;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/mn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:18291;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/ni> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:28112;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/pb> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:25016;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27007;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/zn> a afr:AFR_0002099, crm:E54_Dimension;
+    afx:AFX_0002816 chebi:27363;
+    qudt:unit unit:PERCENT;
+    crm:P2_has_type :not_detected.
+<https://w3id.org/lod-am/id/analysis/40986f8b-b617-42c9-be25-b4e424b483fd/sample> a afm:AFM_0001099, crmsci:S13_Sample;
+    rdfs:label "Probe von Klammer (Nr. 28, Adaidon)"@de, "Sample from Staple (no. 28, Adaidon)"@en.

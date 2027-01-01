@@ -1,0 +1,24 @@
+# Bakla Tepe
+# https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1 · LOD-AM (https://lod-am.net/) · CC BY 4.0
+
+@prefix : <https://w3id.org/lod-am/id/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>.
+@prefix geo: <http://www.opengis.net/ont/geosparql#>.
+
+<https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/geometry> a geo:Geometry;
+    geo:asWKT "POINT (27.14499 38.16473)"^^geo:wktLiteral.
+<https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/location> a crm:E53_Place, geo:Feature;
+    crm:P2_has_type :location_vicinity;
+    crm:P89_falls_within <https://w3id.org/lod-am/id/region/8feca6e1-98fd-4838-a18c-e801c952cce8>;
+    geo:hasGeometry <https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/geometry>.
+<https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/name_as_reported> a crm:E41_Appellation;
+    crm:P190_has_symbolic_content "Bakla Tepe";
+    crm:P2_has_type :name_as_reported.
+<https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1> a crm:E27_Site;
+    rdfs:label "Bakla Tepe"@en;
+    crm:P1_is_identified_by <https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/name_as_reported>;
+    crm:P2_has_type <https://w3id.org/lod-am/id/type/19d849fb-d725-45e5-8449-0080e31537b9>;
+    crm:P53_has_former_or_current_location <https://w3id.org/lod-am/id/site/32004096-fbed-4aa0-9bbc-e3b9a841b4b1/location>;
+    crm:P8i_witnessed <https://w3id.org/lod-am/id/period/08d80fd7-99bc-41f6-a5db-1caebfc3909d>, <https://w3id.org/lod-am/id/period/1ad8fee8-f5a5-43dd-9261-8cc303cddce1>, <https://w3id.org/lod-am/id/period/57c6be07-9a73-4de8-9f8f-4ebd79a87962>, <https://w3id.org/lod-am/id/period/8c7bf3fa-61aa-434a-aa21-3bfc7beed6c9>, <https://w3id.org/lod-am/id/period/d9c9a9e4-ede4-49ce-8523-56575dc22cdb>.
