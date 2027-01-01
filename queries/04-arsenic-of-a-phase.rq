@@ -22,10 +22,10 @@ SELECT ?find ?findNumber ?context ?arsenic ?upperLimit ?notDetected ?unit ?publi
   { ?ctx crm:P53_has_former_or_current_location ?place .               # a site (finds without a feature)
     ?find crm:P53_has_former_or_current_location ?place }
   ?find a crm:E22_Human-Made_Object .
-  OPTIONAL { ?find crm:P1_is_identified_by ?number . ?number a crm:E42_Identifier ; crm:P190_has_symbolic_content ?findNumber }
   ?sampling crmsci:O3_sampled_from ?find ; crmsci:O5_removed ?sample .
   ?analysis afx:AFX_0000399 ?sample ; afx:AFX_0000395 ?result .
   ?result a afr:AFR_0002099 ; afx:AFX_0002816 obo:CHEBI_27563 .        # arsenic
+  OPTIONAL { ?find crm:P1_is_identified_by ?number . ?number a crm:E42_Identifier ; crm:P190_has_symbolic_content ?findNumber }
   OPTIONAL { ?result qudt:numericValue ?arsenic }
   OPTIONAL { ?result afx:AFX_0000675|afx:AFX_0000676 ?upperLimit }      # "< x" | "≤ x"
   OPTIONAL { ?result crm:P2_has_type <https://w3id.org/lod-am/id/not_detected> . BIND (true AS ?notDetected) }
