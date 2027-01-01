@@ -66,6 +66,7 @@
 		const permanent = sites.length <= PERMANENT_LABELS_UP_TO;
 		const cluster = L.markerClusterGroup({
 			showCoverageOnHover: false,
+			clusterLabel: (c) => `${c.getChildCount()} sites: zoom in`,   // the button's name for screen readers
 			maxClusterRadius: (z) => (z >= maxZoom ? 16 : 50),
 			iconCreateFunction: (c) => {
 				const n = c.getChildCount();
@@ -73,10 +74,9 @@
 				return L.divIcon({ className: "site-map__cluster", html: `<span>${n}</span>`, iconSize: [d, d] });
 			},
 		});
-		// A cluster is a button (Leaflet: Enter = click = zoom in): give it a name for screen readers
+		// The same text as a tooltip for the mouse
 		cluster.on("animationend spiderfied", () => labelClusters());
 		const labelClusters = () => holder.querySelectorAll(".site-map__cluster").forEach((el) => {
-			el.setAttribute("aria-label", `${el.textContent} sites: zoom in`);
 			el.title = `${el.textContent} sites: zoom in`;
 		});
 

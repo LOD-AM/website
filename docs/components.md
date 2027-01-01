@@ -202,7 +202,7 @@ all records of their sites.
 
 **Zoomable map** (owner, 2026-12-12, planning#64: there will be hundreds of sites). With JavaScript,
 `public/js/site-map.js` replaces the image with a Leaflet map (self-hosted from the npm packages `leaflet`
-and `leaflet.markercluster`, copied by `eleventy.config.js`; no other host is contacted). The tiles are
+and `leaflet.markercluster`, its `-global.js` build for plain script tags, copied by `eleventy.config.js`; no other host is contacted). The tiles are
 `public/img/maps/tiles/{z}/{x}/{y}.webp`, zoom 5–8 (8 ≈ 0.45 km per pixel), 17 MB in all, only those in
 view are loaded. `map.njk` passes the tiles, zoom range and extent as `data-` attributes; the static image stays as the fallback and is what the zoomable map shows
 further out than zoom 5 (the whole area; tiles scaled down leave light lines). The map opens on the whole area (site

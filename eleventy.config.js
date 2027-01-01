@@ -44,8 +44,7 @@ export default async function(eleventyConfig) {
     // Zoomable site map (planning#64), self-hosted: the library, clustering and the tiles come from this site
     "node_modules/leaflet/dist/leaflet.js": "/js/leaflet/leaflet.js",
     "node_modules/leaflet/dist/leaflet.css": "/css/leaflet.css",
-    "node_modules/leaflet.markercluster/dist/leaflet.markercluster.js": "/js/leaflet/leaflet.markercluster.js",
-    "node_modules/leaflet.markercluster/dist/MarkerCluster.css": "/css/leaflet-markercluster.css"
+    "node_modules/leaflet.markercluster/dist/leaflet.markercluster-global.js": "/js/leaflet/leaflet.markercluster.js"
   });
 
   eleventyConfig.addWatchTarget("css/**/*.css");
