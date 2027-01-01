@@ -219,8 +219,10 @@ function authorsOf(pub) {
 	people.sort((a, b) => (key.startsWith(fold(b.family)) ? 1 : 0) - (key.startsWith(fold(a.family)) ? 1 : 0) || collator.compare(a.family, b.family));
 	return { names: people, etAl: false };
 }
+// "Hauptmann et al. 2002"; a volume without authors is cited by its editors
 function citation(pub) {
-	const { names: a, etAl } = authorsOf(pub);
+	const authors = authorsOf(pub);
+	const { names: a, etAl } = authors.names.length ? authors : splitNames(first(pub, P("dc", "contributor")));
 	const who = a.length > 2 || (etAl && a.length) ? `${a[0].family} et al.` : a.map((x) => x.family).join(" and ");
 	return `${who || "Anonymous"} ${first(pub, P("fabio", "hasPublicationYear")) || "n.d."}`;
 }

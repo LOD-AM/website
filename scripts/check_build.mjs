@@ -353,6 +353,21 @@ if (existsSync("data/published") && existsSync("_data/siteMaps.json")) {
   if (!pubsOf.size) errors.push("no find with a publication found in the released data");
 }
 
+// A publication with editors but no authors is cited by its editors, never as "Anonymous"
+{
+  const byPub = new Map();
+  for (const f of readdirSync("data/published").filter((f) => f.endsWith(".ttl")))
+    for (const q of parsed.get(join("data/published", f)) || []) {
+      const m = q.predicate.value.match(/^http:\/\/purl\.org\/dc\/elements\/1\.1\/(creator|contributor)$/);
+      if (m) byPub.set(q.subject.value, { ...byPub.get(q.subject.value), [m[1]]: q.object.value });
+    }
+  for (const [iri, { creator, contributor }] of byPub) {
+    if (creator || !contributor) continue;
+    const page = join(SITE, new URL(iri).pathname.replace("/lod-am/", "/"), "index.html");
+    if (existsSync(page) && readFileSync(page, "utf8").includes("Anonymous")) errors.push(`${iri}: cited as "Anonymous", but it has editors (${contributor})`);
+  }
+}
+
 // Data model page (website#20): the diagram and the vocabulary list name only what the released
 // data and the published analysis runs use. A property drawn but no longer used (or renamed in
 // CONVENTIONS.md) fails here.
