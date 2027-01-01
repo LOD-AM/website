@@ -23,14 +23,6 @@ updates:
         patterns:
           - "@comunica/*"
           - "@traqula/*"
-    # Held at Comunica 5.4: 5.5.1 to 5.6.2 choose a bad join order for our queries (all six: 14 s with 5.4.1,
-    # over 10 minutes with 5.6.1; 2027-01-01). Remove this block to try again, and time check:queries.
-    # update-types limits it to version updates; security updates still come.
-    ignore:
-      - dependency-name: "@comunica/*"
-        update-types: ["version-update:semver-major", "version-update:semver-minor", "version-update:semver-patch"]
-      - dependency-name: "@traqula/*"
-        update-types: ["version-update:semver-major", "version-update:semver-minor", "version-update:semver-patch"]
 
   # Actions are pinned by commit SHA (with the version as a comment); Dependabot updates both
   - package-ecosystem: github-actions

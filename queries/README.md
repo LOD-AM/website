@@ -33,3 +33,6 @@ The check runs each query with Comunica in memory against `data/published/*.ttl`
 than its header declares, or returns fewer rows than `min-rows`. So a change to the data or
 the conventions can't silently break an example. Adapt the example (or its header) together
 with such a change.
+
+Put `OPTIONAL` after the required patterns: one in the middle splits the join, and with a `UNION` before it
+Comunica then reads far more data than needed (query 04 took minutes instead of under a second).
