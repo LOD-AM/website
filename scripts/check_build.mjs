@@ -3,6 +3,8 @@
 // - required files exist
 // - every non-draft post in content/blog/ has a page, drafts have none
 // - internal links and assets (href/src starting with "/") resolve
+// - every script and stylesheet has the version in its address (?v=...) and is part of it (_config/assets.js), so
+//   browsers don't mix cached old files with new ones after an update
 // - every script loaded without type="module" parses as a classic script: a package update can turn a file into
 //   an ES module, which the browser then refuses (leaflet.markercluster 2.0 would have taken the site map down)
 // - every post page has parseable schema.org JSON-LD (BlogPosting), the home page WebSite
@@ -28,6 +30,8 @@ import { join, extname, basename } from "node:path";
 import { Script } from "node:vm";
 import { gunzipSync } from "node:zlib";
 import metadata from "../_data/metadata.js";
+import assetVersion from "../_data/assetVersion.js";
+import { assets } from "../_config/assets.js";
 
 const SITE = process.argv[2] || "_site";
 const errors = [];
@@ -97,10 +101,15 @@ if (existsSync(join(SITE, "index.html"))) {
 
 let links = 0;
 const classicScripts = new Set();
+const loaded = new Map();   // address of a script or stylesheet → a page that loads it
 const linkOk = new Map();   // path → exists; a million links lead to far fewer addresses
 for (const file of htmlFiles(SITE)) {
   const html = readFileSync(file, "utf8");
   for (const [tag, url] of html.matchAll(/<script\b[^>]*?\ssrc="(\/[^"#?]*)[^>]*>/g)) if (!/\stype="module"/.test(tag)) classicScripts.add(url);
+  for (const [tag] of html.matchAll(/<(?:script|link)\b[^>]*>/g)) {
+    const url = tag.startsWith("<script") ? tag.match(/\ssrc="(\/[^"]*)"/)?.[1] : /\srel="stylesheet"/.test(tag) && tag.match(/\shref="(\/[^"]*)"/)?.[1];
+    if (url && !loaded.has(url)) loaded.set(url, file);
+  }
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (url.startsWith("//")) continue; // protocol-relative = external
     if (url === stats.script) continue;  // served by the reverse proxy, not part of the build
@@ -113,6 +122,12 @@ for (const file of htmlFiles(SITE)) {
     }
     if (!linkOk.get(path)) errors.push(`${file}: broken internal link ${url}`);
   }
+}
+for (const [url, file] of loaded) {
+  if (url === stats.script || url.startsWith("/dist/")) continue;   // not part of the build; bundles have a hash as their name
+  const [address, query] = url.split("?");
+  if (query !== `v=${assetVersion}`) errors.push(`${file}: ${url} without the current version (?v={{ assetVersion }})`);
+  if (!assets[address]) errors.push(`${file}: ${address} is not in _config/assets.js, so a change of it would not change the version`);
 }
 for (const url of classicScripts) {
   const file = join(SITE, url);

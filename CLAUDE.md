@@ -73,6 +73,7 @@ remote images). Network errors there are warnings, not build failures.
   and fails if the diagram names a property the released data and the published runs (`data/analyses/runs/`) don't use.
 - `_config/filters.js`: date/tag filters; `_config/shortcodes.js`: shortcodes + cached fetches;
   `eleventy.config.js`: plugins and build settings
+- `_config/assets.js`: every CSS/JS file the pages load (new npm files go here); the `?v=` in their addresses is a hash of all of them
 - `css/theme.css`: the only stylesheet besides Bootstrap (and the vendor sheets of YASGUI and Pagefind,
   only on their pages, via `pageStylesheet` in front matter). Dark mode by default, light mode
   (owner, 2026-11-19) via `prefers-color-scheme` or the navbar toggle (`public/js/theme.js`, choice only
